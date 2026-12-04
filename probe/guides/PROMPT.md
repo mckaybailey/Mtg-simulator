@@ -81,3 +81,29 @@ scripts, no simulated results or win-rate numbers from simulations, the files yo
 Update the note at the top of Sources to say which sources were read in full and which only as
 search summaries. Overwrite the same file; change nothing else and do not run git. Reply with one
 line: sources read in full, sources from summaries only, and headings still without a source.
+
+---
+
+## Rewrite (4 Dec 2026; fresh subagents, one per deck, after the container restarted with the wider allowlist)
+
+The revision request above was never carried out (the fetch tool had not picked up the new
+hosts, then the usage limit stopped the subagents). Each deck's guide was then rewritten by a
+fresh subagent given this text:
+
+The guide for DECK (FILE, SLUG) at `/home/user/Mtg-simulator/probe/guides/SLUG.md` was written
+from search summaries because the primer sites were unreachable. They are reachable now with
+WebFetch: draftsim.com, www.mtggoldfish.com, mtggoldfish.com, mtg.cardsrealm.com, mtgazone.com,
+mtgrocks.com, www.tcgplayer.com, www.basemtg.com, magic.gg, www.magic.gg, postboard.gg and
+metafy.gg. Not reachable: mtgdecks.net and aetherhub.com (they refuse automated requests),
+moxgate.com and tcgcontender.com (cite them from search summaries only), www.coolstuffinc.com
+(down). Rewrite the guide from the pages themselves: read the existing guide, find and fetch
+primers, deck guides, tournament reports and matchup articles for this deck (roughly 10–20
+searches and fetches), keep what the pages support, correct or drop what they contradict, add
+what they teach that the guide lacks, and replace [list] claims with sourced ones where a page
+covers them. Use what is useful for piloting this list; ignore advice about cards it does not
+play. Follow every rule of the original instructions above (headings, 700–1,000 words, all 17
+matchups, card text checked in Forge's scripts, no simulated results or win-rate numbers from
+simulations, the files you may not read). The note at the top of Sources says which sources
+were read in full and which only as search summaries. Overwrite the same file; change nothing
+else; do not run git or curl. Reply with one line: sources read in full, sources from summaries
+only, and headings still without a source.
