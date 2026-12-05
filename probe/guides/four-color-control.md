@@ -45,7 +45,7 @@ The deck has one creature, North Wind Avatar [list]. Its damage comes from Revel
 ## Matchups
 
 - **Azorius Artifacts:** they are the beatdown. Exile Simulacrum Synthesizer or Pinnacle Starcage with Defeat, and sweep the Constructs with Day of Judgment [list].
-- **Azorius Control:** a long counter war. Kill The Theorist with Defeat or Sear. Cast threats at their end step or through Mistrise Village [list].
+- **Azorius Control:** a long counter war. Exile The Theorist with Defeat. Cast threats at their end step or through Mistrise Village [list].
 - **Azorius Momo:** use cheap removal on Momo and Sage of the Skies early, then Day of Judgment once they commit. Their Erode does little against you, because you play almost no creatures [4][list].
 - **Boros Dragons:** they are the beatdown. While Voice of Victory is out, you can't cast spells on their turn, so kill it on your own turn. Hellkites have 5 toughness; use kicked Firebending Lesson, Defeat or Day of Judgment on them. Clarion Conqueror shuts off Tablet [list].
 - **Boros Dwarves:** Cavern makes their Dwarves uncounterable, but Revelation can still bounce them. Kill the creatures that would carry equipment, and sweep [7][list].

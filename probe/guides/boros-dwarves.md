@@ -31,10 +31,10 @@ It is weak to sweepers, early removal, big blockers and lifegain [6].
 ## Key cards and interactions
 
 - **Equip costs:** onto Mauler, Axe, Chainsaw and Dragonfire Blade cost {1}, and Boots, Skateboard and Collar cost {0} [1][list]. Blade costs {2} on the two-colour Dáin's Company and Dwalin [list].
-- **Kíli:** the card engine [3]; protect him.
+- **Kíli:** the card engine; protect him [3].
 - **Thorin:** best with two or three Equipment out [1]. Collar's deathtouch makes his damage kill anything [3]. He only deals damage if at least one Equipment newly becomes attached, and Tishana's Tidebinder can counter the trigger [list].
 - **Dragonfire Blade:** hexproof from monocolored stops Get Lost, Erode, Bitter Triumph, Requiting Hex, Shoot the Sheriff and Burst Lightning, but not Stingerquill Charm, Lightning Helix, Inevitable Defeat, Witherbloom Charm or wraths [list].
-- **Leyline Axe:** always start it on the battlefield. Its trample gets past chump blockers [1], and with Collar, 1 deathtouch damage is lethal to each blocker [list].
+- **Leyline Axe:** always start it on the battlefield. Trample beats chump blocks [1]; with Collar, 1 deathtouch damage kills each blocker [list].
 - **Dwalin:** hones each Equipment on entering and attacking; cast him after your Equipment [list].
 - **Chainsaw** deals 3 on entry and grows as creatures die [1][3]; **Skateboard** taps a blocker [list].
 - **Lands:** Cavern names Dwarf. Its coloured mana cannot cast Equipment, but its {C} can [1][list]. Play The Lonely Mountain once you control an Equipment, so it enters untapped. Verge needs a Mountain or Plains first, and The Lonely Mountain counts [1][list].
@@ -48,11 +48,11 @@ It is weak to sweepers, early removal, big blockers and lifegain [6].
 ## Matchups
 
 - **Azorius Artifacts:** You are the beatdown. Pinnacle Starcage exiles every artifact and creature with mana value 2 or less, and Torpor Orb stops your enter triggers. Acolyte or Sheltered by Ghosts on Starcage returns everything; Anzrag's Rampage is a blowout [list].
-- **Azorius Control:** Control is the hardest matchup [3][6]. Don't overextend; rebuild with Lonely Mountain tokens and Cavern-cast Dwarves [1]. Collar is weak here [5]; bring in Bofur [list].
+- **Azorius Control:** The hardest matchup [3][6]. Don't overextend; rebuild with Lonely Mountain tokens and Cavern-cast Dwarves [1]. Collar is weak here [5]; bring in Bofur [list].
 - **Azorius Momo:** Race. Chainsaw and Thorin kill Momo and Sage of the Skies; sideboard Clarion Conqueror stops equips [list].
 - **Boros Dragons:** A ground race [7]. Kill early threats, then race with a double striker [1]. They Burst Lightning your engine pieces, wall with Magmatic Hellkite and bring in Seam Rip [7]. Hellkite's land destruction hurts: you run three basics. Clarion Conqueror stops equip abilities but not The Lonely Mountain [list].
 - **Dimir Excruciator:** Rest in Peace comes in against Dimir graveyard decks [5]. Blade on a gold Dwarf blanks their black removal [list].
-- **Dimir Midrange:** Bring in Rest in Peace and Acolyte, take out Collar [5]. Hold Concerted Care mana before equipping [1]. Tidebinder and Drowner punish all-in turns [list].
+- **Dimir Midrange:** Bring in Rest in Peace and Acolyte, take out Collar [5]. With sideboard Bofur, hold Concerted Care mana before equipping [1]. Tidebinder and Drowner punish all-in turns [list].
 - **Dimir Uldaros:** Bring in Rest in Peace [5]. Win before Deceit and Uldaros take over; Deadly Cover-Up is a wrath [list].
 - **Four-Color Control:** Play it like Azorius Control [1][3]. Inevitable Defeat and Lightning Helix get through Blade; Giant Cindermaw stops their lifegain [list].
 - **Golgari Midrange:** Witherbloom Charm and Requiting Hex kill your cheap cards; press before Vraska and Dellian Fel take over [list].

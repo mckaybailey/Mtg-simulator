@@ -15,8 +15,8 @@ Read in full: [1]–[8]; none were read only as search summaries. No page found 
 
 ## Game plan
 
-You are the beatdown against almost everyone. Your mana development and your offense are the same thing: every land drop grows the board [1]. The deck has three plans [3][6]:
-- **Aggression.** Turn-1 Llanowar Elves is the best opener, Sazh's Chocobo the second best [1]. Chocobo punishes opponents who spend early turns setting up [5].
+You are the beatdown against almost everyone. Your mana and your offense are the same thing [1]. The deck has three plans [3][6]:
+- **Aggression.** Turn-1 Llanowar Elves is the best opener, Sazh's Chocobo the second best [1].
 - **Combo kill.** Mightform Harmonizer plus fetch lands and Icetill Explorer makes turn-four kills common [3][6].
 - **Grind.** Sapling Nursery and Ba Sing Se give a near-endless stream of threats against slower decks [3][6].
 
@@ -36,23 +36,23 @@ The deck is light on interaction [2][3] and wins by presenting more threats than
 
 ## Mulligan
 
-- **Seven cards:** keep two to five lands with Elves, Chocobo, Cultivator or Hydra. Elves into a four-drop is the deck's best start [1][5]. Ship all-land hands, 0–1 landers, and all-payoff hands with no early creature [list].
-- **Six cards:** keep any two-lander with a creature. With 27 lands, a land-heavy hand with one threat is fine [list].
-- **Bottom:** extra lands beyond four, a second Nursery, Hard-Hitting Question without a creature, and Curator against decks that ignore their graveyard [list].
+- **Seven cards:** keep two to five lands with Elves, Chocobo, Cultivator or Hydra. Elves into a four-drop is the deck's best start [1][5]. Ship 0–1 landers and hands with no early creature [list].
+- **Six cards:** keep any two-lander with a creature; with 27 lands, lands plus one threat is fine [list].
+- **Bottom:** lands beyond four, a second Nursery, Hard-Hitting Question without a creature [list].
 
 ## Matchups
 
 - **Azorius Artifacts:** Pinnacle Starcage and Perilous Snare exile cheap threats; lean on Hydra, Explorer, Harmonizer and Ascension. Petrified Hamlet can name Ba Sing Se [3][list].
-- **Azorius Control:** Sweepers plus answers to Nursery and Ba Sing Se (Petrified Hamlet) may outgrind you [3]. Commit two threats at a time and keep {1}{G} up for Nursery against Day of Judgment [list].
+- **Azorius Control:** Sweepers plus answers to Nursery and Ba Sing Se (Petrified Hamlet) may outgrind you [3]. Commit two threats at a time; keep {1}{G} up for Nursery [list].
 - **Azorius Momo:** Flying aggro can go over your ground blockers [3]. Nursery's reach Treefolk and Warg Tactics answer flyers [list].
-- **Boros Dragons:** Another flying deck that can beat you [3]. Clarion Conqueror shuts off Curator and Ba Sing Se; block with reach [list].
+- **Boros Dragons:** Another flying deck that can beat you [3]. Clarion Conqueror shuts off Elves' mana and Curator [list].
 - **Boros Dwarves:** You are bigger. Cultivator's deathtouch trades with any equipped attacker; Pick Your Poison hits equipment [7][list].
 - **Dimir Excruciator:** Landfall beats this kind of deck: it cannot answer every threat [1]. Torpor Orb stops Excruciator's enter trigger; if it resolves, stop milling with Explorer [list].
 - **Dimir Midrange:** Racing Sapling Nursery is near impossible for them [6]. Wan Shi Tong grows and draws on every one of your searches (fetches, Enroot), so kill it with Warg Tactics or Question first [3][list].
 - **Dimir Uldaros:** Race before Theorix and Deceit take over; Deceit bounces one threat, so present several [list]. Curator and Pit exile what Spider-Man would copy [5][list].
 - **Four-Color Control:** Its weakness is your grindy tools, Nursery and Ascension [6]. Spread threats; Demolition Field hits Great Hall and their few basics [4].
 - **Golgari Midrange:** Vraska and Witherbloom Charm grind; push damage before they reach six lands. Surrak punishes removal [2][5][list].
-- **Grixis Reanimator:** Pressure early, exile Rewrite Regrets targets, and do not overcommit into Ajani's −3 [list].
+- **Grixis Reanimator:** Pressure early and exile Rewrite Regrets targets; Ajani's −3 deals 4 to each creature [list].
 - **Izzet Prowess:** Their burn and Unsummon target small creatures. Wall up with Cultivator and Explorer, then race [list].
 - **Izzet Spellementals:** Your worst matchup; they are slightly favored [1][3]. Sunderflock cannot bounce Hydra; bring in Torpor Orb and Warg Tactics [1][6].
 - **Jund Sacrifice:** A hard matchup [6]. Trade early, keep landfall threats coming, and exile Lively Dirge targets with Curator [list].
@@ -65,4 +65,4 @@ The deck is light on interaction [2][3] and wins by presenting more threats than
 - Cast landfall creatures before your land drop [list].
 - Count every trigger before attacking: fetch, basic, then replay the fetch with Explorer [1][3].
 - Keep Chocobo out of damage-based removal range before you commit to it [5].
-- Do not overextend into sweepers; Nursery and Ba Sing Se are your answer to them [2][5].
+- Do not overextend into sweepers; Nursery and Ba Sing Se rebuild [2][5].

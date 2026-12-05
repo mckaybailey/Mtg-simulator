@@ -20,7 +20,7 @@ Read in full: [1]–[8]. Only search summaries: [9]–[11], whose pages refused 
 
 You are the beatdown. A normal good start is a one-drop on turn 1, Slickshot Show-Off on turn 2, then two or three cheap spells a turn while your creatures attack [1][2]. 19 of the noncreature spells cost one mana, which is why 20 lands are enough [1]. Every spell is a prowess or Slickshot trigger [1].
 
-Cantrips fill the graveyard for Flow State, Crab and Hearth Elemental, the second wave [1][2]. Burn clears blockers and finishes at the face [2]. Against faster creature decks, switch roles: kill their creatures on sight and only chain cantrips once the board is stable [2].
+Cantrips fill the graveyard for Flow State, Crab and Hearth Elemental, the second wave [1][2]. Burn clears blockers and finishes at the face [2]. Against faster creature decks, switch to control [2].
 
 A plotted Slickshot plus cheap spells makes an empty-looking board lethal within a turn [5].
 
@@ -49,7 +49,7 @@ A plotted Slickshot plus cheap spells makes an empty-looking board lethal within
 - **Azorius Artifacts**: you are the beatdown. Pinnacle Starcage exiles everything with mana value 2 or less, so don't overcommit; keep Crab and Hearth for after it [list].
 - **Azorius Control**: good for you; they start slowly and a hasty flier punishes them [1]. Plot Slickshot to avoid overcommitting into Day of Judgment [2].
 - **Azorius Momo**: one tournament player called it "hell" [1]. Burn Momo and Sage of the Skies; Reveal can block a flier [list].
-- **Boros Dragons**: about even [1]. Pressure early; Crab can tap a Dragon [2]. Magmatic Hellkite destroys a nonbasic land, so play basics before Verges and duals when you can [list].
+- **Boros Dragons**: about even [1]. Pressure early; Crab can tap a Dragon [2]. Magmatic Hellkite destroys a nonbasic land, so play basics first [list].
 - **Boros Dwarves**: unfavoured [2]. Play control: kill creatures on sight, cantrip once stable [2].
 - **Dimir Excruciator**: you are the beatdown. Win before Excruciator; Requiting Hex and Bitter Triumph are the removal to play around with Conceal [list].
 - **Dimir Midrange**: your worst common matchup [1]. Its cheap fliers block Slickshot, its flash creatures trade on your turn, and Kaito wins long games [1].
