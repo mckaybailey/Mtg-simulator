@@ -29,11 +29,11 @@ The turns that matter: turn 2 (evoked Deceit, impending Overlord, Duress, Hex); 
 
 - **Superior Spider-Man** enters as a copy of any creature card in either graveyard and exiles it [8]. He is cast, so "if cast" enter triggers still work [2][4]. Copying Deceit with {U}{U}{B}{B} paid gives bounce, discard and a 4/4 for four [1]. Copying Uldaros gets his free-spell trigger [2][list]. Copying the opponent's best dead creature also denies them that card [8][9].
 - **Deceit**: evoke it early as discard or bounce that stocks the graveyard, then copy it [1][5]; hardcast at six it is both triggers on a 5/5 [list].
-- **Uldaros Theorix**: exile up to one nonland card of each type from your graveyard and cast copies totalling mana value 6 or less free [list]; he wants self-mill and discard outlets [11]. Good packages: Cryomancer + Bitter Triumph + Hex; Overlord + Hex; Jace + Charm. A free Deceit spends no mana, so neither trigger fires [list].
+- **Uldaros Theorix**: exile up to one nonland card of each type from your graveyard and cast copies totalling mana value 6 or less free [list]; he wants self-mill and discard outlets [11]. A free Deceit spends no mana, so neither trigger fires [list].
 - **Enablers**: Cryomancer loots two and stuns a creature for each nonland discard; it is this deck's discard outlet for Uldaros and buys time against aggro [5][7]. Winternight Stories and Bitter Triumph discard big creatures early [1][2]. Theorix Charm (counter unless {2}, −2/−2, or mill three and draw) is the best charm for Standard [6]. Impending Overlord mills four and returns a creature [list]. Restless Reef's attack mills four from either player: yourself for fuel, the opponent otherwise [list].
 - **Jace** draws on each opponent's draw step; −2 bounces an attacker. Vraska's Final Mercy is removal or a card-drawing Jace token [6].
 - **Removal**: Requiting Hex (mana value 2 or less) handles aggro [1]; Bitter Triumph (creature or planeswalker); Strategic Betrayal (edict that also exiles their graveyard, so it beats hexproof and ward); Deadly Cover-Up, a wrath that also works as graveyard-and-library removal of one card name [1].
-- **Emeritus** enters prepared (Ancestral Recall); re-preparing exiles eight graveyard cards, so attack with it only when the graveyard is spare [list].
+- **Emeritus** enters prepared (Ancestral Recall); re-preparing exiles eight graveyard cards only when the graveyard is spare [list].
 - **Cavern of Souls**: name Human (Spider-Man, Cryomancer, Emeritus) by default; Sphinx when Uldaros must beat counters [list].
 
 ## Mulligan
@@ -53,7 +53,7 @@ The turns that matter: turn 2 (evoked Deceit, impending Overlord, Duress, Hex); 
 - **Dimir Excruciator**: Mirror of the same engine [1]. Deceit's discard takes Excruciator; Strategic Betrayal exiles a discarded one; watch their Reef once libraries are short [1][list].
 - **Dimir Midrange**: Grind. Kaito has hexproof on their turn: answer him on yours or with Betrayal; Hex the cheap fliers [3][list].
 - **Four-Color Control**: Beatdown. Inevitable Defeat can't be countered and answers one threat; discard first, then present several threats [1][list].
-- **Golgari Midrange**: Grind. Bitter Triumph for Professor Fel; Vraska destroys a permanent only with six lands [list].
+- **Golgari Midrange**: Grind. Bitter Triumph for Professor Fel [list].
 - **Grixis Reanimator**: Graveyard race. Copying their Deceit or Overlord exiles it [8]; Betrayal exiles their yard against Rewrite Regrets; Duress hits Rewrite Regrets [list].
 - **Izzet Prowess**: Control. Hex Slickshot Show-Off and two-drops; don't pay 3 life for Triumph [1][list].
 - **Izzet Spellementals**: Sunderflock bounces non-Elementals [3]: keep threats in the graveyard, not all on board; Charm and Spell Snare counter cheap spells [list].
@@ -70,4 +70,4 @@ The turns that matter: turn 2 (evoked Deceit, impending Overlord, Duress, Hex); 
 - Keep Uldaros copies at total mana value 6 or less; a Bitter Triumph copy still needs its additional cost [list].
 - Hold Triumph and Charm for the opponent's turn; mill with Charm at their end step if nothing needs answering [list].
 - Cryomancer's stuns buy time against aggro: discard nonland cards to stun their biggest attackers [5][list].
-- Don't blight your only blocker with Hex for 2 life; don't collect evidence for Cover-Up while your graveyard still holds Uldaros targets [list].
+- Don't collect evidence for Cover-Up while your graveyard still holds Uldaros targets [list].
