@@ -19,7 +19,7 @@ Sources 1–12 were read in full. [1] and [12] lost their decklist and sideboard
 
 ## Game plan
 
-A proactive midrange deck of Dragons with strong enter effects [1]. It wins in the air: a 3/3 or 4/5 flier by turn three, then more Dragons faster than the opponent can answer them, while Clarion Conqueror, Magmatic Hellkite and Voice of Victory disrupt [2]. The ideal curve is Momo or Sarkhan, then Clarion Conqueror or Magmatic Hellkite [1]; Sarkhan lets Smaug come down on turn three [11]. Its weakness is card advantage: opponents gain value in response to its threats [1], so against control it must be the beatdown without overcommitting into sweepers [2]. Against faster creature decks, Hellkite's 5 toughness and Twinmaw's life make it the control deck [2].
+A proactive midrange deck of Dragons with strong enter effects [1]. It wins in the air: a 3/3 or 4/5 flier by turn three, then more Dragons faster than the opponent can answer them, while Clarion Conqueror, Magmatic Hellkite and Voice of Victory disrupt [2]. The ideal curve is Momo or Sarkhan, then Clarion Conqueror or Magmatic Hellkite [1]; Sarkhan lets Smaug come down on turn three [11]. It lacks card advantage [1], so against control it is the beatdown without overcommitting into sweepers [2]. Against faster creature decks, Hellkite's 5 toughness and Twinmaw's life make it the control deck [2].
 
 ## Key cards and interactions
 
@@ -63,6 +63,6 @@ A proactive midrange deck of Dragons with strong enter effects [1]. It wins in t
 ## Play tips
 
 - Lands: open with dual lands, not Cavern or Maelstrom [2]. Vantage is untapped only with two or fewer other lands; Verge makes red only with a Mountain or Plains [2].
-- Keep adding Dragons without overcommitting into a sweeper; when ahead, hold one back to rebuild [2].
+- When ahead, hold a Dragon back to rebuild after a sweeper [2].
 - Burst is an instant: kill a blocker and cast a discounted Dragon in the same turn [2].
 - Against edict decks (Strategic Betrayal), keep a cheap creature beside your best Dragon [list].

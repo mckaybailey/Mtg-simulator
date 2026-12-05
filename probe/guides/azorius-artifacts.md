@@ -48,7 +48,7 @@ The deck has no one-mana plays and can fall behind, especially on the draw [9]. 
 - **Boros Dragons**: kill Clarion Conqueror first. Torpor Orb blanks both Hellkites' enter triggers; Snare Smaug [list].
 - **Boros Dwarves**: you control. Starcage clears Dwarves and cheap Equipment; Snare Leyline Axe; Orb stops Thorin and Dáin's Company [list].
 - **Dimir Excruciator**: be the beatdown before Excruciator; hold Snare or Auracite for it. Orb stops Deceit and Cryomancer [4][list].
-- **Dimir Midrange**: grind. Starcage hits most creatures; snare Kaito on your turn, when he is a hexproof creature only if... target him as a planeswalker on your opponent's turn is impossible, so use Erode or Snare when he is not hexproof [list].
+- **Dimir Midrange**: grind. Starcage hits most creatures; answer Kaito with Snare or Erode on your turn, when he is a planeswalker without hexproof [list].
 - **Dimir Uldaros**: be the beatdown. Orb stops Deceit, Cryomancer and Uldaros's cast trigger; Requiting Hex kills Constructs [4][list].
 - **Four-Color Control**: beatdown. Spread threats against Inevitable Defeat; Hamlet on Great Hall [list].
 - **Golgari Midrange**: grind. Maelstrom Pulse kills every Construct; Hex and Witherbloom Charm hit tokens. Hamlet on Ba Sing Se or Restless Cottage [list].
