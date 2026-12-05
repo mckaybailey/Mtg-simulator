@@ -2,70 +2,68 @@
 
 ## Sources
 
-The article pages themselves could not be opened from this session. mtgazone.com and mtg.cardsrealm.com do not resolve here. The cited claims rest on the search-engine summaries of those pages. No source covers mulligans or matchups against this particular meta, so those sections come from the list and card text [list].
+Read in full with WebFetch: [1], [2], [3], [4], [5], [6]. None of them builds the deck exactly like this list (they play Stock Up, Insatiable Avarice, Kavaero or Harvester where this list plays Seasoned Cryomancer, Theorix Charm, Uldaros Theorix and The Theorist), so advice about those cards was left out. No page gives mulligan rules or covers most of the decks below, so those parts lean on the list and card text [list]. Not reachable: the Ultimate Guard and StarCityGames articles (hosts refused); nothing is cited from them.
 
 1. MTG Arena Zone, "From Six Cards to Zero – Dimir Excruciator", https://mtgazone.com/from-six-cards-to-zero-dimir-excruciator/
-2. Cardsrealm, Dimir Excruciator (Christoffer Larsen's Pro Tour 75) guide, https://mtg.cardsrealm.com/en-us/p/262363
-3. Ultimate Guard, "Dimir Demons Standard deck guide", https://ultimateguard.com/en/blog/dimir-demons-standard-deck-guide-magic-the-gathering
-4. Draftsim, "Standard Dimir Excruciator" decklists, https://draftsim.com/decks/standard-dimir-excruciator/
+2. Cardsrealm, "Standard: Dimir Excruciator – Deck Tech & Sideboard Guide" (Larsen's Pro Tour list), https://mtg.cardsrealm.com/en-us/p/262363
+3. magic.gg, "The Finals of Pro Tour Lorwyn Eclipsed", https://magic.gg/news/the-finals-of-pro-tour-lorwyn-eclipsed
+4. magic.gg, "The Week That Was: An Excruciating Lesson in Deck Selection", https://magic.gg/news/the-week-that-was-an-excruciating-lesson-in-deck-selection
+5. magic.gg, "Metagame Mentor: Standard Win Rates and Lessons from Pro Tour Lorwyn Eclipsed", https://magic.gg/news/metagame-mentor-standard-win-rates-and-lessons-from-pro-tour-lorwyn-eclipsed
+6. Draftsim, "Standard Dimir Excruciator" (decklist with Emeritus of Ideation), https://draftsim.com/decks/standard-dimir-excruciator-5/
 
 ## Game plan
 
-- Combo-control [2]: interact early, put Doomsday Excruciator in the graveyard, cast Superior Spider-Man as a copy of it (each library drops to six cards), then mill the opponent out with Restless Reef attacks [1][3].
-- Fastest line: turn 3 discard Excruciator to Winternight Stories or Seasoned Cryomancer, turn 4 Spider-Man copies it [1]. Bitter Triumph's discard cost is a third outlet [1].
-- Backups: Uldaros Theorix recasts a graveyard Excruciator as a free token copy (it counts as cast); hard-casting BBBBBB, with Cavern of Souls on Demon, is the last resort [list].
-- **Your clock after the combo is real:** the extra upkeep draw empties your six cards in three turns; the opponent loses one a turn [list].
-- Standard kill [list]: next turn Reef mills 4 (opponent at 2, then 1 after their draw); the turn after, attack again or aim Emeritus of Ideation's Ancestral Recall at them.
-- Control before the combo (discard, cheap removal, sweepers), beatdown after it [2].
+- Combo-control: survive the early turns with cheap removal, discard and Deceit, then resolve Doomsday Excruciator so each library drops to six cards. The opponent effectively has six "life", and mill and forced draws become damage [1][2][5].
+- Fastest line: on turn 3, discard Excruciator to Winternight Stories, Seasoned Cryomancer or Bitter Triumph. On turn 4, cast Superior Spider-Man as a copy of it. The copy is cast, so the "if it was cast" trigger fires [1][5]. Uldaros Theorix is another way to cast a graveyard Excruciator as a free token copy. Hard-casting BBBBBB is the fallback [1][list].
+- Finish: Restless Reef attacks mill 4 [1][2]. Emeritus of Ideation enters prepared, and its Ancestral Recall can make the opponent draw three [list].
+- The combo needs interaction and a backup clock (Reef, Deceit beats). Choose early between racing to Spider-Man and the slower plan, by the opponent's clock [2].
+- **You deck too.** The Excruciator copy draws you an extra card each upkeep, so you lose a card twice a turn while the opponent loses one. Track both libraries [3][list].
 
 ## Key cards and interactions
 
-- **Superior Spider-Man** copies a creature in *any* graveyard, including the opponent's best dead creature when the combo is not ready [list].
-- **Discard outlets:** Winternight Stories (discarding Excruciator alone is enough), Cryomancer (a nonland discard also stuns a creature), Bitter Triumph (discard instead of paying life) [list].
-- **Restless Reef** attacks only if controlled since the start of the turn and needs {2}{U}{B} from four other lands: plan five lands with Reef already down [list].
-- **Emeritus of Ideation** enters prepared: its Ancestral Recall copy can target the opponent to finish a short library, or you before the combo [list].
-- **Deceit:** evoke with BB for discard on turn 2, or UU to bounce; it also leaves a 5/5 for Spider-Man [list].
-- **Removal:** Requiting Hex is the anti-aggro card [2]; Day of Black Sun and Deadly Cover-Up sweep (don't collect your own Excruciator as evidence); Strategic Betrayal also exiles the opponent's graveyard [list].
-- **After the combo** stop casting Winternight, Cryomancer, Charm's mill mode and Theorist Jace (it draws you a card each opponent turn) unless they end the game [list].
+- **Superior Spider-Man** copies a creature card in *any* graveyard [list]. Copying Deceit gives both triggers when you spend UU and BB on it: bounce plus discard on a 4/4 [2][list].
+- **Deceit:** Duress into Deceit was the key disruption sequence of the winning run [3]. Evoke for BB (discard) or UU (bounce) on turn 2. That also puts a Deceit in the graveyard for Spider-Man [2].
+- **Discard outlets:** Winternight Stories (discarding Excruciator alone satisfies it), Cryomancer (each nonland card discarded also stuns a creature), and Bitter Triumph (discard instead of paying 3 life) [list].
+- **Restless Reef** attacks only if controlled since your turn began and needs {2}{U}{B} from other lands. It also blocks as a 4/4 deathtouch [1][list].
+- **Removal:** Requiting Hex for the cheap creatures of aggro and mana decks [2]. Day of Black Sun and Deadly Cover-Up reset the board; Cover-Up with evidence doubles as graveyard surgery [1][2]. Strategic Betrayal exiles a creature and the opponent's whole graveyard [list].
+- **After the combo**, stop casting your own draw (Winternight, Cryomancer, Theorix Charm's mill mode, and The Theorist, which draws you a card on each opponent draw step) unless they end the game [list].
 
 ## Mulligan
 
-- **Keep a seven** that has:
-  - 3–5 lands with both colors, Gloomlake Verge counting only alongside an Island or Swamp, and
-  - either a combo piece plus an enabler (Excruciator or Spider-Man, with Winternight, Cryomancer or Triumph), or two pieces of interaction plus card flow [list].
-- **Mulligan** two-landers without a cheap spell on the play, and any hand without blue for the enablers [list].
-- On the draw against aggro, a hand with Hex, Duress or Deceit and removal is keepable without combo pieces [list].
-- **On six**, keep any three-lander with an enabler or with two interactive spells.
-- **Bottom first:** a second copy of Excruciator (one in hand is enough), then the most expensive card, such as Uldaros or Cover-Up [list].
+- **Keep a seven** with 3–5 lands making both colors (Gloomlake Verge makes black only beside an Island or Swamp). It also needs either a combo piece plus an outlet (Excruciator or Spider-Man with Winternight, Cryomancer or Triumph) or two cheap interactive spells [list].
+- **Mulligan** two-landers without a one- or two-mana spell. A kept one-lander cost Larsen a Pro Tour finals game [3].
+- **Against aggro**, cheap interaction without combo pieces is a keep [list].
+- **On six**, keep three lands with an outlet or with two interactive spells [list].
+- **Bottoming:** cards placed on the bottom become your last six after the combo [5]. Never bottom your only Excruciator [list].
 
 ## Matchups
 
-- **Azorius Artifacts:** Torpor Orb stops Excruciator's trigger: Duress it first. Little pressure, so you have time [list].
-- **Azorius Control:** they win long games with No More Lies and Countersculpt. Duress first, Cavern on Human for Spider-Man, bait with Deceit [list].
-- **Azorius Momo:** fast fliers. Save Hex for Momo and Sage, sweep with Day of Black Sun at X=2–3, then combo [list].
-- **Boros Dragons:** you are the control deck. Voice of Victory stops instant-speed answers on their turn. Kill Clarion Conqueror and Voice cheaply and save Triumph for the Hellkites [list].
-- **Boros Dwarves:** equipment aggro that you must survive. Hex the 2-drops, sweep before equipment piles up, and stun blockers with Cryomancer [list].
-- **Dimir Midrange:** Tishana's Tidebinder can counter Excruciator's trigger. Strategic Betrayal and Triumph are good against Kaito. Combo when they are tapped out [list].
-- **Dimir Uldaros:** a near-mirror. Their Spider-Man can copy *your* Excruciator from your graveyard, so discard it only on the turn before you can copy it. Betrayal exiles their graveyard [list].
-- **Four-Color Control:** Inevitable Defeat and their Cover-Up can exile Excruciator. Duress their counters and present threats one at a time [list].
-- **Golgari Midrange:** grindy; their Cover-Up and Betrayal hit your graveyard. Kill Dellian Fel, then combo [list].
-- **Grixis Reanimator:** they also play Spider-Man and Rewrite Regrets. Betrayal, used as graveyard hate, and fast combo win. Do not leave a dead Excruciator in your graveyard for them to copy [list].
-- **Izzet Prowess:** tempo aggro. Hex the 2-drops (Otter, Show-Off, Battlemage). Their burn can still race you after the combo, so stabilize first [list].
-- **Izzet Spellementals:** Sunderflock bounces your copy, but the library exile has already happened. Duress Spell Snare and Get Out [list].
-- **Jund Sacrifice:** small recursive creatures; Day of Black Sun at X=2 sweeps them [list].
-- **Mono-Black Aggro:** Hex and Day of Black Sun first; pay Sunset Saboteur's discard ward with Excruciator when you want it binned [list].
-- **Mono-Green Landfall:** save Triumph for Mossborn Hydra, sweep with Cover-Up [list].
-- **Orzhov Lifegain:** life totals do not matter against mill. Kill Amalia and Haliya and combo freely [list].
-- **Rakdos Lizards:** aggro with burn. Hex everything, block with Spider-Man copies, and do not pay life for Triumph [list].
+- **Azorius Artifacts:** Torpor Orb stops Excruciator's and Deceit's triggers: Duress it first. Low pressure gives you time [2][list].
+- **Azorius Control:** No More Lies and Countersculpt. Duress first, then Cavern naming Human for Spider-Man or Demon. Bait counters with Deceit [1][2].
+- **Azorius Momo:** fast fliers. Save Hex for Momo and Sage, sweep with Day of Black Sun, then combo [list].
+- **Boros Dragons:** you control. Voice of Victory stops your spells on their turn, so kill it on yours. Save Triumph for the Hellkites [list].
+- **Boros Dwarves:** Hex the two-drops; sweep before equipment stacks up [2][list].
+- **Dimir Midrange:** Tishana's Tidebinder counters Excruciator's trigger, so combo when they are tapped out. Triumph or Betrayal answers Kaito [1][list].
+- **Dimir Uldaros:** near-mirror. Their Spider-Man and Uldaros can use *your* graveyard Excruciator; discard it only right before copying. Cover-Up and Betrayal clear graveyards [1][list].
+- **Four-Color Control:** Inevitable Defeat cannot be countered and exiles Excruciator. Duress their counters, present threats one at a time, and use Cover-Up as surgery [2][list].
+- **Golgari Midrange:** a grind; their Cover-Up and Betrayal hit your graveyard. Kill Dellian Fel, then combo [list].
+- **Grixis Reanimator:** Spider-Man, Deceit and Rewrite Regrets on their side. Betrayal or Cover-Up exiles their graveyard. Do not leave an Excruciator in yours [1][2].
+- **Izzet Prowess:** tempo aggro. Hex Otter, Show-Off and Battlemage. Their burn can race after the combo, so stabilize first [2][list].
+- **Izzet Spellementals:** Duress Spell Snare and Get Out; Cavern for Spider-Man. Sunderflock's bounce comes after the exile [list].
+- **Jund Sacrifice:** small, recursive creatures. Day of Black Sun at a low X and Hex [2][list].
+- **Mono-Black Aggro:** Hex and Day of Black Sun early. Pay Sunset Saboteur's discard ward with Excruciator when you want it binned [list].
+- **Mono-Green Landfall:** a sideboard priority [4]. Kill Icetill Explorer and Mightform Harmonizer early [2][3]. Save Triumph for Mossborn Hydra. After the combo, Icetill's landfall mills them [list].
+- **Orzhov Lifegain:** life is irrelevant to mill. Kill Amalia and Haliya; combo freely [list].
+- **Rakdos Lizards:** aggro with burn. Hex everything, block with Reef and Spider-Man, and do not pay life for Triumph [2][list].
 
 ## Play tips
 
-- Discard Excruciator only when you can copy it next turn. A graveyard Excruciator invites the opponent's graveyard hate and their Spider-Man [list].
-- Count both libraries before every draw spell after the combo. Win the race of drawing from an empty library, not the race of damage [list].
-- Target the opponent with the Reef's mill trigger [list].
-- Keep a flier home if attacking leaves you dead to the counter-swing [list].
-- Hold Theorix Charm for the counter mode against a key noncreature spell, or for -2/-2 on a 2-toughness attacker [list].
+- Use discard early but keep removal for the key threats [3].
+- Let what Deceit or Duress reveals shape your mana: Larsen passed with mana up against a revealed Spell Pierce [3].
+- Discard Excruciator only when you can copy it next turn, because a graveyard Excruciator invites hate and opposing Spider-Men [list].
+- Set up the library exile first, then look for the finishing attack [5]. Count both libraries before every draw step and draw spell after the combo [3].
+- Hold Theorix Charm for a key noncreature spell (counter unless they pay {2}) or as -2/-2 on a small attacker [list].
 - Common mistakes [list]:
-  - Casting Spider-Man without a target in a graveyard.
-  - Paying 3 life for Triumph against aggro when a spare card is in hand.
-  - Casting Theorist Jace after the combo.
+  - Casting Spider-Man with nothing worth copying.
+  - Paying 3 life for Triumph against aggro.
+  - Casting The Theorist after the combo.
