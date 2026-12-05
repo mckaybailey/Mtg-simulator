@@ -18,22 +18,21 @@ Read in full: [1]–[7] and [9]. Read only as search summaries: [8] (aetherhub.c
 
 You are the control deck. You set the pace with removal, sweepers and card draw [1][2]. Inevitable Defeat is the reason the deck splashes black [1][8]. Early on, Lightning Helix and Inevitable Defeat kill threats and gain life, so you keep pace with creature decks [8]. Late in the game, the same spells drain the opponent and become a win condition [3].
 
-- **Turns 1–3:** make land drops in the right colors, kill early threats with cheap removal, and cast Tablet of Discovery on turn 3 [list].
+- **Turns 1–3:** hit land drops in the right colors, kill early threats, cast Tablet on turn 3 [list].
 - **Turn 5:** Tablet is the engine. Its {R}{R} enables a turn-five Jeskai Revelation [1][2].
 - **Six or seven mana:** cast a haymaker with lifegain every turn [2]. Chain Revelation into Flashback or into a second Revelation, and the deck snowballs [2]. Revelation usually ends the game [3].
 
-The deck has one creature, North Wind Avatar [list]. Its damage comes from Revelation, Defeat's drain, Helix, Together as One, Revelation's Monk tokens and an animated Great Hall [list].
+Your only creature is North Wind Avatar; damage comes from Revelation, Defeat, Helix, Together as One, Monk tokens and an animated Great Hall [list].
 
 ## Key cards and interactions
 
 - **Inevitable Defeat** can't be countered. It exiles any nonland permanent, and its controller loses 3 life while you gain 3 [list]. Save it for what damage can't kill, such as planeswalkers, enchantments and big fliers [6][list].
 - **Tablet of Discovery** mills a card when it enters, and you may play that card this turn. Cast it before your land drop, so you can play a milled land [7][list]. Its {R}{R} pays only for instants and sorceries [list].
 - **Jeskai Revelation** returns a spell to its owner's hand. That stops a spell that can't be countered, such as a creature cast with Cavern of Souls [7].
-- **Great Hall of the Biblioplex** is what makes removal in four colors workable [3]. Its colored mana costs 1 life and pays only for instants and sorceries, so it can't help cast North Wind Avatar [list].
+- **Great Hall of the Biblioplex** is what makes removal in four colors workable [3]. Its colored mana costs 1 life and pays only for instants and sorceries [list].
 - **Flashback** gives a Revelation, Defeat, Day of Judgment or Stock Up in your graveyard flashback for its own mana cost. Count the total mana first [2][list].
 - **Together as One:** cast it with all four colors for draw 4, deal 4 and gain 4 [list]. Many lists play it instead of No More Lies [2].
 - **North Wind Avatar** puts a sideboard card into your hand when cast. Take Ultima or Fire Magic against wide boards, Negate against control, or Thor as a finisher [list].
-- **Mistrise Village** ({U}, tap) makes your next spell this turn uncounterable. Save it for a Revelation into open counter mana [list].
 
 ## Mulligan
 
@@ -45,10 +44,10 @@ The deck has one creature, North Wind Avatar [list]. Its damage comes from Revel
 ## Matchups
 
 - **Azorius Artifacts:** they are the beatdown. Exile Simulacrum Synthesizer or Pinnacle Starcage with Defeat, and sweep the Constructs with Day of Judgment [list].
-- **Azorius Control:** a long counter war. Exile The Theorist with Defeat. Cast threats at their end step or through Mistrise Village [list].
+- **Azorius Control:** a long counter war. Exile The Theorist with Defeat. Resolve key spells at their end step or through Mistrise Village ({U}, tap: your next spell can't be countered) [list].
 - **Azorius Momo:** use cheap removal on Momo and Sage of the Skies early, then Day of Judgment once they commit. Their Erode does little against you, because you play almost no creatures [4][list].
 - **Boros Dragons:** they are the beatdown. While Voice of Victory is out, you can't cast spells on their turn, so kill it on your own turn. Hellkites have 5 toughness; use kicked Firebending Lesson, Defeat or Day of Judgment on them. Clarion Conqueror shuts off Tablet [list].
-- **Boros Dwarves:** Cavern makes their Dwarves uncounterable, but Revelation can still bounce them. Kill the creatures that would carry equipment, and sweep [7][list].
+- **Boros Dwarves:** Cavern makes their Dwarves uncounterable, but Revelation can still bounce them. Kill equipment carriers, and sweep [7][list].
 - **Dimir Excruciator:** Counter Doomsday Excruciator or bounce it with Revelation. If it resolves, each player is left with six cards in their library [list].
 - **Dimir Midrange:** they are often favored because Kaito is hard to answer cleanly [5]. Defeat is your answer [6]. Kaito has hexproof only during their turn, so cast Defeat on your turn [list].
 - **Dimir Uldaros:** cast Strategic Betrayal or evidence-paid Deadly Cover-Up before Uldaros Theorix to empty their graveyard. That also blanks Superior Spider-Man's copy [list].
@@ -65,8 +64,7 @@ The deck has one creature, North Wind Avatar [list]. Its damage comes from Revel
 ## Play tips
 
 - Avoid tapping out. Hold instant-speed interaction and cast Consult or Revelation at the opponent's end step [6].
-- Opponents know you play few counters [2]. Don't lean on No More Lies; it's weak once they have {3} spare [list].
+- Opponents know you play few counters [2]; No More Lies is weak once they have {3} spare [list].
 - Against aggro, kill the first threats and sweep the rest. Don't hold a sweeper for more value while you take hits [list].
 - With Revelation, bounce one threat and burn another. Go face only near lethal [list].
-- Sweep with Day of Judgment after Avatar or Monks have done their job, or when they are already gone [list].
 - Count your lifegain (Helix 3, Defeat 3, Revelation 4) before you chump block or take a hit [list].
