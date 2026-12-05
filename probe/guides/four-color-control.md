@@ -20,7 +20,7 @@ You are the control deck. You set the pace with removal, sweepers and card draw 
 
 - **Turns 1–3:** hit land drops in the right colors, kill early threats, cast Tablet on turn 3 [list].
 - **Turn 5:** Tablet is the engine. Its {R}{R} enables a turn-five Jeskai Revelation [1][2].
-- **Six or seven mana:** cast a haymaker with lifegain every turn [2]. Chain Revelation into Flashback or into a second Revelation, and the deck snowballs [2]. Revelation usually ends the game [3].
+- **Six or seven mana:** a lifegain haymaker every turn [2]; chain Revelation into Flashback or a second Revelation and the deck snowballs [2].
 
 Your only creature is North Wind Avatar; damage comes from Revelation, Defeat, Helix, Together as One, Monk tokens and an animated Great Hall [list].
 
@@ -32,13 +32,13 @@ Your only creature is North Wind Avatar; damage comes from Revelation, Defeat, H
 - **Great Hall of the Biblioplex** is what makes removal in four colors workable [3]. Its colored mana costs 1 life and pays only for instants and sorceries [list].
 - **Flashback** gives a Revelation, Defeat, Day of Judgment or Stock Up in your graveyard flashback for its own mana cost. Count the total mana first [2][list].
 - **Together as One:** cast it with all four colors for draw 4, deal 4 and gain 4 [list]. Many lists play it instead of No More Lies [2].
-- **North Wind Avatar** puts a sideboard card into your hand when cast. Take Ultima or Fire Magic against wide boards, Negate against control, or Thor as a finisher [list].
+- **North Wind Avatar** puts a sideboard card into your hand when cast. Ultima or Fire Magic for wide boards, Negate for control, Thor to finish [list].
 
 ## Mulligan
 
 - **Seven cards:** keep 3–5 lands that make blue and one other color, with an early answer or a draw spell. On the draw, keep two lands with Tablet and a cheap spell; on the play, mulligan that hand. Mulligan hands with 0–1 or 6+ lands [list].
 - **Six cards:** keep 2–4 lands with blue and red or white sources [list].
-- **Bottom:** Together as One first, then a second Revelation, then a second Day of Judgment. Keep the lands, cheap interaction and one top-end card [list].
+- **Bottom:** Together as One, then a second Revelation, then a second Day of Judgment [list].
 - Your one Plains and one Island are your only basics. Land destruction and basic-land hosers punish a hand that is short on them [1][4].
 
 ## Matchups
