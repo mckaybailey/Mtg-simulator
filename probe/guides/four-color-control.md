@@ -45,7 +45,7 @@ Your only creature is North Wind Avatar; damage comes from Revelation, Defeat, H
 
 - **Azorius Artifacts:** they are the beatdown. Exile Simulacrum Synthesizer or Pinnacle Starcage with Defeat, and sweep the Constructs with Day of Judgment [list].
 - **Azorius Control:** a long counter war. Exile The Theorist with Defeat. Resolve key spells at their end step or through Mistrise Village ({U}, tap: your next spell can't be countered) [list].
-- **Azorius Momo:** use cheap removal on Momo and Sage of the Skies early, then Day of Judgment once they commit. Their Erode does little against you, because you play almost no creatures [4][list].
+- **Azorius Momo:** use cheap removal on Momo and Sage of the Skies early, then Day of Judgment once they commit. Their Erode has few targets in your deck [4].
 - **Boros Dragons:** they are the beatdown. While Voice of Victory is out, you can't cast spells on their turn, so kill it on your own turn. Hellkites have 5 toughness; use kicked Firebending Lesson, Defeat or Day of Judgment on them. Clarion Conqueror shuts off Tablet [list].
 - **Boros Dwarves:** Cavern makes their Dwarves uncounterable, but Revelation can still bounce them. Kill equipment carriers, and sweep [7][list].
 - **Dimir Excruciator:** Counter Doomsday Excruciator or bounce it with Revelation. If it resolves, each player is left with six cards in their library [list].
@@ -67,4 +67,4 @@ Your only creature is North Wind Avatar; damage comes from Revelation, Defeat, H
 - Opponents know you play few counters [2]; No More Lies is weak once they have {3} spare [list].
 - Against aggro, kill the first threats and sweep the rest. Don't hold a sweeper for more value while you take hits [list].
 - With Revelation, bounce one threat and burn another. Go face only near lethal [list].
-- Count your lifegain (Helix 3, Defeat 3, Revelation 4) before you chump block or take a hit [list].
+- Count your lifegain (Helix 3, Defeat 3, Revelation 4) before blocking [list].
