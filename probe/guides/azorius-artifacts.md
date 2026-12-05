@@ -47,7 +47,7 @@ The deck has no one-mana plays and can fall behind, especially on the draw [9]. 
 - **Azorius Momo**: Starcage hits Momo, Springleaf Drum and Pixie. Save Snare for Quantum Riddler or Starfield Shepherd; Clarion Conqueror after sideboarding stops Bay, Net and Relic [list].
 - **Boros Dragons**: kill Clarion Conqueror first. Torpor Orb blanks both Hellkites' enter triggers; Snare Smaug [list].
 - **Boros Dwarves**: you control. Starcage clears Dwarves and cheap Equipment; Snare Leyline Axe; Orb stops Thorin and Dáin's Company [list].
-- **Dimir Excruciator**: be the beatdown before Excruciator; hold Snare or Auracite for it. Orb stops Deceit and Cryomancer [4][list].
+- **Dimir Excruciator**: be the beatdown before Excruciator; hold Snare or Auracite for it. Orb stops its library-exile trigger, Deceit and Cryomancer [4][list].
 - **Dimir Midrange**: grind. Starcage hits most creatures; answer Kaito with Snare or Erode on your turn, when he is a planeswalker without hexproof [list].
 - **Dimir Uldaros**: be the beatdown. Orb stops Deceit, Cryomancer and Uldaros's cast trigger; Requiting Hex kills Constructs [4][list].
 - **Four-Color Control**: beatdown. Spread threats against Inevitable Defeat; Hamlet on Great Hall [list].
@@ -57,7 +57,7 @@ The deck has no one-mana plays and can fall behind, especially on the draw [9]. 
 - **Izzet Spellementals**: Sawblades answers five-toughness Elementals; Orb is the cleanest answer to Sunderflock, which bounces (kills) tokens [4].
 - **Jund Sacrifice**: Starcage hits most of their deck; Torch the Tower exiles Constructs, so build wide [list].
 - **Mono-Black Aggro**: you control. Starcage resets their one- and two-drops; Hex kills tokens [4][list].
-- **Mono-Green Landfall**: you control. Starcage hits Elves, Cultivator, Hydra and earthbent lands [4]; Snare Harmonizer. Hamlet on Elven Passage or Ba Sing Se [list].
+- **Mono-Green Landfall**: you control. Starcage hits Elves, Cultivator, Chocobo, Curator and earthbent lands [4]; Snare or Erode the Hydra and Harmonizer. Hamlet on Elven Passage or Ba Sing Se [list].
 - **Orzhov Lifegain**: you control. Starcage clears Sanctifier, Confidant and Amalia; Orb blanks Haliya's creature triggers [4][list].
 - **Rakdos Lizards**: you control. Starcage, Sawblades and big blockers; deny early damage that powers their cards [6][list].
 
