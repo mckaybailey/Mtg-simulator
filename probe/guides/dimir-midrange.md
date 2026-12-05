@@ -27,8 +27,7 @@ removal and win later on cards [2][5].
   ninjutsu Kaito if the flyer connects [1].
 - **Turns 4–6:** pass with mana open and choose at the opponent's end step between Curiosity,
   Tidebinder, or removal plus a counter; keep damage going every turn [1].
-- **Turn 7+:** sinks: Wan Shi Tong, Restless Reef, Soulstone Sanctuary, recasting bounced
-  Beavers [1].
+- **Turn 7+:** mana sinks: Wan Shi Tong, Reef, Sanctuary [1].
 
 ## Key cards and interactions
 
@@ -36,8 +35,7 @@ removal and win later on cards [2][5].
   planeswalker that can be attacked or burned [1]. His 0 (surveil 2, draw per opponent who lost
   life) goes in the second main phase, after combat or a Beavers drain [1]. His −2 taps and
   double-stuns a creature, effectively removal [7]. Don't hard-cast him into an open board:
-  ninjutsu is better [1]. His +1 emblem pumps Ninjas (Kaito himself, Yuriko) and survives his
-  death [7][list].
+  ninjutsu is better [1].
 - **Ninjutsu value.** The returned creature can be recast: Beavers drains and scries again,
   Drowner or Wasp taps and stuns again [1][2].
 - **Enduring Curiosity.** Flash it in at end step; it returns as an enchantment when it dies, so
@@ -65,7 +63,7 @@ removal and win later on cards [2][5].
 - Ship: two lands with only 4-drops (loses to aggro); colours only from Sanctuary or Lair with no
   basic [1]; one-landers; five lands and no 1- or 2-drop [list].
 - On the play against aggro, value Kaito; on the draw, value Curiosity [5].
-- Six cards: two or three lands with both colours and one early play [list]. Bottom a second
+- Six cards: two or three lands, both colours [list]. Bottom a second
   Kaito or Wan Shi Tong, counters against creature decks, creature removal against control [list].
 
 ## Matchups
@@ -78,7 +76,7 @@ removal and win later on cards [2][5].
 - **Dimir Excruciator:** Grindy. Tidebinder answers Doomsday Excruciator's trigger [2]; hold Nay for it [list].
 - **Dimir Uldaros:** Grindy. Tidebinder Uldaros Theorix's enter trigger; Betrayal exiles their graveyard; don't mill them with Reef [list].
 - **Four-Color Control:** Flash threats at end step; creature lands and Curiosity rebuild after sweepers [1]. Inevitable Defeat can't be countered; counter Jeskai Revelation [list].
-- **Golgari Midrange:** Triumph answers Professor Dellian Fel; Sheriff misses Vraska, an Assassin. Pressure their planeswalker with flyers [list].
+- **Golgari Midrange:** Triumph answers Professor Dellian Fel; Sheriff misses Vraska, an Assassin. [list].
 - **Grixis Reanimator:** Betrayal exiles their graveyard; Reef's mill feeds Rewrite Regrets. Save Triumph for Ajani Unrelenting [list].
 - **Izzet Prowess:** Not one of Dimir's best matchups [5]. Hex Slickshot Show-Off and Elusive Otter; your X/1s die to Burst Lightning [list].
 - **Izzet Spellementals:** Not well positioned [3]. Keep a soft counter for their key spell, Sunderflock above all; stun what attacks [1]. Kaito is no creature on their turn, so Sunderflock misses him [list].

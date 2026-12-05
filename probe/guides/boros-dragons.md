@@ -19,20 +19,20 @@ Sources 1–12 were read in full. [1] and [12] lost their decklist and sideboard
 
 ## Game plan
 
-A proactive midrange deck of Dragons with strong enter effects [1]. It wins in the air: a 3/3 or 4/5 flier by turn three, then more Dragons faster than the opponent can answer them, while Clarion Conqueror, Magmatic Hellkite and Voice of Victory disrupt [2]. Burst Lightning and Erode clear blockers; attacking in the air is the win [2]. The ideal curve is Momo or Sarkhan, then Clarion Conqueror or Magmatic Hellkite [1]; Sarkhan lets Smaug come down on turn three [11]. Its weakness is card advantage: opponents gain value in response to its threats [1], so against control it must be the beatdown without overcommitting into sweepers [2]. Against faster creature decks, Hellkite's 5 toughness and Twinmaw's life make it the control deck [2].
+A proactive midrange deck of Dragons with strong enter effects [1]. It wins in the air: a 3/3 or 4/5 flier by turn three, then more Dragons faster than the opponent can answer them, while Clarion Conqueror, Magmatic Hellkite and Voice of Victory disrupt [2]. The ideal curve is Momo or Sarkhan, then Clarion Conqueror or Magmatic Hellkite [1]; Sarkhan lets Smaug come down on turn three [11]. Its weakness is card advantage: opponents gain value in response to its threats [1], so against control it must be the beatdown without overcommitting into sweepers [2]. Against faster creature decks, Hellkite's 5 toughness and Twinmaw's life make it the control deck [2].
 
 ## Key cards and interactions
 
-- **Momo:** the first non-Lemur flying creature spell each of your turns costs {1} less: Clarion on turn 2, Hellkite or Smaug on turn 3 [2]. Sarkhan does not fly when cast and gets no discount; save the discount for Hellkite, Smaug or warped Nova [2].
+- **Momo:** the first non-Lemur flying creature spell each of your turns costs {1} less: Clarion on turn 2, Hellkite or Smaug on turn 3 [2]. Sarkhan gets no discount; save it for Hellkite, Smaug or warped Nova [2].
 - **Momo + Nova:** turn-1 Momo, turn-2 warped Nova pings a creature and both attack in the air; recast Nova from exile later for another ping [2].
 - **Sarkhan:** behold a Dragon for a Treasure, so a turn-2 Sarkhan makes a turn-3 four-drop; each later Dragon grows him and makes him fly that turn [2]. Sarkhan into hasty Smaug on turn 3 attacks with both [2][11].
 - **Smaug:** makes a Treasure each upkeep; his attack trigger deals damage equal to your Treasures to any target, so unspent Treasures are damage [2][list].
 - **Clarion Conqueror** shuts off activated abilities of artifacts, creatures and planeswalkers for both players, mana abilities included [1][2]: mana creatures, Treasures, Clues, equip, loyalty. Spend your own Treasures before casting it; your lands still work [2].
 - **Magmatic Hellkite:** destroys a nonbasic land; the basic arrives tapped and stunned. Hit a dual against control, the best utility land against creature decks [2].
-- **Voice of Victory:** opponents cannot cast spells on your turn; strong on turn 2 against interactive decks, and attack with it once the air is clear [2].
+- **Voice of Victory:** opponents cannot cast spells on your turn; strong on turn 2 against interactive decks [2].
 - **Cavern / Maelstrom:** their coloured mana casts only Dragons (and Omens for Maelstrom) [2]. Name Dragon on Cavern [2]. Late, Maelstrom tutors: Twinmaw against aggro, Hellkite against control [2].
 - **Burst Lightning:** early, kill a mana creature or a blocker that trades with Momo or Sarkhan; late, kick it at a threat or face [1][2].
-- **Charring Bite** (Twinmaw's Omen) cannot target fliers; use it on ground blockers early [2]. Twinmaw itself gains 5 life [list].
+- **Charring Bite** (Twinmaw's Omen) cannot target fliers; use it on ground blockers early [2].
 
 ## Mulligan
 
@@ -44,7 +44,7 @@ A proactive midrange deck of Dragons with strong enter effects [1]. It wins in t
 
 - **Azorius Artifacts:** Beatdown. Clarion shuts off Repurposing Bay, Braided Net and their Relics; Pinnacle Starcage exiles Momo, Sarkhan and Voice, so lean on Dragons [list].
 - **Azorius Control:** Favourable [2]. Hellkite a turn-3 dual, name Dragon on Cavern, keep a threat in hand for after Day of Judgment; side in Boros Charm, Erode and Burst out [2].
-- **Azorius Momo:** Flier race; your 4/5s outclass their small fliers. Nova kills their Momo; Clarion stops Springleaf Drum [list].
+- **Azorius Momo:** Flier race your 4/5s win; Nova kills their Momo, Clarion stops Springleaf Drum [list].
 - **Boros Dwarves:** A ground race, even per [2]; their guide favours them: kill your early creatures and race before the Dragons stabilize [6]. Burn engine pieces, wall with Hellkite, Twinmaw swings the race; Seam Rip in, Hellkite out [2].
 - **Dimir Excruciator:** Beatdown before Deceit and Spider-Man; Requiting Hex cannot touch Dragons [3]. Keep a spare creature against Strategic Betrayal [list].
 - **Dimir Midrange:** Unfavourable [2][3]. They pressure with one-drop fliers and ninjutsu and answer Dragons with Bitter Triumph or Kaito into Drowner [3]. Deploy steadily, recast Nova, use Voice to stop flash plays [2].
@@ -52,7 +52,7 @@ A proactive midrange deck of Dragons with strong enter effects [1]. It wins in t
 - **Four-Color Control:** Beatdown. Voice stops Inevitable Defeat on your turn; Clarion stops Tablet. Side in Legend of Roku and Get Lost for Erode and Burst [2].
 - **Golgari Midrange:** Their guide rates it bad for them: Hex cannot touch Dragons, so they save Bitter Triumph and Dellian Fel's −3 for them [8]. Keep a spare creature against Strategic Betrayal [list].
 - **Grixis Reanimator:** Beatdown; Rest in Peace after sideboarding [10][11]. Your 4/5s survive Ajani's sweep [list].
-- **Izzet Prowess:** Unfavourable per [2]; their guide calls it even [7]. Voice shuts off their tricks; burn prowess creatures early; they board Disdainful Stroke and Flashfreeze [2][7].
+- **Izzet Prowess:** Unfavourable per [2]; their guide calls it even [7]. Voice shuts off their tricks; burn prowess creatures early; they board Disdainful Stroke and Flashfreeze [7].
 - **Izzet Spellementals:** Even [2][4]. Voice and Cavern beat their counters [2]; they answer with Get Out, Traumatic Critique and Sunderflock's bounce [4], so do not overcommit.
 - **Jund Sacrifice:** Even [2]; their guide favours them [5]. Clarion shuts off their activations, fliers go over ground fodder; Rest in Peace after sideboarding [2].
 - **Mono-Black Aggro:** All basics, so Hellkite is only a body. Kill X/1s, block with Voice, race in the air [list].
@@ -65,5 +65,4 @@ A proactive midrange deck of Dragons with strong enter effects [1]. It wins in t
 - Lands: open with dual lands, not Cavern or Maelstrom [2]. Vantage is untapped only with two or fewer other lands; Verge makes red only with a Mountain or Plains [2].
 - Keep adding Dragons without overcommitting into a sweeper; when ahead, hold one back to rebuild [2].
 - Burst is an instant: kill a blocker and cast a discounted Dragon in the same turn [2].
-- Finish with kicked Burst or Smaug's Treasure damage [2].
 - Against edict decks (Strategic Betrayal), keep a cheap creature beside your best Dragon [list].
