@@ -48,7 +48,7 @@ Your only creature is North Wind Avatar; damage comes from Revelation, Defeat, H
 - **Azorius Momo:** use cheap removal on Momo and Sage of the Skies early, then Day of Judgment once they commit. Their Erode has few targets in your deck [4].
 - **Boros Dragons:** they are the beatdown. While Voice of Victory is out, you can't cast spells on their turn, so kill it on your own turn. Hellkites have 5 toughness; use kicked Firebending Lesson, Defeat or Day of Judgment on them. Clarion Conqueror shuts off Tablet [list].
 - **Boros Dwarves:** Cavern makes their Dwarves uncounterable, but Revelation can still bounce them. Kill equipment carriers, and sweep [7][list].
-- **Dimir Excruciator:** Counter Doomsday Excruciator or bounce it with Revelation. If it resolves, each player is left with six cards in their library [list].
+- **Dimir Excruciator:** counter Doomsday Excruciator or bounce it with Revelation. If it resolves, each player is left with six cards in their library [list].
 - **Dimir Midrange:** they are often favored because Kaito is hard to answer cleanly [5]. Defeat is your answer [6]. Kaito has hexproof only during their turn, so cast Defeat on your turn [list].
 - **Dimir Uldaros:** cast Strategic Betrayal or evidence-paid Deadly Cover-Up before Uldaros Theorix to empty their graveyard. That also blanks Superior Spider-Man's copy [list].
 - **Golgari Midrange:** a grind. Defeat Vraska or Professor Dellian Fel. Vraska's trigger kills a permanent once they have six lands [list].
@@ -58,7 +58,7 @@ Your only creature is North Wind Avatar; damage comes from Revelation, Defeat, H
 - **Jund Sacrifice:** Betrayal breaks Lively Dirge loops. Defeat Obsessive Pursuit [list].
 - **Mono-Black Aggro:** they are the beatdown. Answer threats one at a time with cheap removal and Helix, then sweep [8][list].
 - **Mono-Green Landfall:** your hardest matchup. Sapling Nursery and Earthbender Ascension outgrind you [5], and Nursery's stream of Treefolk overwhelms sweepers [4][9]. Defeat Nursery on sight, and kill Mossborn Hydra immediately [list].
-- **Orzhov Lifegain:** Their lifegain blunts your drain. Win on card advantage, and Defeat Case of the Uneaten Feast [list].
+- **Orzhov Lifegain:** their lifegain blunts your drain. Win on card advantage, and Defeat Case of the Uneaten Feast [list].
 - **Rakdos Lizards:** fast and wide. Gev's ward costs you 2 life. Helix and Day of Judgment are key [list].
 
 ## Play tips
