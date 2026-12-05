@@ -18,7 +18,7 @@ Little is written about this exact build: no primer or matchup article for it wa
 
 ## Game plan
 
-Fill the graveyard early, then reanimate a six-drop on turn 3–4. The haymaker is **Ajani Unrelenting**: Rewrite Regrets returns it, its −3 wipes the board, and every activation makes a Cadet, so it protects itself while building pressure [1]. Regrets also empowers a Jace token that smooths draws [1]. After the wipe, Theorist and the other threats take over [1]. The deck kept posting 5-0 League finishes in late November [2][3].
+Fill the graveyard early, then reanimate a six-drop on turn 3–4. The haymaker is **Ajani Unrelenting**: Rewrite Regrets returns it, its −3 wipes the board, and every activation makes a Cadet, so it protects itself while building pressure [1]. Regrets also empowers a Jace token that smooths draws [1]. After the wipe, Theorist and the other threats take over [1].
 
 Against creature decks you are the control: stun, kill, wipe, win with Cadets and walkers. Against control you are the beatdown [list].
 
@@ -29,26 +29,26 @@ Against creature decks you are the control: stun, kill, wipe, win with Cadets an
 ## Key cards and interactions
 
 - **Discard outlets:** Ashling's loot, Cryomancer (draw two, discard two; each nonland discard stuns a creature) [4], Bitter Triumph's discard cost [5][7], Ajani −2. Bin Ajani, Deceit, Emeritus or Overlord [list].
-- **Ashling:** Paying {U} at the start of your first main phase flips her; Rimebound adds two mana each first main phase, only for spells of mana value 4+ [1][11]: Regrets, Spider-Man, Theorist, Overlord, Ajani, Deceit. Pay {R} to flip back only to loot again [list].
+- **Ashling:** Paying {U} at the start of your first main phase flips her; Rimebound adds two mana each first main phase, only for spells of mana value 4+ [1][11]: Regrets, Spider-Man, Theorist, Overlord, Ajani, Deceit.
 - **Deceit:** Evoke for two mana in discard (BB) or bounce (UU) mode [8]. Its triggers check mana spent to cast it, so **Regrets returns Deceit as a vanilla 5/5** [list].
 - **Superior Spider-Man:** Copies a creature card in *any* graveyard and exiles it, so it doubles as graveyard hate [7]. Copying Deceit with UUBB paid gets both triggers. Copying Cryomancer re-loots and re-stuns [4]. Copying Overlord mills four and returns a creature or walker [5]. He is a 4/4 whatever he copies, so Ajani −3 kills him [list].
 - **Overlord (impending, {1}{B}):** mill four, take back a creature or planeswalker card; milling also finds Spider-Man [5].
 - **Ajani:** The Cadet arrives before the ability resolves. −3 deals 4 to every creature except your tokens: it kills your Ashling, Cryomancer and Spider-Man, but not Deceit, a full Overlord or Emeritus. It is poor against 5-toughness creatures [1]. +1 for lethal with haste; −2 refills an empty hand. Keep Ajani alive into your next turn when you can [1].
 - **The Theorist:** Draws on each opponent draw step; land it on an empty board [1]. −2 bounces a creature or artifact [list].
-- **Removal:** Hex kills MV 2 or less (blight a Cadet or Illusion for 2 life). Triumph also kills walkers; pay 3 life when no card is spare [list]. Prismari Charm digs, pings or bounces [list].
+- **Removal:** Hex kills MV 2 or less (blight a Cadet or Illusion for 2 life). Triumph also kills walkers; pay 3 life when no card is spare [list].
 
 ## Mulligan
 
 - **Keep seven:** 2–4 lands covering U and B (R for Ashling and Ajani) plus an enabler (Ashling, Cryomancer, Overlord, evokable Deceit) and a payoff (Regrets with a target, Spider-Man, Theorist) or removal [list].
 - **Mulligan:** five-plus lands, one-landers, or six-drops with no enabler [list].
 - Against creature decks a slower hand with Hex and Triumph is fine; against control, want Ashling into a four-drop [list].
-- **Six:** keep any 2–4-lander with an enabler or removal. Bottom extra six-drops first (keep one Ajani or Deceit as a discard target), then duplicate Regrets [list].
+- **Six:** keep any 2–4-lander with an enabler or removal. Bottom extra six-drops first (keep one Ajani or Deceit to discard) [list].
 
 ## Matchups
 
 - **Azorius Artifacts:** You are the beatdown. Torpor Orb blanks Cryomancer, Deceit and Overlord triggers; Starcage exiles Ashling and Cadets. Bounce Starcage or Orb with Deceit, Charm or Theorist [list].
 - **Azorius Control:** Beatdown. Regrets can be countered [1]; evoke Deceit (BB) to strip a counter, bait with Theorist or Spider-Man. Seam Rip takes Ashling [list].
-- **Azorius Momo:** Small fliers die to Ajani −3; Hex Momo early. Starfield Shepherd (MV 5) needs Triumph or the wipe [list].
+- **Azorius Momo:** Small fliers die to −3; Hex Momo early. Starfield Shepherd (MV 5) needs Triumph or the wipe [list].
 - **Boros Dragons:** Hard. Clarion Conqueror shuts off loyalty abilities and 4/5 dragons survive −3 [1]: save Triumph for Conqueror and Smaug. Magmatic Hellkite destroys a nonbasic and you run only two basics, so play them early [list].
 - **Boros Dwarves:** Kill the equipped carrier at instant speed; Hex Kíli; −3 sweeps Dwarves (Thorin is a 3/4) [list].
 - **Dimir Excruciator:** Strip Doomsday Excruciator with BB Deceit and keep Triumph for it. Their Spider-Man eats your binned creatures; Strategic Betrayal exiles your graveyard [list].
@@ -71,4 +71,4 @@ Against creature decks you are the control: stun, kill, wipe, win with Cadets an
 - Stun blockers when racing, attackers when stabilising [list].
 - Against Strategic Betrayal and Spider-Man decks, don't bin everything; keep one threat in hand [7][list].
 - Starting Town costs life, and Verges need a basic type for their second colour: lead with a shock land [list].
-- Save Cryomancer's graveyard draw-two for the late game [4].
+- Save Cryomancer's graveyard draw-two ({3}{U}{U}) for the late game [4].

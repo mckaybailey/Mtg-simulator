@@ -18,13 +18,13 @@ The deck disrupts early with discard and cheap removal, controls the board, and 
 
 - **Against aggro you are the control deck.** The deck can struggle against aggressive decks in best-of-one, and it has no fast clock, so aggro often gets to rebuild [3]. Kill the cheap creatures, block with 4/4 deathtouch Vraska and 3/4 Emeritus [list].
 - **Against control you are the beatdown.** A turn-3 Vraska is a 4/4 deathtouch that fills the curve [1]. Duress takes their key spell, then add walkers and Cottage attacks [list].
-- **Key turns** [list]: 2 (Scientist, or Hex/Charm open), 3 (Shaper ramps to five mana on turn 4, or Vraska/Emeritus), 4 (Dellian Fel), 6+ (Vraska with her trigger, Cover-Up, Doom, Garruk).
+- **Key turns** [list]: 2 (Scientist, or Hex/Charm open), 3 (Shaper or Vraska/Emeritus), 4 (Dellian Fel), 6+ (Vraska's trigger, Cover-Up, Doom).
 
 ## Key cards and interactions
 
 - **Vraska, the Cutting Glare** is the deck's centrepiece [5][7]. Early she is a deathtouch body. With six or more lands, her enter trigger destroys any opposing permanent, lands included, which can wreck a control deck's mana [1].
 - **Simulacrum Shaper** (1GG) gives ramp, card advantage, a body and synergy with Vraska [1]. It draws when it dies, so it is the best target for Witherbloom Charm's sacrifice mode or Requiting Hex's blight [list].
-- **Professor Dellian Fel**: −3 kills a creature, 0 draws, and +2 gains 3 life to stay out of aggro's reach [list].
+- **Professor Dellian Fel**: −3 kills a creature, 0 draws, +2 gains 3 life [list].
 - **Witherbloom Charm** (instant): sacrifice a spare land or Shaper to draw two, gain 5 life, or destroy a nonland permanent with mana value 2 or less [list].
 - **Requiting Hex** (B, instant) kills a creature with mana value 2 or less, plus 2 life if you blight one of your creatures [list].
 - **Shoot the Sheriff** misses outlaws (Assassins, Mercenaries, Pirates, Rogues, Warlocks) [list].
@@ -45,7 +45,7 @@ The deck disrupts early with discard and cheap removal, controls the board, and 
 
 - **Azorius Artifacts**: you are the beatdown. Charm hits Cryogen Relic and Candy Trail, and Pulse or Vraska handles Synthesizer and Starcage [list].
 - **Azorius Control**: you are the beatdown. Duress is at its best, since nearly everything they cast is noncreature, and Dreadknight dies too easily to removal [4]. Use Vraska's trigger on lands [1].
-- **Azorius Momo**: Hex Momo at once. Your ground bodies can't block fliers, so race with walkers and Cottage [list].
+- **Azorius Momo**: Hex Momo at once. You can't block fliers, so race with walkers [list].
 - **Boros Dragons**: save Bitter Triumph, Sheriff and Dellian for Hellkites and Smaug. Hex hits Sarkhan and Momo [list].
 - **Boros Dwarves**: you are the control deck. Hex Kíli and Mauler, Charm Boots or Blade, and Pulse Leyline Axe [list].
 - **Dimir Excruciator**: kill or Duress before they reach six black mana. Betrayal or Triumph answers Spider-Man [list].
@@ -67,5 +67,5 @@ The deck disrupts early with discard and cheap removal, controls the board, and 
 - Protect your card-advantage sources, which are how the deck wins long games [3].
 - Wastewood Verge makes B only with a Swamp or Forest (Overgrown Tomb counts), so fetch basics accordingly [list].
 - Cast sorcery removal before creatures, and hold instants when nothing better is open [list].
-- Clear attackers before you cast a walker, and don't tap out for one into hasty threats [list].
-- Common mistakes: paying 3 life for Bitter Triumph against aggro (discard a spare land instead), and sweeping when spot removal would do [list].
+- Clear attackers before casting a walker [list].
+- Against aggro, pay for Bitter Triumph with a spare land, not 3 life, and don't sweep when spot removal would do [list].

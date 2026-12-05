@@ -2,118 +2,100 @@
 
 ## Sources
 
-No page could be opened directly: the fetches were refused or the hosts were blocked. All sourced
-claims come from search-engine summaries of these pages. Some describe older builds that ran
-Deep-Cavern Bat or Cut Down.
+Read in full: [1]–[7]. From search summaries only: [8] (mtgdecks.net refuses automated requests).
+[1] and [3] play nearly this exact list; [5]–[7] describe older builds (Cut Down, Deep-Cavern Bat,
+Gix), so only their general advice is used.
 
-1. mtgdecks.net, "Standard Dimir Midrange Deck Tech & Sideboard Guide" (late 2025).
-2. moxgate.com, "Dimir Midrange (Standard) Deck Guide: How to Play" (autumn 2026).
-3. tcgplayer.com, "Standard Dimir Midrange MTG Deck Guide – Best Cards, How to Sideboard, and More!".
-4. mtgrocks.com, "Duskmourn's Ninja Planeswalker Is A Total Game Changer" (Kaito).
-5. mtg.cardsrealm.com, "Standard Deck Guide: Dimir Midrange" (April 2025).
+1. moxgate.com, "Dimir Midrange (Standard) Deck Guide: How to Play" (undated, current list).
+2. mtgazone.com, The MTG Hero, "The Anti-Meta Deck Standard Needs: Dimir Tempo" (16 Sep 2026).
+3. magic.gg, Frank Karsten, "Metagame Mentor: The Top Standard Decks for September 2026's RCQs" (3 Sep 2026).
+4. magic.gg, "Metagame Mentor: Standard Results from Arena Championship 11 and Regional…" (26 Feb 2026).
+5. mtg.cardsrealm.com, "Standard Deck Guide: Dimir Midrange" (June 2025).
+6. mtgazone.com, Strickles, "Standard Dimir Midrange Deck Guide" (Oct 2024).
+7. mtgrocks.com, "Kaito, Bane of Nightmares" (Sep 2024).
+8. mtgdecks.net, "Standard Dimir Midrange Deck Tech & Sideboard Guide" (2025).
 
 ## Game plan
 
-Flash tempo-midrange: cheap evasive creatures turn into cards and a planeswalker. The best
-opener is a 1-drop flyer (Spyglass Siren, Dream Beavers), then a turn-3 Kaito by ninjutsu off the
-flyer that connects [2][4]. You are the beatdown when ahead on board. Against faster creature decks
-you switch to control: survive with cheap removal, then win on cards [5]. Enduring Curiosity and
-Kaito win the games [1][3].
+A tempo-midrange deck: cheap evasive creatures pressure, cheap flash interaction disrupts, and
+Enduring Curiosity and Kaito turn every point of damage into cards [2][3]. The ideal opener is a
+1-mana flyer (Dream Beavers, Spyglass Siren) into a turn-3 ninjutsu Kaito [1][4]. You are the
+beatdown against control and slow decks; against faster creature decks you hold the ground with
+removal and win later on cards [2][5]. Kaito is strongest once the board is under control [2].
 
-The key turns:
-- **Turn 3:** ninjutsu Kaito, or pass with Drowner, Wasp or a counter up.
-- **Turn 4:** pass with four mana open. At the opponent's end step, choose between Curiosity,
-  Tidebinder, or removal plus a counter [2]. Against midrange, don't tap out on turn 3 [3].
+- **Turns 1–3:** a flyer; on turn 2 hold up Drowner, Hex or Nay rather than tapping out; on turn 3
+  ninjutsu Kaito if the flyer connects [1].
+- **Turns 4–6:** pass with mana open and choose at the opponent's end step between Curiosity,
+  Tidebinder, or removal plus a counter; keep damage going every turn [1].
+- **Turn 7+:** sinks: Wan Shi Tong, Restless Reef, Soulstone Sanctuary, recasting bounced
+  Beavers [1].
 
 ## Key cards and interactions
 
-- **Kaito.**
-  - Ninjutsu returns the unblocked attacker to hand, so you replay it and get its enter trigger
-    again: another Beavers drain or Siren Map [list].
-  - On your turn Kaito is a 3/4 hexproof creature. On the opponent's turn he is a planeswalker
-    that can be attacked [list].
-  - His 0 surveils 2 and draws if the opponent lost life this turn. Activate it after combat
-    damage or a Beavers drain [list].
-  - His -2 stuns a creature for two untaps [list].
-- **Enduring Curiosity.** It has flash, so it is hard to answer [1]. Every combat hit by your
-  flyers, or by Kaito on your turn, draws a card [2]. When it dies it returns as an enchantment
-  that keeps drawing, so block with it freely [list].
-- **Floodpits Drowner.** It has flash. On entering it taps a creature and stuns it. Then {1}{U} and
-  tapping Drowner shuffles away any creature with a stun counter, including one stunned
-  by Kaito's -2 [list].
-- **The Wondrous Wasp.** It taps a creature, which loses all abilities while Wasp stays. [list].
-- **Tishana's Tidebinder.** Save it for a real target: an enter trigger, a planeswalker
-  activation, or a sacrifice payoff [2]. It also counters an enemy ninjutsu [3].
-- **Removal.**
-  - Requiting Hex: mana value 2 or less [list].
-  - Shoot the Sheriff: misses outlaws (Assassins, Mercenaries, Pirates, Rogues, Warlocks) [list].
-  - Bitter Triumph: anything, planeswalkers too [list].
-  - Strategic Betrayal: an edict that also exiles the opponent's graveyard [list].
-- **Counters.** Spell Snare hits mana value 2 exactly. We Say Thee Nay! taxes 2, or 4 if you tap
-  creatures with total power 2 or more. Vigilant Drowner can pay that [list].
-- **Creature lands.** Restless Reef's mill is not a win condition [1]. Treat Reef and Soulstone
-  Sanctuary as late mana sinks [list].
+- **Kaito.** On your turn a 3/4 hexproof creature; on the opponent's turn an ordinary
+  planeswalker that can be attacked or burned [1]. His 0 (surveil 2, draw per opponent who lost
+  life) goes in the second main phase, after combat or a Beavers drain [1]. His −2 taps and
+  double-stuns a creature, effectively removal [7]. Don't hard-cast him into an open board:
+  ninjutsu is better [1]. His +1 emblem pumps Ninjas (Kaito himself, Yuriko) and survives his
+  death [7][list].
+- **Ninjutsu value.** The returned creature can be recast: Beavers drains and scries again,
+  Drowner or Wasp taps and stuns again [1][2].
+- **Enduring Curiosity.** Flash, so cast it at end step; it draws per combat hit and comes back as
+  an enchantment when it dies, so removal doesn't stop the flow [1][6]. The draw is mandatory:
+  watch your library in long games [8].
+- **Floodpits Drowner.** Flash tap-and-stun. Don't fire it as soon as a creature is cast; wait for
+  their combat and blunt the attack [2]. Its shuffle needs {1}{U} and a tap, so not the turn it
+  enters [1]. Kaito's −2 then Drowner's shuffle removes anything [1].
+- **The Wondrous Wasp.** Taps a creature and strips its abilities while Wasp lives; best on
+  creatures whose text is the threat [2].
+- **Tishana's Tidebinder.** Hold it for a real target: an enter or sacrifice trigger, a
+  planeswalker activation [1][2].
+- **Removal.** Requiting Hex: mana value 2 or less only, gains 2 if you blight; never blight your
+  own 1/1 [1]. Bitter Triumph: any creature or planeswalker [2]. Shoot the Sheriff misses outlaws
+  (Assassins, Mercenaries, Pirates, Rogues, Warlocks) [list]. Strategic Betrayal is an edict that
+  also exiles their graveyard [list].
+- **Counters.** Spell Snare hits mana value 2 only [list]. We Say Thee Nay! is a Quench [2];
+  tap creatures with 2 power for the 4-mana tax against their last big spell [1].
+- **Mana.** Hidden Lair makes colours only on the turn it enters or with a basic; Gloomlake Verge
+  needs an Island or Swamp (Watery Grave counts) [1]. Restless Reef is a 4/4 deathtouch sink that
+  dodges sorcery sweepers [1].
 
 ## Mulligan
 
-- **Seven cards:** keep two to four lands with a play costing 2 or less. Mulligans in game 1
-  should be rare [5].
-- **Mulligan:**
-  - two lands with only 4-drops, which lose to aggro [2];
-  - one-landers;
-  - five lands with no 1- or 2-drop.
-- **On the play,** prize a 1-drop flyer plus Kaito. **On the draw,** prize interaction and
-  Curiosity [5].
-- **Six cards:** keep two or three lands with both colours.
-- **Bottom:**
-  - a second Kaito or Wan Shi Tong;
-  - counters against creature decks, creature removal against control;
-  - Soulstone Sanctuary before a dual land.
+- Mulligans in game 1 should be rare [5]. Keep a 1-mana flyer with both colours by turn 3, or
+  three lands with Drowner or cheap removal even without Kaito [1].
+- Ship: two lands with only 4-drops (loses to aggro); colours only from Sanctuary or Lair with no
+  basic [1]; one-landers; five lands and no 1- or 2-drop [list].
+- On the play against aggro, value Kaito; on the draw, value Curiosity [5].
+- Six cards: two or three lands with both colours and one early play [list]. Bottom a second
+  Kaito or Wan Shi Tong, counters against creature decks, creature removal against control [list].
 
 ## Matchups
 
-- **Azorius Artifacts:** You are the beatdown. Pinnacle Starcage exiles your whole cheap board, so
-  hold Snare and Nay for Starcage and United Battlefront [list].
-- **Azorius Control:** You are the beatdown. Flash threats in at their end step; don't
-  overextend into Day of Judgment. Snare Countersculpt [3][list].
-- **Azorius Momo:** A race in the air. Hex Momo and Steamcore Scholar, and don't spend removal on a
-  warped Quantum Riddler [list].
-- **Boros Dragons:** You are the control deck. Save Triumph and Sheriff for Smaug, and Drowner for
-  the 4/5 flyers. Clarion Conqueror stops Kaito's and Drowner's abilities, so kill it first [list].
-- **Boros Dwarves:** You are the control deck. Kill Kíli and the equipped creature early, and
-  respect Thorin's damage trigger [list].
-- **Dimir Excruciator:** Grindy. Hold Nay for Doomsday Excruciator. Tidebinder Seasoned
-  Cryomancer's stun trigger [list].
-- **Dimir Uldaros:** Grindy. Answer Uldaros Theorix with counters or Betrayal, which also exiles
-  their graveyard. Don't mill them with Reef [list].
-- **Four-Color Control:** Roughly even [2]. You are the beatdown. Inevitable Defeat can't be
-  countered; counter Jeskai Revelation instead [list].
-- **Golgari Midrange:** Triumph answers Vraska and Professor Dellian Fel. Pressure Dellian with
-  flyers [list].
-- **Grixis Reanimator:** Betrayal exiles their graveyard. Don't mill them with Reef, which feeds
-  Rewrite Regrets. Save Triumph for Ajani [list].
-- **Izzet Prowess:** You are the control deck. Hex Slickshot Show-Off and Elusive Otter. Your
-  X/1s die to Burst Lightning [1][list].
-- **Izzet Spellementals:** Counter Sunderflock, which bounces your whole board, and don't
-  overcommit [list].
-- **Jund Sacrifice:** Sheriff misses Greedy Freebooter. Tidebinder Lively Dirge or the
-  Sackville-Bagginses trigger, and Betrayal exiles their graveyard [2][list].
-- **Mono-Black Aggro:** You are the control deck. Sunset Saboteur is a Rogue, so use Hex or
-  Triumph on it. Block early [list].
-- **Mono-Green Landfall:** You are the control deck. Hex Mossborn Hydra before its landfall
-  doubles it, and use Drowner on the big tramplers [list].
-- **Orzhov Lifegain:** Kill Haliya and Moseo early. Amalia's ward costs 3 life [list].
-- **Rakdos Lizards:** You are the control deck. Hired Claw, Flamecache Gecko and Thought-Stalker
-  Warlock are outlaws: Hex them [list].
+- **Azorius Artifacts:** You are the beatdown. Pinnacle Starcage exiles every creature of mana value 2 or less; save Snare and Nay for it and United Battlefront [list].
+- **Azorius Control:** Hard: they counter 4-drops and sweep 1-drops [1]. Ninjutsu Kaito past countermagic, flash at end step, spread threats over creatures and creature lands [1].
+- **Azorius Momo:** A race in the air. Hex Momo; Steamcore Scholar and Quantum Riddler need Triumph or Sheriff [list].
+- **Boros Dragons:** Favourable [1]. Pressure with flyers; Triumph or Kaito −2 plus Drowner for Dragons; Hex can't touch them [1]. Clarion Conqueror shuts off Kaito's and Drowner's abilities: kill it first [list].
+- **Boros Dwarves:** Hex lines up well against their cheap creatures [1]. Kill Kíli early; Thorin's trigger fights a creature [list].
+- **Dimir Excruciator:** Grindy. Tidebinder answers Doomsday Excruciator's trigger [2]; hold Nay for it [list].
+- **Dimir Uldaros:** Grindy. Tidebinder Uldaros Theorix's enter trigger; Betrayal exiles their graveyard; don't mill them with Reef [list].
+- **Four-Color Control:** Flash threats at end step; creature lands and Curiosity rebuild after sweepers [1]. Inevitable Defeat can't be countered; counter Jeskai Revelation [list].
+- **Golgari Midrange:** Triumph answers Professor Dellian Fel; Sheriff misses Vraska, an Assassin. Pressure their planeswalker with flyers [list].
+- **Grixis Reanimator:** Betrayal exiles their graveyard; Reef's mill feeds Rewrite Regrets. Save Triumph for Ajani Unrelenting [list].
+- **Izzet Prowess:** Not one of Dimir's best matchups [5]. Hex Slickshot Show-Off and Elusive Otter; your X/1s die to Burst Lightning [list].
+- **Izzet Spellementals:** Not well positioned [3]. Keep a soft counter for their key spell, Sunderflock above all; stun what attacks [1]. Kaito is no creature on their turn, so Sunderflock misses him [list].
+- **Jund Sacrifice:** Tidebinder a sacrifice payoff's trigger; Drowner's shuffle keeps creatures out of their graveyard; fly over them [1]. Sheriff misses Greedy Freebooter [list].
+- **Mono-Black Aggro:** You control the board. Sunset Saboteur is a Rogue with discard ward: Hex it. Block early [list].
+- **Mono-Green Landfall:** Not well positioned [3]. Mossborn Hydra costs 3: Sheriff, Triumph or Drowner, before landfall doubles it [list].
+- **Orzhov Lifegain:** Kill Haliya early; Moseo is a Warlock, so not Sheriff; Amalia's ward costs 3 life [list].
+- **Rakdos Lizards:** You control the board. Hired Claw, Gev, Flamecache Gecko and Thought-Stalker Warlock are outlaws: Hex or Triumph [list].
 
 ## Play tips
 
-- Attack with a lone flyer on turn 3 even into open mana. If it connects, ninjutsu Kaito [2].
-- If Tidebinder counters your ninjutsu, the attacker still goes back to hand. Respect 3 open mana
-  [3].
-- In the mirror, kill early creatures to stop their Kaito [1].
-- Hold flash creatures until the opponent's end step [2], unless you need the tap or stun first.
- 
-- Keep blockers back for Kaito when the opponent's attack would kill him [list].
-- Blight Hex only onto a creature you can spare: the counter kills a 1/1 [list].
-- Tapped creatures can't pay teamwork, so plan Nay before you attack [list].
+- Hold flash creatures and removal on the opponent's turn and choose at end step [1][6]; switch to
+  answers when they present a real threat [2].
+- Attack with a lone flyer on turn 3; if unblocked, ninjutsu Kaito [1].
+- Recast ninjutsu-returned Drowner and Wasp for new taps [2].
+- On the opponent's turn Kaito can be attacked: keep a blocker back when he would die [1][list].
+- Against control, end the game before their late game arrives [6].
+- Tapped creatures can't pay teamwork: plan Nay before attacking [list].
