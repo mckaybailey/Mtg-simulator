@@ -2,70 +2,68 @@
 
 ## Sources
 
-The guides below could only be read through search-result excerpts. Their pages could not be fetched from this session: the hosts were outside the network allowlist or returned 403. Card text comes from Forge's card scripts.
+Read in full: [1]–[8]; none were read only as search summaries. No page found discusses mulligans, so the Mulligan section rests on the list and card text. The Cardsrealm guide's sideboard tables did not load; only its text was read. Guides cited in the earlier version (BaseMTG, PostBoard, TheGamer, TCG Contender, mtgdecks.net) could not be found or reached and were dropped. Card text comes from Forge's card scripts.
 
-1. Draftsim, "Standard Mono Green Landfall" decklists (draftsim.com/decks/standard-mono-green-landfall-*).
-2. Magic.gg, "Metagame Mentor: The Top Standard Decks for September 2026's RCQs".
-3. BaseMTG, "Mono-Green Landfall Standard Deck Guide for October 2026" (basemtg.com).
-4. MTG Decks, "Mono Green Landfall in MTG Standard: Deck Tech & Sideboard Guide" (mtgdecks.net/guides, 401 and 426).
-5. PostBoard, "Mono Green Landfall Sideboard Guide & Decklist — Standard" (postboard.gg).
-6. MTG Arena Zone, "The Badger Is Gone, But Landfall Isn't: Mono-Green Landfall After the Ban".
-7. Magic.gg, Metagame Mentor articles (February 2026 and the TMNT-era Standard events).
-8. TheGamer, "Magic: The Gathering - Mono-Green Landfall Standard 2026 Deck Guide".
-9. TCG Contender, "Jund Sacrifice Standard Play & Sideboard Guide", and Magic.gg, "Metagame Mentor: Hottest Standard Decks Winning September 2026 RCQs".
+1. MTG Arena Zone (The MTG Hero), "The Badger Is Gone, But Landfall Isn't: Mono-Green Landfall After the Ban", 2 Sep 2026.
+2. MTG Arena Zone (The MTG Hero), "Playing Lands and Winning Games – Mono Green Landfall", 1 Apr 2026.
+3. Magic.gg (Frank Karsten), "Metagame Mentor: The Top Standard Decks for September 2026's RCQs", 3 Sep 2026.
+4. Magic.gg, "Metagame Mentor: Standard Developments at Six Regional Championships and Magic Spotlight Secrets", 4 Jun 2026.
+5. Cardsrealm (Romeu), "Standard: Mono Green Landfall – Deck Tech & Sideboard Guide", 20 Mar 2026.
+6. MTG Rocks (Zachary Fink), "Best Standard Decks", 22 Sep 2026.
+7. MTG Rocks (Zachary Fink), Carnivorous Cultivator article, 17 Oct 2026.
+8. MTGGoldfish, Mono-Green Landfall archetype page (World Championship list of 13 Nov 2026 and card frequencies).
 
 ## Game plan
 
-You are the beatdown against almost everyone. The deck curves cheap creatures into one or two land drops a turn, and every land grows the board. It plays ground creatures and very little interaction [2]. It wants to kill fast [6].
+You are the beatdown against almost everyone. Your mana development and your offense are the same thing: every land drop grows the board [1]. The deck has three plans [3][6]:
+- **Aggression.** Turn-1 Llanowar Elves is the best opener, Sazh's Chocobo the second best [1]. Chocobo punishes opponents who spend early turns setting up [5].
+- **Combo kill.** Mightform Harmonizer plus fetch lands and Icetill Explorer makes turn-four kills common [3][6].
+- **Grind.** Sapling Nursery and Ba Sing Se give a near-endless stream of threats against slower decks [3][6].
 
-- Turn 1: Llanowar Elves or Sazh's Chocobo [8].
-- Turn 2: Carnivorous Cultivator, or a fetch land to grow the Chocobo.
-- Turn 3–4: Mossborn Hydra or Icetill Explorer. Explorer gives you two land drops a turn and lets you play lands from your graveyard, so each fetch land counts several times [1][6].
-
-Sapling Nursery and Ba Sing Se are the late game [2][3]. Against aggro, block first with deathtouch, 2/4s and reach Treefolk, then take over [list].
+Mono-green is light on interaction [2][3]. It wins by presenting more threats than the opponent has answers, not by trading [1][3].
 
 ## Key cards and interactions
 
-- **Fetch lands.** Fabled Passage, Elven Passage and Escape Tunnel each make two landfall triggers: the fetch land enters, then the basic it finds enters. With Explorer you can replay the sacrificed fetch land from your graveyard for more triggers [3][6]. Elven Passage untaps the basic if you behold an Elf (Elves, Cultivator) [list].
-- **Mossborn Hydra** doubles its counters on every landfall (2, 4, 8, ...) and has trample [3]. Opponents kill it on sight [4]. Cast it before your land drops [list].
-- **Mightform Harmonizer** doubles a creature's power on each landfall, which is explosive next to Explorer [6]. Its warp cost (3 mana) gives a one-turn burst, and you can cast it again later [list].
-- **Trigger order.** With Earthbender Ascension at four or more counters, put the Harmonizer or Hydra trigger on the stack first. Ascension's +1/+1 counter then lands before the doubling [list].
-- **Carnivorous Cultivator** enters prepared. While it is prepared, you can cast a copy of Enroot for G at sorcery speed. Enroot puts any land, such as a Fabled Passage, into your graveyard for Explorer to play [3][list].
-- **Sapling Nursery** costs only GG once you control six Forests [3]. Each landfall afterward makes a 3/4 reach Treefolk. Its exile ability makes Treefolk and Forests indestructible: hold GG up against destroy-all sweepers [list].
-- **Ba Sing Se and Earthbender Ascension** turn a land into a creature. When that land dies or is exiled, it returns as a new landfall trigger, so it survives sweepers; Ba Sing Se's ability cannot be countered [list].
-- **Utility lands.** Keen-Eyed Curator and Pit of Offerings exile graveyard cards, which answers recursion and Superior Spider-Man. Do not exile your own lands that Explorer can replay. Demolition Field kills a key nonbasic land and fetches you a basic [list].
-- **Hard-Hitting Question** is your removal. Cast it after doubling power [list].
+- **Fetch lands.** Fabled Passage, Elven Passage and Escape Tunnel each give two landfall triggers. With Explorer you can replay the sacrificed fetch from your graveyard, and one fetch can make a threat sixteen times bigger [1][3]. Fabled Passage's basic enters untapped once you have four lands, which matters late [2][5]. Elven Passage untaps its basic if you behold an Elf (Elves, Cultivator) [list].
+- **Icetill Explorer** is the engine: an extra land drop each turn, lands playable from the graveyard, and nearly every payoff is better with it [1][5]. Its landfall mill is a cost to remember when your library is short [list].
+- **Mightform Harmonizer** doubles one creature's power per landfall. Cast it before you attack, then play a land, trigger it and buff a creature [1][2]. Warp ({2}{G}) gives a one-turn burst; you can cast it from exile later [list].
+- **Earthbender Ascension** is the glue: it finds a land, makes a threat, triggers landfall and later grants counters and trample [1]. Earthbending a Fabled Passage yields two triggers [3][5]. It is an enchantment, so creature removal does not stop it [2].
+- **Earthbended lands come back.** When one dies it returns, retriggers Harmonizer and Nursery, and you can move the buff to another threat [2].
+- **Mossborn Hydra** doubles its counters on every landfall and tramples. It is an Elemental, so Sunderflock cannot bounce it, and it takes over games against decks with little removal [1][2][5]. Cast it before your land drops [list].
+- **Sapling Nursery** costs less per Forest and makes a 3/4 reach Treefolk per landfall. Removal does little against one or two new Treefolk a turn [5]. Hold {1}{G} to exile it and make Treefolk and Forests indestructible through a sweeper [2][list].
+- **Carnivorous Cultivator** is a 2/3 deathtouch: a strong blocker that is hard to block profitably [7]. It enters prepared, so you may cast Enroot (G, sorcery: a land from library to graveyard). Do it the turn Cultivator lands [7]; Explorer then plays that land, or Cultivator's combat damage returns it to hand [7][list].
+- **Utility lands.** Demolition Field kills a key nonbasic and finds you a Forest; against a control deck with almost no basics it acts as a Stone Rain [4]. Keen-Eyed Curator and Pit of Offerings exile graveyard cards; do not exile your own replayable lands [list]. Escape Tunnel makes a power-2-or-less creature unblockable: activate it first, then double that creature's power [2][5][list].
 
 ## Mulligan
 
-- **Seven cards:** keep 2–5 lands with at least one one-drop, a two-drop or a Hydra. Hydra alone can win on the draw [4]. Mulligan all-ramp hands with no threat, and 0–1 landers even with Elves [list].
-- **Six cards:** keep any two-lander that has a creature. With 27 lands, lands plus one threat is fine [list].
-- **What to bottom:** extra lands beyond four, a second Sapling Nursery, Hard-Hitting Question when you have no early creature, and Curator against decks that ignore their graveyard [list].
+- **Seven cards:** keep two to five lands with Elves, Chocobo, Cultivator or Hydra. Elves into a four-drop is the deck's best start [1][5]. Ship all-land hands, 0–1 landers, and all-payoff hands with no early creature [list].
+- **Six cards:** keep any two-lander with a creature. With 27 lands, a land-heavy hand with one threat is fine [list].
+- **Bottom:** extra lands beyond four, a second Nursery, Hard-Hitting Question without a creature, and Curator against decks that ignore their graveyard [list].
 
 ## Matchups
 
-- **Azorius Artifacts:** You are the beatdown. Starcage and Seam Rip exile your 2-drops and smaller, so lean on Hydra, Explorer and Harmonizer; Pick Your Poison comes in [list].
-- **Azorius Control:** Commit two threats at a time and keep Nursery's GG up into Day of Judgment. Many sweepers plus answers to Nursery and Ba Sing Se can outgrind you [2][3].
-- **Azorius Momo:** They race in the air. Reach Treefolk, Warg Tactics and Pick Your Poison answer flyers [list].
-- **Boros Dragons:** Their Dragons fly and your answers mostly fight, so Nursery's reach Treefolk matter [3]. Clarion Conqueror shuts off Elves and Curator [list].
-- **Boros Dwarves:** You are bigger. Cultivator trades with any equipped creature, and Pick Your Poison answers Basilisk Collar [list].
-- **Dimir Excruciator:** Torpor Orb stops Doomsday Excruciator's trigger [5]. If that trigger resolves, Explorer's mill becomes a decking risk, so stop playing extra lands [list].
-- **Dimir Midrange:** Floodpits Drowner and Tishana's Tidebinder (it counters a landfall trigger) punish big lone threats. Warg Tactics comes in [5].
-- **Dimir Uldaros:** Race before Theorix and Deceit. Curator and Pit exile what Theorix or Spider-Man would copy [list].
-- **Four-Color Control:** They answer one threat at a time and have Day of Judgment. Spread your threats; Demolition Field hits Great Hall [list].
-- **Golgari Midrange:** Vraska, Dellian Fel and Witherbloom Charm grind. Push damage before they reach six lands [list].
-- **Grixis Reanimator:** Pressure early and exile Rewrite Regrets targets. Ajani's −3 deals 4 to each creature [list].
-- **Izzet Prowess:** Burn and Unsummon (it resets Hydra) are their tools. Wall up with Cultivator and Explorer, then race [list].
-- **Izzet Spellementals:** Sunderflock cannot bounce the Elemental Hydra [7]. Earthbended lands it bounces become extra land drops [list].
-- **Jund Sacrifice:** One of your harder matchups in real results [3]. They trade removal for your early creatures and outgrind you with recursion [9]. Curator answers Lively Dirge [list].
-- **Mono-Black Aggro:** Shoot the Sheriff cannot hit Cultivator, and Requiting Hex cannot hit Hydra or Explorer. Block with deathtouch, then outsize them [list].
-- **Orzhov Lifegain:** You are the beatdown. Kill Amalia with Hard-Hitting Question before she nears 20 power [list].
-- **Rakdos Lizards:** Their burn kills small creatures; grow past 3 toughness and block with Cultivator [list].
+- **Azorius Artifacts:** You are the beatdown. Pinnacle Starcage and Perilous Snare exile cheap threats, so lean on Hydra, Explorer, Harmonizer and Ascension. Petrified Hamlet can name Ba Sing Se [3][list].
+- **Azorius Control:** Sweepers plus answers to Nursery and Ba Sing Se (Petrified Hamlet) may outgrind you [3]. Commit two threats at a time and keep {1}{G} up for Nursery against Day of Judgment [list].
+- **Azorius Momo:** Flying aggro can go over your ground blockers [3]. Nursery's reach Treefolk and Warg Tactics answer flyers [list].
+- **Boros Dragons:** Another flying deck that can beat you [3]. Clarion Conqueror shuts off Elves' mana and Curator, so race and block with reach [list].
+- **Boros Dwarves:** You are bigger. Cultivator's deathtouch trades with any equipped attacker; Pick Your Poison hits equipment [7][list].
+- **Dimir Excruciator:** Landfall beats this kind of deck: it cannot answer every threat [1]. Torpor Orb stops Excruciator's enter trigger; if it resolves, stop milling with Explorer [list].
+- **Dimir Midrange:** Racing Sapling Nursery is near impossible for them [6]. Wan Shi Tong grows and draws on every one of your searches (fetches, Enroot), so kill it with Warg Tactics or Question first [3][list].
+- **Dimir Uldaros:** Race before Theorix and Deceit take over; Deceit bounces one threat, so present several [3][list]. Curator and Pit exile what Spider-Man would copy [5][list].
+- **Four-Color Control:** Its weakness is your grindy tools, Nursery and Ascension [6]. Spread threats; Demolition Field hits Great Hall and their few basics [4].
+- **Golgari Midrange:** Vraska and Witherbloom Charm grind; push damage before they reach six lands. Surrak punishes removal [2][5][list].
+- **Grixis Reanimator:** Pressure early, exile Rewrite Regrets targets, and do not overcommit into Ajani's −3 [list].
+- **Izzet Prowess:** Their burn and Unsummon target small creatures. Wall up with Cultivator and Explorer, then race [list].
+- **Izzet Spellementals:** Your worst matchup; they are slightly favored [1][3]. Sunderflock cannot bounce Hydra; bring in Torpor Orb and Warg Tactics [1][6].
+- **Jund Sacrifice:** A hard matchup [6]. Trade early, keep landfall threats coming, and exile Lively Dirge targets with Curator [list].
+- **Mono-Black Aggro:** Shoot the Sheriff cannot hit Cultivator (Warlock) and Requiting Hex misses Hydra and Explorer. Block with deathtouch, then outsize them [list].
+- **Orzhov Lifegain:** A poor matchup for them: Harmonizer's doubling outpaces lifegain [3]. Question Amalia before she nears 20 power [list].
+- **Rakdos Lizards:** Burn kills small creatures; grow past 3 toughness and block with Cultivator [7][list].
 
 ## Play tips
 
 - Cast landfall creatures before your land drop [list].
-- With Explorer, sequence fetch land, basic, then the fetch land again from your graveyard. Count every trigger first for Harmonizer's lethal [6].
-- Escape Tunnel makes a power-2-or-less creature unblockable. Do it before you double that creature's power [list].
-- Do not overextend into a sweeper; keep a threat back [2][list].
-- Hydra draws removal; follow it with another threat [4].
+- Count every trigger before attacking: fetch, basic, then replay the fetch with Explorer [1][3].
+- Keep Chocobo out of damage-based removal range before you commit to it [5].
+- Do not overextend into sweepers; Nursery and Ba Sing Se are your answer to them [2][5].
+- Against removal-light decks, Hydra wins alone; against removal-heavy decks, spread threats [1][2].

@@ -50,7 +50,7 @@ Stay dangerous on an empty-looking board. A plotted Slickshot plus cheap spells 
 - **Azorius Artifacts**: you are the beatdown. Pinnacle Starcage exiles everything with mana value 2 or less, so don't overcommit, and keep Crab and Hearth for after it [list].
 - **Azorius Control**: good for you; they start slowly and a hasty flier punishes them [1]. Plot Slickshot to avoid overcommitting into Day of Judgment [2].
 - **Azorius Momo**: one tournament player called it "hell" [1]. Burn Momo and Sage of the Skies; Reveal can block a flier [list].
-- **Boros Dragons**: about even [1]. Pressure early; Crab can tap a Dragon [2]. Magmatic Hellkite destroys a nonbasic land, so fetch out basics when you can [list].
+- **Boros Dragons**: about even [1]. Pressure early; Crab can tap a Dragon [2]. Magmatic Hellkite destroys a nonbasic land, so play basics before Verges and duals when you can [list].
 - **Boros Dwarves**: unfavoured [2]. Become the control deck: kill their creatures on sight and chain cantrips only once the board is stable [2].
 - **Dimir Excruciator**: you are the beatdown. Win before Excruciator; Requiting Hex and Bitter Triumph are the removal to play around with Conceal [list].
 - **Dimir Midrange**: your worst common matchup [1]. Its cheap fliers block Slickshot, its flash creatures trade on your turn, and Kaito wins long games [1]. Spread threats rather than loading one [2].
