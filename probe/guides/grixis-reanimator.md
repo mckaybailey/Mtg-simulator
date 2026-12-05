@@ -2,23 +2,21 @@
 
 ## Sources
 
-Little is written about this exact build: no primer or matchup article for it was found. [1]–[9] were read in full. [10] and [11] are cited from search-result summaries only (mtgdecks.net refuses automated requests; the EDHREC page was not fetched). Mulligan and most matchup advice come from the decklists and Forge's card text [list].
+Little is written about this exact build: no primer or matchup article for it was found. [1]–[8] were read in full. [9] is cited from a search-result summary only (the EDHREC page was not fetched). Mulligan and most matchup advice come from the decklists and Forge's card text [list].
 
 1. mtgrocks.com, "Rewrite Regrets reanimator" (Standard), 29 Oct 2026: the planeswalker-reanimator Grixis shell, top 4 in a Standard Challenge.
-2. mtggoldfish.com, Standard Grixis Reanimator archetype page: 5-0 League and Challenge finishes, 21–26 Nov 2026.
+2. mtggoldfish.com, Standard Grixis Reanimator archetype page: League 5-0s and Challenge finishes, 21–26 Nov 2026.
 3. mtggoldfish.com, Standard League 2026-11-21 results.
 4. mtgrocks.com, "Seasoned Cryomancer", 20 Oct 2026.
 5. mtgrocks.com, "Spider-Man card creates new combo with 30-cent rare".
-6. draftsim.com, "Sultai Reanimator Standard" (Oct 2025).
-7. mtg.cardsrealm.com, Grixis Copycat guide (Superior Spider-Man).
-8. draftsim.com, best Lorwyn Eclipsed cards for Standard (Aug 2026).
-9. mtg.cardsrealm.com, "Standard: Reality Fracture Highlights".
-10. mtgdecks.net, Standard Grixis Reanimator page (summary only).
-11. EDHREC, Ashling, Rekindled // Ashling, Rimebound deck tech (summary only).
+6. mtg.cardsrealm.com, Grixis Copycat guide (Superior Spider-Man).
+7. draftsim.com, best Lorwyn Eclipsed cards for Standard (Aug 2026).
+8. mtg.cardsrealm.com, "Standard: Reality Fracture Highlights".
+9. EDHREC, Ashling, Rekindled // Ashling, Rimebound deck tech (summary only).
 
 ## Game plan
 
-Fill the graveyard early, then reanimate a six-drop on turn 3–4. The haymaker is **Ajani Unrelenting**: Rewrite Regrets returns it, its −3 wipes the board, and every activation makes a Cadet, so it protects itself while building pressure [1]. Regrets also empowers a Jace token that smooths draws [1]. After the wipe, Theorist and the other threats take over [1].
+Fill the graveyard early, then reanimate a six-drop on turn 3–4. The haymaker is **Ajani Unrelenting**: Rewrite Regrets returns it, its −3 wipes the board, and every activation makes a Cadet, so it protects itself while building pressure [1]. Regrets also empowers a Jace token that smooths draws [1]. After the wipe, Theorist and the other threats take over [1]. It posted 5-0 Leagues in late November [2][3].
 
 Against creature decks you are the control: stun, kill, wipe, win with Cadets and walkers. Against control you are the beatdown [list].
 
@@ -28,10 +26,10 @@ Against creature decks you are the control: stun, kill, wipe, win with Cadets an
 
 ## Key cards and interactions
 
-- **Discard outlets:** Ashling's loot, Cryomancer (draw two, discard two; each nonland discard stuns a creature) [4], Bitter Triumph's discard cost [5][7], Ajani −2. Bin Ajani, Deceit, Emeritus or Overlord [list].
-- **Ashling:** Paying {U} at the start of your first main phase flips her; Rimebound adds two mana each first main phase, only for spells of mana value 4+ [1][11]: Regrets, Spider-Man, Theorist, Overlord, Ajani, Deceit.
-- **Deceit:** Evoke for two mana in discard (BB) or bounce (UU) mode [8]. Its triggers check mana spent to cast it, so **Regrets returns Deceit as a vanilla 5/5** [list].
-- **Superior Spider-Man:** Copies a creature card in *any* graveyard and exiles it, so it doubles as graveyard hate [7]. Copying Deceit with UUBB paid gets both triggers. Copying Cryomancer re-loots and re-stuns [4]. Copying Overlord mills four and returns a creature or walker [5]. He is a 4/4 whatever he copies, so Ajani −3 kills him [list].
+- **Discard outlets:** Ashling's loot, Cryomancer (draw two, discard two; each nonland discard stuns a creature) [4][8], Bitter Triumph's discard cost [5][6], Ajani −2. Bin Ajani, Deceit, Emeritus or Overlord [list].
+- **Ashling:** Paying {U} at the start of your first main phase flips her; Rimebound adds two mana each first main phase, only for spells of mana value 4+ [1][9]: Regrets, Spider-Man, Theorist, Overlord, Ajani, Deceit.
+- **Deceit:** Evoke for two mana in discard (BB) or bounce (UU) mode [7]. Its triggers check mana spent to cast it, so **Regrets returns Deceit as a vanilla 5/5** [list].
+- **Superior Spider-Man:** Copies a creature card in *any* graveyard and exiles it, so it doubles as graveyard hate [6]. Copying Deceit with UUBB paid gets both triggers. Copying Cryomancer re-loots and re-stuns [4]. Copying Overlord mills four and returns a creature or walker [5]. He is a 4/4 whatever he copies, so Ajani −3 kills him [list].
 - **Overlord (impending, {1}{B}):** mill four, take back a creature or planeswalker card; milling also finds Spider-Man [5].
 - **Ajani:** The Cadet arrives before the ability resolves. −3 deals 4 to every creature except your tokens: it kills your Ashling, Cryomancer and Spider-Man, but not Deceit, a full Overlord or Emeritus. It is poor against 5-toughness creatures [1]. +1 for lethal with haste; −2 refills an empty hand. Keep Ajani alive into your next turn when you can [1].
 - **The Theorist:** Draws on each opponent draw step; land it on an empty board [1]. −2 bounces a creature or artifact [list].
@@ -53,7 +51,7 @@ Against creature decks you are the control: stun, kill, wipe, win with Cadets an
 - **Boros Dwarves:** Kill the equipped carrier at instant speed; Hex Kíli; −3 sweeps Dwarves (Thorin is a 3/4) [list].
 - **Dimir Excruciator:** Strip Doomsday Excruciator with BB Deceit and keep Triumph for it. Their Spider-Man eats your binned creatures; Strategic Betrayal exiles your graveyard [list].
 - **Dimir Midrange:** Kill Kaito with Triumph on your turn, when he is a planeswalker without hexproof. −3 handles Beavers and Drowners [list].
-- **Dimir Uldaros:** Grindy mirror. Triumph Uldaros; their Spider-Man copies from your graveyard, so mind what you bin [7][list].
+- **Dimir Uldaros:** Grindy mirror. Triumph Uldaros; their Spider-Man copies from your graveyard, so mind what you bin [6][list].
 - **Four-Color Control:** Beatdown. Inevitable Defeat can't be countered and exiles walkers; spread threats, don't overcommit into Day of Judgment [list].
 - **Golgari Midrange:** Triumph Dellian Fel; −3 kills Vraska (a 4/4 creature) [list].
 - **Izzet Prowess:** Hex, Charm and −3 handle their small threats; pay Triumph with a card, not life [list].
@@ -69,6 +67,6 @@ Against creature decks you are the control: stun, kill, wipe, win with Cadets an
 - Have the Regrets target in the graveyard before turn 4: discard Ajani or Deceit to Ashling, Cryomancer or Triumph [5][list].
 - Before Ajani −3, count your own nontoken creatures; the Cadet survives [list].
 - Stun blockers when racing, attackers when stabilising [list].
-- Against Strategic Betrayal and Spider-Man decks, don't bin everything; keep one threat in hand [7][list].
+- Against Strategic Betrayal and Spider-Man decks, don't bin everything; keep one threat in hand [6][list].
 - Starting Town costs life, and Verges need a basic type for their second colour: lead with a shock land [list].
 - Save Cryomancer's graveyard draw-two ({3}{U}{U}) for the late game [4].

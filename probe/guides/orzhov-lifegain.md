@@ -34,7 +34,7 @@ A low-curve creature deck that plays aggro off an early Amalia or grinds with Ha
 - **Lunar Convocation:** gain life first, then pay 2 life to draw; the Bat comes at end step if you both gained and lost life [3]. The easiest loss is tapping Starting Town for color or shocking with Godless Shrine or Multiversal Passage [1][7].
 - **Case** is solved on any 5-life turn; it is hard to interact with once solved [6]. Don't sacrifice it the turn it is solved for nothing: the permission lasts only that turn [7]. Save it to recast your graveyard after a sweeper [7].
 - **Liliana** ({1}, tap, discard) gives a payoff hexproof, a pseudo-Mother of Runes [4]; keep her up against spot removal [7].
-- **Deep-Cavern Bat** is disruption on a body, which the deck needs because spells don't trigger the Soul Sisters [1]; take their best spell [7].
+- **Deep-Cavern Bat** is disruption on a body; spells don't trigger the Sisters [1].
 - **Erode** is the main-deck removal; its extra land for them matters, so spend it when your clock is not enough [3].
 
 ## Mulligan
@@ -48,11 +48,11 @@ A low-curve creature deck that plays aggro off an early Amalia or grinds with Ha
 
 - **Azorius Artifacts:** Hard: Pinnacle Starcage exiles your wide board and Torpor Orb stops enter triggers [6]. Hold Haliya and Moseo as refills; Bat the Starcage [list].
 - **Azorius Control:** Don't overextend into Day of Judgment and Starcage; keep Case for the rebuild [7]. Get Lost also hits Case and Convocation [list].
-- **Azorius Momo:** A flier race; Sage of the Skies' lifelink blunts drains. Erode Quantum Riddler; Cleric can't block [list].
+- **Azorius Momo:** A flier race; Sage of the Skies' lifelink offsets drains. Erode Quantum Riddler [list].
 - **Boros Dragons:** Go under their fliers with a fast ground board and save Erode for the first Dragon [7]. Voice of Victory stops spells on their turn; Clarion Conqueror shuts off Liliana [list].
 - **Boros Dwarves:** Be the control deck. Dragonfire Blade gives hexproof from monocolored, so Erode in response to the equip; chump Leyline Axe's double strike [list].
 - **Dimir Excruciator:** Pressure early; Requiting Hex and Bitter Triumph kill your two-drops. After Excruciator you race a 6/6 flier: Erode it or Bat it [list].
-- **Dimir Midrange:** Their spot removal hits payoffs; spread value across enablers and keep Liliana ready [7]. Moseo (a Warlock) dodges Shoot the Sheriff; Erode Kaito on your turn, when he is no creature [list].
+- **Dimir Midrange:** Spot removal hits payoffs; spread value and keep Liliana ready [7]. Erode Kaito on your turn, when he has no hexproof [list].
 - **Dimir Uldaros:** Win before six mana; Deceit strips your hand. Bat their key spell [list].
 - **Four-Color Control:** Beatdown; play around Day of Judgment and No More Lies, hold Case and creatures for after the sweeper [7][list].
 - **Golgari Midrange:** Requiting Hex and Witherbloom Charm kill your cheap creatures; Erode Vraska or Professor Dellian Fel, Bat Deadly Cover-Up [list].
@@ -70,6 +70,6 @@ A low-curve creature deck that plays aggro off an early Amalia or grinds with Ha
 - Midgame, cast two cheap creatures rather than one big spell: each entry triggers every Sister [7].
 - Losing life is fine on turns you also gain it; it makes Convocation's Bat [7]. Against burn, pay carefully [list].
 - Against removal-heavy decks, wait a turn with a payoff to hold up protection [9].
-- Don't count on lifelink damage they can block or kill [10]. Count Cleric drains before attacking [list].
+- Don't count on life you don't have yet [10]; count Cleric drains before attacking [list].
 - Block with Sanctifier, Aunt May and tokens, not Amalia or Cleric [list].
 - Check Amalia's power before each life-gain trigger [7].

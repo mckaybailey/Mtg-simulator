@@ -21,7 +21,7 @@ A tempo-midrange deck: cheap evasive creatures pressure, cheap flash interaction
 Enduring Curiosity and Kaito turn every point of damage into cards [2][3]. The ideal opener is a
 1-mana flyer (Dream Beavers, Spyglass Siren) into a turn-3 ninjutsu Kaito [1][4]. You are the
 beatdown against control and slow decks; against faster creature decks you hold the ground with
-removal and win later on cards [2][5]. Kaito is strongest once the board is under control [2].
+removal and win later on cards [2][5].
 
 - **Turns 1–3:** a flyer; on turn 2 hold up Drowner, Hex or Nay rather than tapping out; on turn 3
   ninjutsu Kaito if the flyer connects [1].
@@ -40,14 +40,13 @@ removal and win later on cards [2][5]. Kaito is strongest once the board is unde
   death [7][list].
 - **Ninjutsu value.** The returned creature can be recast: Beavers drains and scries again,
   Drowner or Wasp taps and stuns again [1][2].
-- **Enduring Curiosity.** Flash, so cast it at end step; it draws per combat hit and comes back as
-  an enchantment when it dies, so removal doesn't stop the flow [1][6]. The draw is mandatory:
+- **Enduring Curiosity.** Flash it in at end step; it returns as an enchantment when it dies, so
+  removal doesn't stop the draws [1][6]. The draw is mandatory:
   watch your library in long games [8].
 - **Floodpits Drowner.** Flash tap-and-stun. Don't fire it as soon as a creature is cast; wait for
-  their combat and blunt the attack [2]. Its shuffle needs {1}{U} and a tap, so not the turn it
-  enters [1]. Kaito's −2 then Drowner's shuffle removes anything [1].
-- **The Wondrous Wasp.** Taps a creature and strips its abilities while Wasp lives; best on
-  creatures whose text is the threat [2].
+  their combat and blunt the attack [2]. Kaito's −2 then Drowner's shuffle removes anything [1].
+- **The Wondrous Wasp.** Strips a creature's abilities while Wasp lives; best where the text is
+  the threat [2].
 - **Tishana's Tidebinder.** Hold it for a real target: an enter or sacrifice trigger, a
   planeswalker activation [1][2].
 - **Removal.** Requiting Hex: mana value 2 or less only, gains 2 if you blight; never blight your
@@ -56,9 +55,8 @@ removal and win later on cards [2][5]. Kaito is strongest once the board is unde
   also exiles their graveyard [list].
 - **Counters.** Spell Snare hits mana value 2 only [list]. We Say Thee Nay! is a Quench [2];
   tap creatures with 2 power for the 4-mana tax against their last big spell [1].
-- **Mana.** Hidden Lair makes colours only on the turn it enters or with a basic; Gloomlake Verge
-  needs an Island or Swamp (Watery Grave counts) [1]. Restless Reef is a 4/4 deathtouch sink that
-  dodges sorcery sweepers [1].
+- **Mana.** Hidden Lair needs a basic for colours [1]. Restless Reef is a sink that dodges
+  sorcery sweepers [1].
 
 ## Mulligan
 
@@ -95,7 +93,5 @@ removal and win later on cards [2][5]. Kaito is strongest once the board is unde
 - Hold flash creatures and removal on the opponent's turn and choose at end step [1][6]; switch to
   answers when they present a real threat [2].
 - Attack with a lone flyer on turn 3; if unblocked, ninjutsu Kaito [1].
-- Recast ninjutsu-returned Drowner and Wasp for new taps [2].
 - On the opponent's turn Kaito can be attacked: keep a blocker back when he would die [1][list].
-- Against control, end the game before their late game arrives [6].
 - Tapped creatures can't pay teamwork: plan Nay before attacking [list].

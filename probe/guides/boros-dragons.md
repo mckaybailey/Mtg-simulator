@@ -45,14 +45,14 @@ A proactive midrange deck of Dragons with strong enter effects [1]. It wins in t
 - **Azorius Artifacts:** Beatdown. Clarion shuts off Repurposing Bay, Braided Net and their Relics; Pinnacle Starcage exiles Momo, Sarkhan and Voice, so lean on Dragons [list].
 - **Azorius Control:** Favourable [2]. Hellkite a turn-3 dual, name Dragon on Cavern, keep a threat in hand for after Day of Judgment; side in Boros Charm, Erode and Burst out [2].
 - **Azorius Momo:** Flier race; your 4/5s outclass their small fliers. Nova kills their Momo; Clarion stops Springleaf Drum [list].
-- **Boros Dwarves:** A ground race [2]; their guide expects to win by killing your early creatures and racing [6]. Burn engine pieces, wall with Hellkite, Twinmaw swings the race; Seam Rip in, Hellkite out [2].
+- **Boros Dwarves:** A ground race, even per [2]; their guide favours them: kill your early creatures and race before the Dragons stabilize [6]. Burn engine pieces, wall with Hellkite, Twinmaw swings the race; Seam Rip in, Hellkite out [2].
 - **Dimir Excruciator:** Beatdown before Deceit and Spider-Man; Requiting Hex cannot touch Dragons [3]. Keep a spare creature against Strategic Betrayal [list].
 - **Dimir Midrange:** Unfavourable [2][3]. They pressure with one-drop fliers and ninjutsu and answer Dragons with Bitter Triumph or Kaito into Drowner [3]. Deploy steadily, recast Nova, use Voice to stop flash plays [2].
 - **Dimir Uldaros:** Beatdown before Uldaros and Overlord; save Erode or kicked Burst for Spider-Man; Hellkite their Restless Reef [list].
 - **Four-Color Control:** Beatdown. Voice stops Inevitable Defeat on your turn; Clarion stops Tablet. Side in Legend of Roku and Get Lost for Erode and Burst [2].
 - **Golgari Midrange:** Their guide rates it bad for them: Hex cannot touch Dragons, so they save Bitter Triumph and Dellian Fel's −3 for them [8]. Keep a spare creature against Strategic Betrayal [list].
 - **Grixis Reanimator:** Beatdown; Rest in Peace after sideboarding [10][11]. Your 4/5s survive Ajani's sweep [list].
-- **Izzet Prowess:** Rated unfavourable [2], even by them [7]. Voice shuts off their tricks; burn prowess creatures early; they board Disdainful Stroke and Flashfreeze [2][7].
+- **Izzet Prowess:** Unfavourable per [2]; their guide calls it even [7]. Voice shuts off their tricks; burn prowess creatures early; they board Disdainful Stroke and Flashfreeze [2][7].
 - **Izzet Spellementals:** Even [2][4]. Voice and Cavern beat their counters [2]; they answer with Get Out, Traumatic Critique and Sunderflock's bounce [4], so do not overcommit.
 - **Jund Sacrifice:** Even [2]; their guide favours them [5]. Clarion shuts off their activations, fliers go over ground fodder; Rest in Peace after sideboarding [2].
 - **Mono-Black Aggro:** All basics, so Hellkite is only a body. Kill X/1s, block with Voice, race in the air [list].
