@@ -41,6 +41,7 @@ A plotted Slickshot plus cheap spells makes an empty-looking board lethal within
 
 - **Keep seven:** 2–3 lands, a one- or two-mana creature and at least two cheap spells [2]. Also keep two lands that make both colors plus Opt or Sleight of Hand [2].
 - **Mulligan:** one-landers, even with cantrips [2]. Also hands with no creature or relying on Crab and Hearth [2].
+- **Play or draw:** the same rules apply; two lands of both colors with a cantrip is a keep on either, one land is not [2].
 - **Six cards:** keep two lands with a threat. Bottom extra lands first, then Crab or Hearth, then a second copy of a situational spell [list].
 
 ## Matchups
@@ -69,4 +70,4 @@ A plotted Slickshot plus cheap spells makes an empty-looking board lethal within
 - Count damage before choosing burn targets [1][2].
 - Keep U open for Secret Identity when your best threat faces removal [1].
 - Don't flash Crab in on their turn to attack next turn; it enters tapped [2].
-- Common mistakes: casting Flow State with a one-type graveyard [2], leading with Verge [2], and tapping out into an open-mana opponent's flash blockers [1].
+- Common mistakes: casting Flow State with a one-type graveyard [2], leading with Verge [2], and forgetting that Dimir's flash creatures block on your turn [1].

@@ -19,10 +19,10 @@ Read in full: [1]–[9]. Read only as search summaries: [10]–[12] (CoolStuffIn
 
 ## Game plan
 
-You are the beatdown. The core idea is to "build one huge threat fast and protect it", treating Equipment as tempo rather than a late payoff [1][4]. The dream draw is Leyline Axe in the opening hand with Kíli or Thorin to equip it for free; Axe on Dáin's Company makes a 3/3 double-striking lifelinker that swings 12 life a turn [2].
+You are the beatdown. The core idea: "build one huge threat fast and protect it", Equipment as tempo, not a late payoff [1][4]. The dream draw is Leyline Axe in the opening hand with Kíli or Thorin to equip it for free; Axe on Dáin's Company makes a 3/3 double-striking lifelinker that swings 12 life a turn [2].
 
 - **Turns 1–2:** Mauler or Dáin's Company; Mauler with a pre-game Axe attacks for 6 on turn 2 [1][3][10].
-- **Turns 2–3:** Kíli; storied comes "trivially easy" by turn three or four, making the first equip each turn free [3][list].
+- **Turns 2–3:** Kíli; storied comes easily by turn three or four, making the first equip each turn free [3].
 - **Turn 4+:** Thorin moves all your Equipment onto one creature and fights with its power, as removal [1][3][8].
 - **Late:** Equipment stays and makes every top-decked creature a threat [4][6]; The Lonely Mountain makes Dwarves [2].
 
@@ -36,34 +36,34 @@ It is weak to sweepers, early removal, big blockers and lifegain [6].
 - **Dragonfire Blade:** hexproof from monocolored stops Get Lost, Erode, Bitter Triumph, Requiting Hex, Shoot the Sheriff and Burst Lightning, but not Stingerquill Charm, Lightning Helix, Inevitable Defeat, Witherbloom Charm or wraths [list].
 - **Leyline Axe:** always start it on the battlefield. Its trample gets past chump blockers [1], and with Collar, 1 deathtouch damage is lethal to each blocker [list].
 - **Dwalin:** hones each Equipment on entering and attacking; cast him after your Equipment [list].
-- **Chainsaw** deals 3 on entry and grows as creatures die [1][3]. **Skateboard** taps a blocker; **Boots** give haste and ward {1} [list].
+- **Chainsaw** deals 3 on entry and grows as creatures die [1][3]; **Skateboard** taps a blocker [list].
 - **Lands:** Cavern names Dwarf. Its coloured mana cannot cast Equipment, but its {C} can [1][list]. Play The Lonely Mountain once you control an Equipment, so it enters untapped. Verge needs a Mountain or Plains first, and The Lonely Mountain counts [1][list].
 
 ## Mulligan
 
 - **Keep 7:** two or three lands covering both colours plus a cheap carrier (Mauler, Company, Kíli), or Leyline Axe plus Mauler or a two-drop [1].
-- **Mulligan:** mostly Equipment with few or no creatures, land-light or colour-screwed hands [1][6], one-landers, and five or more lands [list].
+- **Mulligan:** mostly Equipment with few creatures, land-light or colour-screwed hands [1][6], and five or more lands [list].
 - **Six cards:** keep two or three lands and two creatures; bottom extra lands, then extra Thorins or Collars [list].
 
 ## Matchups
 
-- **Azorius Artifacts:** You are the beatdown. Pinnacle Starcage exiles every artifact and creature with mana value 2 or less, and Torpor Orb stops your enter triggers. Shattered Acolyte or Sheltered by Ghosts on Starcage returns everything; Anzrag's Rampage is a blowout [list].
-- **Azorius Control:** Control is the hardest matchup [3][6]. Don't overextend; keep Equipment out and rebuild with Lonely Mountain tokens and Cavern-cast Dwarves [1]. Collar is weak here [5]; bring in Bofur [list].
+- **Azorius Artifacts:** You are the beatdown. Pinnacle Starcage exiles every artifact and creature with mana value 2 or less, and Torpor Orb stops your enter triggers. Acolyte or Sheltered by Ghosts on Starcage returns everything; Anzrag's Rampage is a blowout [list].
+- **Azorius Control:** Control is the hardest matchup [3][6]. Don't overextend; rebuild with Lonely Mountain tokens and Cavern-cast Dwarves [1]. Collar is weak here [5]; bring in Bofur [list].
 - **Azorius Momo:** Race. Chainsaw and Thorin kill Momo and Sage of the Skies; sideboard Clarion Conqueror stops equips [list].
-- **Boros Dragons:** A ground race [7]. Kill early threats, then race with a double striker [1]. They aim Burst Lightning at your engine pieces, block with Magmatic Hellkite and bring in Seam Rip [7]. Hellkite's land destruction hurts: you run three basics. Clarion Conqueror stops equip abilities but not The Lonely Mountain [list].
+- **Boros Dragons:** A ground race [7]. Kill early threats, then race with a double striker [1]. They Burst Lightning your engine pieces, wall with Magmatic Hellkite and bring in Seam Rip [7]. Hellkite's land destruction hurts: you run three basics. Clarion Conqueror stops equip abilities but not The Lonely Mountain [list].
 - **Dimir Excruciator:** Rest in Peace comes in against Dimir graveyard decks [5]. Blade on a gold Dwarf blanks their black removal [list].
 - **Dimir Midrange:** Bring in Rest in Peace and Acolyte, take out Collar [5]. Hold Concerted Care mana before equipping [1]. Tidebinder and Drowner punish all-in turns [list].
 - **Dimir Uldaros:** Bring in Rest in Peace [5]. Win before Deceit and Uldaros take over; Deadly Cover-Up is a wrath [list].
 - **Four-Color Control:** Play it like Azorius Control [1][3]. Inevitable Defeat and Lightning Helix get through Blade; Giant Cindermaw stops their lifegain [list].
-- **Golgari Midrange:** Witherbloom Charm and Requiting Hex kill your cheap cards. Press before Vraska and Professor Dellian Fel take over [list].
-- **Grixis Reanimator:** You are the beatdown. Rest in Peace stops Rewrite Regrets and Spider-Man; Ajani's −3 punishes a wide board [list].
+- **Golgari Midrange:** Witherbloom Charm and Requiting Hex kill your cheap cards; press before Vraska and Dellian Fel take over [list].
+- **Grixis Reanimator:** Beatdown. Rest in Peace stops Rewrite Regrets and Spider-Man; Ajani's −3 punishes a wide board [list].
 - **Izzet Prowess:** A hard race [1]. Prioritise blockers and lifelink over greedy equips, Chainsaw their first threat, and put Axe on a lifelinking Company [1]. Bring in the sideboard Chainsaws [5].
 - **Izzet Spellementals:** Cast Dwarves through Cavern, spread Equipment across carriers, and use Company's lifelink against burn [1]. Rest in Peace comes in [5]. Sunderflock bounces every creature; don't overcommit [list].
-- **Jund Sacrifice:** Unfavoured [1][6]. Chainsaw and Thorin kill engine pieces. After sideboarding, Rest in Peace stops their recursion (and Chainsaw's growth) [1]. Acolyte comes in [5], and they bring artifact removal [11].
-- **Mono-Black Aggro:** Lifelink from Company and Collar wins races; Blade blanks most of their removal. Bring in Seam Rip and the Chainsaws [list].
+- **Jund Sacrifice:** Unfavoured [1][6]. Chainsaw and Thorin kill engine pieces. After sideboarding, Rest in Peace stops their recursion [1]. Acolyte comes in [5], and they bring artifact removal [11].
+- **Mono-Black Aggro:** Lifelink wins races; Blade blanks most of their removal. Bring in Seam Rip and Chainsaws [list].
 - **Mono-Green Landfall:** A good matchup [6], but the deck to beat in September [12]. Acolyte comes in [5]. Chainsaw early creatures; Collar or Thorin answers Mossborn Hydra [list].
 - **Orzhov Lifegain:** Lifegain is a weakness [6]. Giant Cindermaw stops it; kill Haliya and Amalia early; Acolyte answers Case of the Uneaten Feast [list].
-- **Rakdos Lizards:** You are often the control. Stingerquill Charm gets through Blade; Collar and first-strike Dwalin hold the ground [list].
+- **Rakdos Lizards:** Often you are the control. Stingerquill Charm beats Blade; Collar and Dwalin hold the ground [list].
 
 ## Play tips
 
@@ -72,4 +72,4 @@ It is weak to sweepers, early removal, big blockers and lifegain [6].
 - Never cast a Dwarf and an Equipment in one turn just for two Kíli draws [1].
 - Lead with Foundry, Vantage or a basic, not The Lonely Mountain or Verge [1].
 - Company has lifelink only while you control another Dwarf [list].
-- The Lonely Mountain is sorcery speed; spend leftover main-phase mana on it [1][list].
+- Spend leftover main-phase mana on The Lonely Mountain [1][list].
