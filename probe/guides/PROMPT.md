@@ -94,8 +94,8 @@ The guide for DECK (FILE, SLUG) at `/home/user/Mtg-simulator/probe/guides/SLUG.m
 from search summaries because the primer sites were unreachable. They are reachable now with
 WebFetch: draftsim.com, www.mtggoldfish.com, mtggoldfish.com, mtg.cardsrealm.com, mtgazone.com,
 mtgrocks.com, www.tcgplayer.com, www.basemtg.com, magic.gg, www.magic.gg, postboard.gg and
-metafy.gg. Not reachable: mtgdecks.net and aetherhub.com (they refuse automated requests),
-moxgate.com and tcgcontender.com (cite them from search summaries only), www.coolstuffinc.com
+metafy.gg, www.moxgate.com. Not reachable: mtgdecks.net, aetherhub.com and tcgcontender.com
+(they refuse automated requests; cite them from search summaries only) and www.coolstuffinc.com
 (down). Rewrite the guide from the pages themselves: read the existing guide, find and fetch
 primers, deck guides, tournament reports and matchup articles for this deck (roughly 10–20
 searches and fetches), keep what the pages support, correct or drop what they contradict, add
