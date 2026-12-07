@@ -1,0 +1,5 @@
+[
+{"case": "R001C001", "answer": {"action": "keep"}, "reason": "Two lands on the draw with a cheap curve: Passage as Plains casts Momo turn 1 and Cavern's colorless plus Passage casts Voice; the cheap blockers suit this matchup."},
+{"case": "R001C002", "answer": {"action": "mulligan"}, "reason": "Only Cavern and Maelstrom for colored mana: Burst and Voice cannot be cast, and the guide says to ship this hand."},
+{"case": "R001C003", "answer": {"action": "keep", "bottom": ["Plains"]}, "reason": "Momo, Sarkhan, discounted Smaug curve with Vantage, Passage and Cavern covering W, R, R; the fourth land is the extra."}
+]

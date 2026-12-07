@@ -1,0 +1,12 @@
+[
+{"case": "R001C007", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit"]}, "reason": "Two lands plus two Pollinators for mana, a one-drop and Biotech; Pursuit is the slowest card against Dragons and Conqueror blanks its Clues."},
+{"case": "R001C008", "answer": {"action": "keep", "bottom": ["Gene Pollinator"]}, "reason": "Three lands with Torch and Stir Up for Conqueror and Hellkite plus Pursuit as an engine; Pollinator is the least needed with three lands."},
+{"case": "R001C009", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator for mana, Torch for an early Dwarf, Sackville and Pursuit as engines; functional curve."},
+{"case": "R001C010", "answer": {"action": "keep"}, "reason": "On the play with two lands, two Pollinators as mana and fodder, Sackvilles and Torch; enough early action against Dwarves."},
+{"case": "R001C011", "answer": {"action": "mulligan"}, "reason": "One-lander on six cards; the guide says to mulligan one-landers."},
+{"case": "R001C012", "answer": {"action": "keep"}, "reason": "Two lands covering B/R, Pollinator to fix, cheap removal in Hex and Stir Up plus Sackville and Pursuit; good against aggro."},
+{"case": "R001C013", "answer": {"action": "keep"}, "reason": "Two shocklands covering all colours, Biotech, Zealot, Sackville and Torch; strong curve on the play."},
+{"case": "R001C014", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two lands with Biotech, Zealot and cheap removal against aggro; Dirge is too slow here."},
+{"case": "R001C015", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Freebooter, Biotech, Torch and Stir Up for Hydras; Starting Town covers black."},
+{"case": "R001C016", "answer": {"action": "keep", "bottom": ["Thornspire Verge"]}, "reason": "Three lands covering all colours, Freebooter and two Pursuits as a grind engine against a low-interaction deck; the fourth land is excess."}
+]

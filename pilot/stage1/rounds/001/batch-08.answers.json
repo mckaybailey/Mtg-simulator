@@ -1,0 +1,6 @@
+[
+{"case": "R001C027", "answer": {"land": "Mountain", "cast": [{"card": "Fireglass Mentor", "timing": "before", "target": null}]}, "reason": "Develop a two-drop now; next turn attack, then post-combat Gecko (refunds BR) into Ingris, saving Starting Town for an untapped turn 3."},
+{"case": "R001C028", "answer": {"action": "keep"}, "reason": "Two dual-colour lands on the play with four two-drops and Ingris: a fine aggressive curve."},
+{"case": "R001C029", "answer": {"action": "keep"}, "reason": "Two lands (Starting Town fixes) with two one-drops, a three-drop, burn and Vitriol: a strong curve on the play."},
+{"case": "R001C030", "answer": {"action": "keep", "bottom": ["Stinging Vitriol"]}, "reason": "Three lands with both colours and a curve of Vinelasher, Ingris, Flamecaller; keep creature density and bottom the spell."}
+]

@@ -1,0 +1,5 @@
+[
+{"case": "R001C004", "answer": {"action": "keep", "bottom": ["Lavaspur Boots"]}, "reason": "Three lands (Lonely Mountain untapped once Boots is out), two creatures and an equipment is a fine six; the second Boots is the most redundant card."},
+{"case": "R001C005", "answer": {"action": "keep"}, "reason": "On the draw with two dual lands, Leyline Axe starting on the battlefield and Kili as a turn-2 carrier, plus Dwalin and Thorin to follow; matches the guide's keep criteria."},
+{"case": "R001C006", "answer": {"land": "Mountain", "cast": [{"card": "Skateboard", "timing": "before", "target": "#30"}]}, "reason": "Lead with the basic so Verge makes R later, use the turn-1 mana on a cheap Equipment toward storied and an untapped Lonely Mountain, then Verge into Kili next turn; no attack."}
+]

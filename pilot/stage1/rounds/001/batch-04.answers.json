@@ -1,0 +1,9 @@
+[
+{"case": "R001C017", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh now while it is free; Freebooter is ideal fodder for a turn-2 Sackville, keeping Forest/Mountain for later turns."},
+{"case": "R001C018", "answer": {"action": "keep"}, "reason": "Two lands plus two mana creatures on the play with removal and Zealot; black can come from Pollinator or draws."},
+{"case": "R001C019", "answer": {"action": "mulligan"}, "reason": "Zero lands; unkeepable even at six."},
+{"case": "R001C020", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; turn-1 Pollinator fixes colours and sets up Biotech next turn, saving Torch."},
+{"case": "R001C021", "answer": {"action": "keep"}, "reason": "Two any-colour lands with Pollinator and Biotech on the play; clunky double Dirge but has engine, fodder and removal."},
+{"case": "R001C022", "answer": {"action": "keep", "bottom": ["Umbral Collar Zealot"]}, "reason": "Two lands with black, both engines and fodder on the draw; second Zealot is the most redundant."},
+{"case": "R001C023", "answer": {"action": "keep"}, "reason": "Two lands with Biotech castable on turn 2 and cheap interaction; many black sources to draw into."}
+]
