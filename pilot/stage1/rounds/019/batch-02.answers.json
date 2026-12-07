@@ -1,0 +1,8 @@
+[
+{"case": "R019C002", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Freebooter attacks for free value (dying gives a Treasure for a Biotech ping, and I recast the one in hand); Biotech stays home since I'm at 6."},
+{"case": "R019C003", "answer": {"land": "Starting Town", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "during", "target": "#191"}]}, "reason": "Saga makes a 3rd Treasure; Smaug's attack trigger deals 3 to face (9->6), then sacrificing the 3 Treasures (Torch mana/bargain) with Biotech deals 6 more for lethal."},
+{"case": "R019C004", "answer": {"attackers": []}, "reason": "A 1/3 into untapped Haliya and friends just dies for 1 damage against 33 life; keep the Biotech."},
+{"case": "R019C005", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}, {"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "At 2 life play the shock land tapped and deploy everything: a blocker and Treasure production are the only outs."},
+{"case": "R019C006", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 59, "target": "opponent"}, {"id": 9, "target": "opponent"}]}, "reason": "Their only blockers are a 1/2 and a 1/1 and nothing flies; pressure with Smaug, Zealot and Sackville while Biotech stays back."},
+{"case": "R019C007", "answer": {"attackers": []}, "reason": "Their untapped Lizards with Flamecaller trade favourably and their swing-back threatens near-lethal; keep all blockers and sacrifice fodder home."}
+]

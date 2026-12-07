@@ -1,0 +1,242 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Boros Dragons",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R019C001",
+    "game": "boros-dragons|jund-sacrifice|1",
+    "key": "n29",
+    "hash": "5d9bd63051cfe199b2439a24363938d724bce231dd791fcae1955af18c3efcb9",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Boros Dragons",
+    "context": {
+     "canAttack": [
+      98,
+      120
+     ]
+    },
+    "hand": [
+     "Magmatic Hellkite",
+     "Twinmaw Stormbrood"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R019C002",
+    "game": "jund-sacrifice|mono-black-aggro|4",
+    "key": "n33",
+    "hash": "756d02427559f0a3d3e632a300cbb3355f524d4bce98e74d7d519f17a51a3194",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      32,
+      44
+     ]
+    },
+    "hand": [
+     "Blood Crypt",
+     "Greedy Freebooter"
+    ]
+   },
+   {
+    "case": "R019C003",
+    "game": "jund-sacrifice|mono-green-landfall|0",
+    "key": "n35",
+    "hash": "b9c92622f2ea0ef389f65768cb197c4b4027de5f837599c8795aaf6fca590c24",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Lively Dirge",
+     "Starting Town",
+     "The Misty Mountains Cold",
+     "Torch the Tower"
+    ]
+   },
+   {
+    "case": "R019C004",
+    "game": "jund-sacrifice|orzhov-lifegain|0",
+    "key": "n30",
+    "hash": "2a0b73793b3ced0be8de2c922e74b8bcf8a207078eff4aa17c7035a3cb9c711d",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      43
+     ]
+    },
+    "hand": [
+     "Blood Crypt",
+     "Blooming Marsh",
+     "Forest"
+    ]
+   },
+   {
+    "case": "R019C005",
+    "game": "jund-sacrifice|orzhov-lifegain|2",
+    "key": "n27",
+    "hash": "1145873a27171a09165cdc90c4eec12856b406c61b1f6427387184636b242d7d",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Llanowar Elves",
+     "Overgrown Tomb",
+     "The Misty Mountains Cold"
+    ]
+   },
+   {
+    "case": "R019C006",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n34",
+    "hash": "1808f72547c8790e7076a9d13f86d947ae06c2334b12bce389e754b75ec70fa6",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      43,
+      59,
+      9,
+      49
+     ]
+    },
+    "hand": [
+     "Greedy Freebooter",
+     "The Misty Mountains Cold"
+    ]
+   },
+   {
+    "case": "R019C007",
+    "game": "jund-sacrifice|rakdos-lizards|3",
+    "key": "n33",
+    "hash": "308a032a1068e4e36d1aac32b30ad35993cca83f6fb6b5a008d2ad46045f5db5",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      133,
+      106,
+      84,
+      105
+     ]
+    },
+    "hand": [
+     "Starting Town"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Mono-Black Aggro",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R019C008",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "n33",
+    "hash": "134eb05eb86d2aaf852503597a158fdb64ccf34496ae034be970d1ad016aad49",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {},
+    "hand": [
+     "Corpses of the Lost",
+     "Lich's Relic",
+     "Swamp"
+    ]
+   },
+   {
+    "case": "R019C009",
+    "game": "jund-sacrifice|mono-black-aggro|3",
+    "key": "n33",
+    "hash": "18936210dbdae730642b03cd82a56dbb56c490611961463b6794784e64462838",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "canAttack": [
+      27,
+      54
+     ]
+    },
+    "hand": [
+     "Corpses of the Lost",
+     "Swamp"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Mono-Green Landfall",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R019C010",
+    "game": "jund-sacrifice|mono-green-landfall|2",
+    "key": "n27",
+    "hash": "2bfdb0b02b019a163006994668dc31482cfbb96b94c0d131cb9391f0fea2943e",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Mono-Green Landfall",
+    "context": {
+     "canAttack": [
+      80,
+      100,
+      127,
+      96
+     ]
+    },
+    "hand": [
+     "Carnivorous Cultivator",
+     "Icetill Explorer",
+     "Sapling Nursery"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-05",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-05.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/019/batch-05.answers.json",
+  "cases": [
+   {
+    "case": "R019C011",
+    "game": "jund-sacrifice|orzhov-lifegain|1",
+    "key": "n29",
+    "hash": "00d4b0416c70674c4afe9c29f8fb90f852283876f0210f64b85dbd9e852992f9",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {},
+    "hand": [
+     "Amalia Benavides Aguirre",
+     "Liliana the Faultless",
+     "Lunar Convocation"
+    ]
+   }
+  ]
+ }
+]
