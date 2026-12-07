@@ -1,0 +1,5 @@
+[
+{"case": "R007C003", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Opponent is tapped out; a 4/1 first striker kills any 1/1 Freebooter blocker unharmed, and the attack hones Boots again."},
+{"case": "R007C004", "answer": {"land": null, "cast": [{"card": "Chainsaw", "timing": "before", "target": "#56"}, {"card": "Dragonfire Blade", "timing": "after", "target": null}]}, "reason": "Chainsaw kills the only untapped blocker so Thorin attacks for 5 freely; Blade with spare mana sets up later equips, and Axe and a second legendary Thorin are not worth it now."},
+{"case": "R007C005", "answer": {"blocks": []}, "reason": "Kíli is the card engine and would die to either attacker; at 16 life, taking 5 is fine."}
+]

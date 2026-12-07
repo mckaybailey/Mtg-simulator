@@ -1,0 +1,7 @@
+[
+{"case": "R007C023", "answer": {"blocks": []}, "reason": "Blocking the 1/3 with a 1/1 just loses Liliana or the Bat (which returns Stir Up Trouble); take 1 at 18 life."},
+{"case": "R007C024", "answer": {"attackers": []}, "reason": "Sanctifier bounces off the untapped 1/3 Biotech for nothing; keep the enabler home as a blocker."},
+{"case": "R007C025", "answer": {"attackers": [{"id": 111, "target": "opponent"}]}, "reason": "Opponent is tapped out, so a 4/4 Amalia attacks safely into 1/2 and 1/3; Sanctifier would only be blocked by Biotech, keep it back."},
+{"case": "R007C026", "answer": {"attackers": []}, "reason": "Sanctifier 1/2 into an untapped 1/3 does nothing; keep it as a blocker."},
+{"case": "R007C027", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Confidant's lifelink turns on its end-step surveil; at worst it trades with a mana Pollinator, and the x/2 Sisters stay home."}
+]

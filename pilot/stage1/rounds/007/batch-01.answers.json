@@ -1,0 +1,2 @@
+[{"case": "R007C001", "answer": {"attackers": [{"id": 98, "target": "opponent"}]}, "reason": "Voice's 3 toughness survives any block by 1/1s, and the mobilize tokens get 2 extra damage in or trade off for free, since they are sacrificed at end of turn anyway."},
+{"case": "R007C002", "answer": {"attackers": [{"id": 10, "target": "opponent"}, {"id": 34, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "They have no fliers or reach, so all three fliers attack unblocked for 9, and their crack-back of at most 4 on the ground is no threat at 19 life."}]
