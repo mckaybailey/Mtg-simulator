@@ -1,0 +1,8 @@
+[
+{"case": "R022C001", "answer": {"attackers": [{"id": 4, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "Opponent has no creature able to block (all tapped, Miner can't block) and at 1 life I can't hold off four attackers plus landfall pings anyway, so take the free 2 damage."},
+{"case": "R022C002", "answer": {"attackers": []}, "reason": "Opponent has 4/3 Sanctuary and 3/2 Skeleton untapped to block and a wide board threatening lethal on me at 4; keep both as blockers."},
+{"case": "R022C003", "answer": {"blocks": [{"blocker": 43, "attacker": 85}]}, "reason": "Biotech kills the lifelink Confidant and survives, denying lifegain and keeping my combo engine."},
+{"case": "R022C004", "answer": {"attackers": []}, "reason": "A 1/3 into an untapped 12/12 and Liliana does nothing against 40 life; keep Biotech home as a blocker."},
+{"case": "R022C005", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Cast both Freebooters and sac them to Zealot for Treasures, Saga makes the 4th Treasure; attack with Smaug (4 trigger + 4 flying) then sac 4 Treasures and 2 Pollinators with Biotech for 12 more: lethal on 15."},
+{"case": "R022C006", "answer": {"attackers": []}, "reason": "Master of Barbs can block and trade, and their Claw, Gecko and Master plus Claw ping threaten exactly my 7 life, so keep Sackville back to block."}
+]

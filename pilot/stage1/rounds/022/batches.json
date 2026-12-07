@@ -1,0 +1,193 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/022/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/022/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R022C001",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "n37",
+    "hash": "127857edef780fe0d48c4fb72449a033b22ff3709e3feaaa2596a2d578d245c4",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      4,
+      43
+     ]
+    },
+    "hand": [
+     "Greedy Freebooter"
+    ]
+   },
+   {
+    "case": "R022C002",
+    "game": "jund-sacrifice|mono-black-aggro|4",
+    "key": "n41",
+    "hash": "a429869c37262feea5c8deaae2d42a5d7909cdd17a26cfcbc1fd94ef43b77791",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      32,
+      44
+     ]
+    },
+    "hand": [
+     "Obsessive Pursuit"
+    ]
+   },
+   {
+    "case": "R022C003",
+    "game": "jund-sacrifice|orzhov-lifegain|0",
+    "key": "n33",
+    "hash": "54a2e91af013dc018bb2d126fff7352e0425dc0eec6144dcdfff2b59d6ab1813",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 85,
+       "name": "Enlightened Confidant",
+       "attacking": "you"
+      },
+      {
+       "id": 96,
+       "name": "Deep-Cavern Bat",
+       "attacking": "you"
+      },
+      {
+       "id": 105,
+       "name": "Moseo, Vein's New Dean",
+       "attacking": "you"
+      },
+      {
+       "id": 114,
+       "name": "Haliya, Guided by Light",
+       "attacking": "you"
+      },
+      {
+       "id": 162,
+       "name": "Pest Token",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Blood Crypt",
+     "Forest"
+    ]
+   },
+   {
+    "case": "R022C004",
+    "game": "jund-sacrifice|orzhov-lifegain|1",
+    "key": "n33",
+    "hash": "daf4bc7049908fd8f68626998eac478146ee2ee7edfea1bfe8b92ba24e2cb444",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      116
+     ]
+    },
+    "hand": [
+     "Greedy Freebooter"
+    ]
+   },
+   {
+    "case": "R022C005",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n39",
+    "hash": "1ed7e0218299b182ad7eb03afd028e7f9912309d7009e2102e7a4f5f1617a6c7",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Greedy Freebooter",
+     "Greedy Freebooter",
+     "The Misty Mountains Cold"
+    ]
+   },
+   {
+    "case": "R022C006",
+    "game": "jund-sacrifice|rakdos-lizards|3",
+    "key": "n39",
+    "hash": "644d7c4d75b532905cd96f07c574fbcdc6e79bb5b36f187c27b82a15e3a32c89",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      84
+     ]
+    },
+    "hand": [
+     "Obsessive Pursuit"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Mono-Black Aggro",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/022/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/022/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R022C007",
+    "game": "jund-sacrifice|mono-black-aggro|3",
+    "key": "n41",
+    "hash": "d34402d265fd2396240a97402c4671f7b61e44ada7c2e6a8c6d5ca3d57c1ab94",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "canAttack": [
+      27,
+      171
+     ]
+    },
+    "hand": [
+     "Corpses of the Lost",
+     "Swamp"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Mono-Green Landfall",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/022/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/022/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R022C008",
+    "game": "jund-sacrifice|mono-green-landfall|0",
+    "key": "n40",
+    "hash": "c8673e601ac20fc887555d0e252e40a1c757f6066f6b496295f4cebe35314d08",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Mono-Green Landfall",
+    "context": {
+     "canAttack": [
+      118,
+      98,
+      81,
+      116
+     ]
+    },
+    "hand": [
+     "Elven Passage",
+     "Icetill Explorer"
+    ]
+   }
+  ]
+ }
+]
