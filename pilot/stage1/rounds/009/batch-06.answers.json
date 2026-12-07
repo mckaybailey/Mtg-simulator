@@ -1,0 +1,2 @@
+[{"case": "R009C025", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 100, "target": "opponent"}]}, "reason": "Their only untapped blocker is the 1/2 Pollinator, which cannot profitably block either attacker, and they have no open mana; their crack-back is tiny."},
+{"case": "R009C026", "answer": {"blocks": []}, "reason": "Smaug flies so Elves cannot block it; chumping Biotech saves only 1 life and costs the mana for Harmonizer plus Curator next turn."}]

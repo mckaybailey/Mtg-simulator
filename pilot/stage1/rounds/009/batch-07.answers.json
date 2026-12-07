@@ -1,0 +1,5 @@
+[
+{"case": "R009C027", "answer": {"attackers": [{"id": 96, "target": "opponent"}]}, "reason": "Bat flies past the untapped Zealot and its lifelink makes 3 life gained this turn, turning on Haliya's draw; Liliana would die to a Zealot block."},
+{"case": "R009C028", "answer": {"land": "Plains", "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: Case first, then Confidant gives two life-gain triggers, so Amalia explores twice before attacking, and Confidant's surveil works at end step."},
+{"case": "R009C029", "answer": {"blocks": [{"blocker": 24, "attacker": 78}]}, "reason": "Sanctifier blocks the 1/2 Pollinator safely, so neither creature dies and I take 1 less damage; Starscape Cleric can't block."}
+]

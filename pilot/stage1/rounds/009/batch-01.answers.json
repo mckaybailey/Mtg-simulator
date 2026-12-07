@@ -1,0 +1,5 @@
+[
+{"case": "R009C001", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": "opponent"}]}, "reason": "Second Cavern plus Momo discount casts hasty Smaug for 3; attack with Smaug and pumped Momo in the air for 6 against an empty-handed opponent at 14."},
+{"case": "R009C002", "answer": {"land": null, "cast": []}, "reason": "No red source (Verge needs a Mountain/Plains, Maelstrom only casts Dragons) and only 2 mana, so nothing is castable; attack with Voice for mobilize chip damage."},
+{"case": "R009C003", "answer": {"land": null, "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Magmatic Hellkite", "timing": "before", "target": "#22"}]}, "reason": "Momo first discounts Hellkite to 3, using 4 of 5 mana; Hellkite destroys their untapped Stomping Ground to cut mana and gives a 4/5 flying clock."}
+]

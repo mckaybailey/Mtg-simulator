@@ -1,0 +1,3 @@
+[{"case": "R009C004", "answer": {"land": null, "cast": [{"card": "Dwarven Mauler", "timing": "after", "target": null}]}, "reason": "Spend 3 to equip Dragonfire Blade onto Thorin (7/6, hexproof from monocolored), attack the open board to put them to 2, then cast Mauler off Cavern after combat."},
+{"case": "R009C005", "answer": {"attackers": [{"id": 7, "target": "opponent"}]}, "reason": "Kili with Axe is a 3/4 double-strike trampler; the only untapped blocker, a 1/2 Pollinator, dies to first strike and the rest tramples over."},
+{"case": "R009C006", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Dwalin hones again on attack into a huge double-strike trampler; the opponent has no cards in hand and chump blocks barely reduce the damage."}]
