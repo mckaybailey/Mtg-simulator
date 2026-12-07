@@ -178,6 +178,7 @@ class EnforcementCheckTest(unittest.TestCase):
         self.assertFalse(pilot.carried_out("main", "land=Forest|cast=", d)[0])  # cast outside the plan
         self.assertFalse(pilot.carried_out("main", "land=Forest|cast=Shock@before@;Opt@after@", d)[0])
         self.assertTrue(pilot.carried_out("main", "land=Forest|cast=Shock@before@;Opt@during@", d)[0])
+        self.assertTrue(pilot.carried_out("main", "land=Forest|cast=Shock@before@;Opt@after@", d, last_turn=True)[0])
         self.assertFalse(pilot.carried_out("main", "land=-|cast=Shock@before@", d)[0])
         a = decision("attack", {"attackers": [{"id": 3, "name": "X", "attacking": "opponent"}]})
         self.assertTrue(pilot.carried_out("attack", "attack=3>opp", a)[0])

@@ -36,6 +36,11 @@ not installed and must not be required.
   their order on a field with a known ranking, best-of-three runs using their own matches,
   reproducibility from the seed), the `calibrate` command on a pairing table and a run folder
   (temporary files only) and the report section's escaping.
+- `test_llm_pilot.py` covers the LLM pilot's orchestrator (`tools/llm_pilot/`) without Forge: the
+  answer payload grammar, Forge's snapshot choices as payloads, subagent JSON answers to payloads
+  (and their rejections), answer files, the append-only decision log (a torn last line, latest answer
+  wins), the enforcement check and the `decide=` job-line fields. The driver side is checked by
+  `tools/llm_pilot/crosscheck.py` and the oracle runs, not by unit tests.
 - `test_goldfish.py` checks the solo model against exact hypergeometric probabilities.
 - `test_forge_patches.py` builds a tiny git repository laid out like a Forge checkout and runs
   `forge.build_from_source` on it with `forge._maven_build` replaced by a fake that writes a jar

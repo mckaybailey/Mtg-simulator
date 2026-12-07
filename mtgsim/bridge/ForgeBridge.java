@@ -490,6 +490,13 @@ public final class ForgeBridge {
             sb.append(",\"sideboard\":").append(swapsJson(swaps));
         }
         if (pilot != null && !tainted) {
+            if (!pilot.stop) {
+                try {
+                    pilot.closeOut(null, true);
+                } catch (final Throwable t) {
+                    System.err.println("mtgsim: pilot close-out failed: " + t);
+                }
+            }
             final List<String> entries = new ArrayList<>();
             for (final Pilot.Entry e : pilot.entries) {
                 entries.add(e.json());
@@ -1049,6 +1056,9 @@ public final class ForgeBridge {
 
         /** Once per turn, when the cleanup step begins: which cards could still have been cast. */
         private void onPhase(final GameEventTurnPhase event) {
+            if (pilot != null) {
+                guarded(() -> pilot.closeOut(event.phase(), false));
+            }
             if (snaps != null) {
                 guarded(() -> snapPhase(event));
             }
@@ -3615,6 +3625,66 @@ public final class ForgeBridge {
                 return e;
             }
             return null;
+        }
+
+        /**
+         * Logs the answers that never came due: a declaration the engine did not ask for (no creature could attack or
+         * block), a counter whose spell left the stack before the player could act, a plan's forced items whose window
+         * closed (the game ended, or the phase never came). Called as each phase begins and when the game is over.
+         */
+        void closeOut(final PhaseType phase, final boolean gameOver) {
+            final int turn = game.getPhaseHandler().getTurn();
+            for (int seat = 0; seat < main.length; seat++) {
+                final Order a = attack[seat];
+                if (a != null && (gameOver || a.turn != turn || phase != PhaseType.COMBAT_DECLARE_ATTACKERS)) {
+                    a.fallback("not asked to declare attackers" + (gameOver ? " (the game ended)" : ""));
+                    attack[seat] = null;
+                }
+                final Order b = block[seat];
+                if (b != null && (gameOver || b.turn != turn || phase != PhaseType.COMBAT_DECLARE_BLOCKERS)) {
+                    if (!b.blocks.isEmpty()) {
+                        b.fallback("not asked to declare blockers (no creature could block)"
+                                + (gameOver ? " (the game ended)" : ""));
+                    }
+                    block[seat] = null;
+                }
+                final Order m = main[seat];
+                if (m != null && (gameOver || m.turn != turn)) {
+                    for (final Item it : m.items) {
+                        if (!it.done && !it.tried && !"during".equals(it.timing)) {
+                            m.fallback("cast " + it.name + ": never due (" + (gameOver ? "the game ended" : "the turn ended") + ")");
+                        }
+                    }
+                    if (m.land != null && !"-".equals(m.land) && !m.landDone && !m.landTried) {
+                        m.fallback("land " + m.land + ": never due (" + (gameOver ? "the game ended" : "the turn ended") + ")");
+                    }
+                    main[seat] = null;
+                }
+                final Order e = endstep[seat];
+                if (e != null && (gameOver || e.turn != turn || phase != PhaseType.END_OF_TURN)) {
+                    for (final Item it : e.items) {
+                        if (!it.done && !it.tried) {
+                            e.fallback("cast " + it.name + ": never due (" + (gameOver ? "the game ended" : "the step ended") + ")");
+                        }
+                    }
+                    endstep[seat] = null;
+                }
+            }
+            for (int i = counters.size() - 1; i >= 0; i--) {
+                final Order o = counters.get(i);
+                boolean onStack = false;
+                if (!gameOver) {
+                    for (final SpellAbilityStackInstance si : game.getStack()) {
+                        onStack |= si.getSpellAbility() != null && si.getSpellAbility().getId() == o.spellId;
+                    }
+                }
+                if (!onStack) {
+                    if (o.counterWith != null && !o.done && !o.tried) {
+                        o.fallback("counter with " + o.counterWith + ": the spell left the stack before the player could act");
+                    }
+                    counters.remove(i);
+                }
+            }
         }
 
         Order current(final Order[] orders, final int seat) {

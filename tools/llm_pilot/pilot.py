@@ -635,7 +635,8 @@ def alt_payload(case, rng):
     alt_payload.cards = cards
     if kind == "main":
         lands = [c for c in you["hand"] if cards.is_land(c)]
-        spells = sorted({c for c in you["hand"] if not cards.is_land(c)})
+        mana = you["manaOpen"] + (1 if lands and you["landsPlayedThisTurn"] == 0 else 0)
+        spells = sorted({c for c in you["hand"] if not cards.is_land(c) and cards.cmc(c) <= mana})
         land = rng.choice(lands) if lands and rng.random() < 0.8 else "-"
         pick = [c for c in spells if rng.random() < 0.5]
         return "land=%s|cast=%s" % (land, ";".join("%s@%s@" % (c, rng.choice(["before", "after"])) for c in pick))
@@ -715,7 +716,7 @@ def cmd_enforcement(args):
             d = snaps.get(key)
             if d is None or row["payload"] == "forge":
                 continue
-            ok, why = carried_out(row["kind"], row["payload"], d)
+            ok, why = carried_out(row["kind"], row["payload"], d, last_turn=d["state"].get("turn") == rec.get("turns"))
             total[(row["kind"], "as given" if ok else ("fallback" if key in fb else "NOT CARRIED OUT"))] += 1
             if not ok and key not in fb:
                 problems.append((gid, key, row["payload"], why))
@@ -749,8 +750,10 @@ def cmd_compare(args):
     return 1 if differ else 0
 
 
-def carried_out(kind, payload, d):
-    """Whether the snapshot's record of what happened matches the payload; (ok, reason)."""
+def carried_out(kind, payload, d, last_turn=False):
+    """Whether the snapshot's record of what happened matches the payload; (ok, reason).
+
+    ``last_turn``: the game ended in this decision's turn, so its "after combat" items may never have come due."""
     fo = d.get("forge") or {}
     if kind == "mulligan":
         got = forge_payload(d)
@@ -777,7 +780,7 @@ def carried_out(kind, payload, d):
         if extra:
             return False, "cast outside the plan: %s" % sorted(extra)
         forced = collections.Counter(it.split("@")[0] for it in filter(None, parts["cast"].split(";"))
-                                     if it.split("@")[1] in ("before", "after", ""))
+                                     if it.split("@")[1] in ("before", "") or it.split("@")[1] == "after" and not last_turn)
         missing = forced - cast
         if missing:
             return False, "planned but not cast: %s" % sorted(missing)
