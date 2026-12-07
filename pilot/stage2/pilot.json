@@ -1,0 +1,5639 @@
+{
+ "created": "2026-12-07 14:51:10",
+ "baseline": "runs/rr18-cal",
+ "seeds_checked": true,
+ "decide": "0,1:mulligan,main,attack,block,counter,endstep",
+ "timeout": 180,
+ "guides": {
+  "azorius-artifacts": "7bf79610984a14a6",
+  "jund-sacrifice": "ce800c81e0572c2a",
+  "azorius-control": "6886bade2913e7d9",
+  "azorius-momo": "b8d9e9b9ca6e4613",
+  "boros-dragons": "69f8dc1af76aa4ef",
+  "boros-dwarves": "2599a275aac43894",
+  "dimir-excruciator": "75e0a988e40ba298",
+  "dimir-midrange": "971e954491acc1fc",
+  "dimir-uldaros": "5fbd96e54cbe68d0",
+  "four-color-control": "d71e33945ceb18bd",
+  "golgari-midrange": "1b9ef5413d0108d6",
+  "grixis-reanimator": "73bde3bd04130cc6",
+  "izzet-prowess": "47709653119b9453",
+  "izzet-spellementals": "6f5ed60753eefc48",
+  "mono-black-aggro": "7e27e4539fc6ec23",
+  "mono-green-landfall": "72ab1193624776f5",
+  "orzhov-lifegain": "f419cbecebcb7d4f",
+  "rakdos-lizards": "f2aaf87d2eab4039"
+ },
+ "games": [
+  {
+   "id": "azorius-artifacts|jund-sacrifice|0",
+   "seed": 1713864753967966823,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|1",
+   "seed": 8118722063492348897,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|2",
+   "seed": 2437932244810907539,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|3",
+   "seed": 6408811387245569460,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|4",
+   "seed": 4600524991125977098,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|5",
+   "seed": 1771786668714487007,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|6",
+   "seed": 914706734155450587,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|7",
+   "seed": 1220898578950805408,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|8",
+   "seed": 3673280458216437909,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|9",
+   "seed": 1724738961628997605,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|10",
+   "seed": 3186466339332578263,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|11",
+   "seed": 4975341798407668426,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|12",
+   "seed": 2244286016037912274,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|13",
+   "seed": 9000281751586569533,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|14",
+   "seed": 5945696217457487143,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|15",
+   "seed": 4037029504406704364,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|16",
+   "seed": 4736084623916133239,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|17",
+   "seed": 7707485540115226522,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|18",
+   "seed": 7562977937842240842,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|19",
+   "seed": 6710128068414813738,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|20",
+   "seed": 3620509085128871456,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|21",
+   "seed": 1158841391059942277,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|22",
+   "seed": 4640961050844717307,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|23",
+   "seed": 6733028061977362637,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|24",
+   "seed": 5096563536012640600,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|25",
+   "seed": 8362910960339255816,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|26",
+   "seed": 5307785410370858412,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|27",
+   "seed": 3496045648557420520,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|28",
+   "seed": 8274355514491434922,
+   "seats": [
+    "azorius-artifacts",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "azorius-artifacts|jund-sacrifice|29",
+   "seed": 5984887977401883285,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-artifacts"
+   ],
+   "a": "azorius-artifacts",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|0",
+   "seed": 7927607392919507489,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|1",
+   "seed": 1593808085273783781,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|2",
+   "seed": 8926584156216427621,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|3",
+   "seed": 4187286798027596481,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|4",
+   "seed": 9012850526360809131,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|5",
+   "seed": 5834102377136425995,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|6",
+   "seed": 4490203999873828332,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|7",
+   "seed": 635105376660954660,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|8",
+   "seed": 1347170096049311047,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|9",
+   "seed": 5682113103436442725,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|10",
+   "seed": 4877694199685552721,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|11",
+   "seed": 3058674658415146383,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|12",
+   "seed": 924393512715490016,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|13",
+   "seed": 3082825401759110120,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|14",
+   "seed": 7373561594828585502,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|15",
+   "seed": 6175601682390348177,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|16",
+   "seed": 1565425944360187972,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|17",
+   "seed": 8521548204464762418,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|18",
+   "seed": 6389254182429861115,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|19",
+   "seed": 6575098256444411607,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|20",
+   "seed": 1556065618284689716,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|21",
+   "seed": 1056550321025266846,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|22",
+   "seed": 2815944881663794260,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|23",
+   "seed": 8721035654905598065,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|24",
+   "seed": 8772254281048566478,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|25",
+   "seed": 5877594971182673619,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|26",
+   "seed": 2199300681480251567,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|27",
+   "seed": 4718685443458931731,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|28",
+   "seed": 3501897942092339735,
+   "seats": [
+    "azorius-control",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "azorius-control|jund-sacrifice|29",
+   "seed": 1225828362964166085,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-control"
+   ],
+   "a": "azorius-control",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|0",
+   "seed": 7708358656208706948,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|1",
+   "seed": 8255514315010905987,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|2",
+   "seed": 9083919661093328276,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|3",
+   "seed": 4454357849918768759,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|4",
+   "seed": 4269170200051888653,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|5",
+   "seed": 1546789553460795804,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|6",
+   "seed": 4203025474806399735,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|7",
+   "seed": 8568006273368341192,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|8",
+   "seed": 8350860989669950247,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|9",
+   "seed": 4425796726623905886,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|10",
+   "seed": 8405017093102806165,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|11",
+   "seed": 8195828500029442062,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|12",
+   "seed": 5638678607917958066,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|13",
+   "seed": 8173696495065796341,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|14",
+   "seed": 5215434214306409154,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|15",
+   "seed": 5085679017051435780,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|16",
+   "seed": 5809836106932786881,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|17",
+   "seed": 4483954036232213400,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|18",
+   "seed": 540298448035772950,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|19",
+   "seed": 5291202936150872732,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|20",
+   "seed": 230565701292087493,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|21",
+   "seed": 2600139506913793627,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|22",
+   "seed": 3072942410382278987,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|23",
+   "seed": 4221999607060863591,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|24",
+   "seed": 2601635429261197082,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|25",
+   "seed": 4370405907816773172,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|26",
+   "seed": 4547100451148016670,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|27",
+   "seed": 4191223470036499388,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|28",
+   "seed": 3553175577394712137,
+   "seats": [
+    "azorius-momo",
+    "jund-sacrifice"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "azorius-momo|jund-sacrifice|29",
+   "seed": 8469259932150412131,
+   "seats": [
+    "jund-sacrifice",
+    "azorius-momo"
+   ],
+   "a": "azorius-momo",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|0",
+   "seed": 6302525453364153031,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|1",
+   "seed": 7629369422997535114,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|2",
+   "seed": 1214986843026583876,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|3",
+   "seed": 4890039223003635739,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|4",
+   "seed": 3819161063924170441,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|5",
+   "seed": 1100722450379970221,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|6",
+   "seed": 6719881792964695008,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|7",
+   "seed": 5662294408217059112,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|8",
+   "seed": 7761652132545661487,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|9",
+   "seed": 5029547178357830583,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|10",
+   "seed": 5441269024897306206,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|11",
+   "seed": 6325994580502066202,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|12",
+   "seed": 1511508797504090463,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|13",
+   "seed": 149339501718430482,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|14",
+   "seed": 5647185924603105570,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|15",
+   "seed": 7052277695334672188,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|16",
+   "seed": 5681565475706890636,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|17",
+   "seed": 6380802025106488850,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|18",
+   "seed": 7387171099285575550,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|19",
+   "seed": 6431595848057429675,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|20",
+   "seed": 7455345942923565174,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|21",
+   "seed": 4827883780420279169,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|22",
+   "seed": 2465879657104575262,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|23",
+   "seed": 7239152874229961490,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|24",
+   "seed": 1767555216560408628,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|25",
+   "seed": 774934470268792331,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|26",
+   "seed": 5121963384159537507,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|27",
+   "seed": 1933934071555472195,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|28",
+   "seed": 3000043667157987289,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|29",
+   "seed": 3720058767116858254,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|0",
+   "seed": 2600305596442827082,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|1",
+   "seed": 2727619040449452746,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|2",
+   "seed": 3630943794595252254,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|3",
+   "seed": 4607133924050223855,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|4",
+   "seed": 2204159830187202609,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|5",
+   "seed": 7589002982845751496,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|6",
+   "seed": 5447960193569995605,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|7",
+   "seed": 9214554919987302862,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|8",
+   "seed": 9136105646119479500,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|9",
+   "seed": 9148400909174059521,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|10",
+   "seed": 1163049675045972566,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|11",
+   "seed": 2021947155217830263,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|12",
+   "seed": 4217342070710975513,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|13",
+   "seed": 6191023647076481031,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|14",
+   "seed": 8309808221552656489,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|15",
+   "seed": 1936929397301831936,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|16",
+   "seed": 3067193759159037166,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|17",
+   "seed": 5389058922521783403,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|18",
+   "seed": 2953392672533053064,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|19",
+   "seed": 8657063911629522129,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|20",
+   "seed": 6867227398989537984,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|21",
+   "seed": 8291658895435589492,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|22",
+   "seed": 888323336123631694,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|23",
+   "seed": 4825211369418459717,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|24",
+   "seed": 2381209321666006051,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|25",
+   "seed": 4202576577103643760,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|26",
+   "seed": 4065932297028532173,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|27",
+   "seed": 1843034471352141776,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|28",
+   "seed": 33124896892512071,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|29",
+   "seed": 2648162301563120693,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|0",
+   "seed": 4002585742407066799,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|1",
+   "seed": 2087865539256839586,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|2",
+   "seed": 7393392959533599261,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|3",
+   "seed": 8129323921567304583,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|4",
+   "seed": 7332520913833430961,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|5",
+   "seed": 7212244177439290915,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|6",
+   "seed": 451681122234458375,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|7",
+   "seed": 2248594842936314272,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|8",
+   "seed": 4933794142047365411,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|9",
+   "seed": 4511127226210147936,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|10",
+   "seed": 1578664670101010344,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|11",
+   "seed": 3328055639723170544,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|12",
+   "seed": 5117315558866977793,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|13",
+   "seed": 1815919589896257489,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|14",
+   "seed": 8895900114915882466,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|15",
+   "seed": 5655877361747489825,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|16",
+   "seed": 2730042113714393110,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|17",
+   "seed": 7047763470190697968,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|18",
+   "seed": 7987190311915844243,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|19",
+   "seed": 2440145560225493342,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|20",
+   "seed": 2131534600418009132,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|21",
+   "seed": 6823044550895909301,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|22",
+   "seed": 3787155892609279838,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|23",
+   "seed": 3911664962388487874,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|24",
+   "seed": 8811881981297428757,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|25",
+   "seed": 538550204814093817,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|26",
+   "seed": 5763568129953462760,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|27",
+   "seed": 3533932770764285149,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|28",
+   "seed": 3144067768556956553,
+   "seats": [
+    "dimir-excruciator",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "dimir-excruciator|jund-sacrifice|29",
+   "seed": 4144509183040136456,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-excruciator"
+   ],
+   "a": "dimir-excruciator",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|0",
+   "seed": 1364315151718471481,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|1",
+   "seed": 3773908918780008331,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|2",
+   "seed": 35149024240822087,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|3",
+   "seed": 8751060606917157719,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|4",
+   "seed": 8604382453511891829,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|5",
+   "seed": 6559375745256737182,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|6",
+   "seed": 2239765748842141537,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|7",
+   "seed": 8689299295853074954,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|8",
+   "seed": 4103722357573020852,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|9",
+   "seed": 6002748101724253953,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|10",
+   "seed": 4437715736777256544,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|11",
+   "seed": 62772310347632892,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|12",
+   "seed": 934366136491805941,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|13",
+   "seed": 8141409946435951573,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|14",
+   "seed": 8046824858347640307,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|15",
+   "seed": 1561718419646507963,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|16",
+   "seed": 343915066169527387,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|17",
+   "seed": 3773901688810071137,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|18",
+   "seed": 2349169595562004957,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|19",
+   "seed": 5326334766243829542,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|20",
+   "seed": 6096289286112742315,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|21",
+   "seed": 192917730636201685,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|22",
+   "seed": 360418332533532553,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|23",
+   "seed": 2435106572477718232,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|24",
+   "seed": 1199799366010803670,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|25",
+   "seed": 3623128145687325900,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|26",
+   "seed": 9070160673488021718,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|27",
+   "seed": 7374871551491754834,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|28",
+   "seed": 4703526576183799442,
+   "seats": [
+    "dimir-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "dimir-midrange|jund-sacrifice|29",
+   "seed": 693054914701238350,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-midrange"
+   ],
+   "a": "dimir-midrange",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|0",
+   "seed": 4106814348246156780,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|1",
+   "seed": 1157917916374704709,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|2",
+   "seed": 9055677298627516419,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|3",
+   "seed": 7068225674322445260,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|4",
+   "seed": 6275624507676675992,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|5",
+   "seed": 1791615614159473811,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|6",
+   "seed": 2105192290460840198,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|7",
+   "seed": 4793118789634778946,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|8",
+   "seed": 1278368999637305433,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|9",
+   "seed": 1097916061504234894,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|10",
+   "seed": 4387856214756173648,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|11",
+   "seed": 9130555164349300795,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|12",
+   "seed": 1802570704188090444,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|13",
+   "seed": 3741690989863418634,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|14",
+   "seed": 6249043359562329776,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|15",
+   "seed": 2500478681691093538,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|16",
+   "seed": 193310871283401524,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|17",
+   "seed": 5588239947115264596,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|18",
+   "seed": 2804285752468312453,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|19",
+   "seed": 940385819975602200,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|20",
+   "seed": 6601348191605236734,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|21",
+   "seed": 8263572578484349858,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|22",
+   "seed": 880971459256442795,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|23",
+   "seed": 1263918208254490772,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|24",
+   "seed": 8994885953123701079,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|25",
+   "seed": 6024413148633308040,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|26",
+   "seed": 4632380627723138359,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|27",
+   "seed": 8935621986744308545,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|28",
+   "seed": 7733770847198726208,
+   "seats": [
+    "dimir-uldaros",
+    "jund-sacrifice"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "dimir-uldaros|jund-sacrifice|29",
+   "seed": 8751826466938388315,
+   "seats": [
+    "jund-sacrifice",
+    "dimir-uldaros"
+   ],
+   "a": "dimir-uldaros",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|0",
+   "seed": 2694632721410905919,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|1",
+   "seed": 1662671143105411026,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|2",
+   "seed": 5977722539406783792,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|3",
+   "seed": 8259279423548615660,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|4",
+   "seed": 4331623725983573886,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|5",
+   "seed": 9121393502449971271,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|6",
+   "seed": 7651817758839990810,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|7",
+   "seed": 3720155825531731432,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|8",
+   "seed": 2134636413645698273,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|9",
+   "seed": 1243152918558600556,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|10",
+   "seed": 4330573008671643373,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|11",
+   "seed": 5813169268354600563,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|12",
+   "seed": 5965106577972843833,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|13",
+   "seed": 9196502282633327690,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|14",
+   "seed": 8992034164851854111,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|15",
+   "seed": 5440880129973262254,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|16",
+   "seed": 5372670184742607059,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|17",
+   "seed": 7226630453842632004,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|18",
+   "seed": 3913115783892569422,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|19",
+   "seed": 7991652954963055121,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|20",
+   "seed": 314928225915451760,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|21",
+   "seed": 7133442551315470217,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|22",
+   "seed": 1559919911379822365,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|23",
+   "seed": 6826786114112547712,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|24",
+   "seed": 6463262384996703070,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|25",
+   "seed": 6381440671396733220,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|26",
+   "seed": 3495914629075203568,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|27",
+   "seed": 7990209664863518299,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|28",
+   "seed": 5944248701535751237,
+   "seats": [
+    "four-color-control",
+    "jund-sacrifice"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "four-color-control|jund-sacrifice|29",
+   "seed": 2822621802265998421,
+   "seats": [
+    "jund-sacrifice",
+    "four-color-control"
+   ],
+   "a": "four-color-control",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|0",
+   "seed": 8735515086490258590,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|1",
+   "seed": 9135254979975042513,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|2",
+   "seed": 7540780453133883933,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|3",
+   "seed": 4687322290865499994,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|4",
+   "seed": 4208521612068429904,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|5",
+   "seed": 5719141597450101338,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|6",
+   "seed": 450295169146368850,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|7",
+   "seed": 9008624505387055179,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|8",
+   "seed": 4581021667066520506,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|9",
+   "seed": 5796010449865545193,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|10",
+   "seed": 7934545948354400094,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|11",
+   "seed": 6492097652269456941,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|12",
+   "seed": 4278165626131944329,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|13",
+   "seed": 7520473117399075893,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|14",
+   "seed": 3173372253961259399,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|15",
+   "seed": 1469275958360166560,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|16",
+   "seed": 5568019841808556226,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|17",
+   "seed": 1644171774962861577,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|18",
+   "seed": 5368194385223543489,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|19",
+   "seed": 7883566775077871814,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|20",
+   "seed": 7709086407349878087,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|21",
+   "seed": 6381588351627233366,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|22",
+   "seed": 1081249883742685391,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|23",
+   "seed": 4804795250964411033,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|24",
+   "seed": 2739680127109498511,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|25",
+   "seed": 4177948253202297095,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|26",
+   "seed": 4975653505276650312,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|27",
+   "seed": 5024710211071477756,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|28",
+   "seed": 1324011178304974215,
+   "seats": [
+    "golgari-midrange",
+    "jund-sacrifice"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "golgari-midrange|jund-sacrifice|29",
+   "seed": 8290304454646832485,
+   "seats": [
+    "jund-sacrifice",
+    "golgari-midrange"
+   ],
+   "a": "golgari-midrange",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|0",
+   "seed": 4722994225662972726,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|1",
+   "seed": 3850483532876403891,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|2",
+   "seed": 4742028901315787098,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|3",
+   "seed": 4888898426157588239,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|4",
+   "seed": 132228317971075009,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|5",
+   "seed": 1892458645671522520,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|6",
+   "seed": 4458493626719611061,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|7",
+   "seed": 1420860456736262801,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|8",
+   "seed": 8406621418327319822,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|9",
+   "seed": 6141865832449265255,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|10",
+   "seed": 8028051410608094913,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|11",
+   "seed": 1119828187576627865,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|12",
+   "seed": 1705804216526030909,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|13",
+   "seed": 4646769178643149005,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|14",
+   "seed": 8038805316077564073,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|15",
+   "seed": 2924529147759000756,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|16",
+   "seed": 4695926610924445264,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|17",
+   "seed": 5890589068795283382,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|18",
+   "seed": 3503936186026925235,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|19",
+   "seed": 8964441252812507689,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|20",
+   "seed": 7343762877877726611,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|21",
+   "seed": 5328776599085938142,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|22",
+   "seed": 3076659354407478652,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|23",
+   "seed": 7019682066387364840,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|24",
+   "seed": 5367291446021898309,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|25",
+   "seed": 8969276436245158086,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|26",
+   "seed": 7935042189475425942,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|27",
+   "seed": 8958351560049006918,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|28",
+   "seed": 2083378954938596331,
+   "seats": [
+    "grixis-reanimator",
+    "jund-sacrifice"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "grixis-reanimator|jund-sacrifice|29",
+   "seed": 3694528997048524250,
+   "seats": [
+    "jund-sacrifice",
+    "grixis-reanimator"
+   ],
+   "a": "grixis-reanimator",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|0",
+   "seed": 6820542700648831567,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|1",
+   "seed": 8185605910311968194,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|2",
+   "seed": 2416353574546567807,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|3",
+   "seed": 8894408688188677516,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|4",
+   "seed": 7808033704476007407,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|5",
+   "seed": 116607549439797867,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|6",
+   "seed": 2299329530599757237,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|7",
+   "seed": 3703659645636172051,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|8",
+   "seed": 4531269470512594809,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|9",
+   "seed": 821605066679016281,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|10",
+   "seed": 4830608167655410352,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|11",
+   "seed": 8285217683030223615,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|12",
+   "seed": 6428846176908568653,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|13",
+   "seed": 7700274449758269180,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|14",
+   "seed": 1031889825896851020,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|15",
+   "seed": 9048325275026999136,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|16",
+   "seed": 1750473204039619028,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|17",
+   "seed": 3901033047347843853,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|18",
+   "seed": 1185241860538291533,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|19",
+   "seed": 6531611072731738861,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|20",
+   "seed": 8981301885444997752,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|21",
+   "seed": 8554523505712524877,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|22",
+   "seed": 5344001114625832864,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|23",
+   "seed": 8876493317157674803,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|24",
+   "seed": 2429600531955790159,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|25",
+   "seed": 5920634154761175359,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|26",
+   "seed": 9124412959835015054,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|27",
+   "seed": 4777997657917998391,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|28",
+   "seed": 927593872298233185,
+   "seats": [
+    "izzet-prowess",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "izzet-prowess|jund-sacrifice|29",
+   "seed": 5649656153255876823,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-prowess"
+   ],
+   "a": "izzet-prowess",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|0",
+   "seed": 1168548286193850144,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|1",
+   "seed": 2325915955051143911,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|2",
+   "seed": 2981042730046239084,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|3",
+   "seed": 7445584802136573544,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|4",
+   "seed": 7334926613788239400,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|5",
+   "seed": 3428594296601544185,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 5
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|6",
+   "seed": 6166068652874666789,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 6
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|7",
+   "seed": 7930416337971071457,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 7
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|8",
+   "seed": 5615598797951361773,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 8
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|9",
+   "seed": 3877353153800940496,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 9
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|10",
+   "seed": 559677291656092299,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 10
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|11",
+   "seed": 1927020935124780084,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 11
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|12",
+   "seed": 8295050950394688789,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 12
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|13",
+   "seed": 4079521413860806530,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 13
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|14",
+   "seed": 2962520994458530355,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 14
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|15",
+   "seed": 4808387642686970307,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 15
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|16",
+   "seed": 4040984167071659203,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 16
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|17",
+   "seed": 1293812670484829818,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 17
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|18",
+   "seed": 4451161887430403125,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 18
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|19",
+   "seed": 2082891812318486834,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 19
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|20",
+   "seed": 4941636079476045307,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 20
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|21",
+   "seed": 8331845947504611335,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 21
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|22",
+   "seed": 1253201022677126568,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 22
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|23",
+   "seed": 2560299007201764471,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 23
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|24",
+   "seed": 3622644993850361705,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 24
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|25",
+   "seed": 6823716856252635715,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 25
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|26",
+   "seed": 6022679610939664563,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 26
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|27",
+   "seed": 6036005162639417100,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 27
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|28",
+   "seed": 5041795942467615214,
+   "seats": [
+    "izzet-spellementals",
+    "jund-sacrifice"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 28
+  },
+  {
+   "id": "izzet-spellementals|jund-sacrifice|29",
+   "seed": 609944386112117008,
+   "seats": [
+    "jund-sacrifice",
+    "izzet-spellementals"
+   ],
+   "a": "izzet-spellementals",
+   "b": "jund-sacrifice",
+   "game": 29
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|0",
+   "seed": 2295499982087199584,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 0
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|1",
+   "seed": 4320763687058431548,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 1
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|2",
+   "seed": 1336393438822415602,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 2
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|3",
+   "seed": 4551143057027923764,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 3
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|4",
+   "seed": 4766187094345998467,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 4
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|5",
+   "seed": 1239764780507568442,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 5
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|6",
+   "seed": 5245362341614227566,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 6
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|7",
+   "seed": 1038685686306955908,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 7
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|8",
+   "seed": 9212395972007463460,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 8
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|9",
+   "seed": 499888222262551301,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 9
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|10",
+   "seed": 7723983941892430028,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 10
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|11",
+   "seed": 5449817029639728994,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 11
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|12",
+   "seed": 7192348074447333046,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 12
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|13",
+   "seed": 3643428093992190445,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 13
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|14",
+   "seed": 2330158234006714766,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 14
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|15",
+   "seed": 3680408690552177838,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 15
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|16",
+   "seed": 4723437284865692858,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 16
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|17",
+   "seed": 7674417769612268755,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 17
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|18",
+   "seed": 8850716620761791787,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 18
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|19",
+   "seed": 7365222708967721837,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 19
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|20",
+   "seed": 2836435842316685653,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 20
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|21",
+   "seed": 807286906427347238,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 21
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|22",
+   "seed": 5042089642308025162,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 22
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|23",
+   "seed": 174132600845899052,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 23
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|24",
+   "seed": 2122624519078635254,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 24
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|25",
+   "seed": 682742714539848529,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 25
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|26",
+   "seed": 2374781441113570218,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 26
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|27",
+   "seed": 5656518668316335176,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 27
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|28",
+   "seed": 6120447068296418193,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 28
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|29",
+   "seed": 5726833888918991953,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 29
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|0",
+   "seed": 7020394646171003529,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 0
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|1",
+   "seed": 6254923586591595007,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 1
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|2",
+   "seed": 8764952957823777725,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 2
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|3",
+   "seed": 5783290216241735275,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 3
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|4",
+   "seed": 295999712526709410,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 4
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|5",
+   "seed": 8796864899894872921,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 5
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|6",
+   "seed": 8832238704770251606,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 6
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|7",
+   "seed": 1780696247399606413,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 7
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|8",
+   "seed": 288740190766214705,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 8
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|9",
+   "seed": 7449637849351867247,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 9
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|10",
+   "seed": 3403123697023602576,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 10
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|11",
+   "seed": 5228316999695774753,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 11
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|12",
+   "seed": 2344149345856810099,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 12
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|13",
+   "seed": 4682273915573317982,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 13
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|14",
+   "seed": 3561577550752351207,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 14
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|15",
+   "seed": 3841722184142684885,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 15
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|16",
+   "seed": 7004653666590131872,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 16
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|17",
+   "seed": 3574492067866321338,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 17
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|18",
+   "seed": 2742078015353438544,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 18
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|19",
+   "seed": 8931289563397437037,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 19
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|20",
+   "seed": 7358764459189009308,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 20
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|21",
+   "seed": 2900240738534551814,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 21
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|22",
+   "seed": 2262866745278206629,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 22
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|23",
+   "seed": 5467350016146314915,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 23
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|24",
+   "seed": 8190749728435890874,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 24
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|25",
+   "seed": 1818359892258687339,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 25
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|26",
+   "seed": 6687813449854728623,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 26
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|27",
+   "seed": 8312488664151460005,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 27
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|28",
+   "seed": 1323655769714015328,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 28
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|29",
+   "seed": 6698599802183891481,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 29
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|0",
+   "seed": 9174057599481055504,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 0
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|1",
+   "seed": 8909072035748397675,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 1
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|2",
+   "seed": 7484511835110605467,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 2
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|3",
+   "seed": 2566425676508872602,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 3
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|4",
+   "seed": 377968972193196929,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 4
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|5",
+   "seed": 6954727197752756946,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 5
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|6",
+   "seed": 7643514615509867492,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 6
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|7",
+   "seed": 4134374919162612446,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 7
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|8",
+   "seed": 1142685881379484392,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 8
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|9",
+   "seed": 1281420888139761282,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 9
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|10",
+   "seed": 279949754060628106,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 10
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|11",
+   "seed": 706203545889635713,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 11
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|12",
+   "seed": 1440410024444305674,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 12
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|13",
+   "seed": 3009234037957790805,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 13
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|14",
+   "seed": 954554525044956085,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 14
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|15",
+   "seed": 4020924826479081250,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 15
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|16",
+   "seed": 8023098976137377954,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 16
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|17",
+   "seed": 5523360995876490374,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 17
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|18",
+   "seed": 5453106616708663049,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 18
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|19",
+   "seed": 5572089707785729558,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 19
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|20",
+   "seed": 507802094421269753,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 20
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|21",
+   "seed": 3855727646029852383,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 21
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|22",
+   "seed": 8081097543666242685,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 22
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|23",
+   "seed": 3068309430376014622,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 23
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|24",
+   "seed": 5277455933535821463,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 24
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|25",
+   "seed": 4485121513353333410,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 25
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|26",
+   "seed": 6351551309921261198,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 26
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|27",
+   "seed": 4771047491346147466,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 27
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|28",
+   "seed": 6036059486259586637,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 28
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|29",
+   "seed": 7182900742442652621,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 29
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|0",
+   "seed": 4064606141949618018,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 0
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|1",
+   "seed": 1140950597817481121,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 1
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|2",
+   "seed": 543801834412311144,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 2
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|3",
+   "seed": 2307245543309969806,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 3
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|4",
+   "seed": 7988930932901130544,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 4
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|5",
+   "seed": 20322899191916908,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 5
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|6",
+   "seed": 3185291372185522762,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 6
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|7",
+   "seed": 7211565295569568502,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 7
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|8",
+   "seed": 463681467887554144,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 8
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|9",
+   "seed": 8424121912623555249,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 9
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|10",
+   "seed": 1550752484048897706,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 10
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|11",
+   "seed": 6689260399910722894,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 11
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|12",
+   "seed": 926312683289620154,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 12
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|13",
+   "seed": 6502723919286325309,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 13
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|14",
+   "seed": 1075335270565488241,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 14
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|15",
+   "seed": 7801640863159719813,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 15
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|16",
+   "seed": 4381808308442325388,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 16
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|17",
+   "seed": 6062853359672402842,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 17
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|18",
+   "seed": 315765971842873076,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 18
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|19",
+   "seed": 974949457674611459,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 19
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|20",
+   "seed": 3131521585250262441,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 20
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|21",
+   "seed": 7766887729148108059,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 21
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|22",
+   "seed": 7215882463047609116,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 22
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|23",
+   "seed": 4163460541534737715,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 23
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|24",
+   "seed": 3842503891308380945,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 24
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|25",
+   "seed": 2012182482042713932,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 25
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|26",
+   "seed": 342618404894499166,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 26
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|27",
+   "seed": 2459236403859459598,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 27
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|28",
+   "seed": 3694218234147723895,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 28
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|29",
+   "seed": 488629451075775049,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 29
+  }
+ ]
+}
