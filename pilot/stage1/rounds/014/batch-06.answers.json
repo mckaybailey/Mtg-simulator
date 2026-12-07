@@ -1,0 +1,2 @@
+[{"case": "R014C021", "answer": {"attackers": [{"id": 36, "target": "opponent"}]}, "reason": "Amalia 7/7 hits for 7 or eats a chump from Biotech; keep Sanctifier home as an enabler and blocker."},
+{"case": "R014C022", "answer": {"attackers": [{"id": 24, "target": "opponent"}, {"id": 53, "target": "opponent"}, {"id": 34, "target": "opponent"}]}, "reason": "Opponent's creatures and mana are all tapped, so 4 free damage takes them from 7 to 3; Moseo and Pest stay back to block."}]

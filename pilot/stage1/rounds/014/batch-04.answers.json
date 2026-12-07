@@ -1,0 +1,2 @@
+[{"case": "R014C015", "answer": {"cast": [{"card": "Dissection Practice", "target": "#78"}]}, "reason": "Mana is free at their end step; -1/-1 kills Gene Pollinator (mana and sacrifice fodder) and drains 1."},
+{"case": "R014C016", "answer": {"attackers": [{"id": 100, "target": "opponent"}]}, "reason": "Miner 3/2 beats a Biotech block (kills it, survives); the 0/1 Vinelasher adds nothing."}]

@@ -1,0 +1,6 @@
+[
+{"case": "R014C017", "answer": {"blocks": []}, "reason": "Smaug has flying and none of my creatures has reach, so I cannot block it; taking 4 leaves me at 9."},
+{"case": "R014C018", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 100, "target": "opponent"}]}, "reason": "Opponent is at 9 with only a 1/1 and 2/2. The 8/9 Chocobo forces a chump block and Curator beats either blocker. Explorer stays home."},
+{"case": "R014C019", "answer": {"attackers": [{"id": 44, "target": "opponent"}, {"id": 6, "target": "opponent"}, {"id": 7, "target": "opponent"}, {"id": 55, "target": "opponent"}, {"id": 54, "target": "opponent"}]}, "reason": "Opponent is at 1 with one blocker and no open mana, so attacking with everything wins."},
+{"case": "R014C020", "answer": {"blocks": [{"blocker": 90, "attacker": 43}]}, "reason": "Opponent has no cards in hand, so there is no trick. Harmonizer safely kills Biotech Specialist, their best ground attacker, which also deals damage when they sacrifice artifacts."}
+]

@@ -1,0 +1,570 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Boros Dragons",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R014C001",
+    "game": "boros-dragons|jund-sacrifice|1",
+    "key": "n24",
+    "hash": "fd33ced116becc830347428cb7ed84dc7d7fdc2dad4bff6aa17312a20393fb11",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Boros Dragons",
+    "context": {
+     "canAttack": [
+      98,
+      120
+     ]
+    },
+    "hand": [
+     "Magmatic Hellkite",
+     "Mountain",
+     "Twinmaw Stormbrood"
+    ]
+   },
+   {
+    "case": "R014C002",
+    "game": "boros-dragons|jund-sacrifice|2",
+    "key": "n22",
+    "hash": "2b6a9959a15490cd85908f90789c4027b5a6a189392bf78847171e06d90505be",
+    "kind": "endstep",
+    "seat": 0,
+    "deck": "Boros Dragons",
+    "context": {
+     "castable": [
+      "Burst Lightning"
+     ]
+    },
+    "hand": [
+     "Burst Lightning",
+     "Burst Lightning",
+     "Clarion Conqueror",
+     "Magmatic Hellkite",
+     "Sarkhan, Dragon Ascendant",
+     "Twinmaw Stormbrood"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R014C003",
+    "game": "boros-dragons|jund-sacrifice|0",
+    "key": "n21",
+    "hash": "ffe73e3ca9c04338a86ab6b09a77fb48883b5e72b929761bf2f59aedb3a06243",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      124,
+      78
+     ]
+    },
+    "hand": [
+     "Biotech Specialist"
+    ]
+   },
+   {
+    "case": "R014C004",
+    "game": "boros-dragons|jund-sacrifice|3",
+    "key": "n36",
+    "hash": "6b99526e1f2e87b4900c0b488028a4668531cda3fe004087e04b738fb1c49ce6",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      30,
+      11,
+      42,
+      4
+     ]
+    },
+    "hand": [
+     "The Misty Mountains Cold"
+    ]
+   },
+   {
+    "case": "R014C005",
+    "game": "boros-dragons|jund-sacrifice|4",
+    "key": "n24",
+    "hash": "232b9cf9a02ece4befccf910df9d384409a75fa59e0fab39f2073cadd02932d5",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Stomping Ground",
+     "The Misty Mountains Cold",
+     "Umbral Collar Zealot"
+    ]
+   },
+   {
+    "case": "R014C006",
+    "game": "boros-dwarves|jund-sacrifice|0",
+    "key": "n21",
+    "hash": "79a177dc63d98139b960b228375d526d0f27455b66b78b876d3a5fd1c0b58f18",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Biotech Specialist",
+     "Stomping Ground",
+     "The Sackville-Bagginses",
+     "Umbral Collar Zealot"
+    ]
+   },
+   {
+    "case": "R014C007",
+    "game": "boros-dwarves|jund-sacrifice|2",
+    "key": "n25",
+    "hash": "f21c5070e8139ccd353df4c6f76d6d1fa800355e9ff2f8700f1771ef12eee926",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Obsessive Pursuit",
+     "Starting Town",
+     "The Sackville-Bagginses"
+    ]
+   },
+   {
+    "case": "R014C008",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "n24",
+    "hash": "113dcbb67a56e4219d8862feb3b838cd069947631bf696429491850398c752c2",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 101,
+       "name": "Forsaken Miner",
+       "attacking": "you"
+      },
+      {
+       "id": 192,
+       "name": "Skeleton Pirate Token",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R014C009",
+    "game": "jund-sacrifice|mono-black-aggro|1",
+    "key": "n26",
+    "hash": "5eeab2d5988b1beb0ba4b1826e56af60d43e2b768a6db63b70c4b1f26f62e000",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      77,
+      104,
+      124
+     ]
+    },
+    "hand": [
+     "Biotech Specialist"
+    ]
+   },
+   {
+    "case": "R014C010",
+    "game": "jund-sacrifice|orzhov-lifegain|0",
+    "key": "n24",
+    "hash": "5f68c285c3ea7f6e4b6e165214b553472709720480f826deca3de64ca033e636",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      43,
+      59
+     ]
+    },
+    "hand": [
+     "Blood Crypt",
+     "Blooming Marsh",
+     "Forest"
+    ]
+   },
+   {
+    "case": "R014C011",
+    "game": "jund-sacrifice|orzhov-lifegain|2",
+    "key": "n21",
+    "hash": "af22d94573c82b373ccf3ce4ffea8040261947499587e1176292f169c8957cc8",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Blooming Marsh",
+     "Lively Dirge",
+     "Overgrown Tomb",
+     "The Misty Mountains Cold"
+    ]
+   },
+   {
+    "case": "R014C012",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n28",
+    "hash": "c103df4fa64d2334c69eec5208d7c0c9368c1f67041283ca63d9bf4552080e39",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Gene Pollinator",
+     "Lively Dirge",
+     "The Misty Mountains Cold",
+     "The Sackville-Bagginses"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R014C013",
+    "game": "jund-sacrifice|rakdos-lizards|0",
+    "key": "n21",
+    "hash": "309c78e0af770168cf20b0857eb99729cdb2a6ac0191e65033fb52fe9ea417af",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 126,
+       "name": "Ingris Stingerquill",
+       "attacking": "you"
+      },
+      {
+       "id": 104,
+       "name": "Fireglass Mentor",
+       "attacking": "you"
+      },
+      {
+       "id": 77,
+       "name": "Thought-Stalker Warlock",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Blooming Marsh",
+     "Obsessive Pursuit",
+     "Stomping Ground"
+    ]
+   },
+   {
+    "case": "R014C014",
+    "game": "jund-sacrifice|rakdos-lizards|1",
+    "key": "n16",
+    "hash": "75e2ec3fdb9ac354d25e4e5cb429ebb3e57e52b5aa2e38e447d83bc8105bf088",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 51,
+       "name": "Ingris Stingerquill",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Blazemire Verge",
+     "Lively Dirge",
+     "Obsessive Pursuit",
+     "The Sackville-Bagginses"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Mono-Black Aggro",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R014C015",
+    "game": "jund-sacrifice|mono-black-aggro|3",
+    "key": "n25",
+    "hash": "37f02c0b6616da3f07d448efa9e4ca647693d377f4b49f13a3cc399f4689b764",
+    "kind": "endstep",
+    "seat": 0,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "castable": [
+      "Dissection Practice"
+     ]
+    },
+    "hand": [
+     "Dissection Practice",
+     "Swamp",
+     "Swamp"
+    ]
+   },
+   {
+    "case": "R014C016",
+    "game": "jund-sacrifice|mono-black-aggro|4",
+    "key": "n25",
+    "hash": "acd22fae2de1530f8b1041756b80b64165d869dd7ade013d7f52735cecf3c29a",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "canAttack": [
+      91,
+      100
+     ]
+    },
+    "hand": []
+   }
+  ]
+ },
+ {
+  "batch": "batch-05",
+  "deck": "Mono-Green Landfall",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-05.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-05.answers.json",
+  "cases": [
+   {
+    "case": "R014C017",
+    "game": "jund-sacrifice|mono-green-landfall|0",
+    "key": "n28",
+    "hash": "435da268e14e79b403e480d95fc9ff62ae9f32ad3acee8f91f79db4aa3c780f2",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Mono-Green Landfall",
+    "context": {
+     "attackers": [
+      {
+       "id": 49,
+       "name": "Smaug the Magnificent",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Earthbender Ascension",
+     "Elven Passage",
+     "Fabled Passage",
+     "Icetill Explorer"
+    ]
+   },
+   {
+    "case": "R014C018",
+    "game": "jund-sacrifice|mono-green-landfall|2",
+    "key": "n22",
+    "hash": "f424e3a8173f80c99369561abc2537c4d2e087af4aae3c695a55f937f8114d81",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Mono-Green Landfall",
+    "context": {
+     "canAttack": [
+      80,
+      100
+     ]
+    },
+    "hand": [
+     "Earthbender Ascension",
+     "Icetill Explorer",
+     "Sapling Nursery"
+    ]
+   },
+   {
+    "case": "R014C019",
+    "game": "jund-sacrifice|mono-green-landfall|3",
+    "key": "n26",
+    "hash": "76b77d8c4870a8ee03dbffc9854485121d1a3b226d4531f89d01c2a3234c9bb0",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Mono-Green Landfall",
+    "context": {
+     "canAttack": [
+      44,
+      6,
+      7,
+      55,
+      54
+     ]
+    },
+    "hand": [
+     "Sapling Nursery",
+     "Sazh's Chocobo"
+    ]
+   },
+   {
+    "case": "R014C020",
+    "game": "jund-sacrifice|mono-green-landfall|4",
+    "key": "n23",
+    "hash": "35856ccc592262d9f77e3fb34600f2893380277789ed5808bdbb9d93e5ec133a",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Mono-Green Landfall",
+    "context": {
+     "attackers": [
+      {
+       "id": 1,
+       "name": "Llanowar Elves",
+       "attacking": "you"
+      },
+      {
+       "id": 3,
+       "name": "Gene Pollinator",
+       "attacking": "you"
+      },
+      {
+       "id": 43,
+       "name": "Biotech Specialist",
+       "attacking": "you"
+      },
+      {
+       "id": 49,
+       "name": "Smaug the Magnificent",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Forest",
+     "Keen-Eyed Curator"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-06",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-06.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-06.answers.json",
+  "cases": [
+   {
+    "case": "R014C021",
+    "game": "jund-sacrifice|orzhov-lifegain|1",
+    "key": "n20",
+    "hash": "1a4f04a5fa94d6bd13d082e120b6862a33c03dfcb9815aeb32e38b45fb4fc4ed",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "canAttack": [
+      23,
+      36
+     ]
+    },
+    "hand": [
+     "Deep-Cavern Bat",
+     "Enlightened Confidant"
+    ]
+   },
+   {
+    "case": "R014C022",
+    "game": "jund-sacrifice|orzhov-lifegain|3",
+    "key": "n17",
+    "hash": "6eb1084e9b89b6312cfdc79689a150ed1115ccef570b3c6f1cc2228eb9ebe0c9",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "canAttack": [
+      24,
+      53,
+      34
+     ]
+    },
+    "hand": [
+     "Aunt May",
+     "Lunar Convocation"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-07",
+  "deck": "Rakdos Lizards",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-07.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/014/batch-07.answers.json",
+  "cases": [
+   {
+    "case": "R014C023",
+    "game": "jund-sacrifice|rakdos-lizards|2",
+    "key": "n22",
+    "hash": "3d806fb75631ba455cdeb86c704b6f8fade38fc04c270b262f987b1017f956ed",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Rakdos Lizards",
+    "context": {
+     "canAttack": [
+      116,
+      86,
+      134
+     ]
+    },
+    "hand": [
+     "Stinging Vitriol",
+     "Thought-Stalker Warlock"
+    ]
+   },
+   {
+    "case": "R014C024",
+    "game": "jund-sacrifice|rakdos-lizards|3",
+    "key": "n24",
+    "hash": "f4e04fdd97d8fb035991ee4593a619987a8d56c6df32012c297284fc4a483c33",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Rakdos Lizards",
+    "context": {
+     "canAttack": [
+      30
+     ]
+    },
+    "hand": [
+     "Flamecache Gecko",
+     "Valley Flamecaller"
+    ]
+   },
+   {
+    "case": "R014C025",
+    "game": "jund-sacrifice|rakdos-lizards|4",
+    "key": "n31",
+    "hash": "6f86a2429c93aefc46974492b7bfc92867947acf602d93b104ffe1de785167e1",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Rakdos Lizards",
+    "context": {
+     "canAttack": [
+      130,
+      134
+     ]
+    },
+    "hand": [
+     "Ingris Stingerquill",
+     "Ingris Stingerquill"
+    ]
+   }
+  ]
+ }
+]

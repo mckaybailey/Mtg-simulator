@@ -1,0 +1,2 @@
+[{"case": "R014C013", "answer": {"blocks": [{"blocker": 1, "attacker": 104}, {"blocker": 10, "attacker": 77}]}, "reason": "14 damage is lethal; Elves kills the 5/1 Mentor and Sackville trades with the 5/2 Warlock, taking 4 from Ingris to keep Zealot as a blocker and sac outlet."},
+{"case": "R014C014", "answer": {"blocks": [{"blocker": 119, "attacker": 51}]}, "reason": "Biotech 1/3 blocks the 1/4 Ingris for free, no risk, saves a point of life against a burn deck."}]

@@ -1,0 +1,2 @@
+[{"case": "R014C001", "answer": {"attackers": [{"id": 120, "target": "opponent"}, {"id": 98, "target": "opponent"}]}, "reason": "Only Gene Pollinator can block and it cannot stop Smaug or kill Voice; swinging with both pushes them to about 6 while they cannot respond on my turn."},
+ {"case": "R014C002", "answer": {"cast": []}, "reason": "With no Mountain or Plains my lands barely make red, and no Burst target is worth it (Freebooter gives them a Treasure for Smaug); keep both Bursts to kill Smaug together once I have two red."}]
