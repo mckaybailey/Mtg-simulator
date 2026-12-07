@@ -1,0 +1,12 @@
+[
+{"case": "R003C419", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Tomb into Pollinator fixes for a turn-2 Biotech Specialist off Blood Crypt."},
+{"case": "R003C420", "answer": {"attackers": [{"id": 3, "target": "opponent"}]}, "reason": "Only blocker is a 1/1 Elves that dies to Pollinator without killing it; free damage."},
+{"case": "R003C421", "answer": {"attackers": []}, "reason": "Keen-Eyed Curator 3/3 can block and kill Biotech, the key engine."},
+{"case": "R003C422", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two dual lands, Pollinator fixing, fodder, Sackville and Torch for Hydra; Dirge is the slowest card."},
+{"case": "R003C423", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped for free now; Zealot is the best two-drop with no fodder for Sackville."},
+{"case": "R003C424", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Untapped Stomping Ground gives R+G for Biotech, the engine, plus a Lander token."},
+{"case": "R003C425", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold", "Llanowar Elves"]}, "reason": "Two lands with Pollinator fixing, Biotech and Zealot is a fine five; the Saga is too slow."},
+{"case": "R003C426", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Two lands, Biotech, Zealot, Pursuit and Hex for their cheap threats; Saga is least useful."},
+{"case": "R003C427", "answer": {"land": "Swamp", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Untapped Swamp, Zealot gives a 3/2 that can block and trade with Amalia."},
+{"case": "R003C428", "answer": {"cast": [{"card": "Torch the Tower", "target": "#112"}]}, "reason": "Kill Amalia at 2/2 before lifegain grows her, paying the 3-life ward with spare mana."}
+]

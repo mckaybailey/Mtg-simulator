@@ -1,0 +1,9 @@
+[
+{"case": "R003C030", "answer": {"action": "keep", "bottom": ["Nurturing Pixie", "Springleaf Drum", "Steamcore Scholar"]}, "reason": "At four cards keep two lands, Sage and Riddler; warped Riddler with an empty hand refills."},
+{"case": "R003C031", "answer": {"land": "Gleaming Bastion", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Bastion gives W the turn it enters; turn-one Momo starts the flier discount plan."},
+{"case": "R003C032", "answer": {"land": "Plains", "cast": [{"card": "Springleaf Drum", "timing": "before", "target": null}]}, "reason": "Drum now so next turn three lands can warp Shepherd (fetch Momo) and Daydream it to keep it."},
+{"case": "R003C033", "answer": {"land": "Plains", "cast": [{"card": "Nurturing Pixie", "timing": "before", "target": null}]}, "reason": "Basic first and a one-drop flier to start pressure; Pixie has no target to bounce."},
+{"case": "R003C035", "answer": {"land": "Plains", "cast": [{"card": "Nurturing Pixie", "timing": "before", "target": null}]}, "reason": "Develop a creature on turn one so Drum has something to tap next turn."},
+{"case": "R003C036", "answer": {"land": "Plains", "cast": [{"card": "Nurturing Pixie", "timing": "before", "target": null}]}, "reason": "One-drop flier now; Drum next turn taps it to ramp toward Sage and Scholar."},
+{"case": "R003C037", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Springleaf Drum", "timing": "before", "target": null}]}, "reason": "Drum for fixing; save the new Bastion for next turn when it gives coloured mana for Sage."}
+]

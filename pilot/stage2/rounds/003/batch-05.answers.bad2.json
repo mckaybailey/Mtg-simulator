@@ -1,0 +1,10 @@
+[
+{"case": "R003C030", "answer": {"action": "keep", "bottom": ["Nurturing Pixie", "Springleaf Drum", "Steamcore Scholar"]}, "reason": "At four cards keep two lands, warp Riddler on turn two into an empty hand for two cards, Sage on three."},
+{"case": "R003C031", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Turn-one Momo; Verge always makes W, saving Bastion's entry-turn colour for when blue is needed."},
+{"case": "R003C032", "answer": {"land": "Plains", "cast": [{"card": "Starfield Shepherd", "timing": "before", "target": null}]}, "reason": "Warp Shepherd for {1}{W} to fetch a replacement Momo; Drums do nothing without creatures."},
+{"case": "R003C033", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Fountain enters tapped for free now; hold Pixie to rebuy a warped Shepherd later, nothing worth casting on one mana."},
+{"case": "R003C034", "answer": {"land": "Plains", "cast": [{"card": "Springleaf Drum", "timing": "before", "target": null}, {"card": "Mockingbird", "timing": "before", "target": "#42"}]}, "reason": "Use all three mana: Drum plus Mockingbird with X=1 copying Biotech Specialist as a 1/3 flier with its Lander."},
+{"case": "R003C035", "answer": {"land": "Plains", "cast": [{"card": "Nurturing Pixie", "timing": "before", "target": null}]}, "reason": "Only one-drop creature; start the air clock and have a creature to tap for Drum next turn."},
+{"case": "R003C036", "answer": {"land": "Plains", "cast": [{"card": "Nurturing Pixie", "timing": "before", "target": null}]}, "reason": "Turn-one flier to start pressure and later power Drum for Sage/Scholar."},
+{"case": "R003C037", "answer": {"land": "Gleaming Bastion", "cast": [{"card": "Quantum Riddler", "timing": "before", "target": null}]}, "reason": "No basics: the new Bastion makes U this turn, so warp Riddler to draw toward lands; Verge next turn enables Sage."}
+]
