@@ -1,0 +1,292 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/020/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/020/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R020C001",
+    "game": "boros-dragons|jund-sacrifice|1",
+    "key": "n30",
+    "hash": "fe6aa022ba0933e42edeee5ee9396c4bdd7a67365e5a5fe970e652397eca77f4",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 98,
+       "name": "Voice of Victory",
+       "attacking": "you"
+      },
+      {
+       "id": 120,
+       "name": "Smaug the Magnificent",
+       "attacking": "you"
+      },
+      {
+       "id": 179,
+       "name": "Warrior Token",
+       "attacking": "you"
+      },
+      {
+       "id": 180,
+       "name": "Warrior Token",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Umbral Collar Zealot"
+    ]
+   },
+   {
+    "case": "R020C002",
+    "game": "jund-sacrifice|mono-black-aggro|3",
+    "key": "n34",
+    "hash": "7ccbed35a7ae5c512db32440ea9ad0dae6511ba7e305bd8c700cda5a7bedf57c",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 27,
+       "name": "Forsaken Miner",
+       "attacking": "you"
+      },
+      {
+       "id": 54,
+       "name": "Soulstone Sanctuary",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R020C003",
+    "game": "jund-sacrifice|mono-green-landfall|0",
+    "key": "n36",
+    "hash": "db8a07dc48ef8869a5439a7d5d39cc58145d293e33f75abb0cd40a84c4e27f26",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      43,
+      49
+     ]
+    },
+    "hand": [
+     "Lively Dirge",
+     "Torch the Tower"
+    ]
+   },
+   {
+    "case": "R020C004",
+    "game": "jund-sacrifice|mono-green-landfall|2",
+    "key": "n28",
+    "hash": "30cfd8cd2e16550ef5f4e6b857f202e7308400b5141e65456818c9318cc53b72",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 80,
+       "name": "Sazh's Chocobo",
+       "attacking": "you"
+      },
+      {
+       "id": 96,
+       "name": "Icetill Explorer",
+       "attacking": "you"
+      },
+      {
+       "id": 100,
+       "name": "Keen-Eyed Curator",
+       "attacking": "you"
+      },
+      {
+       "id": 127,
+       "name": "Demolition Field",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Obsessive Pursuit",
+     "The Misty Mountains Cold"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Mono-Black Aggro",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/020/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/020/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R020C005",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "n34",
+    "hash": "04085d0a5f38edf97f76eb60a24e467f83d88ea268974d116f228005d02dcb61",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "canAttack": [
+      92,
+      93,
+      197,
+      125
+     ]
+    },
+    "hand": [
+     "Corpses of the Lost"
+    ]
+   },
+   {
+    "case": "R020C006",
+    "game": "jund-sacrifice|mono-black-aggro|4",
+    "key": "n37",
+    "hash": "58699d6273252e220b5531b7f19ba35e88e6b1f4a056a81d01e85033d2a75d6e",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "canAttack": [
+      91,
+      129,
+      122
+     ]
+    },
+    "hand": [
+     "Corpses of the Lost"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/020/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/020/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R020C007",
+    "game": "jund-sacrifice|orzhov-lifegain|0",
+    "key": "n31",
+    "hash": "9444f1a7ef4c92a7dd7092ee29eb79e9c7eaf2206bea66296717c307ad8b9f46",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {},
+    "hand": [
+     "Case of the Uneaten Feast",
+     "Lunar Convocation",
+     "Lunar Convocation",
+     "Moseo, Vein's New Dean"
+    ]
+   },
+   {
+    "case": "R020C008",
+    "game": "jund-sacrifice|orzhov-lifegain|1",
+    "key": "n30",
+    "hash": "7042da0d931bf3446a66604874cc0bd2d1ce7b780f565fa08a47243cdc9991d2",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "canAttack": [
+      23,
+      40,
+      8,
+      21
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R020C009",
+    "game": "jund-sacrifice|orzhov-lifegain|2",
+    "key": "n28",
+    "hash": "7364d971758e43816fc08cb1d94580eceadb8522995358889326fc0b35895a34",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {},
+    "hand": [
+     "Enlightened Confidant",
+     "Enlightened Confidant",
+     "Great Arashin City",
+     "Hinterland Sanctifier",
+     "Multiversal Passage",
+     "Starting Town"
+    ]
+   },
+   {
+    "case": "R020C010",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n35",
+    "hash": "9a434282d0afc60478da10fdba27a6b19271439a98681de945e26449b6477e9a",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "attackers": [
+      {
+       "id": 49,
+       "name": "Smaug the Magnificent",
+       "attacking": "you"
+      },
+      {
+       "id": 59,
+       "name": "Umbral Collar Zealot",
+       "attacking": "you"
+      },
+      {
+       "id": 9,
+       "name": "The Sackville-Bagginses",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Godless Shrine",
+     "Multiversal Passage"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Rakdos Lizards",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/020/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/020/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R020C011",
+    "game": "jund-sacrifice|rakdos-lizards|3",
+    "key": "n35",
+    "hash": "37561823ea0cb4d2be3179aa1604f57ae82c1133def73de72cf7416e01ff21f6",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Rakdos Lizards",
+    "context": {
+     "canAttack": [
+      41,
+      6,
+      55
+     ]
+    },
+    "hand": [
+     "Master of Barbs"
+    ]
+   }
+  ]
+ }
+]

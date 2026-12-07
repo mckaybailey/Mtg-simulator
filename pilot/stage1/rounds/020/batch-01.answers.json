@@ -1,0 +1,6 @@
+[
+{"case": "R020C001", "answer": {"blocks": [{"blocker": 49, "attacker": 120}, {"blocker": 56, "attacker": 179}]}, "reason": "At 2 life no blocking pattern stops 2+ damage from 4 attackers; block the biggest threats and hope for a misassignment or fizzle."},
+{"case": "R020C002", "answer": {"blocks": [{"blocker": 133, "attacker": 54}, {"blocker": 132, "attacker": 54}]}, "reason": "Double-block the animated Soulstone Sanctuary to kill a land with margin against a -1/-1 trick; take 2 from the recursive Miner at 11 life."},
+{"case": "R020C003", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Lethal: Smaug's attack trigger deals 3 (three Treasures) to 9 -> 6, then sacrificing the three Treasures with Biotech out deals 6 more; keep Biotech home safe from the Treefolk."},
+{"case": "R020C004", "answer": {"blocks": [{"blocker": 10, "attacker": 80}, {"blocker": 49, "attacker": 100}]}, "reason": "Must stop the 13/14 and the 3/3 to survive (take 4, go to 1); Smaug trades with Curator while Sackville chumps Chocobo."}
+]
