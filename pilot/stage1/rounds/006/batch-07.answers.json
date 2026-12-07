@@ -1,0 +1,5 @@
+[
+{"case": "R006C024", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Untapped Courtyard now; Amalia on turn two with Sanctifier already out starts growing immediately and is the strongest two-drop."},
+{"case": "R006C025", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Aunt May", "timing": "before", "target": null}, {"card": "Deep-Cavern Bat", "timing": "before", "target": "opponent"}]}, "reason": "Courtyard still enters untapped; Aunt May then Bat gives two life gains so Amalia explores twice before attacking, and Bat strips a removal spell."},
+{"case": "R006C026", "answer": {"land": "Starting Town", "cast": [{"card": "Starscape Cleric", "timing": "before", "target": null}]}, "reason": "Starting Town still enters untapped this turn, saving Shrine; Cleric is the turn-two payoff and drains off Sanctifier's trigger right away."}
+]

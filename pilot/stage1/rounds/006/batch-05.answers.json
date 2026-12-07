@@ -1,0 +1,3 @@
+[{"case": "R006C019", "answer": {"attackers": [{"id": 92, "target": "opponent"}]}, "reason": "Only possible blocker is a 1/2 Pollinator, which trades nothing with a 1/2; free chip damage."},
+{"case": "R006C020", "answer": {"attackers": [{"id": 18, "target": "opponent"}, {"id": 26, "target": "opponent"}]}, "reason": "Opponent has no creatures; attack with everything for free damage."},
+{"case": "R006C021", "answer": {"land": "Swamp", "cast": [{"card": "Lich's Relic", "timing": "before", "target": "#43"}]}, "reason": "Kill Biotech Specialist (sacrifice-damage engine) with Relic's paid trigger, keep Triumph, then attack with both Miners into an empty board."}]

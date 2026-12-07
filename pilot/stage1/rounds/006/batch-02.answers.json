@@ -1,0 +1,2 @@
+[{"case": "R006C003", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": "#119"}]}, "reason": "Verge gives 4 mana; Thorin moves Boots onto Dwalin (4 power) to kill Biotech Specialist, their damage engine, then Dwalin attacks with first strike and haste-proof ward."},
+{"case": "R006C004", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Dwalin becomes 5/1 first strike on attack; any blocker (1/1 or 1/2) dies before dealing damage, so attacking is free pressure."}]

@@ -1,0 +1,12 @@
+[
+{"case": "R006C005", "answer": {"attackers": []}, "reason": "Voice of Victory 1/3 blocks and kills Freebooter for free; keep it as fodder and a blocker."},
+{"case": "R006C006", "answer": {"land": "Swamp", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Only 2 mana left after the Lander; add an artifact fixer and hold Dirge for both modes next turn; no attack into the 1/3."},
+{"case": "R006C007", "answer": {"attackers": []}, "reason": "Clarion Conqueror 3/3 is an untapped blocker that eats either attacker for nothing."},
+{"case": "R006C008", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot plus Pollinator can double-block and kill the 5/4 Thorin (ward makes removal costly); no attack."},
+{"case": "R006C009", "answer": {"attackers": [{"id": 131, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "Kíli 1/2 dies blocking either attacker; keep Pollinator home as a blocker against haste threats."},
+{"case": "R006C010", "answer": {"land": "Forest", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Five mana with Treasure (Sackville drains 1): tutor Biotech Specialist to the graveyard and return it with Freebooter; then attack with Sackville into an empty board."},
+{"case": "R006C011", "answer": {"attackers": []}, "reason": "Keep Pollinator untapped so it and Biotech can double-block the menace 4/1 Saboteur."},
+{"case": "R006C012", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Pay 2 for Blood Crypt to deploy the engine and more fodder; Biotech walls Miner and Torch waits for a bargain target."},
+{"case": "R006C013", "answer": {"attackers": []}, "reason": "Keen-Eyed Curator 3/3 would block and kill Freebooter for one point of damage at best."},
+{"case": "R006C014", "answer": {"blocks": []}, "reason": "At 19 life take 5 and keep Freebooter and Sackville as fodder for the drain plan rather than trade them now."}
+]

@@ -1,0 +1,6 @@
+[
+{"case": "R006C015", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Crypt to deploy Biotech (Lander) plus Freebooter fodder; only one green source so Pollinator can't join; no attack into their board."},
+{"case": "R006C016", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "Their only blockers are 1/1s that die to Biotech without killing it, so the 1 damage is free; cast Zealot after combat."},
+{"case": "R006C017", "answer": {"attackers": []}, "reason": "Confidant would block and trade with Pollinator, which I need for mana with only two lands and three spells in hand."},
+{"case": "R006C018", "answer": {"attackers": []}, "reason": "Lizards are the beatdown; Ingris blocks Zealot for free, so keep it home to block Mentor and protect my engine pieces."}
+]

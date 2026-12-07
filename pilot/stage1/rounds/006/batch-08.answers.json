@@ -1,0 +1,6 @@
+[
+{"case": "R006C027", "answer": {"attackers": []}, "reason": "Biotech Specialist 1/3 blocks and kills the 2/1 Mentor for nothing; opponent already lost life so Mentor's trigger is on anyway."},
+{"case": "R006C028", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 86, "target": "opponent"}]}, "reason": "Attacking with Lizards triggers Hired Claw's ping; a 1/3 block cannot kill either 1/2, so one gets through for free damage."},
+{"case": "R006C029", "answer": {"land": "Mountain", "cast": [{"card": "Fireglass Mentor", "timing": "before", "target": null}]}, "reason": "Land first for a Vinelasher ping, then Mentor gets its second-main card off that damage; hold burn for reach."},
+{"case": "R006C030", "answer": {"land": "Swamp", "cast": [{"card": "Valley Flamecaller", "timing": "before", "target": null}]}, "reason": "Swamp saves 2 life and still enables Verge's red; Flamecaller via Cavern develops the board, Blood Crypt next turn makes Ingris castable."}
+]
