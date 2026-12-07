@@ -7,7 +7,10 @@ that decision becomes a case. The cases of a round are written as batch files fo
 answers are parsed and appended to ``decisions.jsonl``; the next round replays again. A game is
 finished when it plays to the end with every close decision answered.
 
-Everything is in the run folder, so a run resumes from it (``round`` after any interruption):
+Everything is in the run folder, so a run resumes from it (``collect``, then ``round``, after any
+interruption). A stage's run folder lives in ``pilot/`` (``pilot/stage1``) and is committed after
+every round; ``plan`` writes a .gitignore that leaves out snapshots/, logs/ and answers/, which every
+replay rebuilds:
 
     pilot.json          what is played: games (id, seed, seat decks), decide=, guides, created
     decks/, ai/         the decks and AI profiles the games use (as in a matrix run)
@@ -256,6 +259,8 @@ def write_config(run, args, games, baseline, seeds_ok):
     }
     (Path(run) / "pilot.json").write_text(json.dumps(config, indent=1) + "\n")
     (Path(run) / "decisions.jsonl").touch()
+    # a stage's run folder is committed (pilot/stageN); what every replay rebuilds stays out of git
+    (Path(run) / ".gitignore").write_text("snapshots/\nlogs/\nanswers/\n")
     print("planned %d games in %s (decide=%s)" % (len(games), run, config["decide"]))
 
 
@@ -542,6 +547,9 @@ def answer_payload(meta, ans):
 
 def cmd_collect(args):
     run = Path(args.run)
+    if not round_dirs(run) or not (round_dirs(run)[-1] / "batches.json").is_file():
+        print("no round with batches yet: next is `pilot.py round %s`" % run)
+        return
     folder = round_dirs(run)[-1]
     batches = json.loads((folder / "batches.json").read_text())
     done = json.loads((folder / "collected.json").read_text()) if (folder / "collected.json").is_file() else []

@@ -17,7 +17,8 @@ measured and how far results can be trusted. Each folder with code or data has i
 `docs/ai-pilot-status.md` is the handoff note for the unfinished work on the AI pilot: what is done, what was
 learned and what to do next. Read it before working on the AI, patches or calibration.
 `docs/llm-pilot-plan.md` (26 Nov) is the plan for the in-game step: Claude subagents make the planning decks'
-close decisions in real games, by replaying each game to its next unanswered decision. Not built yet.
+close decisions in real games, by replaying each game to its next unanswered decision. Stage 0
+(the driver hook and `tools/llm_pilot/`) is built; stage 1 has a runbook in `docs/ai-pilot-status.md`.
 `tools/` holds the analysis scripts behind the numbers in `VALIDATION.md` (see its README):
 calibration and arm comparisons, `mc_cost.py` for Monte Carlo runs, and `log_analysis/`, which
 parses the game logs of a `--save-logs` run. `mtgsim/forge_patches/README.md` lists every Forge
@@ -83,10 +84,12 @@ the 5-hour limit once). A stage must survive it without the user:
   stop sending batches, commit and push the run, then schedule a resume message into this
   session with `mcp__claude-code-remote__send_later` (initiation `own_followup`) for about
   10 minutes after the stated reset time, saying which stage and run to resume and the exact
-  `--resume` command. Tell the user in chat that it is scheduled.
+  commands. Tell the user in chat that it is scheduled.
 - When the message arrives (possibly in a fresh container: Forge is rebuilt by the setup script,
-  the run comes back from the pushed branch), run the orchestrator with `--resume`. It replays
-  the pending games and asks again for any batch that never finished.
+  the run comes back from the pushed branch), resume with `pilot.py collect RUN` and then
+  `pilot.py round RUN` (`tools/llm_pilot/`; there is no `--resume` flag, the run folder is the
+  state). `round` replays the pending games and asks again for any decision not yet answered.
+  A stage's run folder is `pilot/stageN`, committed, not `runs/`.
 - Resuming continues only the stage the user already approved. Never start the next stage (for
   example stage 1 to stage 2) without the user.
 - Without the scheduling tool (a local session), stop and tell the user to say "continue" after

@@ -25,15 +25,64 @@ answer can never come due (an unblockable attacker: Forge does not ask for block
 answers are closed out with a logged fallback; giving a Forge game all its own choices at once
 diverges in 2 of 419 games (a spell tried and not cast), which does not affect pilot games.
 
-**Next:** ask the user before stage 1 (30 games, Jund Sacrifice against the six creature decks, 5
-each, seed 1, both seats Claude with its guide; about 630 close decisions, roughly 60 rounds, the
-early ones with one batch per deciding deck). Commands, once approved:
-`python3 tools/llm_pilot/pilot.py plan runs/pilot-stage1 --baseline runs/rr18-cal --deck
-jund-sacrifice --vs boros-dwarves boros-dragons mono-black-aggro mono-green-landfall rakdos-lizards
-orzhov-lifegain -n 5` (check the keys with `ls decks/standard/meta`), then rounds as in
-`tools/README.md`. `runs/rr18-cal` must exist (it is not in git; rebuild with `plan --meta`, which
-gives the same games). Measure minutes per batch, parse failures, fallbacks and divergences, and
-redo the stage 2 estimate.
+**Housekeeping done (7 Dec, after stage 0).** `AGENTS.md` no longer calls the pilot "not built"
+and its usage-limit rule names the real resume commands; `pilot.py plan` writes a `.gitignore` into
+the run folder (snapshots/, logs/, answers/ stay out of git, every replay rebuilds them) so a stage's
+run folder can be committed under `pilot/`; `pilot.py collect` on a run with no round yet says so
+instead of failing. No pull request is open for the stage 0 work; open one only if the user asks.
+
+**Next: stage 1, which needs the user's explicit approval.** If the user says only "resume" or
+"continue", ask once whether to start stage 1 (30 games, about 630 close decisions, roughly 60
+rounds of subagent batches on their plan's usage) before spending any subagent time. If they say
+"start stage 1" or approve it, follow the runbook below. Never go on to stage 2 without asking.
+
+### Stage 1 runbook
+
+What: Jund Sacrifice against the six creature decks, 5 games each, seed 1, both seats Claude with
+its own deck's guide (`probe/guides/`, frozen). Run folder: **`pilot/stage1`** (committed; not
+`runs/`, which git ignores and a new container loses).
+
+0. **Check the container.** `python3 -m mtgsim doctor` (Forge built, patches current). If
+   `pilot/stage1/pilot.json` already exists, this is a resume: skip to step 2.
+1. **Plan.** With `runs/rr18-cal` present:
+   `python3 tools/llm_pilot/pilot.py plan pilot/stage1 --baseline runs/rr18-cal --deck jund-sacrifice
+   --vs boros-dwarves boros-dragons mono-black-aggro mono-green-landfall rakdos-lizards orzhov-lifegain -n 5`.
+   Without it (a new container), the same games: `... plan pilot/stage1 --meta decks/standard/meta
+   --deck jund-sacrifice --vs <the six> -n 5`. It must say all 30 seeds check out. Commit and push
+   `pilot/stage1`.
+2. **Resume point / each round.** `python3 tools/llm_pilot/pilot.py collect pilot/stage1` (picks
+   up answer files a subagent wrote before an interruption; harmless otherwise). If it lists
+   batches to "ask again", ask those (step 3) before a new round. Otherwise
+   `python3 tools/llm_pilot/pilot.py round pilot/stage1 --workers 4` replays every unfinished game
+   (a few minutes) and writes `pilot/stage1/rounds/RRR/batch-KK.txt`, grouped by deciding deck,
+   up to 10 cases each.
+3. **Answer.** For each batch, start a fresh subagent (Agent tool, `general-purpose`, default model,
+   run in the background, all of a round's batches at once) with exactly the text printed by
+   `python3 tools/llm_pilot/pilot.py prompt pilot/stage1 batch-KK`. Record each one's wall time
+   (start and finish) for the minutes-per-batch measurement. The subagent writes
+   `batch-KK.answers.json` and replies DONE.
+4. **Collect.** `python3 tools/llm_pilot/pilot.py collect pilot/stage1 --model <model id from
+   get_session>`. A batch whose answers do not all parse is listed "ask again": give it to a new
+   subagent (step 3), then collect again. Count these for the parse-failure rate.
+5. **Commit and push** `pilot/stage1` after every round (message: "Stage 1: round RRR"), then
+   back to step 2. `pilot.py status pilot/stage1` shows progress and fallbacks. The run ends when
+   `round` says no game is pending.
+6. **Usage limit.** If a subagent fails with "You've hit your ... limit · resets HH:MM": stop
+   starting batches, let running ones finish, collect, commit and push, then
+   `mcp__claude-code-remote__send_later` (initiation `own_followup`) about 10 minutes after the
+   reset, with the message "Resume LLM pilot stage 1 (approved): follow the stage 1 runbook in
+   docs/ai-pilot-status.md from step 2 on pilot/stage1." Tell the user it is scheduled. The resume
+   continues stage 1 only.
+7. **Keep the turn alive.** The container stops about 10 minutes after the session goes idle. While
+   subagents run, wait in the foreground (Bash until-loops under the 10-minute limit checking for
+   the answer files) rather than ending the turn.
+
+**After the 30 games**, report to the user and write it into `docs/llm-pilot-plan.md` (a "Stage 1
+results" section) and a new checkpoint here: Jund's 30-game record (only a mechanics check; 30
+games show no effect), decisions and close decisions per game per seat, rounds, batches and
+minutes per batch, parse failures, fallbacks by kind and reason (`status`, and the per-game
+`pilot.fallbacks` in `games.jsonl`), `diverged` games (should be none), total wall time, and the
+stage 2 estimate (510 games) redone from these. Then ask the user about stage 2.
 
 ## CHECKPOINT 7 Dec 2026: guides frozen; build stage 0 next (superseded by the checkpoint above)
 

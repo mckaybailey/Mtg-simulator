@@ -34,6 +34,9 @@ resamples move the interval ends by a few hundredths.
 `pilot.py` is the orchestrator; its docstring has the run folder's layout and every command. A stage
 runs as rounds, from the main session:
 
+A stage's run folder is `pilot/stageN` (committed after every round; `plan` writes a `.gitignore` for
+what replays rebuild). The full stage 1 runbook is in `docs/ai-pilot-status.md`.
+
 1. `pilot.py plan RUN --baseline runs/rr18-cal --deck jund-sacrifice --vs KEY... -n 5` (the
    baseline's games: same ids, seeds, seats, decks, AI profiles; the seeds are recomputed and
    checked), or `--meta decks/standard/meta --deck KEY -n 30` without the baseline run (the same

@@ -5,7 +5,7 @@ in about half of 198 logged decisions. Same-model judges preferred the subagents
 (78–93%) of the planning decks' decided cases. That figure is an upper bound, because the judges
 share the answerer's model. The in-game step answers the question without a judge. The planning
 decks play real games in which Claude makes the close decisions, and the result is a win rate.
-This note is the plan for it. Stage G (the guides) is done and frozen; stage 0 is designed (below) but not built.
+This note is the plan for it. Stage G (the guides) is done and frozen; stage 0 is built and tested ("Stage 0 results"); stage 1 waits for the user (runbook in `docs/ai-pilot-status.md`).
 
 **Decided by the user (26 Nov).** The decks are Jund Sacrifice, then Dimir Uldaros. Stage 2 uses
 about 500 games a deck: 30 per pairing against the 17 others, 510 games. The user will not grade
@@ -71,7 +71,7 @@ lost when the container restarts. The design uses the fact that a seed replays a
 5. The round ends when no game is pending.
 
 This gives reproducibility for free. `decisions.jsonl` plus the seed replays every game, and
-`--resume` works. A restart loses at most the round in flight. The state hash catches a game that
+resuming (`collect`, then `round`) works. A restart loses at most the round in flight. The state hash catches a game that
 does not replay. Such a game is dropped and counted, never patched. A game needs as many rounds as
 it has Claude decisions over both seats, an estimated 20 at the median and 35 or more at the 90th
 percentile. Replays cost engine time, an estimated 5–6 hours for a 510-game stage on 4 cores. That runs while the next round's subagents think.
@@ -262,7 +262,7 @@ names contain no `|`, `;`, `@` or tabs.
 run every unfinished game with its answers file; gather `pending` cases; render each with
 `make_cases.case_text`, the deciding deck's guide (`probe/guides/<deck>.md`) and the answer format;
 hand out batches of about 10 cases from different games to fresh subagents; parse; append whole
-batches to `decisions.jsonl`; commit and push. `--resume RUN_DIR` rebuilds everything from the
+batches to `decisions.jsonl`; commit and push. `collect` then `round` (no `--resume` flag) rebuilds everything from the
 folder. It follows the usage-limit rule in `AGENTS.md` ("LLM pilot runs"): on a usage-limit error
 it stops, commits, prints the reset time and the resume command, and the session schedules a
 resume message.
