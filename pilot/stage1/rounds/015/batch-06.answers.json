@@ -1,0 +1,4 @@
+[
+{"case": "R015C023", "answer": {"land": "Fabled Passage", "cast": [{"card": "Sapling Nursery", "timing": "before", "target": null}, {"card": "Earthbender Ascension", "timing": "before", "target": "#115"}]}, "reason": "Nursery costs 4 with four Forests; then Fabled Passage and (Explorer's extra drop) Elven Passage beholding Cultivator give four Treefolk and untapped Forests to cast Ascension for a fifth; reach Treefolk wall off Smaug, no attack."},
+{"case": "R015C024", "answer": {"land": "Forest", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#118"}]}, "reason": "Pay Ascension with three plain Forests; its basic and then the Forest from hand each give +1 counter/trample and a Harmonizer double on the 4/4 Forest #117 (5->10, 11->22 trample), lethal through two 2-toughness blockers against an empty hand; attack with everything."}
+]

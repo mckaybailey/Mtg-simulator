@@ -1,0 +1,12 @@
+[
+{"case": "R015C005", "answer": {"blocks": [{"blocker": 4, "attacker": 120}]}, "reason": "Chump Smaug with Pollinator to stay at 9 instead of 5 against a burn-and-flyers deck."},
+{"case": "R015C006", "answer": {"attackers": []}, "reason": "Untapped Magmatic Hellkite would eat either attacker for nothing; Clarion Conqueror shuts off the drain plan anyway."},
+{"case": "R015C007", "answer": {"attackers": [{"id": 77, "target": "opponent"}, {"id": 131, "target": "opponent"}, {"id": 85, "target": "opponent"}, {"id": 119, "target": "opponent"}]}, "reason": "Opponent at 2 with only Dwarven Mauler to block; four attackers are lethal, and Zealot sacrificing the Clue for a Biotech ping is a backup."},
+{"case": "R015C008", "answer": {"attackers": []}, "reason": "Against aggro I am the control deck; small attacks do little to 11 life and expose blockers to double blocks and tricks."},
+{"case": "R015C009", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Two 3/2 Zealots use all four mana and stabilise against an empty-handed aggro board; Freebooter waits."},
+{"case": "R015C010", "answer": {"blocks": [{"blocker": 30, "attacker": 80}]}, "reason": "Chump the 8/9 Chocobo with Freebooter (leaves a Treasure), take 3 from Curator and keep Sackville."},
+{"case": "R015C011", "answer": {"blocks": [{"blocker": 134, "attacker": 6}]}, "reason": "At 1 life against five attackers nothing saves me; block the biggest anyway."},
+{"case": "R015C012", "answer": {"attackers": []}, "reason": "Biotech would be blocked by Haliya and die for at most 1 damage; it is my drain engine."},
+{"case": "R015C013", "answer": {"attackers": []}, "reason": "Three untapped blockers including Haliya 3/3; attacking gains nothing and risks the engine."},
+{"case": "R015C014", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "At 1 life against Starscape Cleric I need cards: Sackville sacrificing Pollinator pings 2, draws and makes a Treasure, then Dirge returns Pollinator for more fodder."}
+]

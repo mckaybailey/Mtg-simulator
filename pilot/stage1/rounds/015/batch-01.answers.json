@@ -1,0 +1,3 @@
+[{"case": "R015C001", "answer": {"blocks": [{"blocker": 29, "attacker": 124}]}, "reason": "At 4 life the unblocked 8/7 Smaug is lethal; chump/trade-block it with Hellkite and take 1 from Pollinator."},
+{"case": "R015C002", "answer": {"land": null, "cast": []}, "reason": "No land in hand; Verge makes only W without a Mountain/Plains and Maelstrom's colour is Dragon-only, so nothing is castable; attack with Voice into their tapped board."},
+{"case": "R015C003", "answer": {"blocks": [{"blocker": 111, "attacker": 11}]}, "reason": "Block the biggest attacker to preserve the most life against their post-combat token-sacrifice damage from Sackville and Biotech."}]

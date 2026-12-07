@@ -1,0 +1,2 @@
+[{"case": "R015C021", "answer": {"blocks": []}, "reason": "At 22 life I can take 6; chumping wastes the Prowler and Vinelasher I need to close out an opponent at 6."},
+{"case": "R015C022", "answer": {"attackers": [{"id": 27, "target": "opponent"}, {"id": 54, "target": "opponent"}]}, "reason": "Only a 0/1 Pollinator can block; Miner cannot block anyway and Soulstone has vigilance, so attacking with both is free damage."}]

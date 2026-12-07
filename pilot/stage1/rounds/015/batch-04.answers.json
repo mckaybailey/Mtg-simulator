@@ -1,0 +1,8 @@
+[
+{"case": "R015C015", "answer": {"attackers": [{"id": 59, "target": "opponent"}]}, "reason": "Zealot beats either small blocker (and can kill both on a double block); Biotech and Pollinators stay home as engine and blockers."},
+{"case": "R015C016", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "At 8 life against Ingris I can't pay 2 for Stomping Ground; four-mana Dirge returns Zealot plus Sackville as blockers (decline Sackville's sacrifice)."},
+{"case": "R015C017", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Spending the Treasure drains 3; Dirge with both modes tutors and returns hasty Smaug, which attacks in the air with a Pursuit counter."},
+{"case": "R015C018", "answer": {"blocks": [{"blocker": 12, "attacker": 134}, {"blocker": 29, "attacker": 116}]}, "reason": "At 2 life I must block Gev and one 1-power attacker to survive at 1; Sackville trades with Gev."},
+{"case": "R015C019", "answer": {"blocks": [{"blocker": 80, "attacker": 30}]}, "reason": "Pollinator trades with the 2/1 Mentor and Zealot stays safe from tricks."},
+{"case": "R015C020", "answer": {"blocks": [{"blocker": 32, "attacker": 130}]}, "reason": "Chump with Freebooter to take 4 instead of 8; its death makes a Treasure that powers Smaug."}
+]
