@@ -1,0 +1,5 @@
+[
+{"case": "R011C023", "answer": {"attackers": [{"id": 132, "target": "opponent"}]}, "reason": "Opponent is tapped out and only a 1/1 Freebooter can block, which dies to deathtouch; unblocked, Cultivator deals 2 and returns Fabled Passage."},
+{"case": "R011C024", "answer": {"land": "Fabled Passage", "cast": [{"card": "Mightform Harmonizer", "timing": "before", "target": null}, {"card": "Hard-Hitting Question", "timing": "before", "target": "#118"}]}, "reason": "Warp Harmonizer for 3, then crack Passage (untapped Forest, 4 lands) for two doublings on Curator (12 power); Question kills Biotech with the Forest's G, then Curator 12 + Chocobo 4 + Cultivator 2 into an empty board is lethal against 15."},
+{"case": "R011C025", "answer": {"attackers": [{"id": 117, "target": "opponent"}, {"id": 79, "target": "opponent"}, {"id": 78, "target": "opponent"}]}, "reason": "All opposing creatures are tapped, so 6 free damage; Harmonizer stays back as a blocker and Curator can be cast after combat."}
+]

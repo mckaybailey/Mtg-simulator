@@ -1,0 +1,2 @@
+[{"case": "R011C021", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 103, "target": "opponent"}, {"id": 129, "target": "opponent"}, {"id": 133, "target": "opponent"}]}, "reason": "13 power into one blocker with opponent tapped out: at most 4 is blocked, leaving at least 9 against 8 life, which is lethal."},
+{"case": "R011C022", "answer": {"attackers": [{"id": 27, "target": "opponent"}]}, "reason": "Miner can't block anyway; a 0/1 Pollinator block just loses the mana dork, and Miner is easy to recur if it dies."}]

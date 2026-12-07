@@ -1,0 +1,6 @@
+[
+{"case": "R011C026", "answer": {"land": "Starting Town", "cast": [{"card": "Moseo, Vein's New Dean", "timing": "before", "target": null}]}, "reason": "Moseo plus Pest triggers Liliana and Haliya for 4 life and a Haliya draw; keep 1 mana up for Liliana's hexproof (discarding the redundant second Haliya); no real attack into their blockers."},
+{"case": "R011C027", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 96, "target": "opponent"}]}, "reason": "5/5 warded Amalia survives any block by their small creatures, and the unblockable-in-practice lifelink Bat makes Amalia explore; Sisters stay home."},
+{"case": "R011C028", "answer": {"attackers": [{"id": 24, "target": "opponent"}, {"id": 53, "target": "opponent"}]}, "reason": "All their creatures are tapped and they have no mana open, so both attack for free damage."},
+{"case": "R011C029", "answer": {"attackers": []}, "reason": "Their untapped 1/2 and 1/3 blockers would eat my 1/2 and 1/1 enablers for no gain."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R011C006", "answer": {"blocks": [{"blocker": 78, "attacker": 45}]}, "reason": "Facing a burn deck at 14 life, chump the 4-power Smaug with the idle Pollinator to stay at 12 instead of dropping to 8."},
+{"case": "R011C007", "answer": {"blocks": [{"blocker": 56, "attacker": 120}]}, "reason": "Zealot's 3 power kills the 4/3 Smaug and the opponent has no open mana, so trade Zealot for their dragon and keep Pollinator out of it."},
+{"case": "R011C008", "answer": {"blocks": [{"blocker": 80, "attacker": 158}]}, "reason": "Pollinator blocks a 1/1 Warrior token, survives it, and saves a point of damage."},
+{"case": "R011C009", "answer": {"attackers": [{"id": 77, "target": "opponent"}, {"id": 131, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "Kili is tapped and the opponent has no mana, so 6 combat damage puts them at 2, then sacrificing Pollinator to Zealot gives a Biotech ping of 2 for lethal."},
+{"case": "R011C010", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug's attack trigger does 2 (two Treasures) and his 4 flying damage can't be blocked by the Dwarf token, which is lethal on 5 life; Sackville stays home."},
+{"case": "R011C011", "answer": {"blocks": [{"blocker": 43, "attacker": 92}]}, "reason": "Biotech blocks the 1/2 Vinelasher safely and saves 1 damage; blocking a 3-power attacker would lose the engine."},
+{"case": "R011C012", "answer": {"attackers": []}, "reason": "One damage into 22 life isn't worth tapping my only blocker while I'm at 8."},
+{"case": "R011C013", "answer": {"blocks": []}, "reason": "Both attackers have 3 power and would kill Biotech without dying, so keep the engine and take 6 from 18."},
+{"case": "R011C014", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "At 9 life don't pay for a shock; play the land tapped and cast the Saga for a Treasure, so next turn I have mana for the full Dirge (tutor Biotech and return it with Pollinator); no attack, keep blockers."},
+{"case": "R011C015", "answer": {"blocks": [{"blocker": 104, "attacker": 6}]}, "reason": "12 incoming damage is lethal on 9 life; chumping the non-trampling 4/5 Chocobo stops 4 and leaves me at 1, and Freebooter leaves a Treasure."}
+]

@@ -1,0 +1,5 @@
+[
+{"case": "R011C003", "answer": {"land": "Plains", "cast": [{"card": "Leyline Axe", "timing": "before", "target": null}]}, "reason": "Axe before combat gets honed by Dwalin's attack and sets up next turn's equip (3) plus Company (2) on six mana; attack with Dwalin and Thorin into a lone untapped Freebooter to race Smaug."},
+{"case": "R011C004", "answer": {"land": null, "cast": []}, "reason": "Opponent is at 1; hexproof-from-monocolored, warded 7/6 trampling Thorin plus Mauler attack for lethal through any blocks, so no spells needed."},
+{"case": "R011C005", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "12-power double-striking trampler against a 1/2 blocker and 3 life is lethal."}
+]

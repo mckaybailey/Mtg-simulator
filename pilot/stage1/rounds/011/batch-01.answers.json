@@ -1,0 +1,2 @@
+[{"case": "R011C001", "answer": {"blocks": []}, "reason": "Take 2 at 14 life; blocking with Hellkite risks a bargained Torch plus combat damage killing my main flying clock, and Freebooter's death only feeds them a Treasure."},
+{"case": "R011C002", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Magmatic Hellkite", "timing": "before", "target": "#113"}]}, "reason": "Momo-discounted Hellkite off Vantage, Cavern and Maelstrom (Clarion locks the Treasure) adds a 4/5 flier, pumps Momo for the attack and cuts their mana by stunning Blood Crypt's replacement."}]

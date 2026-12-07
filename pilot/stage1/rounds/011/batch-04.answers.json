@@ -1,0 +1,7 @@
+[
+{"case": "R011C016", "answer": {"attackers": [{"id": 132, "target": "opponent"}]}, "reason": "Opponent is tapped out; Zealot pressures and an Amalia block is a trade I welcome, while Biotech and Elves stay home."},
+{"case": "R011C017", "answer": {"attackers": []}, "reason": "Against Lizards I am the control deck; attacks only trade my outlet into their blockers and leave me open to Ingris-boosted swings."},
+{"case": "R011C018", "answer": {"attackers": []}, "reason": "Biotech would just bounce off Ingris; keep the engine home as a blocker."},
+{"case": "R011C019", "answer": {"blocks": [{"blocker": 43, "attacker": 116}]}, "reason": "Blocking Gev throws away Biotech, my combo engine; block Hired Claw so Biotech survives to wall the small Lizards."},
+{"case": "R011C020", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Put up blockers and mana now; next turn Pollinator mana enables five-mana Dirge to tutor Sackville and return Biotech plus Sackville. No attack."}
+]
