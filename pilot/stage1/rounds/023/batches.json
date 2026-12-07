@@ -1,0 +1,212 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/023/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/023/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R023C001",
+    "game": "jund-sacrifice|mono-black-aggro|3",
+    "key": "n42",
+    "hash": "12c7f309a22737171363e4562b782d20dcc464fd9329a5824f0cf3ed5f1176ce",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 27,
+       "name": "Forsaken Miner",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R023C002",
+    "game": "jund-sacrifice|mono-green-landfall|0",
+    "key": "n41",
+    "hash": "99ff941edbe90d4cb51e7f6fe35ffa4b43136461862883760c3468392b525a14",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 81,
+       "name": "Sazh's Chocobo",
+       "attacking": "you"
+      },
+      {
+       "id": 118,
+       "name": "Forest",
+       "attacking": "you"
+      },
+      {
+       "id": 98,
+       "name": "Icetill Explorer",
+       "attacking": "you"
+      },
+      {
+       "id": 116,
+       "name": "Forest",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Lively Dirge",
+     "Torch the Tower"
+    ]
+   },
+   {
+    "case": "R023C003",
+    "game": "jund-sacrifice|orzhov-lifegain|0",
+    "key": "n35",
+    "hash": "23b4525c5681462a956736bb1a15e43cff89d3f8b747291c38f759bd8817513b",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      43
+     ]
+    },
+    "hand": [
+     "Blood Crypt",
+     "Forest",
+     "Gene Pollinator"
+    ]
+   },
+   {
+    "case": "R023C004",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n40",
+    "hash": "3201ac74ee351bb51bd9bab233e23f71384ea4dc92083b320939db8a3d64a957",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      5,
+      43,
+      59,
+      2,
+      49
+     ]
+    },
+    "hand": []
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Mono-Black Aggro",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/023/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/023/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R023C005",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "n38",
+    "hash": "ad9a7ac8d19d020b52b701564802955b5261b09cec91510771652bba2d34a8c5",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "attackers": [
+      {
+       "id": 4,
+       "name": "Gene Pollinator",
+       "attacking": "you"
+      },
+      {
+       "id": 43,
+       "name": "Biotech Specialist",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Corpses of the Lost"
+    ]
+   },
+   {
+    "case": "R023C006",
+    "game": "jund-sacrifice|mono-black-aggro|4",
+    "key": "n44",
+    "hash": "a9b5c0bbebba0377104fe805395746fae40a05e991a456c61f8d6f7bccc1de3c",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "canAttack": [
+      91,
+      129,
+      122,
+      100,
+      166
+     ]
+    },
+    "hand": [
+     "Bitter Triumph"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/023/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/023/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R023C007",
+    "game": "jund-sacrifice|orzhov-lifegain|1",
+    "key": "n36",
+    "hash": "87c5b77cee250f0b5506e94775cdc5a8ecab8a2d5a0448321ca9488c6effd5c3",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "canAttack": [
+      23,
+      21,
+      37,
+      33
+     ]
+    },
+    "hand": []
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Rakdos Lizards",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/023/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/023/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R023C008",
+    "game": "jund-sacrifice|rakdos-lizards|3",
+    "key": "n42",
+    "hash": "799ac7dc7cd22d3d581954e5aa97509a3da26b0368e7bff40240906812c194dc",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Rakdos Lizards",
+    "context": {
+     "canAttack": [
+      41,
+      6,
+      46
+     ]
+    },
+    "hand": [
+     "Flamecache Gecko"
+    ]
+   }
+  ]
+ }
+]

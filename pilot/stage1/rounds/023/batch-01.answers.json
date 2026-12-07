@@ -1,0 +1,6 @@
+[
+{"case": "R023C001", "answer": {"blocks": [{"blocker": 107, "attacker": 27}]}, "reason": "Chump with Freebooter: take no damage and get a third Treasure so next turn's Smaug trigger (3) plus 4 flying is lethal on 7."},
+{"case": "R023C002", "answer": {"blocks": [{"blocker": 43, "attacker": 81}]}, "reason": "16 power incoming including a trampling 10/11 against my 5 life; no line survives, so block the biggest attacker."},
+{"case": "R023C003", "answer": {"attackers": []}, "reason": "A 1/3 into Haliya and untapped blockers does nothing against 46 life; keep it home as a blocker."},
+{"case": "R023C004", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 59, "target": "opponent"}, {"id": 43, "target": "opponent"}, {"id": 5, "target": "opponent"}, {"id": 2, "target": "opponent"}]}, "reason": "Only Liliana can block; Smaug's trigger (after saccing Freebooters for Treasures), combat and Biotech pings from saccing Treasures/Pollinators far exceed 13."}
+]
