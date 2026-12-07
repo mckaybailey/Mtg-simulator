@@ -1,0 +1,11 @@
+[
+{"case": "R001C294", "answer": {"action": "mulligan"}, "reason": "Five lands with only Freebooter and Pursuit; the guide says mulligan five-landers."},
+{"case": "R001C295", "answer": {"action": "keep"}, "reason": "Two lands covering Biotech's colours, a two-drop engine, Hex and Pursuits that grind well against a slow interactive deck."},
+{"case": "R001C296", "answer": {"action": "keep"}, "reason": "Two lands, one-drop fodder, both two-drop engines, Hex and a Saga: an ideal curve."},
+{"case": "R001C297", "answer": {"action": "keep"}, "reason": "Two lands plus two Pollinators for mana, Biotech and Sackville engine, Torch for interaction."},
+{"case": "R001C298", "answer": {"action": "keep"}, "reason": "Two black lands on the draw with Pollinator, Pursuit and cheap removal; Pursuit grinds against Uldaros."},
+{"case": "R001C299", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Use Starting Town while it enters untapped to cast Pollinator turn one; Swamp plus Town cast Pursuit next turn."},
+{"case": "R001C301", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Verge for R and Starting Town for G cast Biotech on curve for 1 life, saving Blood Crypt for next turn's Saga."},
+{"case": "R001C302", "answer": {"action": "keep", "bottom": ["Stir Up Trouble"]}, "reason": "Three lands, Pollinator, Zealot and Dirge is a fine six; Stir Up Trouble has few targets against control."},
+{"case": "R001C303", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Marsh casts Pollinator turn one; second Marsh next turn enables Zealot or Pursuit, Crypt then Biotech."}
+]
