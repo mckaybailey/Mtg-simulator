@@ -7,7 +7,10 @@ recorded, none answered, nothing stopped) and checks, game by game:
 2. the snapshot file is the baseline's, byte for byte;
 3. the driver's close flag agrees with the probe's ``close_spot`` (tools/probe/make_cases.py) on
    every decision of the pilot's kinds, with close_spot's mulligan clause that reads Forge's own
-   choice left out (the driver decides before Forge's choice is known).
+   choice left out (the driver decides before Forge's choice is known);
+4. with --replay: replayed again with every close decision answered by Forge's own choice in the
+   baseline snapshots (all answers given at once, keyed and hashed as the dry run recorded them),
+   the record is still the baseline's and no answer fell back.
 
 Usage: python3 tools/llm_pilot/crosscheck.py runs/probe-b3/* --out runs/pilot-crosscheck
 """
@@ -41,6 +44,7 @@ def main(argv=None):
     ap.add_argument("runs", nargs="+")
     ap.add_argument("--out", required=True)
     ap.add_argument("--workers", type=int, default=None)
+    ap.add_argument("--replay", action="store_true", help="also replay with Forge's choices as answers")
     args = ap.parse_args(argv)
     from make_cases import Cards
     from mtgsim.forge import find_install
@@ -99,7 +103,44 @@ def main(argv=None):
                 disagree.append((gid, e["key"], e["kind"], "driver %s, close_spot %s" % (e["close"], py)))
         per_game_close.append(close)
     n = len(results)
-    print("%d games: result identical %d, snapshots identical %d" % (n, same_result, same_snap))
+    print("%d games: result identical %d, snapshots identical %d" % (n, same_result, same_snap), flush=True)
+    replay_same, replay_fb, replay_bad, skipped = 0, 0, [], []
+    if args.replay:
+        from tools.llm_pilot.payload import forge_payload
+        (out / "answers").mkdir(exist_ok=True)
+        rjobs = {}
+        for (run, gid), (job, res) in results.items():
+            old = Path(run) / "snapshots" / job.meta["snap"]
+            if old.read_bytes() != Path(job.snap_path).read_bytes():
+                skipped.append(gid)  # the game does not replay even without answers (a clock-dependent decision)
+                continue
+            by_key = {decision_key(d): d for d in [json.loads(l) for l in open(old)][1:]}
+            lines = ["%s\t%s\t%s" % (e["key"], e["hash"], forge_payload(by_key[e["key"]]))
+                     for e in res["pilot"]["decisions"] if e["close"] and e["key"] in by_key]
+            path = out / "answers" / (Path(run).name + "__" + job.meta["snap"].replace(".jsonl", ".tsv"))
+            path.write_text("".join(l + "\n" for l in lines))
+            rjobs.setdefault(run, []).append(Job(id=job.id, seed=job.seed, decks=job.decks, decide=job.decide,
+                                                 answers_path=str(path), meta=job.meta))
+        replayed = {}
+        for run, js in rjobs.items():
+            run_jobs(find_install(), js, lambda j, r: replayed.__setitem__((j.meta["run"], j.id), r),
+                     workers=args.workers, log_dir=out / "logs", profile_dir=Path(run) / "ai")
+        for key, res in replayed.items():
+            rec = base[key]
+            if (res.get("status"), res.get("winner"), res.get("turns"), res.get("players")) == \
+                    (rec["status"], rec["winner_seat"], rec["turns"], rec["players"]):
+                replay_same += 1
+            else:
+                replay_bad.append((key[1], res.get("status"), (res.get("pilot") or {}).get("diverged")))
+            fbs = [e for e in (res.get("pilot") or {}).get("decisions", []) if e["fallbacks"]]
+            replay_fb += len(fbs)
+            for e in fbs[:3]:
+                replay_bad.append((key[1], e["key"], e["fallbacks"]))
+    if args.replay:
+        print("replay with Forge's choices as answers: %d of %d identical, %d decisions with a fallback; "
+              "not replayed (dry run already differs): %s" % (replay_same, n - len(skipped), replay_fb, skipped))
+        for b in replay_bad[:20]:
+            print("  ", *b)
     print("close flag agrees on %d decisions %s; disagrees on %d" % (sum(agree.values()), dict(agree), len(disagree)))
     for d in disagree[:20]:
         print("  ", *d)
@@ -109,8 +150,10 @@ def main(argv=None):
               % (sum(per_game_close) / n, per_game_close[n // 2], per_game_close[int(n * 0.9)]))
     (out / "summary.json").write_text(json.dumps({
         "games": n, "result_identical": same_result, "snapshots_identical": same_snap,
-        "agree": dict(agree), "disagree": disagree}, indent=1) + "\n")
-    return 0 if same_result == n and same_snap == n and not disagree else 1
+        "agree": dict(agree), "disagree": disagree, "replay_identical": replay_same if args.replay else None,
+        "replay_problems": replay_bad}, indent=1) + "\n")
+    ok = same_result == n and same_snap == n and not disagree and (not args.replay or (replay_same == n - len(skipped) and not replay_bad))
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

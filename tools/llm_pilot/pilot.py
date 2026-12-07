@@ -36,6 +36,8 @@ Commands (``python3 tools/llm_pilot/pilot.py CMD ...``):
         parse to decisions.jsonl. Prints the batches still to be (re)asked.
     status RUN
         Games finished and pending, decisions answered, fallbacks, and the next command.
+    compare RUN
+        The finished games against the baseline's records (the replay test).
     enforcement RUN
         After an --oracle alt run: whether every answer was carried out as given, or fell back with a reason.
 """
@@ -725,6 +727,28 @@ def cmd_enforcement(args):
     return 1 if problems else 0
 
 
+def cmd_compare(args):
+    """The finished games against the baseline run's records (the replay test: every one must be identical)."""
+    run = Path(args.run)
+    config = load_config(run)
+    if not config.get("baseline"):
+        sys.exit("compare needs a run planned with --baseline")
+    base = {r["id"]: r for r in read_jsonl(Path(config["baseline"]) / "games.jsonl")}
+    fields = ("status", "winner_seat", "first_seat", "turns", "end_reason", "players")
+    same, differ = 0, []
+    for gid, rec in sorted(finished(run).items()):
+        b = base.get(gid)
+        bad = [f for f in fields if b is None or rec.get(f) != b.get(f)]
+        if bad:
+            differ.append((gid, rec["status"], bad))
+        else:
+            same += 1
+    print("%d finished games identical to the baseline, %d differ" % (same, len(differ)))
+    for d in differ[:30]:
+        print("  %s (status %s): %s" % d)
+    return 1 if differ else 0
+
+
 def carried_out(kind, payload, d):
     """Whether the snapshot's record of what happened matches the payload; (ok, reason)."""
     fo = d.get("forge") or {}
@@ -797,6 +821,8 @@ def main(argv=None):
     p.add_argument("run")
     p = sub.add_parser("enforcement")
     p.add_argument("run")
+    p = sub.add_parser("compare")
+    p.add_argument("run")
     args = ap.parse_args(argv)
     if args.cmd == "plan":
         for k in args.kinds.split(","):
@@ -810,7 +836,7 @@ def main(argv=None):
             ap.error("plan needs --baseline, or --meta with --deck")
         return 0
     return {"round": cmd_round, "collect": cmd_collect, "prompt": cmd_prompt, "status": cmd_status,
-            "enforcement": cmd_enforcement}[args.cmd](args) or 0
+            "enforcement": cmd_enforcement, "compare": cmd_compare}[args.cmd](args) or 0
 
 
 if __name__ == "__main__":

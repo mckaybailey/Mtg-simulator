@@ -3425,7 +3425,7 @@ public final class ForgeBridge {
         }
 
         /** A mulligan decision of a deciding seat (taken in mulliganKeepHand, as the tracker's comes too late). */
-        Order onMulligan(final Player p, final int seat, final Player firstPlayer, final int cardsToReturn) {
+        Order onMulligan(final Player p, final int seat, final boolean onThePlay, final int cardsToReturn) {
             if (stop) {
                 return null;
             }
@@ -3443,7 +3443,7 @@ public final class ForgeBridge {
                     + ",\"deck\":" + quote(seat < deckNames.size() ? deckNames.get(seat) : null)
                     + ",\"opponentDeck\":" + quote(opponentDeck)
                     + ",\"state\":" + tracker.stateJson(p)
-                    + ",\"context\":{\"mulligansSoFar\":" + cardsToReturn + ",\"onThePlay\":" + (firstPlayer == p) + "}}";
+                    + ",\"context\":{\"mulligansSoFar\":" + cardsToReturn + ",\"onThePlay\":" + onThePlay + "}}";
             final String payload = decide(key, "mulligan", seat, line, close);
             if (payload == null) {
                 return null;
@@ -3655,6 +3655,7 @@ public final class ForgeBridge {
         private final Pilot pilot;
         private final int seat;
         private static Method chooseFromList;
+        private boolean insideKeep = false;
 
         PilotController(final Game game, final Player p, final LobbyPlayer lp, final Pilot pilot, final int seat) {
             super(game, p, lp);
@@ -3662,20 +3663,38 @@ public final class ForgeBridge {
             this.seat = seat;
         }
 
+        /*
+         * Mulligans. In this Forge the London bottoming happens inside mulligan(), right after the new seven are drawn
+         * and before the next keep question (LondonMulligan.mulliganDraw calls tuckCardsViaMulligan). So the first
+         * hand's decision (key m<seat>.0) is taken in mulliganKeepHand, and every later one (m<seat>.<k>: which k cards
+         * go to the bottom, then keep or mulligan) when its tuck is asked for, with the seven-card hand: the state the
+         * tracker's mulligan snapshot also shows. Its keep-or-mulligan half is then returned by mulliganKeepHand.
+         */
         @Override
         public boolean mulliganKeepHand(final Player firstPlayer, final int cardsToReturn) {
             if (pilot.halt()) {
                 return true;
             }
-            final boolean forge = super.mulliganKeepHand(firstPlayer, cardsToReturn);
+            // Forge's own keep rule may judge the hand with tuckCardsViaMulligan: no answer may apply inside it.
+            insideKeep = true;
+            final boolean forge;
+            try {
+                forge = super.mulliganKeepHand(firstPlayer, cardsToReturn);
+            } finally {
+                insideKeep = false;
+            }
             if (!pilot.decides(seat, "mulligan")) {
                 return forge;
             }
-            final Pilot.Order o = pilot.onMulligan(player, seat, firstPlayer, cardsToReturn);
+            if (cardsToReturn > 0) {
+                final Pilot.Order o = pilot.mulligan[seat]; // taken when the cards were bottomed
+                pilot.mulligan[seat] = null;
+                return o == null ? forge : o.keep;
+            }
+            final Pilot.Order o = pilot.onMulligan(player, seat, firstPlayer == player, cardsToReturn);
             if (pilot.halt()) {
                 return true;
             }
-            pilot.mulligan[seat] = o;
             return o == null ? forge : o.keep;
         }
 
@@ -3684,14 +3703,17 @@ public final class ForgeBridge {
                                                                        final int cardsToReturn) {
             final List<Card> before = new ArrayList<>(player.getCardsIn(ZoneType.Hand));
             final forge.game.card.CardCollectionView forge = super.tuckCardsViaMulligan(hand, cardsToReturn);
-            final Pilot.Order o = pilot.mulligan[seat];
-            if (o == null || pilot.stop) {
+            if (insideKeep || cardsToReturn <= 0 || pilot.halt() || !pilot.decides(seat, "mulligan")) {
                 return forge;
             }
+            final Pilot.Order o = pilot.onMulligan(player, seat, player.getGame().getStartingPlayer() == player,
+                    cardsToReturn);
+            pilot.mulligan[seat] = o;
+            if (pilot.halt() || o == null || !o.keep) {
+                return forge; // a mulligan: this hand goes back whatever is bottomed
+            }
             if (o.bottom == null) {
-                if (cardsToReturn > 0) {
-                    o.fallback("keep without the cards to bottom: Forge chose them");
-                }
+                o.fallback("keep without the cards to bottom: Forge chose them");
                 return forge;
             }
             final List<String> forgeNames = new ArrayList<>();
@@ -4229,3 +4251,4 @@ public final class ForgeBridge {
         return sb.append('"').toString();
     }
 }
+

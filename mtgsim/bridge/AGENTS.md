@@ -171,8 +171,14 @@ Without it nothing below runs and the job line, the controllers and every record
   makes its own. Seats not in `decide=` pass everything to Forge. Monte Carlo settings still apply.
 - **Decisions.** Snapshots are always on (the tracker's own, as with `snap=`). Every `main`,
   `attack`, `block`, `endstep` and `counter` snapshot of a deciding seat is a decision keyed `n<N>`
-  (the snapshot's `n`); mulligans are taken in `mulliganKeepHand` (the tracker's come too late) and
-  keyed `m<seat>.<mulligans so far>`, with a line in the snapshot format whose `n` is that key. Each
+  (the snapshot's `n`); mulligans are keyed `m<seat>.<mulligans so far>`, with a line in the snapshot
+  format whose `n` is that key (the tracker's mulligan snapshots come too late). The first hand's is
+  taken in `mulliganKeepHand`. In this Forge the London bottoming happens inside `mulligan()`, right
+  after the new seven are drawn and before the next keep question (`LondonMulligan.mulliganDraw`), so
+  every later one (which cards go to the bottom, then keep or mulligan) is taken in
+  `tuckCardsViaMulligan`, with the seven-card hand the tracker's snapshot also shows; the next
+  `mulliganKeepHand` returns its keep half. Forge's own keep rule may call the tuck method to judge a
+  hand; no answer applies inside it. Each
   decision's hash is the SHA-256 of its line (the snapshot line without `forge`).
 - **Close filter** (`Pilot.isClose`, the probe's `close_spot` without its clause that reads Forge's
   choice): mulligan = 2 or 5 lands in hand, or after a mulligan; main = turn 2 or later and two or more
@@ -190,7 +196,8 @@ Without it nothing below runs and the job line, the controllers and every record
   `diverged` replaces `ok`. `dry=1` never stops: every decision is recorded with its close flag and
   hash (the cross-check and decision counts).
 - **Carrying out an answer.** Forge always decides first, so an answer equal to Forge's choice changes
-  nothing, not even the random stream. Mulligan: keep/mulligan; the bottom cards by name. Attack and
+  nothing, not even the random stream. Mulligan: keep/mulligan; the bottom cards by name (an answer
+  of "mulligan" after a mulligan leaves the bottoming to Forge, as that hand goes back anyway). Attack and
   block: Forge's declaration is replaced by the answer's (`CombatUtil.canAttack` / `canBlock` per
   item; an illegal item is left out), and Forge's is restored if `validateAttackers` /
   `validateBlocks` rejects the whole. Main (own turn, first main phase to cleanup) and endstep (that
