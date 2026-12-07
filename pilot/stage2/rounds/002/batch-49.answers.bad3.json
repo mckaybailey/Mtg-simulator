@@ -1,0 +1,11 @@
+[
+{"case": "R002C422", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Crypt R + Marsh G casts Biotech on curve, making a Lander for later drains."},
+{"case": "R002C423", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Town untapped while early; Sackville eats the Treasure for a card, a new Treasure and a drain, Pollinator adds fodder/fixing."},
+{"case": "R002C424", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh into the ideal one-drop fodder, setting up Sackville next turn; hold Hex for their creatures."},
+{"case": "R002C425", "answer": {"action": "mulligan"}, "reason": "Five lands and only two spells, no engine; the guide says mulligan five-landers."},
+{"case": "R002C426", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator fixing, Biotech engine and two Zealots; a functional curve on the draw."},
+{"case": "R002C428", "answer": {"action": "mulligan"}, "reason": "Only one land among the six kept cards; one-landers are a mulligan even at six."},
+{"case": "R002C429", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Town is untapped early; turn-one Pollinator lets me cast Zealot plus Freebooter next turn by tapping the new creature."},
+{"case": "R002C430", "answer": {"action": "mulligan"}, "reason": "Five lands with only Sackville and Stir Up, no fodder; guide says mulligan five-landers."},
+{"case": "R002C431", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit on turn two starts the Clue stream, giving Sackville fodder next turn and a grind plan versus lifegain."}
+]

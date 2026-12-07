@@ -1,0 +1,11 @@
+[
+{"case": "R002C422", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now and gives G with Blood Crypt's R for Biotech, the engine plus a Lander."},
+{"case": "R002C423", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Town enters untapped this turn; Pollinator off Marsh, Sackville off Swamp+Town sacrificing the Treasure to draw and replace it."},
+{"case": "R002C424", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Fastlands untapped early; Freebooter is the ideal fodder for a turn-2 Sackville."},
+{"case": "R002C425", "answer": {"action": "mulligan"}, "reason": "Five lands with only Torch and Zealot; guide says mulligan five-landers."},
+{"case": "R002C426", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Pollinator, Biotech and two Zealots: a good curve."},
+{"case": "R002C427", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "No red source in hand; Pollinator turn 1 makes the R for Biotech next turn."},
+{"case": "R002C428", "answer": {"action": "mulligan"}, "reason": "One-lander at six; guide says mulligan one-landers."},
+{"case": "R002C429", "answer": {"land": "Starting Town", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Use Starting Town while it enters untapped for a turn-1 Freebooter, save Blood Crypt for next turn's Zealot."},
+{"case": "R002C431", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "No fodder for Sackville yet; Pursuit starts making Clues to feed Sackville and Stir Up later."}
+]
