@@ -1,0 +1,12 @@
+[
+{"case": "R002C222", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh for the one-drop fodder; Torch stays in hand for Momo or Conqueror once a red land is down."},
+{"case": "R002C223", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh G plus Mountain R cast Biotech, so Crypt can enter tapped for free and Starting Town stays for an untapped 4-mana turn next."},
+{"case": "R002C224", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Marsh G and Town R (1 life) cast Biotech, then Pollinator tapping Biotech makes B for Freebooter; develops engine and fodder."},
+{"case": "R002C225", "answer": {"action": "keep"}, "reason": "Two lands plus Elves, a one-drop and both engine two-drops on the draw is a strong keep."},
+{"case": "R002C226", "answer": {"land": "Forest", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Free untapped Forest for the turn-one Pollinator, saving shocks for later turns."},
+{"case": "R002C227", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#47"}]}, "reason": "Marsh enters untapped; Pursuit makes a Clue to bargain so Torch deals 3 and exiles the double-striking Axe-equipped Dain's Company."},
+{"case": "R002C228", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator, cheap fodder and blockers, Zealot and Torch is a fine keep against aggro on the draw."},
+{"case": "R002C229", "answer": {"land": "Stomping Ground", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Shock in for Elves to ramp into Biotech plus more next turn while Crypt can come in tapped."},
+{"case": "R002C230", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Freebooter is ideal fodder for a turn-two Sackville and a chump blocker against Dwarves."},
+{"case": "R002C231", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh and a one-drop fodder; hold Hex for their first cheap threat."}
+]

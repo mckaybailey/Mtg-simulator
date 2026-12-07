@@ -1,0 +1,11 @@
+[
+{"case": "R002C001", "answer": {"land": "Castle Doom", "cast": [{"card": "The Mind Stone", "timing": "before", "target": null}]}, "reason": "Mind Stone ramps into Synthesizer plus another play or Battlefront next turn; no attack."},
+{"case": "R002C002", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Cryogen Relic", "timing": "before", "target": null}]}, "reason": "Verge enters untapped and makes U with Plains; Relic is the only 2-drop and draws a card, Fountain saved for later."},
+{"case": "R002C003", "answer": {"land": "Petrified Hamlet", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Deploy Synthesizer first so later Snare/Starcage/Fire Crystal make Constructs; Starcage now only trades for a 1/1 and a Clue while exiling my Candy Trail."},
+{"case": "R002C004", "answer": {"action": "keep", "bottom": ["Repurposing Bay"]}, "reason": "Three lands with Relic, Sawblades and Bay is a functional six; the second Bay is redundant."},
+{"case": "R002C005", "answer": {"action": "keep", "bottom": ["Hallowed Fountain"]}, "reason": "Three lands on the draw with two Synthesizers (the second makes a Construct) and Snare is a solid six."},
+{"case": "R002C006", "answer": {"land": "Island", "cast": [{"card": "The Mind Stone", "timing": "before", "target": null}]}, "reason": "Island enables Verge's blue; Mind Stone ramps to Battlefront next turn."},
+{"case": "R002C007", "answer": {"land": "Castle Doom", "cast": [{"card": "The Mind Stone", "timing": "before", "target": null}]}, "reason": "Mind Stone ramps so next turn I can play Synthesizer with mana to spare and follow with Snare for a Construct."},
+{"case": "R002C008", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Relic, Starcage, Erode and Battlefront; Starcage is strong against Jund."},
+{"case": "R002C009", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Relic, Net, Snare, Bay and Battlefront is a fine curve."}
+]

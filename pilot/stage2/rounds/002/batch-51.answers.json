@@ -1,0 +1,9 @@
+[
+{"case": "R002C442", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Verge makes R off Stomping Ground (a Mountain), so Biotech comes down for free and Starting Town is saved for next turn."},
+{"case": "R002C443", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; a 3/2 Zealot blocks Master of Barbs and is the sac outlet, and Freebooter stays as a blocker."},
+{"case": "R002C444", "answer": {"action": "keep", "bottom": ["Lively Dirge", "Obsessive Pursuit"]}, "reason": "Going to four is hopeless against aggro; keep the cheapest creatures and hope to draw a black land."},
+{"case": "R002C445", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville eats Freebooter for a card and two Treasures, ramping next turn; Torch is saved for a better Lizard than Vinelasher."},
+{"case": "R002C446", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Develop the 3/2 outlet on curve; Torch is held for Gev or Master of Barbs."},
+{"case": "R002C447", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Two fodder bodies now let next turn reach 4 mana for Zealot plus Sackville eating Freebooter."},
+{"case": "R002C448", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Town's colour for 1 life plus Thornspire R casts Biotech, a 1/3 blocker against Master of Barbs and Hired Claw; the shocks can come in tapped later."}
+]

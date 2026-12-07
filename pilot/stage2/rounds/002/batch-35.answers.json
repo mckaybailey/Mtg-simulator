@@ -1,0 +1,12 @@
+[
+{"case": "R002C282", "answer": {"action": "keep"}, "reason": "Two lands plus Elves and Pollinator for mana, Biotech and Zealot engines; a fine curve on the draw."},
+{"case": "R002C283", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Elves ramps into Pursuit plus Pollinator next turn with Starting Town still untapped."},
+{"case": "R002C284", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands with Smaug, Saga and Torch is a playable six; Dirge with an empty graveyard is the weakest card."},
+{"case": "R002C285", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Verge gives R for free and Marsh gives G for Biotech; keep Starting Town for turn three while it still enters untapped."},
+{"case": "R002C286", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Stomping Ground R plus Marsh G casts the engine on curve."},
+{"case": "R002C287", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Verge enters untapped without life cost; Biotech and its Lander set up Sackville next turn for drain plus card."},
+{"case": "R002C288", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Pay 2 for an untapped Stomping Ground to land the engine; next turn Blazemire Verge makes R/B for Sackville on the Lander. Attack with Freebooter."},
+{"case": "R002C289", "answer": {"action": "keep", "bottom": ["Overgrown Tomb", "Thornspire Verge"]}, "reason": "Blood Crypt and Marsh cast a 1-2-2 curve of Freebooter, Biotech and Sackville; keep the spells on five."},
+{"case": "R002C290", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Two lands plus Pollinator and a cheap fodder-into-Sackville curve; the three-mana Saga is the least needed."},
+{"case": "R002C291", "answer": {"action": "mulligan"}, "reason": "One land plus Elves with Smaug and Dirge is a one-lander the guide says to mulligan, against a deck that punishes stumbling."}
+]

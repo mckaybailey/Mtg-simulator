@@ -1,0 +1,10 @@
+[
+{"case": "R002C078", "answer": {"land": "Island", "cast": []}, "reason": "Opponent has no creatures; attack with Beavers and hold up Wasp, Nay or Hex on their turn."},
+{"case": "R002C079", "answer": {"land": "Swamp", "cast": [{"card": "Dream Beavers", "timing": "before", "target": "opponent"}]}, "reason": "One-mana flyer on turn 1 sets up a turn-3 ninjutsu Kaito; Swamp enables Gloomlake Verge's black later."},
+{"case": "R002C080", "answer": {"action": "mulligan"}, "reason": "Six lands and two spells floods badly against a fast sacrifice deck."},
+{"case": "R002C081", "answer": {"land": "Gloomlake Verge", "cast": []}, "reason": "Only blue source; hold Spell Snare or Yuriko for their many two-drops."},
+{"case": "R002C082", "answer": {"land": "Island", "cast": [{"card": "Dream Beavers", "timing": "before", "target": "opponent"}, {"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "No board yet and Freebooter isn't worth Drowner; deploy two flyers for pressure (Sheriff can't hit the Pirate anyway)."},
+{"case": "R002C083", "answer": {"land": "Hidden Lair", "cast": []}, "reason": "Lair taps for colours with a Swamp out at no life cost; attack with Beavers and hold Drowner or Bitter Triumph open."},
+{"case": "R002C084", "answer": {"action": "keep", "bottom": ["Kaito, Bane of Nightmares"]}, "reason": "Three lands with Beavers, Snare and Curiosity; on the draw value Curiosity over Kaito."},
+{"case": "R002C085", "answer": {"land": "Swamp", "cast": []}, "reason": "Swamp enables Requiting Hex on their turn and Gloomlake Verge's black later; nothing to cast proactively."}
+]

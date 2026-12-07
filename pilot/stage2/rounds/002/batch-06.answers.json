@@ -1,0 +1,12 @@
+[
+{"case": "R002C044", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Passage as Plains (pay 2) casts turn-1 Momo; Cavern next turn covers Voice or a discounted Dragon."},
+{"case": "R002C045", "answer": {"action": "keep", "bottom": ["Maelstrom of the Spirit Dragon"]}, "reason": "Three good lands plus Voice, Nova and Smaug is a fine six on the draw; Maelstrom is the weakest land."},
+{"case": "R002C046", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Verge makes W for Momo now; Maelstrom next turn casts discounted Clarion Conqueror."},
+{"case": "R002C047", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Untapped Foundry casts Momo and turns on Verge's red for a discounted Clarion or Nova next turn."},
+{"case": "R002C048", "answer": {"land": "Maelstrom of the Spirit Dragon", "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Discounted Clarion on turn 2 shuts off Jund's Pollinators, Clues, Treasures and Landers; Momo grows and attacks; Passage next turn enables Hellkite."},
+{"case": "R002C049", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Passage as Plains plus Maelstrom's colourless casts Voice now; Mountain and Burst for the Pollinator next turn uses mana better."},
+{"case": "R002C050", "answer": {"land": "Inspiring Vantage", "cast": []}, "reason": "Play Vantages early while they enter untapped; no target for Burst yet, hold it."},
+{"case": "R002C051", "answer": {"action": "mulligan"}, "reason": "Two lands with no red for Sarkhan or Burst and a hand of four- and six-drops is too slow."},
+{"case": "R002C052", "answer": {"action": "mulligan"}, "reason": "Five lands and two spells floods out; the guide ships 5+ landers on seven."},
+{"case": "R002C053", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped now; turn-1 Momo sets up discounted Clarion next turn."}
+]

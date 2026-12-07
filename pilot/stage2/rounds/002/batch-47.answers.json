@@ -1,0 +1,12 @@
+[
+{"case": "R002C402", "answer": {"land": "Starting Town", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped early and gives B for a turn-1 Freebooter; Thornspire Verge next turn plus Town makes R and G for Biotech."},
+{"case": "R002C403", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Requiting Hex", "timing": "before", "target": "#2"}]}, "reason": "Killing the mana elf on turn 1 stops the landfall deck ramping into Hydra or Icetill on turn 2."},
+{"case": "R002C404", "answer": {"action": "keep"}, "reason": "Two lands plus Llanowar Elves and Pollinator for mana, with Pursuit, the Saga and Torch: a fine curve on the draw."},
+{"case": "R002C405", "answer": {"action": "keep", "bottom": ["Requiting Hex"]}, "reason": "Three lands, Pollinator, Biotech and Zealot make a good engine start; Hex is the least needed against Hydras it can't hit."},
+{"case": "R002C406", "answer": {"action": "keep"}, "reason": "Two lands including Starting Town on the draw, with Sackville, Zealots, Pursuit and the Saga: enough two-drops to keep."},
+{"case": "R002C407", "answer": {"action": "mulligan"}, "reason": "A one-lander. The guide says to mulligan these, even with Pollinator."},
+{"case": "R002C408", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "A second Biotech doubles the damage from each artifact sacrifice, and Pursuit adds a Clue to the Lander for fodder; I plan to attack with the first Biotech."},
+{"case": "R002C409", "answer": {"land": "Mountain", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech turns the two Clues into damage. Stir Up Trouble is saved for Hydra or Harmonizer rather than the Elves."},
+{"case": "R002C410", "answer": {"attackers": [{"id": 105, "target": "opponent"}]}, "reason": "If the Elves block, the trade kills their mana and leaves me a Treasure; if not, it deals 1 damage."},
+{"case": "R002C411", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit on turn 2 starts the stream of Clue fodder each upkeep; Crypt gives the B and Town the generic mana without costing life."}
+]

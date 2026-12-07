@@ -1,0 +1,2 @@
+[{"case": "R002C068", "answer": {"action": "keep"}, "reason": "On the draw, two cheap Dwarf carriers with both colours, and Dáin's Company digs for Equipment; a floody but functional seven beats a six."},
+{"case": "R002C069", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped only now; Mauler turn one so next turn the pre-game Axe equips for {1} and attacks for 6, with Lonely Mountain still untapped later thanks to Axe."}]

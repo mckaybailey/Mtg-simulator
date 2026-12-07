@@ -1,0 +1,12 @@
+[
+{"case": "R002C097", "answer": {"action": "keep", "bottom": ["Together as One"]}, "reason": "Three lands with blue and red, Tablet and cheap removal; Together as One is the guide's first card to bottom."},
+{"case": "R002C098", "answer": {"action": "keep", "bottom": ["Shattered Sanctum"]}, "reason": "Plenty of lands plus Tablet and Sear; Sanctum duplicates Godless Shrine's colors while Sundown Pass is the only red source."},
+{"case": "R002C099", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Take the tapped land now so Great Hall untaps next turn for an on-curve Tablet; save the lone Strategic Betrayal for Lively Dirge loops."},
+{"case": "R002C100", "answer": {"land": "Shattered Sanctum", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Sanctum enters untapped for free, giving exactly three mana for Tablet, the deck's engine, on an empty board."},
+{"case": "R002C101", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Nothing worth casting on two mana against an empty board; play the shock land tapped to save life and get blue for later."},
+{"case": "R002C102", "answer": {"action": "keep", "bottom": ["Plains"]}, "reason": "Three lands with blue and red, Tablet, Consult and a finisher is a fine six on the draw; Plains is the least useful land."},
+{"case": "R002C103", "answer": {"action": "keep", "bottom": ["Hallowed Fountain"]}, "reason": "Five lands with a sweeper and card draw beats going to five cards; drop the extra Fountain."},
+{"case": "R002C104", "answer": {"action": "keep", "bottom": ["Flashback"]}, "reason": "Three lands, Helix, Day of Judgment and Revelation cover the sacrifice deck; Flashback is the weakest card early."},
+{"case": "R002C105", "answer": {"land": "Stormcarved Coast", "cast": []}, "reason": "No black source for Betrayal or Defeat; play the tapped land now so Sundown Pass enters untapped next turn for Tablet."},
+{"case": "R002C106", "answer": {"land": "Great Hall of the Biblioplex", "cast": []}, "reason": "Play Great Hall and hold up Lightning Helix or No More Lies at instant speed for a better target than Llanowar Elves."}
+]

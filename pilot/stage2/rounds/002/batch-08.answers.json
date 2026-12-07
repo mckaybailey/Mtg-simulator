@@ -1,0 +1,12 @@
+[
+{"case": "R002C058", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped; a turn-1 Blade starts the artifact count for Kili's storied, then Kili or Company next turn."},
+{"case": "R002C059", "answer": {"action": "keep"}, "reason": "Two lands, Axe starts on battlefield so Lonely Mountain is untapped, Mauler with Axe is the dream start."},
+{"case": "R002C060", "answer": {"land": "Mountain", "cast": [{"card": "Lavaspur Boots", "timing": "before", "target": null}, {"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Cavern's colorless pays Boots, Mountain pays Mauler; equip Boots free onto the new Mauler for haste and attack with both."},
+{"case": "R002C061", "answer": {"action": "keep", "bottom": ["Thorin, Mountain-king"]}, "reason": "Three lands with both colours plus Dwalin and equipment is keepable; Thorin is the clunkiest card."},
+{"case": "R002C062", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "Lonely Mountain enters untapped with Collar out; Company develops a body and digs, saving Mauler plus free equips for next turn."},
+{"case": "R002C063", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}]}, "reason": "Lonely Mountain is untapped with Axe out and enables the Verges' red; add Blade before Dwalin to hone more equipment."},
+{"case": "R002C064", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}]}, "reason": "Verge for white now, Blade so Lonely Mountain enters untapped next turn for Kili."},
+{"case": "R002C065", "answer": {"action": "keep", "bottom": ["Lavaspur Boots"]}, "reason": "Three lands in both colours with Kili and equipment; going to five is worse, bottom the extra Boots."},
+{"case": "R002C066", "answer": {"attackers": [{"id": 57, "target": "opponent"}]}, "reason": "Beatdown: deathtouch-lifelink Mauler pressures; if Freebooter trades the Collar stays for the second Mauler."},
+{"case": "R002C067", "answer": {"action": "keep", "bottom": ["Cavern of Souls"]}, "reason": "Five lands plus Kili and Boots is weak but better than five cards; bottom Cavern, keeping Lonely Mountain for later Dwarf tokens."}
+]

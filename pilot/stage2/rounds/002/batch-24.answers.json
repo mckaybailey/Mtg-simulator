@@ -1,0 +1,12 @@
+[
+{"case": "R002C172", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped only now; it gives R so Biotech comes down with its Lander, then attack with Freebooter."},
+{"case": "R002C173", "answer": {"action": "keep", "bottom": ["Greedy Freebooter"]}, "reason": "One land, but Pollinators make mana off cheap permanents and going to five is worse; bottom the third Freebooter."},
+{"case": "R002C174", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Untapped Tomb casts Sackville, sacrificing Freebooter for a card and two Treasures to ramp into the Sagas."},
+{"case": "R002C175", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Last turn Starting Town is untapped; develop Pollinator and hold Torches since the opponent has no creatures."},
+{"case": "R002C176", "answer": {"land": "Blood Crypt", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Untapped Crypt plus Elves pays for Freebooter and Sackville, which can eat Freebooter for a card and two Treasures."},
+{"case": "R002C177", "answer": {"action": "keep"}, "reason": "Two lands plus Elves, one-drops and a Biotech engine; a fine keep on the draw."},
+{"case": "R002C178", "answer": {"land": "Stomping Ground", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Untapped Stomping Ground with Crypt casts Zealot to pressure an empty board, setting up Smaug next turn."},
+{"case": "R002C179", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Three lands with Freebooter, Biotech and Zealot; Torch has few targets against Azorius Artifacts."},
+{"case": "R002C180", "answer": {"action": "keep"}, "reason": "Two dual lands, three two-drops and a Saga; playable curve on the draw."},
+{"case": "R002C181", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Two lands with a one-drop and three two-drops; Torch is the weakest card in this matchup."}
+]

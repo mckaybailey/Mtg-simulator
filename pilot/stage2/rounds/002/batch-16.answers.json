@@ -1,0 +1,12 @@
+[
+{"case": "R002C111", "answer": {"land": "Forest", "cast": [{"card": "Environmental Scientist", "timing": "before", "target": null}]}, "reason": "Short on lands with Vraska and Garruk in hand; Scientist secures the next land drops and adds a body."},
+{"case": "R002C112", "answer": {"land": "Swamp", "cast": [{"card": "Simulacrum Shaper", "timing": "before", "target": null}]}, "reason": "Shaper ramps to five lands next turn for Cover-Up and gives a card when it dies; better than Duress now."},
+{"case": "R002C113", "answer": {"action": "keep", "bottom": ["Restless Cottage", "Professor Dellian Fel"]}, "reason": "Five cards with three lands in both colours plus Emeritus and Vraska is a fine keep after two mulligans."},
+{"case": "R002C114", "answer": {"action": "keep"}, "reason": "Two lands with both colours on the draw plus Dreadknight and Vraska as early plays; top-heavy but keepable."},
+{"case": "R002C115", "answer": {"action": "keep"}, "reason": "Five lands with both colours and Duress on the draw; flood risk is acceptable over a mulligan."},
+{"case": "R002C116", "answer": {"land": "Restless Cottage", "cast": []}, "reason": "Play the always-tapped Cottage now so Deathcap Glade enters untapped next turn for Vraska; nothing castable with one G."},
+{"case": "R002C117", "answer": {"land": "Swamp", "cast": [{"card": "Environmental Scientist", "timing": "before", "target": null}]}, "reason": "Swamp enables Verge's B without paying life; Scientist develops and keeps lands flowing."},
+{"case": "R002C118", "answer": {"land": "Wastewood Verge", "cast": [{"card": "Mosswood Dreadknight", "timing": "before", "target": null}]}, "reason": "Only green mana available; Dreadknight is the on-curve two-drop and rebuys itself as card draw."},
+{"case": "R002C119", "answer": {"action": "keep"}, "reason": "Five lands with both colours, Shaper and Duress on the draw is a solid keep."},
+{"case": "R002C120", "answer": {"action": "keep"}, "reason": "Five lands with both colours, Vraska and Charm on the draw; keepable."}
+]

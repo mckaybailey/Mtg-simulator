@@ -1,0 +1,12 @@
+[
+{"case": "R002C122", "answer": {"action": "keep", "bottom": ["Blazemire Verge"]}, "reason": "Three lands covering U/B/R plus Hex, evokable Deceit and Theorist is a fine six; the fourth land is the spare."},
+{"case": "R002C123", "answer": {"action": "keep"}, "reason": "Two dual lands on the draw with Cryomancer to bin Ajani/Deceit, Regrets to return it, and Triumph for removal."},
+{"case": "R002C124", "answer": {"action": "keep"}, "reason": "Two lands on the draw with cheap enablers (Ashling, impending Overlord, Cryomancer) and Theorist."},
+{"case": "R002C125", "answer": {"action": "mulligan"}, "reason": "No enabler, no removal, three Regrets with no target and a slow Ajani; too weak against a fast sacrifice deck."},
+{"case": "R002C126", "answer": {"action": "mulligan"}, "reason": "One-lander; guide says mulligan."},
+{"case": "R002C127", "answer": {"action": "keep", "bottom": ["Ajani Unrelenting"]}, "reason": "Two lands with Hex and Triumph removal, Deceit evoke and Spider-Man; Ajani is the least castable card."},
+{"case": "R002C128", "answer": {"action": "keep", "bottom": ["Ajani Unrelenting"]}, "reason": "Four good lands, Triumph and an Ajani to cast or bin; going to five is worse."},
+{"case": "R002C129", "answer": {"action": "keep", "bottom": ["Ajani Unrelenting"]}, "reason": "Two lands with Ashling, Deceit evoke and Theorist; Ajani needs RR the hand cannot make."},
+{"case": "R002C130", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#76"}]}, "reason": "Cryomancer digs and discards Ajani to set up Regrets next turn, stunning Llanowar Elves with the nonland discard."},
+{"case": "R002C131", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Ashling, Hex, Deceit and Theorist; enabler plus removal and payoff."}
+]

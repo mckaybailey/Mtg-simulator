@@ -1,0 +1,12 @@
+[
+{"case": "R002C292", "answer": {"land": "Overgrown Tomb", "cast": []}, "reason": "Biotech is uncastable this turn; play Tomb tapped for free so next turn Blood Crypt gives Biotech plus spare mana, and keep Sackville until there is fodder for its draw."},
+{"case": "R002C293", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three lands and the Zealot/Sackville/Biotech core at six; bottom the Saga, and draw a green source for Biotech."},
+{"case": "R002C294", "answer": {"action": "keep"}, "reason": "Two lands on the draw, with Pollinator for fixing, cheap engines and Torch; a fine curve."},
+{"case": "R002C295", "answer": {"action": "keep", "bottom": ["The Sackville-Bagginses"]}, "reason": "Two dual lands and both engines plus fodder; bottom the second legendary Sackville."},
+{"case": "R002C296", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh pays G for Pollinator, the two Pollinators make B and Town pays the rest of Zealot; this develops the board and keeps Sackville for fodder next turn."},
+{"case": "R002C297", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now and gives G, Verge gives R, so Biotech and its Lander come down without paying life."},
+{"case": "R002C298", "answer": {"action": "keep"}, "reason": "Two lands with Pollinator on the draw, two Zealots, Sackville and Dirge; a cheap, active hand."},
+{"case": "R002C299", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "A one-drop on turn 1 that is ideal fodder; Zealot follows next turn."},
+{"case": "R002C300", "answer": {"action": "mulligan"}, "reason": "A one-lander at six on the draw is too risky; the guide says to mulligan one-landers."},
+{"case": "R002C301", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator, Freebooters for fodder and Pursuit for the grind against Dimir."}
+]

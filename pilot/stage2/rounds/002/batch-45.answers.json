@@ -1,0 +1,12 @@
+[
+{"case": "R002C382", "answer": {"action": "mulligan"}, "reason": "Two lands with no green source makes Elves dead; only Freebooter is early, the rest are payoffs with no fodder or engine."},
+{"case": "R002C383", "answer": {"land": "Blood Crypt", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Freebooter off Marsh, then Crypt plus Pollinator tapping Freebooter pays for Pursuit, a removal-proof Clue engine against Izzet."},
+{"case": "R002C384", "answer": {"action": "keep"}, "reason": "Two dual lands, Pollinator for mana, fodder, Zealot and Pursuit: a functional curve on the draw."},
+{"case": "R002C385", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now and Starting Town still enters untapped next turn; Pursuit starts making Clues as fodder."},
+{"case": "R002C386", "answer": {"action": "mulligan"}, "reason": "The guide says to mulligan five-landers; only two spells will lose a grindy game to Izzet."},
+{"case": "R002C387", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Crypt for R and Town for G (1 life) cast Biotech, which brings a Lander and the key engine."},
+{"case": "R002C388", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Town untapped on turn 1 for Pollinator; next turn Tomb casts Freebooter and Town plus Pollinator tapping Freebooter casts Zealot."},
+{"case": "R002C389", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped only now; Stomping gives R and Marsh gives G for Biotech plus a Lander."},
+{"case": "R002C390", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh is untapped while I have few lands; Pursuit is a threat Izzet's burn can't touch, and Sackville on Freebooter follows next turn."},
+{"case": "R002C391", "answer": {"cast": [{"card": "Torch the Tower", "target": "#103"}]}, "reason": "Spare red mana at end of turn; Torch exiles Forsaken Miner so it can never recur, and Biotech still comes down next turn."}
+]

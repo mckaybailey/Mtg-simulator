@@ -1,0 +1,12 @@
+[
+{"case": "R002C312", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Marsh now while it is free; Pollinator is the turn-one artifact fodder and fixer."},
+{"case": "R002C313", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh early; Freebooter starts pressure on control and is ideal fodder, Pollinator follows next turn."},
+{"case": "R002C314", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh untapped gives G with Blood Crypt's R for the turn-two Biotech engine plus Lander."},
+{"case": "R002C315", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Pollinator, Biotech, Zealot and Torch; Pollinator fixes red."},
+{"case": "R002C316", "answer": {"action": "keep"}, "reason": "Two lands, one-drops, Biotech and Saga: a good curve on the draw."},
+{"case": "R002C317", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Use the mana on the two-drop engine piece to start pressure against control."},
+{"case": "R002C318", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Pursuit is a sweeper-proof threat vs control (B from Starting Town); Pollinator adds fodder and fixing, Mountain saved."},
+{"case": "R002C319", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Starting Town untapped while early; Pursuit is a non-creature engine that survives sweepers; attack with Freebooter."},
+{"case": "R002C320", "answer": {"action": "keep"}, "reason": "Two lands with black, cheap Zealots, Sackville and removal; fine on the draw."},
+{"case": "R002C321", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Verge makes R (Tomb is a Forest) without paying shock life; Tomb gives G for Biotech."}
+]

@@ -1,0 +1,11 @@
+[
+{"case": "R002C459", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Turn-one Vinelasher turns every later land drop into damage; Miners and Pursuer follow on the curve."},
+{"case": "R002C460", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Curve a creature first; save Hex for a Zealot or Biotech Specialist rather than a mana Pollinator."},
+{"case": "R002C461", "answer": {"attackers": [{"id": 100, "target": "opponent"}]}, "reason": "Miner beats a Freebooter block and cannot block anyway, so free damage."},
+{"case": "R002C462", "answer": {"action": "mulligan"}, "reason": "Five lands with only two threats floods an aggro deck; the guide mulligans 5+ landers."},
+{"case": "R002C463", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Develop a threat that pings on each land; killing Freebooter just hands them a Treasure."},
+{"case": "R002C464", "answer": {"land": "Swamp", "cast": []}, "reason": "No creature to cast and no target; play Swamp and hold instant removal for their threats."},
+{"case": "R002C465", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Deploy Miner and keep one mana up for Requiting Hex on their two-drop."},
+{"case": "R002C466", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Turn-one creature to start pressure; Hex and Relic come later."},
+{"case": "R002C467", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Add the 2/2 Miner with the remaining mana to keep pressure on an empty board."}
+]

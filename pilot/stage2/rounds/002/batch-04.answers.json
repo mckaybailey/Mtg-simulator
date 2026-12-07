@@ -1,0 +1,12 @@
+[
+{"case": "R002C024", "answer": {"action": "keep", "bottom": ["Momo, Friendly Flier"]}, "reason": "Three lands of both colours, Momo, Pixie and Erode; the second legendary Momo is the weakest card."},
+{"case": "R002C025", "answer": {"land": "Plains", "cast": [{"card": "Starfield Shepherd", "timing": "before", "target": null}]}, "reason": "Plains enables Verge blue and Bastion; warp Shepherd for {1}{W} to fetch Momo, setting up discounted fliers next turn."},
+{"case": "R002C026", "answer": {"action": "keep", "bottom": ["Starfield Shepherd"]}, "reason": "Three lands with Sage, Scholar and a Shepherd to warp for Momo; the second Shepherd is redundant."},
+{"case": "R002C027", "answer": {"action": "mulligan"}, "reason": "Zero lands is unkeepable even at five cards."},
+{"case": "R002C028", "answer": {"attackers": [{"id": 42, "target": "opponent"}]}, "reason": "Opponent has no fliers or untapped mana; free point of flying damage."},
+{"case": "R002C029", "answer": {"action": "keep", "bottom": ["Daydream"]}, "reason": "Three lands, Momo and Sage is a good start; Daydream has no warp target yet and is the weakest card."},
+{"case": "R002C030", "answer": {"action": "keep"}, "reason": "Two lands with Momo, Drum, Seam Rip and Erode: cheap plays on the draw, guide keeps two-landers with Momo plus Drum."},
+{"case": "R002C031", "answer": {"land": "Plains", "cast": [{"card": "Nurturing Pixie", "timing": "before", "target": null}]}, "reason": "Turn-one flier to start the clock; save Fountain to enter later and Erode for a real threat."},
+{"case": "R002C032", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Nurturing Pixie", "timing": "before", "target": null}]}, "reason": "Verge makes W untapped for a turn-one Pixie, which later taps for Drum to warp Shepherd for Momo; no life paid."},
+{"case": "R002C033", "answer": {"land": "Gleaming Bastion", "cast": [{"card": "Springleaf Drum", "timing": "after", "target": null}]}, "reason": "Bastion enters untapped with a basic; attack with Pixie first, then Drum so next turn's Fountain can enter tapped and still cast Scholar."}
+]

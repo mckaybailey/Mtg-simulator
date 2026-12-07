@@ -1,0 +1,12 @@
+[
+{"case": "R002C086", "answer": {"land": "Swamp", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}]}, "reason": "Edict is cleanest while Gene Pollinator is their only creature; uses mana now and keeps Charm for later threats."},
+{"case": "R002C087", "answer": {"cast": [{"card": "Requiting Hex", "target": "#41"}]}, "reason": "Biotech Specialist is a damage engine for their sacrifice plan; kill it at end step with spare mana."},
+{"case": "R002C088", "answer": {"action": "keep", "bottom": ["Emeritus of Ideation"]}, "reason": "Two lands on the draw with Duress, evoke Deceit and impending Overlord as early plays; Emeritus is the least needed."},
+{"case": "R002C089", "answer": {"action": "mulligan"}, "reason": "Two lands (one Cavern), two Uldaros, no real early play: guide says mulligan."},
+{"case": "R002C090", "answer": {"land": "Swamp", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#41"}]}, "reason": "Cryomancer with Cavern U loots Uldaros/Spider-Man into the yard and stuns Biotech, setting up Spider-Man copying Uldaros."},
+{"case": "R002C091", "answer": {"action": "mulligan"}, "reason": "One-lander; mulligan."},
+{"case": "R002C092", "answer": {"action": "keep"}, "reason": "Five lands but impending Overlord on turn 2 gives fuel and cards, Reef and Uldaros are threats; acceptable on the draw."},
+{"case": "R002C093", "answer": {"action": "keep"}, "reason": "Two dual lands on the draw with Duress, Triumph, impending Overlord and payoffs."},
+{"case": "R002C094", "answer": {"action": "keep"}, "reason": "Two lands on the draw with lots of cheap interaction (two Hex, Charm, Mercy) against a creature deck."},
+{"case": "R002C095", "answer": {"action": "mulligan"}, "reason": "One-lander on six; mulligan."}
+]

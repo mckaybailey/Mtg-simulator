@@ -1,0 +1,12 @@
+[
+{"case": "R002C182", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Use the second Marsh while it still enters untapped for Zealot; next turn Starting Town gives R for Biotech plus a spare mana."},
+{"case": "R002C183", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Opponent cannot counter yet; land the sweeper-proof Pursuit early to start Clues, attack with Freebooter."},
+{"case": "R002C184", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh for a one-drop; Freebooter starts pressure as the beatdown and is ideal fodder."},
+{"case": "R002C185", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Two colour-flexible lands with engines and Pursuit is a fine six on the draw; bottom the Saga first."},
+{"case": "R002C186", "answer": {"land": "Stomping Ground", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Shock in untapped and deploy the 3-power Zealot while the opponent has only one land and cannot counter."},
+{"case": "R002C187", "answer": {"action": "keep", "bottom": ["Requiting Hex"]}, "reason": "Three lands, a two-drop and Torch is keepable; Hex has almost no targets against Azorius Control."},
+{"case": "R002C188", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Town enters untapped now; Pursuit is a non-creature threat and opponent has only a Plains up, no counter."},
+{"case": "R002C189", "answer": {"action": "keep", "bottom": ["Smaug the Magnificent"]}, "reason": "Two lands with Zealot, Biotech, Sackville and Torch is a good six; bottom Smaug per guide."},
+{"case": "R002C190", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Crypt untapped gives R for Biotech, keeping Marsh to enter untapped next turn; Lander sets up Sackville next turn."},
+{"case": "R002C191", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Opponent has one land and cannot counter; land the key engine Biotech with its Lander now."}
+]

@@ -1,0 +1,6 @@
+[
+{"case": "R002C107", "answer": {"action": "keep", "bottom": ["Flashback"]}, "reason": "Three lands with all needed colours plus Defeat, counter and Revelation is a fine six; Flashback is the least useful early card."},
+{"case": "R002C108", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "No targets yet, so take the tapped land now and keep Foundry up for Firebending Lesson; shocks stay for turns that need untapped mana."},
+{"case": "R002C109", "answer": {"land": "Shattered Sanctum", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Sanctum enters untapped for three mana; Tablet on turn three ramps toward Defeat and Revelation, and Betrayal is poor against a cheap board."},
+{"case": "R002C110", "answer": {"land": "Mistrise Village", "cast": []}, "reason": "Mistrise enters untapped thanks to Steam Vents at no life cost; hold Consult the Star Charts to cast at the opponent's end step."}
+]

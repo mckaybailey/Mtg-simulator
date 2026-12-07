@@ -1,0 +1,12 @@
+[
+{"case": "R002C432", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now and casts Elves to ramp into Sackville plus Torch next turn."},
+{"case": "R002C433", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh is untapped only early; Zealot gives a 3/2 blocker against Mentor and a sac outlet."},
+{"case": "R002C434", "answer": {"action": "keep"}, "reason": "Two lands covering all colours on the draw, Biotech on turn 2 and Sackville follow-ups."},
+{"case": "R002C435", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Town is untapped early; Pollinator is a 1/2 blocker for Vinelasher and fixes mana for Zealot next turn."},
+{"case": "R002C436", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Use Town while it enters untapped; Zealot is the best blocker and outlet against an aggro deck."},
+{"case": "R002C437", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator fixing, two Torches and Zealot is a good hand against Lizards."},
+{"case": "R002C438", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands, Pollinator, Zealot and Hex are cheap plays against aggro; Dirge is the slowest card."},
+{"case": "R002C439", "answer": {"action": "keep", "bottom": ["Smaug the Magnificent"]}, "reason": "Two lands with turn-2 Biotech; going to five is worse than hoping to draw one of many black sources."},
+{"case": "R002C440", "answer": {"action": "keep", "bottom": ["Lively Dirge", "The Misty Mountains Cold"]}, "reason": "Keep two lands, Pollinator, Freebooter and Pursuit for a cheap curve."},
+{"case": "R002C441", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Biotech cannot be cast this turn (no R with G), so play Town while untapped and cast Pursuit; Blood Crypt next turn enables Biotech."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R002C362", "answer": {"action": "keep"}, "reason": "Two lands on the draw plus Pollinator fixing, Freebooter fodder and two-mana Pursuit; a functional curve."},
+{"case": "R002C363", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Four mana sources with Zealot, Torch and Pollinator for red; the slow Saga is the weakest card against prowess."},
+{"case": "R002C364", "answer": {"land": "Starting Town", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped only early; Elves turn one sets up Pursuit plus Freebooter next turn with Verge."},
+{"case": "R002C365", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Untapped shock enables Biotech now; its Lander fuels Stir Up Trouble on Show-Off next turn with a 2-damage ping."},
+{"case": "R002C366", "answer": {"land": "Stomping Ground", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Pay 2 for an untapped shock to ramp with Elves into a three-mana turn two (Biotech plus Torch or Sackville)."},
+{"case": "R002C367", "answer": {"action": "keep"}, "reason": "Two lands with Starting Town fixing, fodder, Biotech, Zealot and Torch for their early threats."},
+{"case": "R002C368", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Use Starting Town while it enters untapped; Pollinator 1/2 walls Battlemage and fixes colours later."},
+{"case": "R002C369", "answer": {"action": "keep"}, "reason": "Two lands that cast Biotech on turn two, plus Torch and Stir Up as interaction against prowess."},
+{"case": "R002C370", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three good lands, two Zealots and Pursuit; the three-mana Saga is too slow against prowess."},
+{"case": "R002C371", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Pollinator blocks Battlemage and next turn Blood Crypt plus Marsh casts Biotech; save Hex for Slickshot or Otter."}
+]

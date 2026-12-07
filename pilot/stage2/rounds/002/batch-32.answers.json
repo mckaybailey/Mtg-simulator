@@ -1,0 +1,12 @@
+[
+{"case": "R002C252", "answer": {"action": "keep", "bottom": ["Lively Dirge", "Umbral Collar Zealot"]}, "reason": "Five cards with three lands, Biotech and Zealot is a fine keep at five; Dirge is slow and the second Zealot is redundant."},
+{"case": "R002C253", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh for a turn-one Freebooter, keeping the other lands for later turns."},
+{"case": "R002C254", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit", "Greedy Freebooter"]}, "reason": "Two lands, Pollinator and Pursuit with Stir Up kept as the only answer to Excruciator or Spider-Man."},
+{"case": "R002C255", "answer": {"action": "mulligan"}, "reason": "One land that only makes red is unkeepable even with Pollinator."},
+{"case": "R002C256", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Shock in the Tomb untapped to land turn-two Pursuit, our grind engine versus control, and add green for later draws."},
+{"case": "R002C257", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Town untapped plus Marsh pays for Pursuit, then Pollinator tapping the Clue makes G for the second Pollinator."},
+{"case": "R002C258", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; Marsh plus Town cast Zealot, Pollinator tapping Zealot makes G for Elves."},
+{"case": "R002C259", "answer": {"land": "Starting Town", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Saga is a removal-proof threat and its Treasures set up a both-mode Dirge next turn returning Zealot and Freebooter."},
+{"case": "R002C260", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Crypt and land Pursuit, a non-creature threat whose Clues later feed Pollinator and Sackville."},
+{"case": "R002C261", "answer": {"action": "keep", "bottom": ["Forest", "Mountain"]}, "reason": "At five keep Tomb, Town, Pollinator, Freebooter and Torch; the basics are the excess lands."}
+]

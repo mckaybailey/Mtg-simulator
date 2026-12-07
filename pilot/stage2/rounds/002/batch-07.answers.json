@@ -1,0 +1,6 @@
+[
+{"case": "R002C054", "answer": {"action": "keep"}, "reason": "Two dual-type lands with Momo, Voice, Burst, Clarion and Smaug: a strong curve on the draw."},
+{"case": "R002C055", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Foundry untapped (pay 2) adds a Mountain for Sunbillow's red and casts Voice on curve; Passage stays flexible for later."},
+{"case": "R002C056", "answer": {"action": "mulligan"}, "reason": "Five lands and only two spells, no Dragon pressure; the guide ships 5+ landers on seven."},
+{"case": "R002C057", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}]}, "reason": "Foundry red plus Maelstrom colourless casts Sarkhan, beholding Nova for a Treasure to ramp into a four-drop next turn."}
+]

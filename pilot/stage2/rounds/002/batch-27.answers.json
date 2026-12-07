@@ -1,0 +1,12 @@
+[
+{"case": "R002C202", "answer": {"action": "keep"}, "reason": "Two any-colour Starting Towns on the draw with Zealot, Pursuit and cheap removal for Momo is a functional keep."},
+{"case": "R002C203", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit"]}, "reason": "One land but two Pollinators and cheap one/two-drops on the draw; going to five is worse than this low-curve six."},
+{"case": "R002C204", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now (later ones won't), giving G with Crypt's R for Biotech and a Lander; save the Tomb."},
+{"case": "R002C205", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two lands with Biotech and cheap interaction; many duals give black, and Dirge is the least useful early card."},
+{"case": "R002C206", "answer": {"action": "keep"}, "reason": "Two lands plus Elves and two Pollinators fix any colour for Zealot and Sackville; fast, fodder-rich start."},
+{"case": "R002C207", "answer": {"action": "keep"}, "reason": "Two lands covering all needs early, double Biotech, removal for Momo and the Saga; solid keep."},
+{"case": "R002C208", "answer": {"land": "Blood Crypt", "cast": [{"card": "Torch the Tower", "target": "#116", "timing": "before"}]}, "reason": "Guide says kill Momo early; shock in Crypt untapped and Torch the 1/1 before it discounts their flyers."},
+{"case": "R002C209", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; Biotech off Stomping Ground R plus Marsh G develops the engine and a Lander."},
+{"case": "R002C210", "answer": {"attackers": [{"id": 80, "target": "opponent"}]}, "reason": "Momo blocking would trade badly for them; nothing to spend Pollinator mana on this turn, so take a free point."},
+{"case": "R002C211", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold", "Lively Dirge"]}, "reason": "Two lands plus Elves, Zealot and one Saga is a fine five; drop the extra Saga and Dirge."}
+]

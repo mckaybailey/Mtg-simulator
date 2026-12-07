@@ -1,0 +1,12 @@
+[
+{"case": "R002C212", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands, two Pollinators as fodder/fixing and Sackville is a fine six; five-mana Dirge is the least useful card early."},
+{"case": "R002C213", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#7"}]}, "reason": "Shock in Crypt, cast Sackville without sacrificing, then Pollinator tapping Sackville for R to kill Momo before it discounts and grows with dragons."},
+{"case": "R002C214", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Untapped Marsh for Elves accelerates into a turn-two Misty Mountains; Torch can handle Momo later."},
+{"case": "R002C215", "answer": {"action": "keep"}, "reason": "Two dual lands plus Pollinator, Biotech and Zealot is a functional curve with both engine and outlet."},
+{"case": "R002C216", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Shock Tomb for a turn-one Freebooter as fodder, then Stomping Ground next turn for Biotech."},
+{"case": "R002C217", "answer": {"land": "Stomping Ground", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "No black source, so Pollinator first lets next turn's Elves plus Pollinator make B for Sackville."},
+{"case": "R002C218", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Turn-two engine piece with a Lander for fodder; Starting Town pays R, Tomb pays G."},
+{"case": "R002C219", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "No red source for Biotech, so use all three black mana on Zealot plus Freebooter fodder."},
+{"case": "R002C220", "answer": {"land": "Mountain", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville eats Freebooter for a card and two Treasures, setting up Biotech plus Saga next turn while saving Starting Town."},
+{"case": "R002C221", "answer": {"land": "Swamp", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Starting Town for R and Pollinator tapping Swamp for G gets the engine and a 1/3 blocker against Voice of Victory down."}
+]

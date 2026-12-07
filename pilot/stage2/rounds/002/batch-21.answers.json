@@ -1,0 +1,12 @@
+[
+{"case": "R002C145", "answer": {"action": "keep", "bottom": ["Flow State"]}, "reason": "Three lands with Charm, Get Out and Winternight is a fine six; Flow State is the weakest early card."},
+{"case": "R002C146", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Island enables Verge's blue next turn; Sleight digs for lands and fills the yard while nothing needs answering."},
+{"case": "R002C147", "answer": {"action": "keep", "bottom": ["Hearth Elemental"]}, "reason": "Two lands with Sleight, Charm and Snare on the draw is a keep; one Elemental is enough early."},
+{"case": "R002C148", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Burst, Pierce and Get Out as interaction; ~72% to find the third land in time."},
+{"case": "R002C149", "answer": {"land": "Steam Vents", "cast": []}, "reason": "Nothing to do this turn, so play Vents tapped to save life and turn on the Verges' blue later."},
+{"case": "R002C150", "answer": {"action": "keep", "bottom": ["Winternight Stories"]}, "reason": "Three lands, Sleight, Get Out and one Winternight is a solid six; the second Winternight is redundant."},
+{"case": "R002C151", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Sleight before the land drop as the guide says, then Island leaves U up for Spell Pierce."},
+{"case": "R002C152", "answer": {"land": "Island", "cast": []}, "reason": "Island turns on Verge's blue; hold Get Out up to counter their two-drop creature, per the guide's turn-two advice."},
+{"case": "R002C153", "answer": {"land": "Spirebluff Canal", "cast": []}, "reason": "Play Canal early while it enters untapped; hold Snare/Pierce for their turn-two play."},
+{"case": "R002C154", "answer": {"action": "keep", "bottom": ["Stormcarved Coast"]}, "reason": "At six, four lands with two Sleights fits the keep rule; going to five is worse, and Coast is the land that enters tapped early."}
+]

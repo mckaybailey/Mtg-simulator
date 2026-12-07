@@ -1,0 +1,5 @@
+[
+{"case": "R002C142", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Elusive Otter", "timing": "after", "target": null}]}, "reason": "Sleight via Great Hall pumps Otter to 2/2 so Freebooter can't block; attack, then add a second Otter off Canal without paying shockland life."},
+{"case": "R002C143", "answer": {"land": "Island", "cast": [{"card": "Slickshot Show-Off", "timing": "after", "target": null}]}, "reason": "Plot Slickshot with Island plus Canal to dodge their removal and set up a free cast with Wild Ride and cantrips next turn; Steam Vents comes later."},
+{"case": "R002C144", "answer": {"action": "keep", "bottom": ["Unsummon"]}, "reason": "Three lands of both colors with cantrips and burn is playable at six; going to five is worse; the second Unsummon is the weakest card."}
+]

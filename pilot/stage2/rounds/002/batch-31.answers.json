@@ -1,0 +1,12 @@
+[
+{"case": "R002C242", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Tomb untapped for a turn-1 Freebooter blocker/fodder against aggro; Verge next turn enables Biotech or Zealot."},
+{"case": "R002C243", "answer": {"land": "Stomping Ground", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Against control, Pursuit early is the grind engine; shock untapped to cast it on curve."},
+{"case": "R002C244", "answer": {"land": "Mountain", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Pressure the control deck with the two-drop on curve; Mountain is free and untapped, nothing to sacrifice yet."},
+{"case": "R002C245", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three lands with black via Starting Town plus Zealot and Sackville; keep Stir Up as the answer to Excruciator, bottom the Saga."},
+{"case": "R002C246", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped now and pays G for a turn-1 Pollinator fixer/fodder."},
+{"case": "R002C247", "answer": {"land": "Mountain", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Mountain plus Tomb casts Biotech untapped for free; save Starting Town for next turn while it still enters untapped."},
+{"case": "R002C248", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator on the draw with one-drop, engine and Pursuit/Dirge for the control matchup."},
+{"case": "R002C249", "answer": {"land": "Swamp", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Turn-1 Freebooter becomes ideal fodder for Sackville next turn with Stomping Ground."},
+{"case": "R002C250", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator on the draw, with Zealot, Sackville, Pursuit and Torch: a functional curve."},
+{"case": "R002C251", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Crypt R plus Marsh G casts Biotech, the key engine, with Forest next turn for the Saga."}
+]

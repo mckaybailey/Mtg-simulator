@@ -1,0 +1,12 @@
+[
+{"case": "R002C232", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped now and pays the generic; Zealot is a 3/2 blocker and free outlet against aggro, keep shocks for later."},
+{"case": "R002C233", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit starts the Clue engine on curve; attack with Freebooter into an empty board."},
+{"case": "R002C234", "answer": {"land": "Mountain", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Basic Mountain plus Marsh casts Biotech untapped without paying life; it blocks well against Dwarves."},
+{"case": "R002C235", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped early; Pollinator is the one-drop fixer and blocker."},
+{"case": "R002C236", "answer": {"land": "Blood Crypt", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Only Freebooter is castable; Blood Crypt (tapped, no life paid) makes Verge produce red later, and Freebooter is another chump/fodder body versus Dwalin."},
+{"case": "R002C237", "answer": {"land": "Stomping Ground", "cast": []}, "reason": "No creature to answer yet; hold Hex/Torch at instant speed for their two-drop and attack with Freebooter."},
+{"case": "R002C238", "answer": {"action": "keep"}, "reason": "Two lands plus two Pollinators, fodder, Sackville and Zealot: a strong curve on the draw."},
+{"case": "R002C239", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Freebooter and Torch castable; many green sources to turn on the Pollinators."},
+{"case": "R002C240", "answer": {"land": "Swamp", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Swamp lets Verge make red for Saga/Smaug later; deploy a Sackville body now, keeping the second for when fodder exists."},
+{"case": "R002C241", "answer": {"action": "keep"}, "reason": "Two lands on the draw with engine pieces, Saga and Torch; plenty of red sources to draw into."}
+]

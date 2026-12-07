@@ -1,0 +1,12 @@
+[
+{"case": "R002C132", "answer": {"action": "keep"}, "reason": "Island plus Verge give both colors, a one-drop creature, two Sleights and removal: a standard keep on the draw."},
+{"case": "R002C133", "answer": {"action": "mulligan"}, "reason": "One land and no creature; the guide says mulligan one-landers even with cantrips."},
+{"case": "R002C134", "answer": {"action": "keep"}, "reason": "Two lands, Otter, Sleight castable off Great Hall, burn; on the draw it finds the blue source it needs."},
+{"case": "R002C135", "answer": {"action": "keep", "bottom": ["Unsummon"]}, "reason": "Two lands with Slickshot and cheap spells is a fine six; Unsummon is weakest against sacrifice creatures."},
+{"case": "R002C136", "answer": {"land": "Island", "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}]}, "reason": "Island first enables Verge later; deploy the one-drop now."},
+{"case": "R002C137", "answer": {"attackers": [{"id": 115, "target": "opponent"}, {"id": 82, "target": "opponent"}]}, "reason": "Opponent has no creatures and no open mana; free damage."},
+{"case": "R002C138", "answer": {"action": "keep", "bottom": ["Flow State"]}, "reason": "Two dual-color lands with cantrips is keepable on six; second Flow State is the redundant card."},
+{"case": "R002C139", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}]}, "reason": "Canal enters untapped early; get Otter down, saving Outburst for a better target than Elves later."},
+{"case": "R002C140", "answer": {"action": "keep"}, "reason": "Verge casts Battlemage turn one, Great Hall makes blue for instants; two lands, a creature and cheap spells."},
+{"case": "R002C141", "answer": {"action": "keep", "bottom": ["Eddymurk Crab"]}, "reason": "Two dual lands, Otter, cantrips and burn; Crab is the expensive late card to bottom first."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R002C497", "answer": {"action": "mulligan"}, "reason": "One land (a Verge that only makes B alone) and a single creature among burn; too likely to stumble even on the draw."},
+{"case": "R002C498", "answer": {"attackers": [{"id": 115, "target": "opponent"}]}, "reason": "Claw's ping triggers Master, making Claw 2/2, so it kills a blocking Pollinator and survives, or deals 2 unblocked."},
+{"case": "R002C499", "answer": {"action": "keep", "bottom": ["Cavern of Souls"]}, "reason": "Three lands with both colours, Master, Gecko, burn and Ingris; Cavern is the least useful land against a counterless deck."},
+{"case": "R002C500", "answer": {"action": "keep"}, "reason": "Two lands on the draw with both colours via Passage, two two-drops (Gev, Mentor) and Ingris/Vitriol to follow."},
+{"case": "R002C501", "answer": {"land": "Starting Town", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Starting Towns enter untapped only on early turns, so play one now and cast Vinelasher to ping on every later land drop."},
+{"case": "R002C502", "answer": {"action": "keep", "bottom": ["Cavern of Souls"]}, "reason": "Three lands with both colours, a one-drop, Vitriol and Ingris is a functional six; Cavern is the spare land."},
+{"case": "R002C503", "answer": {"action": "keep", "bottom": ["Blazemire Verge"]}, "reason": "After bottoming a land it is four lands with Gev and Mentor on the draw; better than going to five."},
+{"case": "R002C504", "answer": {"action": "keep"}, "reason": "Two dual-colour lands, a one-drop, Gev, Warlock, Ingris and Vitriol: a good curve on the draw."},
+{"case": "R002C505", "answer": {"action": "keep", "bottom": ["Cavern of Souls"]}, "reason": "Bottoming a land leaves four lands with Vinelasher and Master; Vinelasher pings on each land drop."},
+{"case": "R002C506", "answer": {"action": "keep", "bottom": ["Stingerquill Charm"]}, "reason": "Two lands in both colours, Claw and Mentor plus two Charms for removal or hasty Cadets."}
+]

@@ -1,0 +1,10 @@
+[
+{"case": "R002C489", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}, {"card": "Liliana the Faultless", "timing": "before", "target": null}]}, "reason": "Enablers first so next turn's Amalia or Haliya from exile gets multiple triggers; Courtyard enters untapped now."},
+{"case": "R002C490", "answer": {"land": "Starting Town", "cast": [{"card": "Liliana the Faultless", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped only early; a one-drop Sister now sets up Amalia/Moseo triggers."},
+{"case": "R002C491", "answer": {"action": "keep"}, "reason": "Two dual-colour lands, two Sisters, Bat and Cleric payoff on the draw is a fine keep."},
+{"case": "R002C492", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Amalia with Sanctifier out explores immediately; Courtyard enters untapped this turn."},
+{"case": "R002C493", "answer": {"land": "Starting Town", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Turn-two Amalia, paying life on Starting Town; Sisters follow next turn to grow her."},
+{"case": "R002C494", "answer": {"action": "keep", "bottom": ["Lunar Convocation"]}, "reason": "Two lands with cheap enablers and Haliya; Convocation is the least castable and least needed card."},
+{"case": "R002C495", "answer": {"land": "Dalkovan Encampment", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Encampment enters untapped off Shrine; Amalia now, then Sisters plus warped Haliya next turn grow her fast."},
+{"case": "R002C496", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Courtyard untapped gives W/B for a turn-two Amalia; Sanctifier and Haliya follow."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R002C392", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; Marsh B plus Verge R casts Zealot, a 3/2 blocker and sac outlet against aggro."},
+{"case": "R002C393", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Town is untapped on turn 2; Zealot is the best two-drop body and outlet, Freebooters follow next turn."},
+{"case": "R002C394", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit"]}, "reason": "Three lands, Pollinator and two Biotechs is a solid six; the second Pursuit is the least useful against aggro."},
+{"case": "R002C395", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Pollinator via Town's G develops mana and leaves Blood Crypt open for Torch on their two-drop."},
+{"case": "R002C396", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit"]}, "reason": "Four lands with all colours, Biotech, Pursuit and Smaug; the redundant Pursuit costs life against aggro."},
+{"case": "R002C397", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Crypt to land Biotech on curve: 1/3 blocker plus a Lander, the key engine."},
+{"case": "R002C398", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#92"}]}, "reason": "Sackville eats Pollinator (after tapping it for B) for a card and Treasure, then Stir Up sacrificing the Treasure kills Vinelasher and drains 1."},
+{"case": "R002C399", "answer": {"action": "keep", "bottom": ["Lively Dirge", "Llanowar Elves"]}, "reason": "At five keep three lands, Biotech and Freebooter; Dirge is too slow and Elves least needed."},
+{"case": "R002C400", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Starting Town for colours, plus Hex and Torch for their early threats and Sackville."},
+{"case": "R002C401", "answer": {"action": "keep"}, "reason": "Two dual lands on the draw with Zealot and Torch to hold off aggro; clunky but better than going to six."}
+]

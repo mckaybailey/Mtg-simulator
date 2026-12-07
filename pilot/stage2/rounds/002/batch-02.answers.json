@@ -1,0 +1,12 @@
+[
+{"case": "R002C010", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#134"}]}, "reason": "Fountain untapped gives W; Seam Rip exiles the 3/2 Zealot (sac outlet and best attacker) without a death trigger."},
+{"case": "R002C011", "answer": {"land": "Theorist's Sanctum", "cast": []}, "reason": "Sanctum enters untapped beholding Theorist; hold up Countersculpt (UU with Jace beheld) on an empty board."},
+{"case": "R002C012", "answer": {"land": "Theorist's Sanctum", "cast": []}, "reason": "Sanctum untapped via Theorist in hand; keep Get Lost for a real threat rather than a 1/1 Freebooter."},
+{"case": "R002C013", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Nothing to cast on an empty board; play Fountain tapped for free so Floodfarm Verge has full colours next turn."},
+{"case": "R002C014", "answer": {"action": "keep"}, "reason": "On the draw with Beach plus Hamlet and cheap interaction (Erode, Three Steps, No More Lies, Consult) and Theorist; guide keeps two-landers on the draw."},
+{"case": "R002C015", "answer": {"action": "keep", "bottom": ["Day of Judgment"]}, "reason": "Two lands, Get Lost, Countersculpt, Starcage and a sweeper is a fine six on the draw; second Day of Judgment is redundant."},
+{"case": "R002C016", "answer": {"land": "Theorist's Sanctum", "cast": []}, "reason": "Sanctum untapped via Jace; next turn Plains enables Starcage to exile both Pollinator and Sackville, so hold Get Lost for a bigger threat."},
+{"case": "R002C017", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Verge enters untapped with full colours thanks to Archive; hold Get Lost on an empty board, Plains next turn for Starcage."},
+{"case": "R002C018", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Take the tapped land now; save Seam Rip for Obsessive Pursuit or a better 2-drop, next turn Fountain untapped enables Countersculpt beholding Theorist."},
+{"case": "R002C019", "answer": {"action": "mulligan"}, "reason": "One land in six is unkeepable even on the draw; the deck needs lands to function."}
+]

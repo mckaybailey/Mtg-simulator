@@ -1,0 +1,12 @@
+[
+{"case": "R002C468", "answer": {"action": "keep"}, "reason": "Two lands (Ba Sing Se, Elven Passage) with Chocobo, Cultivator, Curator and Harmonizer on the draw is a fine curve."},
+{"case": "R002C469", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Opponent has no mana open; a Pollinator block kills nothing, so the attack is free damage."},
+{"case": "R002C470", "answer": {"action": "keep", "bottom": ["Sapling Nursery", "Carnivorous Cultivator"]}, "reason": "Two Forests, Elves, Cultivator and Ascension is a solid five; Nursery is too slow with two lands."},
+{"case": "R002C471", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "No mana open for the opponent and a 1/2 block trades nothing, so attack for free."},
+{"case": "R002C472", "answer": {"attackers": [{"id": 80, "target": "opponent"}]}, "reason": "Freebooter cannot kill Chocobo in a block and the opponent has no mana; free damage."},
+{"case": "R002C473", "answer": {"land": "Elven Passage", "cast": [{"card": "Mightform Harmonizer", "timing": "before", "target": null}]}, "reason": "Warp Harmonizer for 3, then play and crack Elven Passage (behold Elf) for two landfalls doubling Cultivator to 8 into an empty board; damage returns Passage to hand."},
+{"case": "R002C474", "answer": {"attackers": [{"id": 81, "target": "opponent"}]}, "reason": "Opponent is tapped out and Pollinator blocking trades nothing; attack."},
+{"case": "R002C475", "answer": {"attackers": [{"id": 6, "target": "opponent"}]}, "reason": "Opponent tapped out; a Biotech block kills nothing, so the attack is risk-free."},
+{"case": "R002C476", "answer": {"land": "Elven Passage", "cast": [{"card": "Sazh's Chocobo", "timing": "before", "target": null}]}, "reason": "Cast Chocobo first, then play and crack Elven Passage for two counters while the tapped land costs nothing; Forest next turn for Ascension."},
+{"case": "R002C477", "answer": {"land": "Elven Passage", "cast": [{"card": "Sazh's Chocobo", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Deploy Chocobo and second Elves, then crack Elven Passage beholding an Elf for an untapped Forest and two Chocobo counters; five mana next turn."}
+]

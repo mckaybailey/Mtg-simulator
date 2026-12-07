@@ -1,0 +1,10 @@
+[
+{"case": "R002C070", "answer": {"land": "Swamp", "cast": []}, "reason": "No targets yet; make the land drop and hold Requiting Hex and Theorix Charm up for their two-drops."},
+{"case": "R002C071", "answer": {"land": "Swamp", "cast": [{"card": "Duress", "target": "opponent"}]}, "reason": "Turn-one Duress strips Obsessive Pursuit, Lively Dirge or Torch and shows their hand; Marsh comes untapped later."},
+{"case": "R002C072", "answer": {"action": "mulligan"}, "reason": "One-lander whose only land is Cavern of Souls; the guide warns against keeping one-landers."},
+{"case": "R002C073", "answer": {"cast": [{"card": "Requiting Hex", "target": "#76"}]}, "reason": "Use otherwise idle mana to kill the mana elf and slow their development."},
+{"case": "R002C074", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Duress, Hex and Triumph as cheap interaction plus Spider-Man and Uldaros as threats."},
+{"case": "R002C075", "answer": {"land": "Watery Grave", "cast": []}, "reason": "Grave tapped for free still turns on Verge's black for Hex on their turn; no targets to use mana on now."},
+{"case": "R002C076", "answer": {"action": "mulligan"}, "reason": "Combo pieces but no discard outlet and no interaction at all against an aggressive creature deck."},
+{"case": "R002C077", "answer": {"action": "keep", "bottom": ["Emeritus of Ideation"]}, "reason": "Two lands on the draw with two-mana removal and Cryomancer; going to five is worse; bottom the clunky five-drop."}
+]

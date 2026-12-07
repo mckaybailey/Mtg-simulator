@@ -1,0 +1,6 @@
+[
+{"case": "R002C020", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Verge enters untapped and makes U off the Sanctum (an Island); hold up No More Lies/Get Lost, Consult at their end step if unused, Beach untapped next turn."},
+{"case": "R002C021", "answer": {"action": "keep"}, "reason": "Two lands on the draw with cheap interaction plus two Starcages, which wreck Jund Sacrifice's small permanents."},
+{"case": "R002C022", "answer": {"land": "Plains", "cast": []}, "reason": "Plains enables Verge's blue; hold No More Lies up for their next threat rather than spend anything on a 1/1."},
+{"case": "R002C023", "answer": {"land": "Plains", "cast": []}, "reason": "Plains now so Verge taps for U next turn toward Theorist; hold Consult for their end step."}
+]

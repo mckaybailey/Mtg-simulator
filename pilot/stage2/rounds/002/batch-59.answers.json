@@ -1,0 +1,6 @@
+[
+{"case": "R002C507", "answer": {"land": "Swamp", "cast": [{"card": "Gev, Scaled Scorch", "timing": "before", "target": null}]}, "reason": "Swamp turns on Verge's red; Gev is the best two-drop so next turn's Lizards ping and enter with counters."},
+{"case": "R002C508", "answer": {"action": "mulligan"}, "reason": "One land with no one-drops and a hand of two- and three-drops cannot function; an aggro deck cannot keep this."},
+{"case": "R002C509", "answer": {"land": "Swamp", "cast": [{"card": "Stingerquill Charm", "timing": "before", "target": "#43"}]}, "reason": "Biotech Specialist is the sacrifice payoff and a blocker; the guide says burn it, and Charm's 3 damage kills it."},
+{"case": "R002C510", "answer": {"action": "keep"}, "reason": "Two dual-capable lands on the draw with Hired Claw, Gecko, Master, Warlock and Charm is a strong aggressive curve."}
+]

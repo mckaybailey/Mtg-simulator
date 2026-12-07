@@ -1,0 +1,461 @@
+YOUR DECK'S GUIDE (Jund Sacrifice)
+
+# Jund Sacrifice: pilot guide
+
+## Sources
+
+Sources 1–8 were fetched and read as whole pages. Sources 9–11 refuse automated requests and were read only as search-result summaries. The two guides that cover play in depth, [4] and [5], play somewhat different lists (Callous Inspector, Rottenmouth Viper, Deadly Precision and others), so their advice on those cards is left out. Card text comes from Forge's card scripts. Claims marked [list] come from the decklist and card text alone.
+
+1. Frank Karsten, "Metagame Mentor: Hottest Standard Decks Winning September 2026 RCQs", magic.gg, 24 Sep 2026.
+2. Zachary Fink, "MTG Best Standard Decks – September 2026", mtgrocks.com, 22 Sep 2026.
+3. Peter Smith, "Underrated Bloomburrow Snake Revives Jund Sacrifice Strategy", draftsim.com, 23 Sep 2026.
+4. "Jund Sacrifice (Standard) Deck Guide: How to Play", moxgate.com (undated).
+5. "Jund: Sideboard Guide & Decklist (Standard)", postboard.gg, 4 Dec 2026 (a later metagame).
+6. Allie Atkin, "MTG Standard Spree Spell Spikes 355% Thanks to New Competitive Deck", mtgrocks.com, 22 Sep 2026.
+7. MTGGoldfish, Jund Sacrifice archetype page (average list, results to Dec 2026).
+8. Cardsrealm, Standard Jund Sacrifice meta-deck page (average list only; its strategy text describes an older deck).
+9. ChrisCee, "Jund Sacrifice Makes Old Hobbits Die Hard", aetherhub.com, 19 Sep 2026 (summary).
+10. "Jund Sacrifice Standard Play & Sideboard Guide", tcgcontender.com, updated 18 Nov 2026 (summary).
+11. mtgdecks.net Jund Sacrifice archetype pages (summary).
+
+## Game plan
+
+- **The combo:** With Biotech Specialist and The Sackville-Bagginses in play, each artifact token you sacrifice costs the opponent 3 life. A board of Clues can suddenly be lethal [1][2].
+- **The role:** Play as an aggro deck that burns out the last 8–10 points, not as a slow grind [4]. Obsessive Pursuit gives a grindy backup plan, which is strongest against slow decks [1].
+- **Against fast decks** you are the control deck: chump-block with fodder and trade until the drain takes over. Hyper-aggressive decks are the deck's weak spot [2].
+- **Key turns:** On turns 1–3, play fodder, a one-drop and the two-drop engines. On turns 4–6, play Sackville on spent fodder, sacrifice before combat and cast Dirge with both modes [4].
+
+## Key cards and interactions
+
+- **Fodder:** Nearly every card leaves an artifact behind; Freebooter, which dies into a Treasure, is the ideal sacrifice [4].
+- **Damage per sacrifice** [list]:
+  - A token artifact is worth 3 with both engines.
+  - Gene Pollinator is a non-token artifact, worth 2 with Biotech only.
+  - Freebooter is worth nothing itself but leaves a Treasure.
+- **Umbral Collar Zealot** is the free outlet. It turns Clues and Landers into damage when you lack mana to crack them [1].
+- **Gene Pollinator** fixes the three colours. A tapped Clue can still be cracked [4].
+- **Lively Dirge:**
+  - With both modes (5 mana), the tutor puts one piece into the graveyard and the return brings back up to two creatures with total mana value 4 or less. Biotech plus Sackville is exactly 4 [list].
+  - It works as a double tutor only when the other piece is already in the graveyard, from surveils or the opponent's removal [1].
+  - Do not cast the four-mana return on turn 4 into a thin graveyard; wait for both modes [4].
+- **Sackville's enter trigger:** feed it Freebooter, or a token once Biotech is out [list].
+- **Pursuit** counts only permanents already sacrificed this turn, so sacrifice in your first main phase. Three sacrifices give the attacker lifelink [4]. Treasures spent for mana count [list].
+- **Removal** [list]:
+  - Torch the Tower deals 3 when bargained with a token.
+  - Stir Up Trouble costs B plus a sacrifice.
+  - Requiting Hex can blight your own Freebooter.
+- **Life:** Shocks, Starting Town and Pursuit cost life [4].
+
+## Mulligan
+
+- **Keep:** two or three lands, a one-drop, and a two-drop that makes or uses artifacts. Starting Town or Pollinator can cover a missing colour [4].
+- **Mulligan:** payoffs without fodder, one-landers and hands with five or more lands [4].
+- **Against aggro** a hand also needs a cheap blocker or Torch/Hex. Against control, a slower Pursuit plus Dirge hand is fine [list].
+- **At six,** keep any two- to four-lander that has black and an engine piece [list].
+  - Bottom Smaug, extra Sagas or a second Dirge first.
+
+## Matchups
+
+- **Azorius Artifacts:** Pinnacle Starcage exiles your two-drops and tokens [1]; Torpor Orb stops Sackville's and Biotech's enter triggers. Keep threats in hand. Pursuit, the Saga and Smaug survive. After sideboarding, Gorilla, Reclamation or Pulse on Starcage returns your cards [list].
+- **Azorius Control:** You are the beatdown, and they are the hard matchup. Duress their sweepers and counters, and rebuild with four-mana Dirge after a wipe [4][5].
+- **Azorius Momo:** Kill Momo and Steamcore Scholar early and race [list].
+- **Boros Dragons:** Clarion Conqueror shuts off Zealot, Pollinator, Treasures, Clues and the Lander [1]; a bargained Torch kills it. Pressure early and save Stir Up for the first Hellkite [4].
+- **Boros Dwarves:** Hyper-aggressive decks are the deck's weak spot [2]. Kill Kíli and equipped creatures, block with Biotech and Zealot, and combo before the equipment adds up [list].
+- **Dimir Excruciator:** Once Excruciator resolves, each library has six cards, so drain fast. Strategic Betrayal strands Dirge [list].
+- **Dimir Midrange:** Death triggers and Dirge returns beat one-for-one answers; save Dirge until they have spent removal [4]. Tidebinder and The Wondrous Wasp blank an engine, so bait them first [list]. Duress after sideboarding [5].
+- **Dimir Uldaros:** Heavy interaction. Superior Spider-Man exiles a creature card from your graveyard. Keep pressure on and Dirge for later [4][list].
+- **Four-Color Control:** Unfavoured. Commit two or three threats at a time, keep Pursuit as a threat outside creatures, and sacrifice in response to sweepers [4]. Inevitable Defeat can't be countered [list].
+- **Golgari Midrange:** Witherbloom Charm and Hex kill two-drops, and Vraska and Dellian Fel grind. Win long with Clues and Dirge [list].
+- **Grixis Reanimator:** Spider-Man, Overlord and Rewrite Regrets recur threats. Race them; Strategic Betrayal after sideboarding exiles their graveyard [list].
+- **Izzet Prowess:** Even. Play shocks tapped when you can afford it, block with Biotech, and hold Hex for their cheap threats [4].
+- **Izzet Spellementals:** Spread threats so one answer doesn't stop artifact production, and burn them out with Biotech triggers [4]. Sunderflock bounces creatures, but your tokens stay [list].
+- **Mono-Black Aggro:** They are the beatdown. Hex their two-drops, and remember that Desolation Prowler can pump +2/+2 [list].
+- **Mono-Green Landfall:** They have little interaction, so the combo shines [1]. Kill Mossborn Hydra before it grows [list].
+- **Orzhov Lifegain:** Haliya gains life against your drain. Kill her first and count their life gains [list].
+- **Rakdos Lizards:** They are the beatdown. Gev's ward costs 2 life and Burst Lightning kills your pieces. Block with Biotech [list].
+
+## Play tips
+
+- **Check for lethal every turn,** counting Biotech pings, Sackville drains and combat [1][4].
+- **Hold Clues and the Lander until Biotech is out.** Meanwhile, tap them for Pollinator mana [4].
+- **Sacrifice before combat.** It powers Pursuit [4].
+- **Respond to removal** by sacrificing the target to Zealot. This also beats Floodpits Drowner's shuffle [list].
+- **Chump-block with Freebooter or Pollinator,** and keep a token for Torch's bargain [list].
+- **Respect sweepers:** don't overextend into Day of Judgment or Starcage [4][5].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Amalia Benavides Aguirre {W}{B} — Legendary Creature — Vampire Scout 2/2
+Ward—Pay 3 life.
+Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)
+
+Aunt May {W} — Legendary Creature — Human Citizen 0/2
+Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Case of the Uneaten Feast {W} — Enchantment — Case
+Whenever a creature you control enters, you gain 1 life.
+To solve — You've gained 5 or more life this turn. (If unsolved, solve at the beginning of your end step.)
+Solved — Sacrifice this Case: Creature cards in your graveyard gain "You may cast this card from your graveyard" until end of turn.
+
+Concealed Courtyard — Land
+Concealed Courtyard enters tapped unless you control two or fewer other lands.
+{T}: Add {W} or {B}.
+
+Dalkovan Encampment — Land
+This land enters tapped unless you control a Swamp or a Mountain.
+{T}: Add {W}.
+{2}{W}, {T}: Whenever you attack this turn, create two 1/1 red Warrior creature tokens that are tapped and attacking. Sacrifice them at the beginning of the next end step.
+
+Deep-Cavern Bat {1}{B} — Creature — Bat 1/1
+Flying, lifelink
+When Deep-Cavern Bat enters, look at target opponent's hand. You may exile a nonland card from it until Deep-Cavern Bat leaves the battlefield.
+
+Enlightened Confidant {1}{W} — Creature — Kor Cleric 2/1
+Lifelink
+At the beginning of your end step, if you gained life this turn, surveil 1. If you put a card with mana value less than or equal to the amount of life you gained this turn into your graveyard this way, put that card into your hand.
+
+Erode {W} — Instant
+Destroy target creature or planeswalker. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Godless Shrine — Land — Plains Swamp
+({T}: Add {W} or {B}.)
+As Godless Shrine enters, you may pay 2 life. If you don't, it enters tapped.
+
+Great Arashin City — Land
+This land enters tapped unless you control a Forest or a Plains.
+{T}: Add {B}.
+{1}{B}, {T}, Exile a creature card from your graveyard: Create a 1/1 white Spirit creature token.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Haliya, Guided by Light {2}{W} — Legendary Creature — Human Soldier 3/3
+Whenever Haliya or another creature or artifact you control enters, you gain 1 life.
+At the beginning of your end step, draw a card if you've gained 3 or more life this turn.
+Warp {W} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+
+Hinterland Sanctifier {W} — Creature — Rabbit Cleric 1/2
+Whenever another creature you control enters, you gain 1 life.
+
+Liliana the Faultless {W} — Legendary Creature — Human Cleric 1/1
+Whenever another creature or planeswalker you control enters, you gain 1 life.
+{1}, {T}, Discard a card: Another target creature or planeswalker you control gains hexproof until end of turn.
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Lunar Convocation {W}{B} — Enchantment
+At the beginning of your end step, if you gained life this turn, each opponent loses 1 life.
+At the beginning of your end step, if you gained and lost life this turn, create a 1/1 black Bat creature token with flying.
+{1}{B}, Pay 2 life: Draw a card.
+
+Moseo, Vein's New Dean {2}{B} — Legendary Creature — Bird Skeleton Warlock 2/1
+Flying
+When Moseo enters, create a 1/1 black and green Pest creature token with "Whenever this token attacks, you gain 1 life."
+Infusion — At the beginning of your end step, if you gained life this turn, return up to one target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Multiversal Passage — Land
+As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+This land is the chosen type.
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Plains — Basic Land — Plains
+({T}: Add {W}.)
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Starscape Cleric {1}{B} — Creature — Bat Cleric 2/1
+Offspring {2}{B} (You may pay an additional {2}{B} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)
+Flying
+This creature can't block.
+Whenever you gain life, each opponent loses 1 life.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Treasure Token — token Artifact Treasure
+{T}, Sacrifice this token: Add one mana of any color.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+
+CASES
+
+=== CASE R002C422 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 3 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 20, library 52 cards, hand (7): Biotech Specialist, Blooming Marsh, Gene Pollinator, Stomping Ground, The Misty Mountains Cold, The Sackville-Bagginses, Thornspire Verge.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #37 Blood Crypt (untapped)
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 21, library 52 cards, 6 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #78 Plains (tapped)
+  Other permanents: none
+  Graveyard: empty
+  Exile (face up): Haliya, Guided by Light
+Spells cast last turn: you none; opponent Haliya, Guided by Light.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Haliya, Guided by Light trigger: Whenever Haliya or another creature or artifact you control enters, you gain 1 life.; Haliya, Guided by Light trigger: Exile Haliya, Guided by Light (114) at the beginning of the next end step. ([Haliya, Guided by Light (114)]).; Haliya, Guided by Light trigger: At the beginning of your end step, draw a card if you've gained 3 or more life this turn..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R002C423 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 4 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 50 cards, hand (7): Blood Crypt, Gene Pollinator, Starting Town, Stomping Ground, The Sackville-Bagginses, Torch the Tower, Umbral Collar Zealot.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #121 Blooming Marsh (untapped); #82 Swamp (untapped)
+  Other permanents:
+    #152 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Greedy Freebooter
+OPPONENT: life 19, library 52 cards, 4 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #50 Godless Shrine (tapped); #14 Starting Town (tapped)
+  Other permanents:
+    #59 Case of the Uneaten Feast [Enchantment - Case] — untapped
+  Graveyard: Erode
+Spells cast last turn: you none; opponent Erode, Case of the Uneaten Feast.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: Greedy Freebooter trigger: When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sa. | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R002C424 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 2 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 52 cards, hand (8): Blood Crypt, Blooming Marsh, Gene Pollinator, Greedy Freebooter, Overgrown Tomb, Requiting Hex, The Sackville-Bagginses, Umbral Collar Zealot.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: none
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 53 cards, 6 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #94 Great Arashin City (tapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R002C425 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Your hand: Blood Crypt, Blood Crypt, Blooming Marsh, Blooming Marsh, Swamp, Torch the Tower, Umbral Collar Zealot
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R002C426 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Your hand: Biotech Specialist, Gene Pollinator, Lively Dirge, Starting Town, Stomping Ground, Umbral Collar Zealot, Umbral Collar Zealot
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R002C427 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 2 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 52 cards, hand (8): Biotech Specialist, Biotech Specialist, Gene Pollinator, Greedy Freebooter, Obsessive Pursuit, Overgrown Tomb, Stir Up Trouble, Swamp.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: none
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 53 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #93 Concealed Courtyard (tapped)
+  Other permanents:
+    #132 Case of the Uneaten Feast [Enchantment - Case] — untapped
+  Graveyard: empty
+Spells cast last turn: you none; opponent Case of the Uneaten Feast.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R002C428 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Your hand: Blazemire Verge, Gene Pollinator, Lively Dirge, Lively Dirge, Obsessive Pursuit, The Sackville-Bagginses, Torch the Tower
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R002C429 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 2 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 52 cards, hand (8): Blood Crypt, Gene Pollinator, Greedy Freebooter, Lively Dirge, Starting Town, The Misty Mountains Cold, Thornspire Verge, Umbral Collar Zealot.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: none
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 54 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #123 Godless Shrine (tapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R002C430 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Your hand: Mountain, Starting Town, Starting Town, Starting Town, Stir Up Trouble, Stomping Ground, The Sackville-Bagginses
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R002C431 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 3 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 20, library 52 cards, hand (7): Gene Pollinator, Obsessive Pursuit, Smaug the Magnificent, Starting Town, Starting Town, Stir Up Trouble, The Sackville-Bagginses.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #126 Overgrown Tomb (untapped)
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 52 cards, 6 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #15 Concealed Courtyard (tapped)
+  Other permanents:
+    #6 Aunt May 0/2 [Legendary Creature - Human Citizen] — untapped; summoning sick
+  Graveyard: empty
+Spells cast last turn: you none; opponent Aunt May.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)

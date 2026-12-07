@@ -1,0 +1,121 @@
+[
+ {
+  "case": "R002C412",
+  "answer": {
+   "land": "Forest",
+   "cast": [
+    {
+     "card": "Llanowar Elves",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Save Starting Towns for untapped drops on turns 2-3; Forest into Elves ramps to Pursuit plus Pollinator next turn without life loss."
+ },
+ {
+  "case": "R002C413",
+  "answer": {
+   "action": "keep",
+   "bottom": [
+    "Forest",
+    "The Misty Mountains Cold"
+   ]
+  },
+  "reason": "Three lands covering all colours plus Freebooter and Zealot is a functional five; the Saga is the slowest card."
+ },
+ {
+  "case": "R002C414",
+  "answer": {
+   "land": "Blooming Marsh",
+   "cast": [
+    {
+     "card": "Umbral Collar Zealot",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Marsh enters untapped; Zealot is a 3/2 body that walls the 2/2 land creature and is the sac outlet for later turns."
+ },
+ {
+  "case": "R002C415",
+  "answer": {
+   "action": "mulligan"
+  },
+  "reason": "Six lands and two spells is a flood hand the guide says to mulligan."
+ },
+ {
+  "case": "R002C416",
+  "answer": {
+   "attackers": [
+    {
+     "id": 5,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "Their only creature is a 1/1 Elf that would die blocking; free point of damage for an aggro-leaning deck."
+ },
+ {
+  "case": "R002C417",
+  "answer": {
+   "land": "Blood Crypt",
+   "cast": [
+    {
+     "card": "Obsessive Pursuit",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Shock Blood Crypt to land Pursuit on curve for a Clue engine; save Torch for Mossborn Hydra or Cultivator."
+ },
+ {
+  "case": "R002C418",
+  "answer": {
+   "action": "keep"
+  },
+  "reason": "Two dual lands plus two Pollinators for fixing, fodder in Freebooter, and Pursuit/Dirge; fine on the draw."
+ },
+ {
+  "case": "R002C419",
+  "answer": {
+   "land": "Stomping Ground",
+   "cast": [
+    {
+     "card": "Biotech Specialist",
+     "timing": "before",
+     "target": null
+    },
+    {
+     "card": "Llanowar Elves",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Shock in Stomping Ground for Biotech, then Pollinator tapping the Lander makes G for Elves, ramping to Smaug next turn."
+ },
+ {
+  "case": "R002C420",
+  "answer": {
+   "action": "mulligan"
+  },
+  "reason": "Five lands with only two small creatures; the guide says to mulligan five-landers."
+ },
+ {
+  "case": "R002C421",
+  "answer": {
+   "land": "Blooming Marsh",
+   "cast": [
+    {
+     "card": "Biotech Specialist",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Marsh enters untapped for G and Starting Town makes R for Biotech on curve; hold removal for Haliya or Amalia."
+ }
+]

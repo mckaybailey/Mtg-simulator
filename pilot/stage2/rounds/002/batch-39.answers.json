@@ -1,0 +1,12 @@
+[
+{"case": "R002C322", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Stomping R + Marsh G casts Biotech for the engine and a Lander, saving Starting Town for later."},
+{"case": "R002C323", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh is untapped as a second land; Pursuit on turn 2 starts the Clue engine for the grindy midrange matchup."},
+{"case": "R002C324", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Pay 2 for an untapped Tomb and cast Biotech on curve; its Lander fuels later sacrifices."},
+{"case": "R002C325", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Verge only gives R so Marsh supplies B; Pursuit is the best two-drop with no fodder for Sackville yet."},
+{"case": "R002C326", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Attack with Freebooter into an empty board, then Sackville sacrificing Freebooter for a card and two Treasures."},
+{"case": "R002C327", "answer": {"land": "Stomping Ground", "cast": []}, "reason": "Nothing to cast; play the shock tapped for free so next turn Forest/Verge plus Stomping casts Biotech."},
+{"case": "R002C328", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit", "Umbral Collar Zealot"]}, "reason": "Going to four is worse; keep cheap spells with Pollinator to stretch the single land and hope to draw lands."},
+{"case": "R002C329", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh is untapped only now; Pursuit early gives the most Clues, and Zealot next turn sacrifices them."},
+{"case": "R002C330", "answer": {"action": "keep"}, "reason": "Two lands on the draw with one-drop, Biotech, Zealot, removal and Smaug: a strong curve."},
+{"case": "R002C331", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands, Pollinators and Zealot make a solid six; Dirge is the weakest early card."}
+]

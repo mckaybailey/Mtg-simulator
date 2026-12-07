@@ -1,0 +1,12 @@
+[
+{"case": "R002C479", "answer": {"action": "keep"}, "reason": "Two dual lands, one-drop enablers, Amalia and Confidant: a textbook keep."},
+{"case": "R002C480", "answer": {"land": "Godless Shrine", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Shrine untapped gives WB; Amalia enters with Sanctifier's trigger, explores right away and grows."},
+{"case": "R002C481", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}]}, "reason": "Use the fast land while it enters untapped and get the Soul Sister down first."},
+{"case": "R002C482", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Best two-drop body with ward; it will grow once life-gain sources show up, and it can block their small creatures."},
+{"case": "R002C483", "answer": {"land": "Starting Town", "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Liliana the Faultless", "timing": "before", "target": null}]}, "reason": "Set up two enablers now so next turn's Amalia plus a warped Haliya trigger many explores."},
+{"case": "R002C484", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Amalia enters next to Sanctifier and explores at once; the courtyard is still untapped."},
+{"case": "R002C485", "answer": {"land": "Plains", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}]}, "reason": "One-drop enabler on turn one, which keeps Godless Shrine for an untapped turn two."},
+{"case": "R002C486", "answer": {"land": "Plains", "cast": [{"card": "Liliana the Faultless", "timing": "before", "target": null}]}, "reason": "Enabler on turn one; Starting Town next turn casts Confidant without paying life."},
+{"case": "R002C487", "answer": {"land": "Starting Town", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}]}, "reason": "Get the Sister down now to block Freebooter and start triggers; Great Arashin City can come down tapped later."},
+{"case": "R002C488", "answer": {"land": "Starting Town", "cast": [{"card": "Starscape Cleric", "timing": "before", "target": null}]}, "reason": "This uses both mana without losing life; the evasive Cleric starts the clock and drains with Sanctifier and Moseo next."}
+]

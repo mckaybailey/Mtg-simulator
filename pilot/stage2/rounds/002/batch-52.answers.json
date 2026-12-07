@@ -1,0 +1,12 @@
+[
+{"case": "R002C449", "answer": {"action": "keep", "bottom": ["Realm of Koh"]}, "reason": "Three lands plus Miner, Vinelasher and Corpses is a fine six; the second Realm is the extra land."},
+{"case": "R002C450", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Vinelasher first so every later land drop pings; Miner follows next turn."},
+{"case": "R002C451", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Curve creatures first; Pollinator does not stop my attacks, so save Hex for Zealot or Biotech Specialist."},
+{"case": "R002C452", "answer": {"action": "keep"}, "reason": "Two lands on the draw with four cheap creatures and removal is a strong aggro keep."},
+{"case": "R002C453", "answer": {"action": "keep"}, "reason": "Two lands on the draw with three one-drops, Gollum and Corpses."},
+{"case": "R002C454", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Only land pings via landfall; Saboteur sets up ferocious Pursuer next turn. Attack with Vinelasher."},
+{"case": "R002C455", "answer": {"land": "Swamp", "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Empty board for opponent; add the 4-power menace threat and attack with Miner."},
+{"case": "R002C456", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "One-drop that turns future land drops into damage; Gollum or Pursuer next."},
+{"case": "R002C457", "answer": {"land": "Swamp", "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Opponent has no creatures; Saboteur adds the most pressure. Attack with Miner; keep Soulstone for later."},
+{"case": "R002C458", "answer": {"action": "keep"}, "reason": "Two lands on the draw with three cheap creatures plus two cheap removal spells."}
+]

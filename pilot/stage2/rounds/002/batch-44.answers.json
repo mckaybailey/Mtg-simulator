@@ -1,0 +1,12 @@
+[
+{"case": "R002C372", "answer": {"land": "Stomping Ground", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Stomping Ground untapped gives G for Pollinator; old Pollinator tapping the new one plus Marsh pays for Zealot, developing two bodies."},
+{"case": "R002C373", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Biotech is the engine and a 1/3 blocker for Otter, and Starting Town still comes in untapped next turn."},
+{"case": "R002C374", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped fastland on turn one for the one-drop fodder."},
+{"case": "R002C375", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Starting Town untapped while it still can; Pursuit on two starts the Clue engine, Freebooter plus Pursuit next turn, Smaug after."},
+{"case": "R002C376", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Tomb for turn-one Pollinator, setting up Biotech or Zealot plus more next turn."},
+{"case": "R002C377", "answer": {"action": "mulligan"}, "reason": "No black source for Pursuit, Dirge or Stir Up and no early creature against a fast prowess deck."},
+{"case": "R002C378", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands with black, Freebooter-Zealot-Pursuit curve; Dirge is the least needed early."},
+{"case": "R002C379", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Fastland untapped now, saving Starting Town for later early turns; one-drop fodder."},
+{"case": "R002C380", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator for mana, one-drops, Biotech engine and fodder."},
+{"case": "R002C381", "answer": {"land": "Forest", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Forest for turn-one Pollinator, keeping Starting Town for an untapped black source next turn."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R002C034", "answer": {"action": "keep", "bottom": ["Daydream"]}, "reason": "Three lands with both colours, Sage, Riddler and Erode is a fine six; Daydream is the least needed card."},
+{"case": "R002C035", "answer": {"land": "Plains", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Basic Plains first to enable Verge/Bastion later, turn-one Momo to discount Shepherd and Riddler."},
+{"case": "R002C036", "answer": {"action": "keep"}, "reason": "Two lands with both colours on the draw, Pixie one-drop, Shepherd warp, Sage and Erode."},
+{"case": "R002C037", "answer": {"action": "mulligan"}, "reason": "Zero lands; must mulligan."},
+{"case": "R002C038", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Springleaf Drum", "timing": "after", "target": null}]}, "reason": "Verge for Drum now; next turn Bastion enters untapped for U to warp Riddler; Erode not worth giving their ramp deck a land for a Pollinator."},
+{"case": "R002C039", "answer": {"action": "keep", "bottom": ["Gleaming Bastion"]}, "reason": "Six with three lands, Pixie, Drum and Daydream is keepable per guide; extra Bastion is the spare."},
+{"case": "R002C040", "answer": {"action": "keep"}, "reason": "Two Plains, Pixie, Drum and Sage give an on-curve Sage copy line on the draw."},
+{"case": "R002C041", "answer": {"attackers": [{"id": 40, "target": "opponent"}]}, "reason": "Pollinator cannot block a flier; take the free damage and save Seam Rip for Biotech or Sackville."},
+{"case": "R002C042", "answer": {"attackers": [{"id": 41, "target": "opponent"}]}, "reason": "Freebooter cannot block a flier; chip in, Drum can still be cast with the open Bastion mana."},
+{"case": "R002C043", "answer": {"land": "Plains", "cast": [{"card": "Springleaf Drum", "timing": "before", "target": null}, {"card": "Nurturing Pixie", "timing": "before", "target": null}]}, "reason": "Basic Plains keeps Verge/Fountain options; use both mana for Drum and a flying threat to rebuild after Momo was torched."}
+]

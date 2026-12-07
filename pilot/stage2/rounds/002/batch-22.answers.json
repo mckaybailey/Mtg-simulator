@@ -1,0 +1,9 @@
+[
+{"case": "R002C155", "answer": {"action": "keep", "bottom": ["Sunderflock", "Hearth Elemental"]}, "reason": "Going to four is worse; keep the one-lander's cheap interaction plus Crab and bottom the expensive top end."},
+{"case": "R002C156", "answer": {"land": "Steam Vents", "cast": []}, "reason": "Untapped Vents lets me hold Charm and Opt at instant speed on their turn, and Coast comes in untapped next turn."},
+{"case": "R002C157", "answer": {"action": "keep"}, "reason": "Two lands, Opt, two Charms, Snare and Critique: cheap interaction and cantrips, a fine keep on the draw."},
+{"case": "R002C158", "answer": {"land": "Spirebluff Canal", "cast": []}, "reason": "Play Canal while it enters untapped and hold Opt for their end step; Joke has no target yet."},
+{"case": "R002C159", "answer": {"action": "keep"}, "reason": "Two dual-colour lands on the draw with Snare, Joke, Get Out and Winternight is playable; a mulligan costs more."},
+{"case": "R002C160", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Island turns on Verge's blue next turn; Sleight now digs for lands and fills the yard, and Opt waits for their turn."},
+{"case": "R002C161", "answer": {"action": "keep", "bottom": ["Sunderflock"]}, "reason": "Two lands with Opt and Winternight plus two Elementals is a keep; bottom the Sunderflock, the card I need last."}
+]

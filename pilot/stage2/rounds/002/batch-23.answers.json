@@ -1,0 +1,12 @@
+[
+{"case": "R002C162", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit"]}, "reason": "Going to five is worse; three lands plus Sackville and Zealot need only one of ~16 black sources, keep the castable Saga."},
+{"case": "R002C163", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit survives Starcage and starts the Clue engine; hold Zealot away from Starcage for now."},
+{"case": "R002C164", "answer": {"land": "Blazemire Verge", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville eating Freebooter draws a card and nets two Treasures, ramping into Saga and Dirge."},
+{"case": "R002C165", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Crypt untapped casts Biotech; Pollinator tapping the Lander pays for a second Pollinator."},
+{"case": "R002C166", "answer": {"action": "keep", "bottom": ["Lively Dirge", "Starting Town"]}, "reason": "Three lands with all colours plus Zealot and the Saga is a fine five; Dirge has nothing to return."},
+{"case": "R002C167", "answer": {"action": "keep", "bottom": ["Mountain"]}, "reason": "Three lands covering all colours plus Biotech, Pursuit and Dirge; the fourth land is the extra."},
+{"case": "R002C168", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Elves accelerates into Pollinator plus Pursuit next turn."},
+{"case": "R002C169", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Marsh untapped while early; Pollinator turn 1, Mountain next turn for Biotech."},
+{"case": "R002C170", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Use Marsh while it enters untapped and develop the mana fixer."},
+{"case": "R002C171", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Use all four mana: Saga makes Treasure fodder and survives as a threat, Pollinator via tapping a Clue."}
+]

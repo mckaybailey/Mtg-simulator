@@ -1,0 +1,12 @@
+[
+{"case": "R002C272", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator fixing, cheap fodder, both engines and Hex: a textbook keep."},
+{"case": "R002C273", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Verge makes R with Overgrown Tomb (a Swamp); Biotech starts the engine, makes a Lander and blocks the 2/2 Siren; Starting Town stays untapped next turn."},
+{"case": "R002C274", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Town is untapped now; Pollinator fixes and later ramps off the Lander, with Stomping Ground plus Town casting Biotech next turn."},
+{"case": "R002C275", "answer": {"land": "Starting Town", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Elves on turn one gives three mana next turn with Blood Crypt, so Biotech plus a one-drop or Zealot plus Pursuit."},
+{"case": "R002C276", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Shocked Stomping Ground is a Mountain so Verge can also make R; Biotech is the engine and blocks the Siren. No attack."},
+{"case": "R002C277", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands, Elves, Biotech and Zealot is a good six; Dirge is weakest early with an empty graveyard."},
+{"case": "R002C278", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Freebooter sets up a turn-two Sackville that eats it for a card and two Treasures."},
+{"case": "R002C279", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Shock in for R/G and land the key engine early; its Lander gives fodder for Sackville later."},
+{"case": "R002C280", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Only castable one-drop with B/G mana; Freebooter is ideal fodder and early pressure."},
+{"case": "R002C281", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Shock Crypt for Pursuit: Clues now and each upkeep feed Sackville next turn and Pollinator mana, a grindy threat against Dimir's removal."}
+]
