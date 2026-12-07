@@ -1,0 +1,2 @@
+[{"case": "R012C025", "answer": {"attackers": [{"id": 96, "target": "opponent"}]}, "reason": "Unblockable-in-practice lifelink Bat chips in safely; keep Haliya and Liliana home rather than trade the engine into Zealot."},
+{"case": "R012C026", "answer": {"blocks": [{"blocker": 7, "attacker": 132}]}, "reason": "Confidant's 2 power trades with Zealot, their sacrifice outlet, while Amalia and the Sanctifier stay safe."}]

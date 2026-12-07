@@ -1,0 +1,1 @@
+[{"case": "R012C024", "answer": {"attackers": [{"id": 5, "target": "opponent"}, {"id": 25, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Opponent has no creatures and no untapped mana, so attack with all for 9; Cultivator's hit returns Fabled Passage to hand."}]

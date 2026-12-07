@@ -1,0 +1,5 @@
+[
+{"case": "R012C003", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "Only Freebooter can block; first-strike Dwalin and Thorin pressure 18 life safely while I sit at 14 and can't block Smaug anyway."},
+{"case": "R012C004", "answer": {"attackers": [{"id": 117, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Opponent at 1: 8-power trampling Thorin with hexproof from monocolored gets damage through even a double block, and Mauler adds another lethal threat."},
+{"case": "R012C005", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Dwarven Mauler", "timing": "before", "target": null}, {"card": "Lavaspur Boots", "timing": "before", "target": null}, {"card": "Dragonfire Blade", "timing": "before", "target": null}]}, "reason": "At 2 life I must defend: Mauler draws off Kili, storied makes Blade's equip onto Kili free and Boots onto Mauler costs 0, giving two strong blockers; Foundry enters tapped (can't pay life), no attack, Thorin next turn."}
+]
