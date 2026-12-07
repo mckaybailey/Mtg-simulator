@@ -1,0 +1,6 @@
+[
+{"case": "R003C494", "answer": {"land": "Starting Town", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped on my second turn; turn-two Amalia next to Aunt May starts growing from every creature entry."},
+{"case": "R003C495", "answer": {"land": "Starting Town", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}]}, "reason": "Turn-one Soul Sister off Starting Town so every later creature gains life; save Godless Shrine for an untapped turn-two play."},
+{"case": "R003C496", "answer": {"land": "Plains", "cast": [{"card": "Liliana the Faultless", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Use all three mana on two creatures: Liliana first so Confidant triggers both Sisters for 3 life and an end-step surveil; Encampment would enter tapped."},
+{"case": "R003C497", "answer": {"land": "Plains", "cast": [{"card": "Deep-Cavern Bat", "timing": "before", "target": "opponent"}]}, "reason": "Two-mana Bat takes their best card and adds a lifelink flier; Haliya comes next turn on three lands."}
+]

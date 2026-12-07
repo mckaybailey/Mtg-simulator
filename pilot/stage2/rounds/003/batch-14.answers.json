@@ -1,0 +1,11 @@
+[
+{"case": "R003C105", "answer": {"land": "Steam Vents", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Empty opposing board; Steam Vents untapped gives the red for an on-curve Tablet, the deck's engine."},
+{"case": "R003C106", "answer": {"cast": []}, "reason": "One mana cannot both grant and pay for a flashback, and there is nothing to hit anyway."},
+{"case": "R003C107", "answer": {"land": "Steam Vents", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Turn-3 Tablet ramps toward Helix plus a draw spell next turn; Biotech Specialist can be Helixed then."},
+{"case": "R003C108", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Opponent has no board; Great Hall enters untapped and Stormcarved Coast supplies the red for Tablet on curve."},
+{"case": "R003C109", "answer": {"land": "Great Hall of the Biblioplex", "cast": []}, "reason": "Great Hall plus Steam Vents keeps Lightning Helix or No More Lies open; Gene Pollinator is not worth a Helix."},
+{"case": "R003C110", "answer": {"cast": []}, "reason": "Unkicked Firebending Lesson's 2 damage does not kill the 1/3 Biotech Specialist."},
+{"case": "R003C111", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Great Hall enters untapped at no life cost and Steam Vents pays the red for Tablet; save Sear for a real threat."},
+{"case": "R003C112", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Spare mana at the opponent's end step; dig for a card with mana that would otherwise go unused."},
+{"case": "R003C113", "answer": {"cast": []}, "reason": "2 damage does not kill Biotech Specialist; keep the Lesson for a kill later or kicked."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R003C189", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Attack with Freebooter, then Sackville saccing Freebooter for a card and two Treasures toward Misty next turn."},
+{"case": "R003C190", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Against control be the beatdown; a 2-power clock now, Misty Mountains next turn."},
+{"case": "R003C191", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped on turn 2; Biotech is the engine and makes a Lander."},
+{"case": "R003C192", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Two lands, black one-drop fodder and Saga treasure plan is keepable at six; bottom an extra Saga."},
+{"case": "R003C193", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Umbral Collar Zealot", "timing": "after", "target": null}]}, "reason": "Attack first, then add Zealot as free outlet; hold second Pollinator to avoid overextending into Day of Judgment."},
+{"case": "R003C194", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Starting Town untapped on turn 2 supplies red; Marsh gives green for Biotech."},
+{"case": "R003C195", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Umbral Collar Zealot", "timing": "after", "target": null}]}, "reason": "Attack with Freebooter, then add a 3-power threat and sac outlet."},
+{"case": "R003C196", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two lands, one-drop fodder, Biotech, Zealot and Pursuit is a strong six; Dirge is the slowest card."},
+{"case": "R003C197", "answer": {"land": "Starting Town", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Ramp and fodder now so next turn Sackville eats Freebooter with mana to spare."},
+{"case": "R003C198", "answer": {"land": "Thornspire Verge", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Untapped red source for the Saga, a sweeper-proof threat that adds Treasure fodder; attack with Freebooter."}
+]

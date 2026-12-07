@@ -1,0 +1,12 @@
+[
+{"case": "R003C319", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Crypt untapped gives 3 mana with Elves: deploy the 3-power Zealot plus Freebooter fodder to pressure control before sweepers come online."},
+{"case": "R003C320", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; Sackville adds pressure now, keeping Smaug for next turn and Dirges for after a sweeper."},
+{"case": "R003C321", "answer": {"action": "keep"}, "reason": "Two lands plus Elves and Pollinator (any colour) on the draw, with a one-drop, Pursuit and Smaug: a functional keep."},
+{"case": "R003C322", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Crypt and Tomb pay for Biotech, so Stomping Ground can enter tapped to save life; Biotech starts the engine with a Lander."},
+{"case": "R003C323", "answer": {"land": "Starting Town", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped on turn 1; Elves ramps into double two-drops next turn."},
+{"case": "R003C324", "answer": {"attackers": [{"id": 3, "target": "opponent"}, {"id": 41, "target": "opponent"}]}, "reason": "Opponent has no creatures; free 2 damage as the beatdown."},
+{"case": "R003C325", "answer": {"land": "Stomping Ground", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Pollinator now (Stomping tapped, Town for G) sets up 5 mana next turn for a two-mode Dirge; attack with the team into an empty board."},
+{"case": "R003C326", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 119, "target": "opponent"}]}, "reason": "Biotech survives a Scientist block and Freebooter dying gives a Treasure for Biotech damage; low risk chip damage."},
+{"case": "R003C327", "answer": {"attackers": []}, "reason": "Biotech attacking for 1 into an untapped 2/2 gains little and leaves the engine tapped; keep it home as a blocker."},
+{"case": "R003C328", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh still enters untapped now; a second Pursuit doubles Clue production for the grind against Golgari."}
+]

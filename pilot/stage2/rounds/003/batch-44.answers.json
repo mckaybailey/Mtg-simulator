@@ -1,0 +1,12 @@
+[
+{"case": "R003C379", "answer": {"land": "Overgrown Tomb", "cast": []}, "reason": "No creature to cast and nothing for Torch to hit; play the shockland tapped for free and hold Torches for their threats."},
+{"case": "R003C380", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Blood Crypt is a Mountain, so Thornspire makes G and Crypt makes R for a turn-2 Biotech plus Lander."},
+{"case": "R003C381", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit is a sticky threat against a burn-heavy control deck and starts making Clue fodder for Sackville and Zealot next turn."},
+{"case": "R003C382", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Untapped Blood Crypt enables Thornspire's G, casting Biotech on turn 2."},
+{"case": "R003C383", "answer": {"action": "keep", "bottom": ["Swamp"]}, "reason": "Three lands with all colours plus Pursuit, Sackville and Zealot is a good six; the extra Swamp is the spare."},
+{"case": "R003C384", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now for G, Crypt gives R for Biotech; save Starting Town for turn 3."},
+{"case": "R003C385", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Turn-1 Freebooter off untapped Marsh is the ideal fodder and pressure start."},
+{"case": "R003C386", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped now; Swamp plus Town cast Zealot and the Treasure stays as fodder or Torch bargain."},
+{"case": "R003C387", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Thin hand needs card flow; Pursuit makes Clues each upkeep and is hard for Izzet to remove, with Freebooter plus Elves next turn."},
+{"case": "R003C388", "answer": {"action": "keep", "bottom": ["Blooming Marsh"]}, "reason": "Three lands with Freebooter, Biotech and the Saga is a fine six; the second Marsh is the spare land."}
+]

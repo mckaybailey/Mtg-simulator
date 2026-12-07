@@ -1,0 +1,12 @@
+[
+{"case": "R003C123", "answer": {"land": "Starting Town", "cast": [{"card": "Ashling, Rekindled", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped only early; it gives R for Ashling, whose loot bins Deceit, and Steam Vents stays for U to flip her next turn."},
+{"case": "R003C124", "answer": {"land": "Watery Grave", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Watery Grave lets Riverpyre make U for Cryomancer, which loots toward lands and sets up a Regrets target; Theorist follows next turn."},
+{"case": "R003C125", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Ashling, Rekindled", "timing": "before", "target": null}]}, "reason": "Empty opposing board: Ashling now, flipped next turn, ramps into a full Overlord and then Ajani; her loot bins a spare Cryomancer."},
+{"case": "R003C126", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "No land in hand: Cryomancer digs two cards for land and bins Ajani/Deceit as a Regrets target."},
+{"case": "R003C127", "answer": {"action": "keep", "bottom": ["Island", "Blazemire Verge"]}, "reason": "Going to four is worse; three dual lands, Theorist and Regrets give a functional five."},
+{"case": "R003C128", "answer": {"action": "keep", "bottom": ["Ajani Unrelenting", "Superior Spider-Man"]}, "reason": "Two lands, Ashling, Hex and Theorist is a fine five against a cheap creature deck; bottom the expensive cards."},
+{"case": "R003C129", "answer": {"cast": [{"card": "Requiting Hex", "target": "#118"}]}, "reason": "Biotech Specialist turns every artifact sacrifice into 2 damage; kill it at end step with spare mana."},
+{"case": "R003C130", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#87"}]}, "reason": "Cryomancer loots, discarding Deceit/Ajani for value, and stuns Sackville-Bagginses and Freebooter."},
+{"case": "R003C131", "answer": {"land": "Swamp", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#41"}]}, "reason": "Pay UUBB for Spider-Man copying the binned Deceit: bounce Biotech Specialist and strip a card from their hand, leaving a 4/4."},
+{"case": "R003C132", "answer": {"cast": [{"card": "Requiting Hex", "target": "#43"}]}, "reason": "Kill Biotech Specialist before it starts pinging me with Lander and other artifact sacrifices."}
+]

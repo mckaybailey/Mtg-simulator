@@ -1,0 +1,12 @@
+[
+{"case": "R003C458", "answer": {"land": "Swamp", "cast": [{"card": "Nighthowl Pursuer", "timing": "before", "target": null}]}, "reason": "One-drop now so Saboteur next turn enables a ferocious 3/3 menace Pursuer attack."},
+{"case": "R003C459", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Swamp first so Realm of Koh enters untapped later; Miner is the best 2-power one-drop."},
+{"case": "R003C460", "answer": {"attackers": [{"id": 93, "target": "opponent"}]}, "reason": "Vinelasher 1/2 survives a Freebooter block, so the attack is free damage."},
+{"case": "R003C461", "answer": {"land": "Swamp", "cast": [{"card": "Gollum, Riddle Master", "timing": "before", "target": null}]}, "reason": "Empty board: deploy the strongest two-drop threat and keep curving."},
+{"case": "R003C462", "answer": {"land": "Swamp", "cast": [{"card": "Nighthowl Pursuer", "timing": "before", "target": null}]}, "reason": "Only one mana available after the land; rebuild the board with a one-drop."},
+{"case": "R003C463", "answer": {"land": "Swamp", "cast": [{"card": "Nighthowl Pursuer", "timing": "before", "target": null}]}, "reason": "Pursuer turn one into Saboteur turn two gives a ferocious 3/3 menace attack."},
+{"case": "R003C464", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}, {"card": "Nighthowl Pursuer", "timing": "before", "target": null}]}, "reason": "Use both mana on two cheap threats against an empty board."},
+{"case": "R003C465", "answer": {"land": "Swamp", "cast": [{"card": "Bitter Triumph", "timing": "before", "target": "#132"}]}, "reason": "Guide: kill Umbral Collar Zealot first; it also clears the way for Miner to attack."},
+{"case": "R003C466", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Practice, Prowler, Saboteur and removal is a fine curve."},
+{"case": "R003C467", "answer": {"land": "Swamp", "cast": [{"card": "Gollum, Riddle Master", "timing": "before", "target": null}]}, "reason": "No opposing creatures; deploy Gollum and hold Sheriff for a later threat."}
+]

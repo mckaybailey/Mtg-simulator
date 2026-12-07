@@ -1,0 +1,12 @@
+[
+{"case": "R003C038", "answer": {"land": "Mountain", "cast": []}, "reason": "Only Cavern and Mountain are open: that pays for no Clarion and gives no white for Voice, and Burst has no creature to hit, so I hold it for their next creature."},
+{"case": "R003C039", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Vantage still comes in untapped. Clarion costs 2 with Momo's discount, shuts off Jund's activations and pumps Momo for the attack."},
+{"case": "R003C040", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "A turn-1 Momo off the white Verge sets up a discounted Clarion next turn."},
+{"case": "R003C041", "answer": {"land": "Mountain", "cast": [{"card": "Burst Lightning", "timing": "before", "target": "#77"}]}, "reason": "I have no white for Momo or Voice, so Burst kills Gene Pollinator, their mana creature, early."},
+{"case": "R003C042", "answer": {"action": "keep", "bottom": ["Nova Hellkite"]}, "reason": "Three lands with Momo, Clarion and Hellkite make a good curve, so the five-drop goes to the bottom."},
+{"case": "R003C043", "answer": {"action": "keep", "bottom": ["Nova Hellkite"]}, "reason": "Two lands on the draw with Sarkhan beholding a Dragon for a Treasure, then Clarion or Hellkite; I bottom the most expensive card."},
+{"case": "R003C044", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "There is no Dragon to behold for Sarkhan yet; Voice stops instant-speed Torch on my turn and blocks well. Momo attacks in the air."},
+{"case": "R003C045", "answer": {"land": "Maelstrom of the Spirit Dragon", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "With only two lands, Momo now lets Clarion come down next turn with the Verge and Maelstrom."},
+{"case": "R003C046", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped, so I can cast a two-drop Voice now and warp Nova next turn."},
+{"case": "R003C047", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}]}, "reason": "Sarkhan beholds the Nova in hand for a Treasure, which gives 4 mana next turn to warp Nova plus cast Burst."}
+]

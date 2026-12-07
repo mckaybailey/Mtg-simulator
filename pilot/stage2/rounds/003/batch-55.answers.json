@@ -1,0 +1,12 @@
+[
+{"case": "R003C484", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Courtyard enters untapped now; turn-two Amalia, then Liliana/Haliya next turn feed her explores."},
+{"case": "R003C485", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Courtyard untapped now and Starting Town still untapped next turn; Amalia on two so Aunt May and Confidant grow her next turn."},
+{"case": "R003C486", "answer": {"land": "Godless Shrine", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "No 1-drop to use a third mana, so Shrine can enter tapped; Amalia with Case triggers an explore immediately."},
+{"case": "R003C487", "answer": {"land": "Starting Town", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Starting Town untapped for W (1 life) plus Arashin City B casts turn-two Amalia."},
+{"case": "R003C488", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Deep-Cavern Bat", "timing": "before", "target": "opponent"}]}, "reason": "Removal-heavy opponent with an empty board: Bat strips a Torch, then Amalia plus warped Haliya next turn."},
+{"case": "R003C489", "answer": {"land": "Starting Town", "cast": [{"card": "Deep-Cavern Bat", "timing": "before", "target": "opponent"}]}, "reason": "Starting Town untapped while it still can; Bat with Case gains life and takes their best card; Shrine then Arashin City later."},
+{"case": "R003C490", "answer": {"attackers": []}, "reason": "Sanctifier 1/2 into an untapped Gene Pollinator 1/2 accomplishes nothing; keep the enabler home."},
+{"case": "R003C491", "answer": {"action": "keep", "bottom": ["Haliya, Guided by Light", "Enlightened Confidant"]}, "reason": "Five with two lands, Case, Confidant and Haliya is a functional curve; going to four is worse."},
+{"case": "R003C492", "answer": {"land": "Plains", "cast": [{"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Plains enters free; a two-drop body now, Moseo next turn with Shrine/Passage."},
+{"case": "R003C493", "answer": {"land": "Plains", "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Plains untapped (Courtyard would be tapped); recast Haliya from exile as a 3/3 that dodges unbargained Torch, then Amalia plus Convocation next turn."}
+]

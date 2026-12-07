@@ -1,0 +1,12 @@
+[
+{"case": "R003C439", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped only now; its R plus Marsh's G casts Biotech for the engine and a Lander, no attack into Amalia."},
+{"case": "R003C440", "answer": {"land": "Mountain", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Mountain R plus Marsh G casts Biotech now, saving Starting Town (still untapped next turn) for Sackville or Zealot to use the Lander."},
+{"case": "R003C441", "answer": {"action": "keep"}, "reason": "Two lands with Pollinator, Biotech and Sackville gives a curve with fixing; fine keep on the draw."},
+{"case": "R003C442", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Crypt to cast Biotech, a 1/3 blocker against their small Lizards and the engine with a Lander."},
+{"case": "R003C443", "answer": {"action": "keep", "bottom": ["Thornspire Verge"]}, "reason": "Four lands with black, Zealot and Pursuit is a fine six; bottom the weakest land."},
+{"case": "R003C444", "answer": {"attackers": [{"id": 2, "target": "opponent"}]}, "reason": "Vinelasher cannot kill Pollinator in a block, so a free point of damage; Zealot stays back."},
+{"case": "R003C445", "answer": {"action": "mulligan"}, "reason": "No lands at all; a five-card hand with zero lands cannot function."},
+{"case": "R003C446", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Untapped Crypt for Zealot, the best two-drop blocker and outlet against an aggressive Lizard start."},
+{"case": "R003C447", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped early; Pollinator develops, fixes and blocks Hired Claw, Torches held for bigger threats."},
+{"case": "R003C448", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Empty opposing board: pay 2 for untapped Crypt, deploy Zealot and attack with Freebooter."}
+]

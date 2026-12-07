@@ -1,0 +1,12 @@
+[
+{"case": "R003C399", "answer": {"land": "Starting Town", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#26"}]}, "reason": "Torch exiles the recursive Forsaken Miner for good; Starting Town is untapped now and fixes Sackville next turn."},
+{"case": "R003C400", "answer": {"land": "Mountain", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot is a 3/2 blocker and free sac outlet without paying Blood Crypt life; save Torch for Saboteur/Prowler; no attack into Vinelasher."},
+{"case": "R003C401", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech is the engine, a 1/3 blocker vs aggro, and its Lander is future fodder."},
+{"case": "R003C402", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Zealot is the best early body against aggro."},
+{"case": "R003C403", "answer": {"cast": [{"card": "Requiting Hex", "target": "#28"}]}, "reason": "Use otherwise-idle mana at end step to kill the Miner before it attacks; next turn's mana goes to Zealot/Sackville."},
+{"case": "R003C404", "answer": {"cast": [{"card": "Torch the Tower", "target": "#101"}]}, "reason": "Treasure pays R to exile the healthy 2/2 Miner permanently, stopping its recursion; Torch is best against Miners."},
+{"case": "R003C405", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Develop the sac outlet while Starting Town is untapped; save Stir Up Trouble for Mossborn Hydra or Harmonizer."},
+{"case": "R003C406", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Opponent has an empty board and little interaction; Pursuit starts the Clue engine and Starting Town enters untapped."},
+{"case": "R003C407", "answer": {"land": "Starting Town", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Turn-one accelerant lets me cast Saga or Pollinator plus Torch next turn; Starting Town enters untapped."},
+{"case": "R003C408", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now and gives G with Thornspire's R for Biotech without paying shock life."}
+]

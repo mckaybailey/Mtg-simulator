@@ -1,0 +1,7 @@
+[
+{"case": "R003C025", "answer": {"land": "Plains", "cast": []}, "reason": "Plains gives W+U without paying life; hold Get Lost at instant speed for their next threat or Obsessive Pursuit at end of turn."},
+{"case": "R003C026", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#43"}]}, "reason": "Seam Rip exiles Biotech Specialist before its sacrifice pings start; Verge taps for U with Plains, keeping the curve to Theorist."},
+{"case": "R003C027", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Beach enters untapped; pass with three mana up for Countersculpt or No More Lies on their next real threat."},
+{"case": "R003C028", "answer": {"land": "Theorist's Sanctum", "cast": []}, "reason": "Take the tapped land now so next turn Plains plus Anchorage give WW for Pinnacle Starcage on three."},
+{"case": "R003C029", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Beach enters tapped anyway on turn one; Plains next turn untapped for Seam Rip or other plays."}
+]

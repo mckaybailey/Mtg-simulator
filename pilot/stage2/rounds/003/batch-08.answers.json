@@ -1,0 +1,12 @@
+[
+{"case": "R003C054", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Dwalin, Weaponmaster", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Foundry and deploy the two-drop now; next turn Boots first lets The Lonely Mountain enter untapped."},
+{"case": "R003C055", "answer": {"land": "Plains", "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": null}]}, "reason": "Thorin picks up Axe and Collar to become a double-striking deathtouch lifelinker; opponent has no creatures to contest it."},
+{"case": "R003C056", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Lonely Mountain enters untapped thanks to Axe; Mauler now sets up a 1-mana Axe equip for 6 damage next turn."},
+{"case": "R003C057", "answer": {"attackers": [{"id": 133, "target": "opponent"}]}, "reason": "Beatdown; a Freebooter block is only a one-drop trade and Boots stays behind."},
+{"case": "R003C058", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}]}, "reason": "Untapped Foundry for Blade so Lonely Mountain enters untapped next turn for Dwalin, who hones the Blade."},
+{"case": "R003C059", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "Vantage R plus Verge W casts Company for a card and a lifelinking body; attack with Mauler into an empty board."},
+{"case": "R003C060", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Kíli with Axe and Boots gives an enduring story now, so next turn Company draws and Axe equips free."},
+{"case": "R003C061", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "Lonely Mountain is untapped with Boots and enables Verge's red; Company adds a body and digs for a card."},
+{"case": "R003C062", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Kíli now; next turn Boots gives the story, free Axe equip and zero-cost Boots on a hasty Mauler for 8."},
+{"case": "R003C063", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "Vantage untapped while it still can; Company develops a gold carrier for Dragonfire Blade and digs."}
+]

@@ -1,0 +1,8 @@
+[
+{"case": "R003C468", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Curve out with the one-drop; Prowler next turn, Hex held for Zealot or Specialist."},
+{"case": "R003C469", "answer": {"land": "Swamp", "cast": [{"card": "Sunset Saboteur", "timing": "after", "target": null}]}, "reason": "Attack with Miner into an empty board, then add the best two-drop threat."},
+{"case": "R003C470", "answer": {"land": "Realm of Koh", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Only one mana available; Realm enters untapped with a basic, Vinelasher is the best one-mana play and later lands ping."},
+{"case": "R003C471", "answer": {"land": "Swamp", "cast": [{"card": "Nighthowl Pursuer", "timing": "before", "target": null}]}, "reason": "Get the only creature on board early; hold removal for their key creatures."},
+{"case": "R003C472", "answer": {"action": "keep", "bottom": ["Lich's Relic"]}, "reason": "Two lands on the draw with two one-drop creatures, Hex and Corpses is a fine six; Relic is the clunkiest card."},
+{"case": "R003C473", "answer": {"land": "Swamp", "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Saboteur is the strongest two-drop against an empty board; Corpses follows next turn."}
+]

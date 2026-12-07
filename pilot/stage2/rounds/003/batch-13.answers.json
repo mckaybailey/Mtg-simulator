@@ -1,0 +1,12 @@
+[
+{"case": "R003C095", "answer": {"land": "Watery Grave", "cast": [{"card": "Deceit", "timing": "before", "target": "opponent"}]}, "reason": "Grave can enter tapped; evoke Deceit with BB to strip Zealot/unknown and stock the yard, keep Spell Snare up for their 2-drops, then Spider-Man copies Deceit next turn."},
+{"case": "R003C096", "answer": {"land": "Undercity Sewers", "cast": [{"card": "Requiting Hex", "timing": "before", "target": "#41"}]}, "reason": "Sewers turns on Gloomlake Verge's black; Hex kills Biotech Specialist, their damage engine, cheaply."},
+{"case": "R003C097", "answer": {"action": "keep", "bottom": ["Gloomlake Verge"]}, "reason": "Four lands with both colours plus Hex, Cryomancer and Spider-Man is a good six."},
+{"case": "R003C098", "answer": {"land": "Swamp", "cast": [{"card": "Overlord of the Balemurk", "timing": "before", "target": null}]}, "reason": "Impending Overlord on turn 2 mills four and starts filling the graveyard; Marsh comes in untapped next turn."},
+{"case": "R003C099", "answer": {"action": "keep", "bottom": ["Deceit", "The Theorist, Jace Beleren"]}, "reason": "Going to four is worse; keep two Swamps with Triumph, Final Mercy and Cryomancer, bottoming the expensive cards."},
+{"case": "R003C100", "answer": {"land": "Watery Grave", "cast": []}, "reason": "Grave untapped keeps Hex and Charm up on their turn (Charm mills at end step if unused); Marsh comes in untapped next turn for Cryomancer."},
+{"case": "R003C101", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Play the tapland now while holding Hex on Watery Grave; Cavern next turn for Cryomancer."},
+{"case": "R003C102", "answer": {"action": "keep", "bottom": ["Duress", "Restless Reef"]}, "reason": "Five cards: three lands with Hex and Charm is functional; Duress is weakest against a creature deck."},
+{"case": "R003C103", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}]}, "reason": "Marsh enters untapped; Duress strips Lively Dirge or Pursuit while their board is empty."},
+{"case": "R003C104", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Tapland now with Hex/Snare up on Sewers; next turn Gloomlake untapped gives UU for Cryomancer."}
+]

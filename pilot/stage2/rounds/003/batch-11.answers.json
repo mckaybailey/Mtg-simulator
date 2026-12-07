@@ -1,0 +1,12 @@
+[
+{"case": "R003C078", "answer": {"action": "keep", "bottom": ["Strategic Betrayal"]}, "reason": "Two lands on the draw with two 1-drop flyers and Tidebinder is a fine six; an edict is weak against a token and sacrifice deck."},
+{"case": "R003C079", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Empty board on their side, and Verge is my only blue source, so I develop a flyer now rather than hold a Drowner with no target."},
+{"case": "R003C080", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Marsh enters tapped anyway and my Swamp is used up, so play it now to set up next turn."},
+{"case": "R003C081", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Verge has no black without a Swamp, so Beavers can't be cast; play the tapped Reef now and hold Spell Snare for their 2-drop."},
+{"case": "R003C082", "answer": {"land": "Swamp", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}, {"card": "Spyglass Siren", "timing": "after", "target": null}]}, "reason": "Their board is empty: attack with Siren and ninjutsu Kaito, then recast Siren and use Kaito's 0 after combat to draw."},
+{"case": "R003C083", "answer": {"land": "Island", "cast": []}, "reason": "The basic Island turns on Hidden Lair's colours; hold up Drowner or Nay on their turn."},
+{"case": "R003C084", "answer": {"land": "Island", "cast": []}, "reason": "Play an untapped land and hold Drowner to flash in on their turn rather than tap out."},
+{"case": "R003C085", "answer": {"attackers": [{"id": 104, "target": "opponent"}]}, "reason": "Freebooter can't block a flyer, so the Beavers deal free damage."},
+{"case": "R003C086", "answer": {"land": "Swamp", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}]}, "reason": "Swamp turns on Lair's colours; Siren attacks into an empty board and I ninjutsu Kaito, then use his 0 after combat to draw."},
+{"case": "R003C087", "answer": {"land": "Swamp", "cast": [{"card": "Requiting Hex", "timing": "before", "target": "#1"}]}, "reason": "Kill the mana elf before it untaps and accelerates them (no blight on my 1/1), then attack with Yuriko."}
+]

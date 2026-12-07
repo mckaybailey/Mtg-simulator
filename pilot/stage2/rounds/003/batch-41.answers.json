@@ -1,0 +1,12 @@
+[
+{"case": "R003C349", "answer": {"action": "keep"}, "reason": "Two dual lands on the draw with two-drops (Zealot, Sackville) and Dirge for the grind against a slow reanimator deck."},
+{"case": "R003C350", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; Pursuit early starts the Clue stream against a slow deck, Zealot plus Pollinator fit next turn."},
+{"case": "R003C351", "answer": {"action": "keep", "bottom": ["Greedy Freebooter", "Gene Pollinator"]}, "reason": "Keep three lands with Freebooter to feed Sackville; a five-card hand needs its lands."},
+{"case": "R003C352", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "No land to play; Zealot uses both mana, adds pressure on an empty board and is a free sac outlet for the Clues."},
+{"case": "R003C353", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Elves ramps to three mana next turn for Pursuit plus Pollinator or Sackville."},
+{"case": "R003C354", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Crypt; Biotech (R+G) and Freebooter (B) use all three mana and set up the engine with Lander fodder."},
+{"case": "R003C355", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Town is untapped only early; Forest plus Town for B casts Zealot as a 3/2 threat, Stomping Ground can come in later."},
+{"case": "R003C356", "answer": {"attackers": [{"id": 42, "target": "opponent"}, {"id": 2, "target": "opponent"}]}, "reason": "Opponent has no creatures, so both attack for free damage."},
+{"case": "R003C357", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Use Town while it still enters untapped; Tomb G plus Town R casts Biotech and its Lander, Mountain saved for later."},
+{"case": "R003C358", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "No red source, so only Freebooter is castable; it is fodder for Sackville and dies into a Treasure for red mana."}
+]

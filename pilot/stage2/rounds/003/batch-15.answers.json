@@ -1,0 +1,11 @@
+[
+{"case": "R003C114", "answer": {"land": "Swamp", "cast": [{"card": "Witherbloom Charm", "timing": "before", "target": "#55"}]}, "reason": "Kill the Obsessive Pursuit clue engine before it snowballs in a grindy matchup; land drops are plentiful so Scientist can wait and Vraska comes next turn."},
+{"case": "R003C115", "answer": {"land": "Forest", "cast": [{"card": "Mosswood Dreadknight", "timing": "before", "target": null}]}, "reason": "Forest turns on Wastewood's B; Dreadknight is the best 2-drop and is card advantage when it dies."},
+{"case": "R003C116", "answer": {"land": "Swamp", "cast": [{"card": "Environmental Scientist", "timing": "before", "target": null}]}, "reason": "Develop and fetch a basic Forest so next turn's Vraska is on curve."},
+{"case": "R003C117", "answer": {"land": "Restless Cottage", "cast": []}, "reason": "Only tapped lands in hand; play Cottage now and save Ba Sing Se for when a basic lets it enter untapped."},
+{"case": "R003C118", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Witherbloom Charm", "timing": "after", "target": "#80"}]}, "reason": "Opponent holds Smaug and Starting Town; killing Gene Pollinator stops the extra mana that would bring a hasty Smaug next turn."},
+{"case": "R003C119", "answer": {"cast": [{"card": "Requiting Hex", "target": "#10"}]}, "reason": "Spare mana now; kill the Sackville-Bagginses sacrifice payoff rather than Freebooter, which would give them a Treasure."},
+{"case": "R003C120", "answer": {"land": "Swamp", "cast": [{"card": "Mosswood Dreadknight", "timing": "before", "target": null}]}, "reason": "Develop a resilient threat on turn 2; Swamp enables Wastewood's B for Vraska next turn, and Charms stay for better targets."},
+{"case": "R003C121", "answer": {"land": "Swamp", "cast": [{"card": "Shoot the Sheriff", "timing": "before", "target": "#43"}]}, "reason": "Kill Biotech Specialist while they are tapped out and cannot crack the Lander in response for 2 damage."},
+{"case": "R003C122", "answer": {"land": "Ba Sing Se", "cast": [{"card": "Mosswood Dreadknight", "timing": "before", "target": null}]}, "reason": "No second black source for Vraska; Ba Sing Se enters untapped with the Forest, cast Dreadknight and keep Forest for next turn."}
+]

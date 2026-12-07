@@ -1,0 +1,12 @@
+[
+{"case": "R003C015", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Beach enters tapped anyway; keep Erode for a better target than a 1/1 Freebooter that leaves a Treasure."},
+{"case": "R003C016", "answer": {"land": "Island", "cast": []}, "reason": "Island turns on Verge's blue; hold No More Lies or Get Lost up on their turn."},
+{"case": "R003C017", "answer": {"land": "Island", "cast": []}, "reason": "Empty board: hold Get Lost up, Consult at their end step if unused; Theorist comes on four."},
+{"case": "R003C018", "answer": {"action": "keep", "bottom": ["The Theorist, Jace Beleren", "No More Lies"]}, "reason": "Two lands, Starcage, Theorist and a Countersculpt the Theorist makes cheap is a fine five; going to four is worse."},
+{"case": "R003C019", "answer": {"land": "Restless Anchorage", "cast": []}, "reason": "Both lands enter tapped now; play Anchorage so Deserted Beach comes in untapped next turn."},
+{"case": "R003C020", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Nothing to counter at their end step; use the mana to dig, Starcage next turn handles Pollinator."},
+{"case": "R003C021", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Beach is tapped on the first turns anyway; play it now and save Hamlet."},
+{"case": "R003C022", "answer": {"land": "Island", "cast": []}, "reason": "Island gives Verge blue so No More Lies and Erode are up; save Sanctum for later empowering, Theorist on four."},
+{"case": "R003C023", "answer": {"land": "Plains", "cast": []}, "reason": "Empty board: hold Get Lost up; if unneeded, Jace's Machinations at their end step for an 8-loyalty Jace token."},
+{"case": "R003C024", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Hold No More Lies for their turn-3 play or Get Lost the Zealot at instant speed; Starcage next turn cleans up small threats."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R003C498", "answer": {"land": "Starting Town", "cast": [{"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "Starting Town's last untapped turn; Ingris develops the key engine, then attack with Mentor to ping and trade with Zealot if blocked."},
+{"case": "R003C499", "answer": {"land": "Swamp", "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}]}, "reason": "No damage source yet so Mentor/Gecko payoffs wait; Master is the best enabler-independent two-drop, save Passage."},
+{"case": "R003C500", "answer": {"land": "Mountain", "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}]}, "reason": "Land first for the Vinelasher ping and to turn on Verge's red, then Master; Starting Town saved for next turn."},
+{"case": "R003C501", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Turn-one Vinelasher off Verge so future land drops ping; Starting Town still untapped on turn 3."},
+{"case": "R003C502", "answer": {"action": "mulligan"}, "reason": "Five lands (two Rockface) with only two spells and no one-drop; guide says mulligan five-landers."},
+{"case": "R003C503", "answer": {"land": "Starting Town", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Starting Town is the only black source and untapped now; add Vinelasher so next turn's Mountain pings, attack with Claw."},
+{"case": "R003C504", "answer": {"land": "Swamp", "cast": [{"card": "Fireglass Mentor", "timing": "before", "target": null}]}, "reason": "Mentor before combat so Claw's attack ping turns on its second-main trigger this turn."},
+{"case": "R003C505", "answer": {"cast": []}, "reason": "Burst Lightning cannot kill the 1/3 Specialist; hold it as reach or for a better target."},
+{"case": "R003C506", "answer": {"land": "Starting Town", "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}]}, "reason": "Use Starting Town while it enters untapped (colorless for generic, Crypt for red); Master is the best two-drop with no damage yet."},
+{"case": "R003C507", "answer": {"action": "keep", "bottom": ["Stinging Vitriol", "Stinging Vitriol"]}, "reason": "Going to four is worse; keep the one-lander on the draw with Vinelasher and cheap interaction, bottom the redundant Vitriols."}
+]

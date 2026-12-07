@@ -1,0 +1,492 @@
+YOUR DECK'S GUIDE (Grixis Reanimator)
+
+# Grixis Reanimator: pilot guide
+
+## Sources
+
+Little is written about this exact build: no primer or matchup article for it was found. [1]–[8] were read in full. [9] is cited from a search-result summary only (the EDHREC page was not fetched). Mulligan and most matchup advice come from the decklists and Forge's card text [list].
+
+1. mtgrocks.com, "Rewrite Regrets reanimator" (Standard), 29 Oct 2026: the planeswalker-reanimator Grixis shell, top 4 in a Standard Challenge.
+2. mtggoldfish.com, Standard Grixis Reanimator archetype page: League 5-0s and Challenge finishes, 21–26 Nov 2026.
+3. mtggoldfish.com, Standard League 2026-11-21 results.
+4. mtgrocks.com, "Seasoned Cryomancer", 20 Oct 2026.
+5. mtgrocks.com, "Spider-Man card creates new combo with 30-cent rare".
+6. mtg.cardsrealm.com, Grixis Copycat guide (Superior Spider-Man).
+7. draftsim.com, best Lorwyn Eclipsed cards for Standard (Aug 2026).
+8. mtg.cardsrealm.com, "Standard: Reality Fracture Highlights".
+9. EDHREC, Ashling, Rekindled // Ashling, Rimebound deck tech (summary only).
+
+## Game plan
+
+Fill the graveyard early, then reanimate a six-drop on turn 3–4. The haymaker is **Ajani Unrelenting**: Rewrite Regrets returns it, its −3 wipes the board, and every activation makes a Cadet, so it protects itself while building pressure [1]. Regrets also empowers a Jace token that smooths draws [1]. After the wipe, Theorist and the other threats take over [1]. It posted 5-0 Leagues in late November [2][3].
+
+Against creature decks you are the control: stun, kill, wipe, win with Cadets and walkers. Against control you are the beatdown [list].
+
+- **T2:** Ashling (loot), evoke Deceit, or impending Overlord.
+- **T3:** Cryomancer, or flip Ashling and cast a four-drop with Rimebound mana [1].
+- **T4:** Regrets on Ajani or Deceit, or Spider-Man copying the best creature in any graveyard [list].
+
+## Key cards and interactions
+
+- **Discard outlets:** Ashling's loot, Cryomancer (draw two, discard two; each nonland discard stuns a creature) [4][8], Bitter Triumph's discard cost [5][6], Ajani −2. Bin Ajani, Deceit, Emeritus or Overlord [list].
+- **Ashling:** Paying {U} at the start of your first main phase flips her; Rimebound adds two mana each first main phase, only for spells of mana value 4+ [1][9]: Regrets, Spider-Man, Theorist, Overlord, Ajani, Deceit.
+- **Deceit:** Evoke for two mana in discard (BB) or bounce (UU) mode [7]. Its triggers check mana spent to cast it, so **Regrets returns Deceit as a vanilla 5/5** [list].
+- **Superior Spider-Man:** Copies a creature card in *any* graveyard and exiles it, so it doubles as graveyard hate [6]. Copying Deceit with UUBB paid gets both triggers. Copying Cryomancer re-loots and re-stuns [4]. Copying Overlord mills four and returns a creature or walker [5]. He is a 4/4 whatever he copies, so Ajani −3 kills him [list].
+- **Overlord (impending, {1}{B}):** mill four, take back a creature or planeswalker card; milling also finds Spider-Man [5].
+- **Ajani:** The Cadet arrives before the ability resolves. −3 deals 4 to every creature except your tokens: it kills your Ashling, Cryomancer and Spider-Man, but not Deceit, a full Overlord or Emeritus. It is poor against 5-toughness creatures [1]. +1 for lethal with haste; −2 refills an empty hand. Keep Ajani alive into your next turn when you can [1].
+- **The Theorist:** Draws on each opponent draw step; land it on an empty board [1]. −2 bounces a creature or artifact [list].
+- **Removal:** Hex kills MV 2 or less (blight a Cadet or Illusion for 2 life). Triumph also kills walkers; pay 3 life when no card is spare [list].
+
+## Mulligan
+
+- **Keep seven:** 2–4 lands covering U and B (R for Ashling and Ajani) plus an enabler (Ashling, Cryomancer, Overlord, evokable Deceit) and a payoff (Regrets with a target, Spider-Man, Theorist) or removal [list].
+- **Mulligan:** five-plus lands, one-landers, or six-drops with no enabler [list].
+- Against creature decks a slower hand with Hex and Triumph is fine; against control, want Ashling into a four-drop [list].
+- **Six:** keep any 2–4-lander with an enabler or removal. Bottom extra six-drops first (keep one Ajani or Deceit to discard) [list].
+
+## Matchups
+
+- **Azorius Artifacts:** You are the beatdown. Torpor Orb blanks Cryomancer, Deceit and Overlord triggers; Starcage exiles Ashling and Cadets. Bounce Starcage or Orb with Deceit, Charm or Theorist [list].
+- **Azorius Control:** Beatdown. Regrets can be countered [1]; evoke Deceit (BB) to strip a counter, bait with Theorist or Spider-Man. Seam Rip takes Ashling [list].
+- **Azorius Momo:** Small fliers die to −3; Hex Momo early. Starfield Shepherd (MV 5) needs Triumph or the wipe [list].
+- **Boros Dragons:** Hard. Clarion Conqueror shuts off loyalty abilities and 4/5 dragons survive −3 [1]: save Triumph for Conqueror and Smaug. Magmatic Hellkite destroys a nonbasic and you run only two basics, so play them early [list].
+- **Boros Dwarves:** Kill the equipped carrier at instant speed; Hex Kíli; −3 sweeps Dwarves (Thorin is a 3/4) [list].
+- **Dimir Excruciator:** Strip Doomsday Excruciator with BB Deceit and keep Triumph for it. Their Spider-Man eats your binned creatures; Strategic Betrayal exiles your graveyard [list].
+- **Dimir Midrange:** Kill Kaito with Triumph on your turn, when he is a planeswalker without hexproof. −3 handles Beavers and Drowners [list].
+- **Dimir Uldaros:** Grindy mirror. Triumph Uldaros; their Spider-Man copies from your graveyard, so mind what you bin [6][list].
+- **Four-Color Control:** Beatdown. Inevitable Defeat can't be countered and exiles walkers; spread threats, don't overcommit into Day of Judgment [list].
+- **Golgari Midrange:** Triumph Dellian Fel; −3 kills Vraska (a 4/4 creature) [list].
+- **Izzet Prowess:** Hex, Charm and −3 handle their small threats; pay Triumph with a card, not life [list].
+- **Izzet Spellementals:** Eddymurk Crab survives −3 [1]. Sunderflock bounces non-Elementals, but Ashling and Deceit are Elementals. Pressure early, keep Triumph for Sunderflock [list].
+- **Jund Sacrifice:** Wide board of cheap drops: −3, Cryomancer stuns, Hex on almost anything [list].
+- **Mono-Black Aggro:** You are the control. Hex early, block with Ashling, wipe with Ajani; watch life spent on Triumph and Starting Town [list].
+- **Mono-Green Landfall:** Hex Elves and Chocobo early. Mossborn Hydra (MV 3) needs Triumph or −3 before it grows [list].
+- **Orzhov Lifegain:** Ajani's wipe beats their go-wide plan, Confidant and Moseo included, even through Case of the Uneaten Feast [1]. Hex Amalia [list].
+- **Rakdos Lizards:** Fast; you are the control. Gev's ward costs 2 life. Hex one-drops, stabilise with Cryomancer and Ajani [list].
+
+## Play tips
+
+- Have the Regrets target in the graveyard before turn 4: discard Ajani or Deceit to Ashling, Cryomancer or Triumph [5][list].
+- Before Ajani −3, count your own nontoken creatures; the Cadet survives [list].
+- Stun blockers when racing, attackers when stabilising [list].
+- Against Strategic Betrayal and Spider-Man decks, don't bin everything; keep one threat in hand [6][list].
+- Starting Town costs life, and Verges need a basic type for their second colour: lead with a shock land [list].
+- Save Cryomancer's graveyard draw-two ({3}{U}{U}) for the late game [4].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Ajani Unrelenting {4}{R}{R} — Legendary Planeswalker — Ajani
+Whenever you activate a loyalty ability, create a 2/2 colorless Wizard Soldier creature token named Cadet.
+[+1]: Creatures you control get +1/+0 and gain haste until end of turn.
+[-2]: Discard your hand, then draw a card for each creature you control.
+[-3]: Ajani deals 4 damage to each creature except for tokens you control.
+
+Ashling, Rekindled {1}{R} — Legendary Creature — Elemental Sorcerer 1/3
+Whenever this creature enters or transforms into Ashling, Rekindled, you may discard a card. If you do, draw a card.
+At the beginning of your first main phase, you may pay {U}. If you do, transform Ashling.
+  (back face) Ashling, Rimebound — Legendary Creature — Elemental Wizard 1/3
+Whenever this creature transforms into Ashling, Rimebound and at the beginning of your first main phase, add two mana of any one color. Spend this mana only to cast spells with mana value 4 or greater.
+At the beginning of your first main phase, you may pay {R}. If you do, transform Ashling.
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Bitter Triumph {1}{B} — Instant
+As an additional cost to cast this spell, discard a card or pay 3 life.
+Destroy target creature or planeswalker.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Clue Token — token Artifact Clue
+{2}, Sacrifice this token: Draw a card.
+
+Deceit {4}{UB}{UB} — Creature — Elemental Incarnation 5/5
+When this creature enters, if {U}{U} was spent to cast it, return up to one other target nonland permanent to its owner's hand.
+When this creature enters, if {B}{B} was spent to cast it, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+Evoke {U/B}{U/B}
+
+Emeritus of Ideation {3}{U}{U} — Creature — Human Wizard 5/5
+Flying, ward {2}
+This creature enters prepared.
+Whenever this creature attacks, you may exile eight cards from your graveyard. If you do, this creature becomes prepared.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Gloomlake Verge — Land
+{T}: Add {U}.
+{T}: Add {B}. Activate only if you control an Island or a Swamp.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Island — Basic Land — Island
+({T}: Add {U}.)
+
+Lander Token — token Artifact Lander
+{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Overlord of the Balemurk {3}{B}{B} — Enchantment Creature — Avatar Horror 5/5
+Impending 5—{1}{B} (If you cast this spell for its impending cost, it enters with five time counters and isn't a creature until the last is removed. At the beginning of your end step, remove a time counter from it.)
+Whenever Overlord of the Balemurk enters or attacks, mill four cards, then you may return a non-Avatar creature card or a planeswalker card from your graveyard to your hand.
+
+Prismari Charm {U}{R} — Instant
+Choose one —
+• Surveil 2, then draw a card.
+• Prismari Charm deals 1 damage to each of one or two targets.
+• Return target nonland permanent to its owner's hand.
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Rewrite Regrets {3}{B} — Sorcery
+Return target creature or planeswalker card with mana value 6 or less from your graveyard to the battlefield.
+Empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[-1]: Surveil 1" and "[-3]: Draw a card.")
+
+Riverpyre Verge — Land
+{T}: Add {R}.
+{T}: Add {U}. Activate only if you control an Island or a Mountain.
+
+Seasoned Cryomancer {1}{U}{U} — Creature — Human Wizard 2/2
+When this creature enters, draw two cards, then discard two cards. When you discard one or more nonland cards this way, tap up to that many target creatures and put a stun counter on each of them.
+{3}{U}{U}, Exile this card from your graveyard: Draw two cards.
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Steam Vents — Land — Island Mountain
+({T}: Add {U} or {R}.)
+As Steam Vents enters, you may pay 2 life. If you don't, it enters tapped.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Superior Spider-Man {2}{U}{B} — Legendary Creature — Spider Human Hero 4/4
+Mind Swap — You may have Superior Spider-Man enter as a copy of any creature card in a graveyard, except his name is Superior Spider-Man and he's a 4/4 Spider Human Hero in addition to his other types. When you do, exile that card.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+The Theorist, Jace Beleren {2}{U}{U} — Legendary Planeswalker — Jace
+At the beginning of each opponent's draw step, you draw a card.
+[+1]: Create a 1/1 blue Illusion creature token.
+[-2]: For each opponent, return up to one target artifact or creature that player controls to its owner's hand.
+[-6]: Draw three cards. Then put X +1/+1 counters on each creature you control, where X is the number of cards in your hand.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Watery Grave — Land — Island Swamp
+({T}: Add {U} or {B}.)
+As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+
+
+CASES
+
+=== CASE R003C123 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 4 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 51 cards, hand (7): Ashling, Rekindled, Bitter Triumph, Deceit, Requiting Hex, Riverpyre Verge, Starting Town, Steam Vents.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #88 Blazemire Verge (untapped)
+  Other permanents: none
+  Graveyard: Requiting Hex
+OPPONENT: life 20, library 53 cards, 4 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #21 Stomping Ground (tapped); #8 Blazemire Verge (tapped)
+  Other permanents: none
+  Graveyard: Umbral Collar Zealot
+Spells cast last turn: you Requiting Hex; opponent Umbral Collar Zealot.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C124 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 5 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 20, library 51 cards, hand (7): Bitter Triumph, Rewrite Regrets, Seasoned Cryomancer, Seasoned Cryomancer, Swamp, The Theorist, Jace Beleren, Watery Grave.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #25 Gloomlake Verge (untapped); #50 Riverpyre Verge (untapped)
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 52 cards, 6 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #112 Blood Crypt (untapped); #125 Overgrown Tomb (tapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C125 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 6 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 50 cards, hand (7): Ajani Unrelenting, Ashling, Rekindled, Overlord of the Balemurk, Riverpyre Verge, Seasoned Cryomancer, Seasoned Cryomancer, Watery Grave.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #60 Swamp (untapped); #21 Watery Grave (untapped)
+  Other permanents: none
+  Graveyard: Requiting Hex
+OPPONENT: life 19, library 51 cards, 4 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #120 Blooming Marsh (tapped); #112 Blood Crypt (tapped); #95 Stomping Ground (tapped)
+  Other permanents:
+    #130 Obsessive Pursuit [Enchantment] — untapped
+    #156 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+  Graveyard: Gene Pollinator
+Spells cast last turn: you none; opponent Obsessive Pursuit.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C126 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 8 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 17, library 49 cards, hand (6): Ajani Unrelenting, Ashling, Rekindled, Deceit, Deceit, Rewrite Regrets, Seasoned Cryomancer.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #97 Watery Grave (untapped); #117 Steam Vents (untapped); #88 Blazemire Verge (untapped)
+  Other permanents: none
+  Graveyard: Requiting Hex, Bitter Triumph
+OPPONENT: life 19, library 49 cards, 4 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #8 Blazemire Verge (tapped); #16 Starting Town (untapped); #45 Blooming Marsh (tapped); #28 Mountain (tapped); #60 Thornspire Verge (untapped)
+  Other permanents: none
+  Graveyard: The Sackville-Bagginses, Biotech Specialist
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Lander Token ability: Lander Token (156) - opponent searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C127 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Blazemire Verge, Gloomlake Verge, Island, Rewrite Regrets, Steam Vents, The Theorist, Jace Beleren, Watery Grave
+DECISION: This is your opening hand of seven after 2 mulligans. You are on the draw. London mulligan rules: if you keep after 2 mulligans, you put 2 cards from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 2 cards you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 2 card names you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R003C128 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Ajani Unrelenting, Ashling, Rekindled, Blazemire Verge, Requiting Hex, Steam Vents, Superior Spider-Man, The Theorist, Jace Beleren
+DECISION: This is your opening hand of seven after 2 mulligans. You are on the draw. London mulligan rules: if you keep after 2 mulligans, you put 2 cards from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 2 cards you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 2 card names you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R003C129 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 3 of the game (turns of both players counted together; your opponent went first), your opponent's end step.
+YOU: life 19, library 52 cards, hand (7): Deceit, Gloomlake Verge, Requiting Hex, Rewrite Regrets, Riverpyre Verge, Superior Spider-Man, Watery Grave.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #24 Gloomlake Verge (untapped)
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 18, library 53 cards, 3 cards in hand.
+  Lands played this turn: 1. Untapped mana available: 0.
+  Lands: #90 Starting Town (tapped); #99 Forest (tapped)
+  Other permanents:
+    #106 Greedy Freebooter 1/1 [Creature - Human Pirate] — tapped
+    #118 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped; summoning sick
+    #155 Lander Token (token: {2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.) [Artifact - Lander] — untapped
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent Biotech Specialist.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Biotech Specialist trigger: When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle..
+This turn so far, you: crimes committed 0; life gained 0; life lost 1; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 1; cards drawn 1; tokens created 1.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is the end step of your opponent's turn; your turn is next.
+OPTIONS: Castable now at instant speed (as far as mana and targets go; cost reductions and increases are counted, except convoke, delve, improvise and reductions whose size you choose): Requiting Hex. Cast one or more of them now (say what and on what target), or cast nothing now.
+ANSWER FORMAT: {"cast": [{"card": "<name>", "target": "#<id>" | "opponent" | "me" | null}, ...]} (empty: cast nothing)
+
+=== CASE R003C130 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 5 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 19, library 51 cards, hand (7): Ajani Unrelenting, Bitter Triumph, Deceit, Deceit, Riverpyre Verge, Seasoned Cryomancer, The Theorist, Jace Beleren.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #41 Steam Vents (untapped); #21 Watery Grave (untapped)
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 51 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #121 Blooming Marsh (tapped); #90 Starting Town (tapped)
+  Other permanents:
+    #106 Greedy Freebooter 1/1 [Creature - Human Pirate] — tapped
+    #87 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped; summoning sick
+  Graveyard: empty
+Spells cast last turn: you none; opponent The Sackville-Bagginses.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: The Sackville-Bagginses trigger: When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C131 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 7 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 17, library 50 cards, hand (6): Deceit, Superior Spider-Man, Swamp, The Theorist, Jace Beleren, Watery Grave, Watery Grave.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #120 Blood Crypt (untapped); #98 Watery Grave (untapped); #127 Riverpyre Verge (untapped)
+  Other permanents: none
+  Graveyard: Deceit
+OPPONENT: life 20, library 50 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #48 Blooming Marsh (tapped); #28 Mountain (tapped); #7 Swamp (tapped); #47 Blooming Marsh (tapped)
+  Other permanents:
+    #41 Biotech Specialist 1/3 [Creature - Insect Scientist] — tapped
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Lander Token ability: Lander Token (154) - opponent searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting you)..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C132 ===
+You are playing Grixis Reanimator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Ajani Unrelenting, 4 Ashling, Rekindled, 2 Bitter Triumph, 2 Blazemire Verge, 4 Blood Crypt, 4 Deceit, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Island, 2 Overlord of the Balemurk, 1 Prismari Charm, 3 Requiting Hex, 4 Rewrite Regrets, 3 Riverpyre Verge, 4 Seasoned Cryomancer, 1 Starting Town, 4 Steam Vents, 4 Superior Spider-Man, 1 Swamp, 3 The Theorist, Jace Beleren, 4 Watery Grave
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 3 of the game (turns of both players counted together; your opponent went first), your opponent's end step.
+YOU: life 20, library 52 cards, hand (7): Blood Crypt, Overlord of the Balemurk, Requiting Hex, Rewrite Regrets, Starting Town, Steam Vents, The Theorist, Jace Beleren.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #101 Gloomlake Verge (untapped)
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 19, library 53 cards, 4 cards in hand.
+  Lands played this turn: 1. Untapped mana available: 0.
+  Lands: #38 Blood Crypt (tapped); #15 Starting Town (tapped)
+  Other permanents:
+    #43 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped; summoning sick
+    #154 Lander Token (token: {2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.) [Artifact - Lander] — untapped
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent Biotech Specialist.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Biotech Specialist trigger: When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 1; cards drawn 1; tokens created 1.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is the end step of your opponent's turn; your turn is next.
+OPTIONS: Castable now at instant speed (as far as mana and targets go; cost reductions and increases are counted, except convoke, delve, improvise and reductions whose size you choose): Requiting Hex. Cast one or more of them now (say what and on what target), or cast nothing now.
+ANSWER FORMAT: {"cast": [{"card": "<name>", "target": "#<id>" | "opponent" | "me" | null}, ...]} (empty: cast nothing)

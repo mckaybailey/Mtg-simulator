@@ -1,0 +1,12 @@
+[
+{"case": "R003C209", "answer": {"cast": []}, "reason": "A tapped 1/1 Pixie is not worth Torch plus the Treasure; save Torch for Momo or Scholar and keep the Treasure for Pursuit plus Stir Up next turn."},
+{"case": "R003C210", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Opponent's board is empty, so pay 2 for an untapped Crypt (R/B toward Smaug) and start pressure with a 3/2."},
+{"case": "R003C211", "answer": {"land": "Starting Town", "cast": []}, "reason": "Starting Town while it enters untapped; hold Torch for Momo or a better flier at instant speed rather than spending it on a 1/1 Pixie."},
+{"case": "R003C212", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Play Starting Town while it enters untapped and deploy the 3/2 Zealot to race Momo; Stir Up has no fodder yet."},
+{"case": "R003C213", "answer": {"land": "Starting Town", "cast": [{"card": "Requiting Hex", "timing": "before", "target": "#114"}]}, "reason": "The guide says kill Momo early, before her discount and growth take off; Starting Town gives B now, and Stomping Ground can come in later."},
+{"case": "R003C214", "answer": {"action": "keep", "bottom": ["Starting Town"]}, "reason": "On the draw, two lands plus Pollinator, a one-drop, Sackville with fodder and Torch for Momo make a good six."},
+{"case": "R003C215", "answer": {"land": "Mountain", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "The board is empty, so use all the mana: the Saga for Treasures, Zealot for pressure, and the second Pollinator off Pollinator mana (tapping the new Treasure)."},
+{"case": "R003C216", "answer": {"land": "Overgrown Tomb", "cast": []}, "reason": "Nothing worth one mana (save Hex and Torch for Momo or Scholar), so play Tomb tapped and save life; next turn Stomping Ground casts Biotech."},
+{"case": "R003C217", "answer": {"land": "Forest", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Turn-1 Elves ramps into two plays next turn; Pollinators fix the missing black for Sackville and Zealot."},
+{"case": "R003C218", "answer": {"land": "Blooming Marsh", "cast": []}, "reason": "Marsh enters untapped now; nothing to cast at one mana, and Stomping Ground next turn casts Biotech."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R003C001", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Cryogen Relic", "timing": "before", "target": null}]}, "reason": "Relic is the best two-drop here: it draws a card, and Sawblades is wasted on a 1/1 Freebooter that leaves a Treasure."},
+{"case": "R003C002", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Tap Mind Stone for mana, then Starcage exiles Freebooter (no Treasure) and Sackville-Bagginses; the spare Mind Stone can be replayed next turn."},
+{"case": "R003C003", "answer": {"land": "Castle Doom", "cast": [{"card": "The Mind Stone", "timing": "before", "target": null}]}, "reason": "Ramp toward an early United Battlefront with three in hand."},
+{"case": "R003C004", "answer": {"land": "Island", "cast": [{"card": "Repurposing Bay", "timing": "before", "target": null}]}, "reason": "Island turns on Verge's blue; Bay sets up Relic into a 3-drop next turn while Auracite waits for the saga or a threat."},
+{"case": "R003C005", "answer": {"land": "Castle Doom", "cast": [{"card": "Cryogen Relic", "timing": "before", "target": null}]}, "reason": "Relic draws now and again when next turn's Starcage exiles it with their cheap board, unlike Irencrag."},
+{"case": "R003C006", "answer": {"action": "keep"}, "reason": "Two lands plus Mind Stone and Irencrag, Synthesizer and Battlefront: a functional curve."},
+{"case": "R003C007", "answer": {"land": "Plains", "cast": [{"card": "Cryogen Relic", "timing": "before", "target": null}]}, "reason": "Plains enables Verge's blue; Relic draws now and again when it is exiled by next turn's Starcage."},
+{"case": "R003C008", "answer": {"land": "Plains", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Deploy Synthesizer first so later Snare, Auracite and Bay make Constructs."},
+{"case": "R003C009", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Cryogen Relic", "timing": "before", "target": null}]}, "reason": "Relic digs for lands; hold Erode rather than ramping them by killing a 1/1 mana Elf."},
+{"case": "R003C010", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Empty opposing board: land Synthesizer now so Snare and Bay fetches make Constructs."}
+]

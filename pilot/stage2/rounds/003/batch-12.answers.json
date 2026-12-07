@@ -1,0 +1,9 @@
+[
+{"case": "R003C088", "answer": {"cast": []}, "reason": "Killing Greedy Freebooter just hands them a scry and Treasure; save Hex for Zealot, Sackville or Pollinator."},
+{"case": "R003C089", "answer": {"land": "Swamp", "cast": []}, "reason": "Swamp enables Verge's black and leaves Drowner or Nay up; Shipwreck Marsh comes in untapped next turn."},
+{"case": "R003C090", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Tapped Marsh now, then Island for Beavers plus Snare next turn and Grave tapped after, curving into Curiosity without paying life."},
+{"case": "R003C091", "answer": {"land": "Island", "cast": []}, "reason": "Island lets Verge make black at no life cost; attack with Siren and hold Drowner, Wasp or Triumph for their turn."},
+{"case": "R003C092", "answer": {"cast": [{"card": "Requiting Hex", "target": "#1"}]}, "reason": "Use the otherwise idle mana to kill their mana dork and slow their curve."},
+{"case": "R003C093", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}]}, "reason": "Marsh enters untapped; attack with Siren into an empty board, ninjutsu Kaito, then use his 0 after combat to draw."},
+{"case": "R003C094", "answer": {"land": "Island", "cast": []}, "reason": "Empty board: pass with three mana up for Tidebinder on a trigger or Wasp/removal at end step."}
+]

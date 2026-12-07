@@ -1,0 +1,12 @@
+[
+{"case": "R003C299", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Untapped Stomping Ground plus Blood Crypt makes RG for the key engine and its Lander on turn 2."},
+{"case": "R003C300", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Tomb untapped gives G with Crypt's R to land the two-drop engine on curve."},
+{"case": "R003C301", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Fast land enters untapped now; Pollinator is a one-drop fixer and fodder."},
+{"case": "R003C302", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh is still untapped as third land; a second Pursuit doubles the Clue grind against a removal-heavy deck with no creature target for Stir Up."},
+{"case": "R003C303", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Two dual lands, Freebooter, Sackville, Pursuit and Dirge is a fine six; Torch has few good targets against Uldaros."},
+{"case": "R003C304", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Crypt R plus untapped Marsh G casts the engine on turn 2."},
+{"case": "R003C305", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Verge taps for G since Blood Crypt is a Mountain; saves Starting Town to enter untapped next turn."},
+{"case": "R003C306", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Against control be the beatdown: a 3/2 outlet on turn 2 applies pressure."},
+{"case": "R003C307", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Starting Town only enters untapped through turn 3, and gives G for Pollinator to ramp toward Saga next turn; attack with Biotech."},
+{"case": "R003C308", "answer": {"land": "Starting Town", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped this turn; the Saga is a non-creature threat that makes artifacts and survives sweepers."}
+]

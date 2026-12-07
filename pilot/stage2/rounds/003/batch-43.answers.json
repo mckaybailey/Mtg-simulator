@@ -1,0 +1,12 @@
+[
+{"case": "R003C369", "answer": {"land": "Starting Town", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Town for B develops a blocker/fodder now; next turn Verge R + Town G casts Biotech; save Torch for Slickshot."},
+{"case": "R003C370", "answer": {"land": "Thornspire Verge", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Verge gives the R; Marsh + Elves + Verge cast the Saga for Treasure fodder using all mana."},
+{"case": "R003C371", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three lands with all colours, one-drop and Biotech; the slow Saga is weakest against prowess."},
+{"case": "R003C372", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Use Town while it enters untapped; Tomb G + Town R casts the engine, keeping Stomping Ground for later."},
+{"case": "R003C373", "answer": {"action": "keep", "bottom": ["Torch the Tower", "Gene Pollinator"]}, "reason": "At five keep three lands plus Pollinator and Freebooter; Torch is weak against their big creatures."},
+{"case": "R003C374", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out so Pursuit resolves past Spell Pierce; grind engine is best vs slow deck. Attack with Freebooter."},
+{"case": "R003C375", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Town fixing, one-drop, Zealot, removal and Dirge: functional keep."},
+{"case": "R003C376", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Shock in Stomping Ground for G and cast Biotech while the opponent is tapped out."},
+{"case": "R003C377", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh + Elves pay for Pursuit while opponent is tapped out; Crypt can enter tapped, Town saved for next turn."},
+{"case": "R003C378", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Pollinator turn 1 lets turn 2 be Biotech plus Freebooter (tapping the Lander) and ramps to the Saga."}
+]

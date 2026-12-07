@@ -1,0 +1,12 @@
+[
+{"case": "R003C158", "answer": {"land": "Spirebluff Canal", "cast": []}, "reason": "Untapped Canal gives UU to hold Get Out for their creature, with Charm/Pierce as end-step options."},
+{"case": "R003C159", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "Verge gives R for Burst Lightning on a one-drop now; Island next turn enables UU for Get Out."},
+{"case": "R003C160", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Only one mana and Sleight is a sorcery: dig now and start filling the graveyard."},
+{"case": "R003C161", "answer": {"land": "Spirebluff Canal", "cast": []}, "reason": "Hold Spell Snare for their many two-drops (Sackville, Zealot, Pursuit, Biotech), else Charm at end step."},
+{"case": "R003C162", "answer": {"cast": []}, "reason": "No creature to hit; save Burst Lightning for Freebooter/Zealot/Sackville."},
+{"case": "R003C163", "answer": {"land": "Spirebluff Canal", "cast": []}, "reason": "Hold Spell Snare for their two-drop; Opt at end step if unused."},
+{"case": "R003C164", "answer": {"land": "Island", "cast": []}, "reason": "Island holds up Spell Snare now; Steam Vents comes in untapped next turn for Get Out or Joke."},
+{"case": "R003C165", "answer": {"land": "Island", "cast": []}, "reason": "Keep instant mana up; Charm or Critique at their end step to fill the yard and react to their plays."},
+{"case": "R003C166", "answer": {"cast": [{"card": "Opt", "target": null}]}, "reason": "End-step Opt digs for lands and adds an instant to the yard for Crab."},
+{"case": "R003C167", "answer": {"land": "Island", "cast": []}, "reason": "Hold Spell Pierce for Obsessive Pursuit or Dirge; Opt at their end step if unused."}
+]

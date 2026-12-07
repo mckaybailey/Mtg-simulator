@@ -1,0 +1,12 @@
+[
+{"case": "R003C144", "answer": {"land": "Mountain", "cast": [{"card": "Pompous Battlemage", "timing": "before", "target": null}]}, "reason": "Mountain turns on Verge later; get the one-drop threat down on turn 1."},
+{"case": "R003C145", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Pompous Battlemage", "timing": "before", "target": null}, {"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Verge for R plus Canal for U: add a second threat, then Sleight pumps both via prowess; save Passage to name Island later."},
+{"case": "R003C146", "answer": {"action": "keep", "bottom": ["Hearth Elemental", "Elusive Otter"]}, "reason": "Two lands with Slickshot, Outburst and Flow State to dig is a fine five; Otter needs blue the lands can't make yet, Hearth is too slow."},
+{"case": "R003C147", "answer": {"land": "Island", "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}]}, "reason": "Island first so Verge works next turn; deploy Otter on turn 1."},
+{"case": "R003C148", "answer": {"attackers": [{"id": 19, "target": "opponent"}]}, "reason": "Freebooter's power is less than Otter's, so it can't block; free 3 damage."},
+{"case": "R003C149", "answer": {"action": "keep", "bottom": ["Wild Ride"]}, "reason": "Three lands of both colors with Flow States to dig for threats beats going to five; Wild Ride is dead without a creature."},
+{"case": "R003C150", "answer": {"land": "Island", "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}, {"card": "Opt", "timing": "during", "target": null}]}, "reason": "Island enables Verge's blue; add Otter and keep Opt as a prowess trick in combat or cantrip."},
+{"case": "R003C151", "answer": {"attackers": [{"id": 84, "target": "opponent"}]}, "reason": "Flying Slickshot can't be blocked by the 0/1 Pollinator; chip in."},
+{"case": "R003C152", "answer": {"land": "Mountain", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}]}, "reason": "Hasty flier now, play basics first, and follow up with Sleights to pump it next turn."},
+{"case": "R003C153", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Wild Ride", "timing": "before", "target": "#92"}]}, "reason": "Canal enters untapped now; Wild Ride plus prowess makes Otter 6/3, unblockable by the 1-power Specialist, saving Burst for their creatures."}
+]

@@ -1,0 +1,10 @@
+[
+{"case": "R003C070", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; empty board, so dig three cards with Winternight to find combo pieces; Reef cannot be animated with only three other lands."},
+{"case": "R003C071", "answer": {"action": "keep", "bottom": ["Undercity Sewers", "Duress"]}, "reason": "On five, keep three untapped-capable lands with Day of Black Sun as the sweeper and Winternight to dig; Duress is weak against a creature deck."},
+{"case": "R003C072", "answer": {"land": "Watery Grave", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Cryomancer lets me bin Doomsday Excruciator so Spider-Man can copy it next turn with four lands."},
+{"case": "R003C073", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Play the tapped Reef on a turn with nothing to cast, keep Swamp up for Requiting Hex on their next creature."},
+{"case": "R003C074", "answer": {"land": "Undercity Sewers", "cast": []}, "reason": "Take the tapped land on turn one; next turn Swamp gives BB for Duress plus Hex or an evoked Deceit."},
+{"case": "R003C075", "answer": {"action": "mulligan"}, "reason": "Two lands with no one- or two-mana spell and a top-heavy hand; the guide says mulligan."},
+{"case": "R003C076", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Deceit", "timing": "before", "target": "opponent"}]}, "reason": "Evoke Deceit for BB to strip their best card and stock the graveyard for a Spider-Man copy next turn, holding Hex up with the third land."},
+{"case": "R003C077", "answer": {"action": "keep", "bottom": ["Duress"]}, "reason": "Four lands with both colors, Winternight and a Duress is a fine six; the second Duress is the weakest card against creatures."}
+]

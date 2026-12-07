@@ -1,0 +1,8 @@
+[
+{"case": "R003C064", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Verge enters untapped (Foundry is a Mountain) for 2 mana; land the Kíli engine now so next turn's Mauler and Boots draw cards; no attack."},
+{"case": "R003C065", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Lavaspur Boots", "timing": "before", "target": null}]}, "reason": "Lead with untapped Vantage and use the mana on Boots, building toward Kíli's storied next turn with Plains."},
+{"case": "R003C066", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Lonely Mountain enters untapped and enables Verge's R; Mauler then equips Dragonfire Blade for {1}, a 4/3 that dodges Torch, Hex and Stir Up Trouble."},
+{"case": "R003C067", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Verge gives W with Mountain's R to cast Kíli; save Caverns and Lonely Mountain for later turns."},
+{"case": "R003C068", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Kíli plus two Axes gives storied immediately, so next turn the Axe equips for free and Company draws a card."},
+{"case": "R003C069", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}]}, "reason": "Vantage still enters untapped; spend the mana on Blade so Dwalin next turn hones three Equipment."}
+]

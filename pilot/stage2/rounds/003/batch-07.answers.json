@@ -1,0 +1,8 @@
+[
+{"case": "R003C048", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 50, "target": "opponent"}]}, "reason": "Opponent has no fliers and is tapped out; both fliers attack freely for 6."},
+{"case": "R003C049", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Untapped dual into turn-1 Momo sets up a discounted Clarion Conqueror next turn."},
+{"case": "R003C050", "answer": {"action": "mulligan"}, "reason": "One land with mostly 4-5 drops is unkeepable even on six."},
+{"case": "R003C051", "answer": {"attackers": [{"id": 96, "target": "opponent"}]}, "reason": "Mobilize tokens add 2 damage; Biotech blocking Voice kills nothing and they cannot cast tricks on my turn."},
+{"case": "R003C052", "answer": {"attackers": [{"id": 8, "target": "opponent"}]}, "reason": "Opponent has no flier or untapped mana; free point of damage."},
+{"case": "R003C053", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Opponent is tapped out with no fliers; Nova hits for 4 safely and the backswing is small."}
+]

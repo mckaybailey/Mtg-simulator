@@ -1,0 +1,3 @@
+[{"case": "R003C508", "answer": {"land": "Mountain", "cast": [{"card": "Gev, Scaled Scorch", "timing": "before", "target": null}]}, "reason": "Empty board: deploy the lord now so next turn's Lizard (Warlock) pings first, enters bigger and picks the discard; Mountain keeps BRR for Ingris next turn."},
+{"case": "R003C509", "answer": {"cast": []}, "reason": "Pollinator and Freebooter are low-value targets (Freebooter even gives a Treasure); save Burst Lightning for Biotech Specialist or reach."},
+{"case": "R003C510", "answer": {"attackers": [{"id": 41, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "Opponent has no creatures; Master is already pumped and Hired Claw pings, so swing with everything."}]

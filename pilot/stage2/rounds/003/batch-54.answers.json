@@ -1,0 +1,12 @@
+[
+{"case": "R003C474", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "2/3 Chocobo attacks safely; Freebooter blocking would just die."},
+{"case": "R003C475", "answer": {"land": "Elven Passage", "cast": [{"card": "Sazh's Chocobo", "timing": "before", "target": null}]}, "reason": "Crack Elven Passage beholding Cultivator in hand to get an untapped Forest and cast Chocobo turn one."},
+{"case": "R003C476", "answer": {"land": "Fabled Passage", "cast": [{"card": "Mossborn Hydra", "timing": "before", "target": null}]}, "reason": "Hydra first, then Fabled Passage and crack for two landfall triggers: a 4/4 trampler out of Torch range."},
+{"case": "R003C477", "answer": {"land": "Forest", "cast": [{"card": "Mossborn Hydra", "timing": "before", "target": null}]}, "reason": "Cast Hydra before the land drop to grow it, setting up Ascension next turn to pressure before the Saga makes a Dragon."},
+{"case": "R003C478", "answer": {"land": "Demolition Field", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#118"}]}, "reason": "Untapped Demolition Field gives three mana for Ascension: a hasty threat and a ramp land toward a big next turn."},
+{"case": "R003C479", "answer": {"land": "Forest", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#47"}]}, "reason": "Forest plus Elves makes three mana for Ascension, ramping to five mana next turn with a threat on board."},
+{"case": "R003C480", "answer": {"attackers": []}, "reason": "Elves would trade with Freebooter, which gives them value; keep Elves for Cultivator plus Enroot after combat."},
+{"case": "R003C481", "answer": {"land": "Elven Passage", "cast": [{"card": "Mossborn Hydra", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Hydra and Elves first, then Elven Passage and crack (behold Elf) for two triggers: Hydra 4/4 and Ascension to three counters."},
+{"case": "R003C482", "answer": {"attackers": []}, "reason": "Freebooter can block and trade, giving them a Treasure; Elves' mana is worth more for Cultivator plus Enroot."},
+{"case": "R003C483", "answer": {"attackers": []}, "reason": "Keep Elves for the ramp into Harmonizer; trading with Freebooter only gives them a Treasure."}
+]

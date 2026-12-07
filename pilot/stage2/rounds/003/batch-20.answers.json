@@ -1,0 +1,6 @@
+[
+{"case": "R003C154", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}]}, "reason": "Great Hall plus Steam Vents pays 1R with no life loss; a hasty Slickshot starts pressure and the extra copies follow."},
+{"case": "R003C155", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}]}, "reason": "Pay Slickshot with Island and Vents, attack with three into an empty board, and keep Great Hall up for Burst Lightning on a Zealot or Sackville."},
+{"case": "R003C156", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Opt", "timing": "after", "target": null}]}, "reason": "Name Mountain on Passage for red; Opt digs for a threat while the Bursts wait for their creatures."},
+{"case": "R003C157", "answer": {"action": "keep"}, "reason": "Two dual-colour lands, Otter and Battlemage as cheap threats, plus Opt, Secret Identity and Wild Ride: an ideal keep."}
+]

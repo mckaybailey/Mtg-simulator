@@ -1,0 +1,12 @@
+[
+{"case": "R003C259", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped only now; Biotech is the key engine two-drop and leaves a Lander."},
+{"case": "R003C260", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Verge gives B for Zealot without paying life; save Blood Crypt to come in untapped for the Saga next turn."},
+{"case": "R003C261", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pay 2 to land Pursuit before Duress; its Clue feeds Sackville next turn and draws toward lands."},
+{"case": "R003C262", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped now; Pursuit is the grind engine vs a slow control deck, keep Blood Crypt for later."},
+{"case": "R003C263", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "No targets for Torch and an empty graveyard for Dirge; Pursuit starts the Clue engine, Crypt enters tapped to save life."},
+{"case": "R003C264", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Crypt tapped saves life; Marsh + Town + Pollinator (tapping a Clue) cast the Saga for treasures and a Dragon."},
+{"case": "R003C265", "answer": {"attackers": [{"id": 78, "target": "opponent"}, {"id": 76, "target": "opponent"}]}, "reason": "Opponent has no creatures and is tapped out; free damage, nothing in hand needs the mana."},
+{"case": "R003C266", "answer": {"land": "Blood Crypt", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Five mana for both modes: tutor Biotech Specialist to the graveyard and return it with Umbral Collar Zealot (MV 4)."},
+{"case": "R003C267", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Town enters untapped early; Tomb G plus Town R casts Biotech, the engine, with its Lander."},
+{"case": "R003C268", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Town is untapped only early; two Pollinators ramp and fix for Dirge and later threats."}
+]

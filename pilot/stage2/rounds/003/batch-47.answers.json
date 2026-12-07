@@ -1,0 +1,12 @@
+[
+{"case": "R003C409", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh untapped gives B for free (Starting Town still enters untapped next turn); Zealot is a solid early blocker and sac outlet."},
+{"case": "R003C410", "answer": {"action": "keep", "bottom": ["Lively Dirge", "Biotech Specialist"]}, "reason": "Going to four is worse than a cheap one-lander at five; keep the cheapest threats and one engine."},
+{"case": "R003C411", "answer": {"attackers": [{"id": 44, "target": "opponent"}]}, "reason": "Hydra 1/1 won't block profitably, free point of damage, and the other Biotech stays back to block."},
+{"case": "R003C412", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "No black source yet; Biotech is the engine and a blocker, and its Lander can fetch a Swamp next turn for 2 damage."},
+{"case": "R003C413", "answer": {"land": "Starting Town", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#82"}]}, "reason": "Kill the Chocobo before landfall grows it out of Torch range; Starting Town is the only red source and is untapped only now."},
+{"case": "R003C414", "answer": {"land": "Forest", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville eating Freebooter draws a card and leaves two Treasures, ramping toward the engine while keeping a body."},
+{"case": "R003C415", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Use all three mana: a chump blocker/fixer plus a Clue engine; Marsh enters untapped now but not later."},
+{"case": "R003C416", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#81"}]}, "reason": "Town (untapped only now) plus Marsh casts Biotech; Pollinator tapping the new Lander pays for Torch to kill the growing Chocobo."},
+{"case": "R003C417", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands with two removal spells and Pursuit is a fine six against landfall; Dirge is weakest early."},
+{"case": "R003C418", "answer": {"attackers": []}, "reason": "One damage is minor; keeping Pollinator untapped lets it plus Marsh make red for an instant-speed Torch on their turn."}
+]

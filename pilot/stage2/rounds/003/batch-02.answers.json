@@ -1,0 +1,6 @@
+[
+{"case": "R003C011", "answer": {"action": "keep"}, "reason": "Two lands on the draw with two Synthesizers and two Battlefronts is a strong curve if I hit a land drop; slow but fine."},
+{"case": "R003C012", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Cryogen Relic", "timing": "before", "target": null}]}, "reason": "Verge comes in untapped off Archive; Relic draws a card toward land drops and saves Fountain for a later tapped or shock entry."},
+{"case": "R003C013", "answer": {"cast": []}, "reason": "Erode on a 1/1 Freebooter gives them a Treasure and a land; save it for Zealot, Sackville or Smaug."},
+{"case": "R003C014", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Deploy Synthesizer first (Fountain can enter tapped, no life paid); next turn Battlefront or Snare makes Constructs."}
+]

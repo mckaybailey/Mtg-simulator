@@ -1,0 +1,415 @@
+YOUR DECK'S GUIDE (Dimir Excruciator)
+
+# Dimir Excruciator: pilot guide
+
+## Sources
+
+Read in full with WebFetch: [1], [2], [3], [4], [5], [6]. None of them builds the deck exactly like this list (they play Stock Up, Insatiable Avarice, Kavaero or Harvester where this list plays Seasoned Cryomancer, Theorix Charm, Uldaros Theorix and The Theorist), so advice about those cards was left out. No page gives mulligan rules or covers most of the decks below, so those parts lean on the list and card text [list]. Not reachable: the Ultimate Guard and StarCityGames articles (hosts refused); nothing is cited from them.
+
+1. MTG Arena Zone, "From Six Cards to Zero – Dimir Excruciator", https://mtgazone.com/from-six-cards-to-zero-dimir-excruciator/
+2. Cardsrealm, "Standard: Dimir Excruciator – Deck Tech & Sideboard Guide" (Larsen's Pro Tour list), https://mtg.cardsrealm.com/en-us/p/262363
+3. magic.gg, "The Finals of Pro Tour Lorwyn Eclipsed", https://magic.gg/news/the-finals-of-pro-tour-lorwyn-eclipsed
+4. magic.gg, "The Week That Was: An Excruciating Lesson in Deck Selection", https://magic.gg/news/the-week-that-was-an-excruciating-lesson-in-deck-selection
+5. magic.gg, "Metagame Mentor: Standard Win Rates and Lessons from Pro Tour Lorwyn Eclipsed", https://magic.gg/news/metagame-mentor-standard-win-rates-and-lessons-from-pro-tour-lorwyn-eclipsed
+6. Draftsim, "Standard Dimir Excruciator" (decklist with Emeritus of Ideation), https://draftsim.com/decks/standard-dimir-excruciator-5/
+
+## Game plan
+
+- Combo-control: survive the early turns with cheap removal, discard and Deceit, then resolve Doomsday Excruciator so each library drops to six cards. The opponent effectively has six "life", and mill and forced draws become damage [1][2][5].
+- Fastest line: on turn 3, discard Excruciator to Winternight Stories, Seasoned Cryomancer or Bitter Triumph. On turn 4, cast Superior Spider-Man as a copy of it. The copy is cast, so the "if it was cast" trigger fires [1][5]. Uldaros Theorix is another way to cast a graveyard Excruciator as a free token copy. Hard-casting BBBBBB is the fallback [1][list].
+- Finish: Restless Reef attacks mill 4 [1][2]. Emeritus of Ideation enters prepared, and its Ancestral Recall can make the opponent draw three [list].
+- The combo needs interaction and a backup clock (Reef, Deceit beats). Choose early between racing to Spider-Man and the slower plan, by the opponent's clock [2].
+- **You deck too.** The Excruciator copy draws you an extra card each upkeep, so you lose a card twice a turn while the opponent loses one. Track both libraries [3][list].
+
+## Key cards and interactions
+
+- **Superior Spider-Man** copies a creature card in *any* graveyard [list]. Copying Deceit gives both triggers when you spend UU and BB on it: bounce plus discard on a 4/4 [2][list].
+- **Deceit:** Duress into Deceit was the key disruption sequence of the winning run [3]. Evoke for BB (discard) or UU (bounce) on turn 2. That also puts a Deceit in the graveyard for Spider-Man [2].
+- **Discard outlets:** Winternight Stories (discarding Excruciator alone satisfies it), Cryomancer (each nonland card discarded also stuns a creature), and Bitter Triumph (discard instead of paying 3 life) [list].
+- **Restless Reef** attacks only if controlled since your turn began and needs {2}{U}{B} from other lands. It also blocks as a 4/4 deathtouch [1][list].
+- **Removal:** Requiting Hex for the cheap creatures of aggro and mana decks [2]. Day of Black Sun and Deadly Cover-Up reset the board; Cover-Up with evidence doubles as graveyard surgery [1][2]. Strategic Betrayal exiles a creature and the opponent's whole graveyard [list].
+- **After the combo**, stop casting your own draw (Winternight, Cryomancer, Theorix Charm's mill mode, and The Theorist, which draws you a card on each opponent draw step) unless they end the game [list].
+
+## Mulligan
+
+- **Keep a seven** with 3–5 lands making both colors (Gloomlake Verge makes black only beside an Island or Swamp). It also needs either a combo piece plus an outlet (Excruciator or Spider-Man with Winternight, Cryomancer or Triumph) or two cheap interactive spells [list].
+- **Mulligan** two-landers without a one- or two-mana spell. A kept one-lander cost Larsen a Pro Tour finals game [3].
+- **Against aggro**, cheap interaction without combo pieces is a keep [list].
+- **On six**, keep three lands with an outlet or with two interactive spells [list].
+- **Bottoming:** cards placed on the bottom become your last six after the combo [5]. Never bottom your only Excruciator [list].
+
+## Matchups
+
+- **Azorius Artifacts:** Torpor Orb stops Excruciator's and Deceit's triggers: Duress it first. Low pressure gives you time [2][list].
+- **Azorius Control:** No More Lies and Countersculpt. Duress first, then Cavern naming Human for Spider-Man or Demon. Bait counters with Deceit [1][2].
+- **Azorius Momo:** fast fliers. Save Hex for Momo and Sage, sweep with Day of Black Sun, then combo [list].
+- **Boros Dragons:** you control. Voice of Victory stops your spells on their turn, so kill it on yours. Save Triumph for the Hellkites [list].
+- **Boros Dwarves:** Hex the two-drops; sweep before equipment stacks up [2][list].
+- **Dimir Midrange:** Tishana's Tidebinder counters Excruciator's trigger, so combo when they are tapped out. Triumph or Betrayal answers Kaito [1][list].
+- **Dimir Uldaros:** near-mirror. Their Spider-Man and Uldaros can use *your* graveyard Excruciator; discard it only right before copying. Cover-Up and Betrayal clear graveyards [1][list].
+- **Four-Color Control:** Inevitable Defeat cannot be countered and exiles Excruciator. Duress their counters, present threats one at a time, and use Cover-Up as surgery [2][list].
+- **Golgari Midrange:** a grind; their Cover-Up and Betrayal hit your graveyard. Kill Dellian Fel, then combo [list].
+- **Grixis Reanimator:** Spider-Man, Deceit and Rewrite Regrets on their side. Betrayal or Cover-Up exiles their graveyard. Do not leave an Excruciator in yours [1][2].
+- **Izzet Prowess:** tempo aggro. Hex Otter, Show-Off and Battlemage. Their burn can race after the combo, so stabilize first [2][list].
+- **Izzet Spellementals:** Duress Spell Snare and Get Out; Cavern for Spider-Man. Sunderflock's bounce comes after the exile [list].
+- **Jund Sacrifice:** small, recursive creatures. Day of Black Sun at a low X and Hex [2][list].
+- **Mono-Black Aggro:** Hex and Day of Black Sun early. Pay Sunset Saboteur's discard ward with Excruciator when you want it binned [list].
+- **Mono-Green Landfall:** a sideboard priority [4]. Kill Icetill Explorer and Mightform Harmonizer early [2][3]. Save Triumph for Mossborn Hydra. After the combo, Icetill's landfall mills them [list].
+- **Orzhov Lifegain:** life is irrelevant to mill. Kill Amalia and Haliya; combo freely [list].
+- **Rakdos Lizards:** aggro with burn. Hex everything, block with Reef and Spider-Man, and do not pay life for Triumph [2][list].
+
+## Play tips
+
+- Use discard early but keep removal for the key threats [3].
+- Let what Deceit or Duress reveals shape your mana: Larsen passed with mana up against a revealed Spell Pierce [3].
+- Discard Excruciator only when you can copy it next turn, because a graveyard Excruciator invites hate and opposing Spider-Men [list].
+- Set up the library exile first, then look for the finishing attack [5]. Count both libraries before every draw step and draw spell after the combo [3].
+- Hold Theorix Charm for a key noncreature spell (counter unless they pay {2}) or as -2/-2 on a small attacker [list].
+- Common mistakes [list]:
+  - Casting Spider-Man with nothing worth copying.
+  - Paying 3 life for Triumph against aggro.
+  - Casting The Theorist after the combo.
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Bitter Triumph {1}{B} — Instant
+As an additional cost to cast this spell, discard a card or pay 3 life.
+Destroy target creature or planeswalker.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Cavern of Souls — Land
+As Cavern of Souls enters, choose a creature type.
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+
+Day of Black Sun {X}{B}{B} — Sorcery
+Each creature with mana value X or less loses all abilities until end of turn. Destroy those creatures.
+
+Deadly Cover-Up {3}{B}{B} — Sorcery
+As an additional cost to cast this spell, you may collect evidence 6.
+Destroy all creatures. If evidence was collected, exile a card from an opponent's graveyard. Then search its owner's graveyard, hand, and library for any number of cards with that name and exile them. That player shuffles, then draws a card for each card exiled from their hand this way.
+
+Deceit {4}{UB}{UB} — Creature — Elemental Incarnation 5/5
+When this creature enters, if {U}{U} was spent to cast it, return up to one other target nonland permanent to its owner's hand.
+When this creature enters, if {B}{B} was spent to cast it, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+Evoke {U/B}{U/B}
+
+Doomsday Excruciator {B}{B}{B}{B}{B}{B} — Creature — Demon 6/6
+Flying
+When Doomsday Excruciator enters, if it was cast, each player exiles all but the bottom six cards of their library face down.
+At the beginning of your upkeep, draw a card.
+
+Duress {B} — Sorcery
+Target opponent reveals their hand. You choose a noncreature, nonland card from it. That player discards that card.
+
+Emeritus of Ideation {3}{U}{U} — Creature — Human Wizard 5/5
+Flying, ward {2}
+This creature enters prepared.
+Whenever this creature attacks, you may exile eight cards from your graveyard. If you do, this creature becomes prepared.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Gloomlake Verge — Land
+{T}: Add {U}.
+{T}: Add {B}. Activate only if you control an Island or a Swamp.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Restless Reef — Land
+Restless Reef enters tapped.
+{T}: Add {U} or {B}.
+{2}{U}{B}: Restless Reef becomes a 4/4 blue and black Shark creature with deathtouch until end of turn. It's still a land.
+Whenever Restless Reef attacks, target player mills 4 cards.
+
+Seasoned Cryomancer {1}{U}{U} — Creature — Human Wizard 2/2
+When this creature enters, draw two cards, then discard two cards. When you discard one or more nonland cards this way, tap up to that many target creatures and put a stun counter on each of them.
+{3}{U}{U}, Exile this card from your graveyard: Draw two cards.
+
+Shipwreck Marsh — Land
+Shipwreck Marsh enters tapped unless you control two or more other lands.
+{T}: Add {U} or {B}.
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Strategic Betrayal {1}{B} — Sorcery
+Target opponent exiles a creature they control and their graveyard.
+
+Superior Spider-Man {2}{U}{B} — Legendary Creature — Spider Human Hero 4/4
+Mind Swap — You may have Superior Spider-Man enter as a copy of any creature card in a graveyard, except his name is Superior Spider-Man and he's a 4/4 Spider Human Hero in addition to his other types. When you do, exile that card.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+The Theorist, Jace Beleren {2}{U}{U} — Legendary Planeswalker — Jace
+At the beginning of each opponent's draw step, you draw a card.
+[+1]: Create a 1/1 blue Illusion creature token.
+[-2]: For each opponent, return up to one target artifact or creature that player controls to its owner's hand.
+[-6]: Draw three cards. Then put X +1/+1 counters on each creature you control, where X is the number of cards in your hand.
+
+Theorix Charm {U}{B} — Instant
+Choose one —
+• Counter target noncreature spell unless its controller pays {2}.
+• Target creature gets -2/-2 until end of turn.
+• Mill three cards, then draw a card. (To mill three cards, put the top three cards of your library into your graveyard.)
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Uldaros Theorix {3}{U}{B}{B} — Legendary Creature — Elder Sphinx 5/5
+Flying
+When Uldaros Theorix enters, if you cast him, exile up to one target nonland card of each card type from your graveyard. Copy those cards. You may cast any number of spells with total mana value 6 or less from among the copies without paying their mana costs. (Permanent spells cast this way become tokens.)
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Undercity Sewers — Land — Island Swamp
+({T}: Add {U} or {B}.)
+Undercity Sewers enters tapped.
+When Undercity Sewers enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Watery Grave — Land — Island Swamp
+({T}: Add {U} or {B}.)
+As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+
+Winternight Stories {2}{U} — Sorcery
+Draw three cards. Then discard two cards unless you discard a creature card.
+Harmonize {4}{U} (You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. Then exile this spell.)
+
+
+CASES
+
+=== CASE R003C070 ===
+You are playing Dimir Excruciator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Day of Black Sun, 1 Deadly Cover-Up, 4 Deceit, 2 Doomsday Excruciator, 3 Duress, 2 Emeritus of Ideation, 4 Gloomlake Verge, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Strategic Betrayal, 4 Superior Spider-Man, 7 Swamp, 1 The Theorist, Jace Beleren, 2 Theorix Charm, 1 Uldaros Theorix, 1 Undercity Sewers, 4 Watery Grave, 3 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 7 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 17, library 50 cards, hand (5): Seasoned Cryomancer, Shipwreck Marsh, Shipwreck Marsh, Theorix Charm, Winternight Stories.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #52 Swamp (untapped); #7 Restless Reef (untapped); #21 Watery Grave (untapped)
+  Other permanents: none
+  Graveyard: Duress, Bitter Triumph
+OPPONENT: life 20, library 49 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #126 Overgrown Tomb (tapped); #103 Mountain (tapped); #99 Forest (tapped); #112 Blood Crypt (tapped)
+  Other permanents: none
+  Graveyard: Obsessive Pursuit, Biotech Specialist
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Lander Token ability: Lander Token (154) - opponent searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): Biotech Specialist, Starting Town, The Sackville-Bagginses.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C071 ===
+You are playing Dimir Excruciator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Day of Black Sun, 1 Deadly Cover-Up, 4 Deceit, 2 Doomsday Excruciator, 3 Duress, 2 Emeritus of Ideation, 4 Gloomlake Verge, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Strategic Betrayal, 4 Superior Spider-Man, 7 Swamp, 1 The Theorist, Jace Beleren, 2 Theorix Charm, 1 Uldaros Theorix, 1 Undercity Sewers, 4 Watery Grave, 3 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Day of Black Sun, Duress, Shipwreck Marsh, Swamp, Undercity Sewers, Watery Grave, Winternight Stories
+DECISION: This is your opening hand of seven after 2 mulligans. You are on the draw. London mulligan rules: if you keep after 2 mulligans, you put 2 cards from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 2 cards you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 2 card names you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R003C072 ===
+You are playing Dimir Excruciator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Day of Black Sun, 1 Deadly Cover-Up, 4 Deceit, 2 Doomsday Excruciator, 3 Duress, 2 Emeritus of Ideation, 4 Gloomlake Verge, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Strategic Betrayal, 4 Superior Spider-Man, 7 Swamp, 1 The Theorist, Jace Beleren, 2 Theorix Charm, 1 Uldaros Theorix, 1 Undercity Sewers, 4 Watery Grave, 3 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 6 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 50 cards, hand (7): Bitter Triumph, Doomsday Excruciator, Emeritus of Ideation, Seasoned Cryomancer, Seasoned Cryomancer, Superior Spider-Man, Watery Grave.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #96 Watery Grave (untapped); #99 Watery Grave (untapped)
+  Other permanents: none
+  Graveyard: Requiting Hex
+OPPONENT: life 20, library 50 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #38 Blood Crypt (tapped); #46 Blooming Marsh (tapped); #28 Mountain (tapped); #24 Forest (untapped)
+  Other permanents: none
+  Graveyard: Biotech Specialist
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Lander Token ability: Lander Token (154) - opponent searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C073 ===
+You are playing Dimir Excruciator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Day of Black Sun, 1 Deadly Cover-Up, 4 Deceit, 2 Doomsday Excruciator, 3 Duress, 2 Emeritus of Ideation, 4 Gloomlake Verge, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Strategic Betrayal, 4 Superior Spider-Man, 7 Swamp, 1 The Theorist, Jace Beleren, 2 Theorix Charm, 1 Uldaros Theorix, 1 Undercity Sewers, 4 Watery Grave, 3 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 3 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 20, library 52 cards, hand (6): Requiting Hex, Restless Reef, Swamp, Theorix Charm, Winternight Stories, Winternight Stories.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #51 Swamp (untapped)
+  Other permanents: none
+  Graveyard: Requiting Hex
+OPPONENT: life 19, library 53 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #90 Starting Town (tapped)
+  Other permanents: none
+  Graveyard: Llanowar Elves
+Spells cast last turn: you Requiting Hex; opponent Llanowar Elves.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C074 ===
+You are playing Dimir Excruciator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Day of Black Sun, 1 Deadly Cover-Up, 4 Deceit, 2 Doomsday Excruciator, 3 Duress, 2 Emeritus of Ideation, 4 Gloomlake Verge, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Strategic Betrayal, 4 Superior Spider-Man, 7 Swamp, 1 The Theorist, Jace Beleren, 2 Theorix Charm, 1 Uldaros Theorix, 1 Undercity Sewers, 4 Watery Grave, 3 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 2 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 52 cards, hand (8): Bitter Triumph, Deceit, Duress, Requiting Hex, Superior Spider-Man, Swamp, Uldaros Theorix, Undercity Sewers.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: none
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 54 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #113 Blood Crypt (tapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C075 ===
+You are playing Dimir Excruciator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Day of Black Sun, 1 Deadly Cover-Up, 4 Deceit, 2 Doomsday Excruciator, 3 Duress, 2 Emeritus of Ideation, 4 Gloomlake Verge, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Strategic Betrayal, 4 Superior Spider-Man, 7 Swamp, 1 The Theorist, Jace Beleren, 2 Theorix Charm, 1 Uldaros Theorix, 1 Undercity Sewers, 4 Watery Grave, 3 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Doomsday Excruciator, Emeritus of Ideation, Gloomlake Verge, Superior Spider-Man, Uldaros Theorix, Undercity Sewers, Winternight Stories
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R003C076 ===
+You are playing Dimir Excruciator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Day of Black Sun, 1 Deadly Cover-Up, 4 Deceit, 2 Doomsday Excruciator, 3 Duress, 2 Emeritus of Ideation, 4 Gloomlake Verge, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Strategic Betrayal, 4 Superior Spider-Man, 7 Swamp, 1 The Theorist, Jace Beleren, 2 Theorix Charm, 1 Uldaros Theorix, 1 Undercity Sewers, 4 Watery Grave, 3 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 5 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 20, library 51 cards, hand (7): Deceit, Deceit, Requiting Hex, Seasoned Cryomancer, Shipwreck Marsh, Superior Spider-Man, Winternight Stories.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #85 Restless Reef (untapped); #78 Undercity Sewers (untapped)
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 52 cards, 6 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #20 Stomping Ground (untapped); #39 Blood Crypt (tapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R003C077 ===
+You are playing Dimir Excruciator against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Day of Black Sun, 1 Deadly Cover-Up, 4 Deceit, 2 Doomsday Excruciator, 3 Duress, 2 Emeritus of Ideation, 4 Gloomlake Verge, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Strategic Betrayal, 4 Superior Spider-Man, 7 Swamp, 1 The Theorist, Jace Beleren, 2 Theorix Charm, 1 Uldaros Theorix, 1 Undercity Sewers, 4 Watery Grave, 3 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Duress, Duress, Gloomlake Verge, Shipwreck Marsh, Swamp, Swamp, Winternight Stories
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
