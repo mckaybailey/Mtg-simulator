@@ -135,6 +135,10 @@ import forge.game.event.GameEventAttackersDeclared;
 import forge.game.event.GameEventBlockersDeclared;
 import forge.game.event.GameEventMulligan;
 
+// Used only by the LLM pilot (job field decide=).
+import forge.game.GameObject;
+import forge.game.combat.CombatUtil;
+
 public final class ForgeBridge {
     /** Exit code telling the Python runner that the JVM is no longer trustworthy and must be restarted. */
     private static final int EXIT_RESTART = 3;
@@ -259,6 +263,10 @@ public final class ForgeBridge {
         boolean sideboard = false;
         /** Only report the sideboarding of {@link #sideboard}; no game is played (mtgsim sideboard). */
         boolean planOnly = false;
+        /** The LLM pilot: "SEATS:KINDS" (empty: off), the game's answers file, and dry=1 (record decisions, never stop). */
+        String decide = "";
+        String answersPath = "";
+        boolean dry = false;
 
         static Job parse(final String line) {
             final Job job = new Job();
@@ -283,6 +291,9 @@ public final class ForgeBridge {
                     case "first": job.firstSeat = Integer.parseInt(value); break;
                     case "sideboard": job.sideboard = "1".equals(value); break;
                     case "planonly": job.planOnly = "1".equals(value); break;
+                    case "decide": job.decide = value; break;
+                    case "answers": job.answersPath = value; break;
+                    case "dry": job.dry = "1".equals(value); break;
                     default: break;
                 }
             }
@@ -355,13 +366,15 @@ public final class ForgeBridge {
             MyRandom.setRandom(new Random(job.seed));
         }
 
+        final Pilot pilot = job.decide.isEmpty() ? null : new Pilot(job.decide, job.answersPath, job.dry);
         final List<RegisteredPlayer> seats = new ArrayList<>();
         for (int i = 0; i < decks.size(); i++) {
             final Deck deck = decks.get(i);
             final RegisteredPlayer rp = type == GameType.Commander
                     ? RegisteredPlayer.forCommander(deck) : new RegisteredPlayer(deck);
             final String profile = i < job.profiles.size() ? job.profiles.get(i) : "";
-            rp.setPlayer(createAi("Seat" + (i + 1), profile));
+            final LobbyPlayer lobby = createAi("Seat" + (i + 1), profile);
+            rp.setPlayer(pilot == null ? lobby : new PilotLobby((forge.ai.LobbyPlayerAi) lobby, pilot, i));
             seats.add(rp);
         }
 
@@ -393,12 +406,18 @@ public final class ForgeBridge {
         }
 
         final Tracker tracker = new Tracker(game, seats);
-        if (!job.snapPath.isEmpty()) {
+        if (!job.snapPath.isEmpty() || pilot != null) {
             final List<String> names = new ArrayList<>();
             for (final Deck deck : decks) {
                 names.add(deck.getName());
             }
             tracker.enableSnapshots(job.id, names);
+            if (pilot != null) {
+                pilot.game = game;
+                pilot.tracker = tracker;
+                pilot.deckNames = names;
+                tracker.pilot = pilot;
+            }
         }
         game.subscribeToEvents(tracker);
 
@@ -438,7 +457,10 @@ public final class ForgeBridge {
         }
 
         final GameOutcome outcome = tainted ? null : game.getOutcome();
-        final String status = timedOut ? "timeout" : (failure[0] != null || outcome == null) ? "error" : "ok";
+        String status = timedOut ? "timeout" : (failure[0] != null || outcome == null) ? "error" : "ok";
+        if (pilot != null && pilot.stop && !timedOut && !tainted) {
+            status = pilot.diverged != null ? "diverged" : "pending";
+        }
 
         int winner = -1;
         if ("ok".equals(status) && !outcome.isDraw()) {
@@ -466,6 +488,16 @@ public final class ForgeBridge {
         }
         if (swaps != null) {
             sb.append(",\"sideboard\":").append(swapsJson(swaps));
+        }
+        if (pilot != null && !tainted) {
+            final List<String> entries = new ArrayList<>();
+            for (final Pilot.Entry e : pilot.entries) {
+                entries.add(e.json());
+            }
+            sb.append(",\"pilot\":{\"pending\":").append(pilot.pendingJson == null ? "null" : pilot.pendingJson);
+            sb.append(",\"diverged\":").append(quote(pilot.diverged));
+            sb.append(",\"game\":").append(gameHead(job, "pending".equals(status) ? "pending" : status, winner, tracker, decks));
+            sb.append(",\"decisions\":[").append(String.join(",", entries)).append("]}");
         }
         if (failure[0] != null) {
             sb.append(",\"error\":").append(quote(stackTrace(failure[0])));
@@ -510,22 +542,27 @@ public final class ForgeBridge {
             writeGameLog(game, job.logPath);
         }
         if (!job.snapPath.isEmpty() && !tainted) {
-            final StringBuilder head = new StringBuilder("{\"type\":\"game\",\"game\":").append(quote(job.id));
-            head.append(",\"seed\":").append(job.seed).append(",\"status\":").append(quote(status));
-            head.append(",\"winner\":").append(winner).append(",\"first\":").append(tracker.firstSeat);
-            head.append(",\"turns\":").append(tracker.lastTurn).append(",\"seats\":[");
-            for (int i = 0; i < decks.size(); i++) {
-                final Map<String, Integer> main = new TreeMap<>();
-                for (final Map.Entry<PaperCard, Integer> e : decks.get(i).getMain()) {
-                    main.merge(e.getKey().getName(), e.getValue(), Integer::sum);
-                }
-                head.append(i > 0 ? "," : "").append("{\"deck\":").append(quote(decks.get(i).getName()))
-                        .append(",\"main\":").append(countsJson(main)).append('}');
-            }
-            head.append("]}");
-            writeSnapshots(job.snapPath, head.toString(), tracker.snapshotLines());
+            writeSnapshots(job.snapPath, gameHead(job, status, winner, tracker, decks), tracker.snapshotLines());
         }
         return new Result(sb.toString(), tainted);
+    }
+
+    /** The snapshot file's first line (and the pilot's game head): the game, its result and both seats' main decks. */
+    private static String gameHead(final Job job, final String status, final int winner, final Tracker tracker,
+                                   final List<Deck> decks) {
+        final StringBuilder head = new StringBuilder("{\"type\":\"game\",\"game\":").append(quote(job.id));
+        head.append(",\"seed\":").append(job.seed).append(",\"status\":").append(quote(status));
+        head.append(",\"winner\":").append(winner).append(",\"first\":").append(tracker.firstSeat);
+        head.append(",\"turns\":").append(tracker.lastTurn).append(",\"seats\":[");
+        for (int i = 0; i < decks.size(); i++) {
+            final Map<String, Integer> main = new TreeMap<>();
+            for (final Map.Entry<PaperCard, Integer> e : decks.get(i).getMain()) {
+                main.merge(e.getKey().getName(), e.getValue(), Integer::sum);
+            }
+            head.append(i > 0 ? "," : "").append("{\"deck\":").append(quote(decks.get(i).getName()))
+                    .append(",\"main\":").append(countsJson(main)).append('}');
+        }
+        return head.append("]}").toString();
     }
 
     /**
@@ -892,6 +929,12 @@ public final class ForgeBridge {
                     if (snaps != null) {
                         guarded(() -> snapLand(seatOf(lp.player()), lp.land()));
                     }
+                    if (pilot != null && lp.land() != null) {
+                        guarded(() -> {
+                            final Card c = game.findById(lp.land().getId());
+                            pilot.onLand(seatOf(lp.player()), c != null ? nameOf(c) : lp.land().getName());
+                        });
+                    }
                 } else if (event instanceof GameEventTurnPhase) {
                     onPhase((GameEventTurnPhase) event);
                 } else if (event instanceof GameEventSpellResolved) {
@@ -998,6 +1041,9 @@ public final class ForgeBridge {
             guarded(() -> openCounterWindows(sa, caster));
             if (snaps != null) {
                 guarded(() -> snapCast(seat, name, sa));
+            }
+            if (pilot != null) {
+                guarded(() -> pilot.onCast(seat, name, sa));
             }
         }
 
@@ -2132,8 +2178,17 @@ public final class ForgeBridge {
             return out;
         }
 
+        /** The LLM pilot, told of every snapshot, cast and land play; null without decide=. */
+        Pilot pilot = null;
+
         private Snap addSnap(final String kind, final Player p, final int seat, final int spellId, final String state,
                              final String context) {
+            return addSnap(kind, p, seat, spellId, state, context, -1);
+        }
+
+        /** count: what the pilot's close filter needs (the attack's candidates, the attackers of a block), else -1. */
+        private Snap addSnap(final String kind, final Player p, final int seat, final int spellId, final String state,
+                             final String context, final int count) {
             final Snap s = new Snap(kind, seat, spellId);
             final String opponentDeck = seat == 0 && snapDecks.size() > 1 ? snapDecks.get(1)
                     : seat > 0 ? snapDecks.get(0) : null;
@@ -2143,6 +2198,9 @@ public final class ForgeBridge {
                     + ",\"opponentDeck\":" + quote(opponentDeck)
                     + ",\"state\":" + (state != null ? state : stateJson(p)) + ",\"context\":" + context;
             snaps.add(s);
+            if (pilot != null) {
+                pilot.onSnapshot(kind, p, seat, snaps.size() - 1, "{" + s.body + "}", count, spellId);
+            }
             return s;
         }
 
@@ -2363,7 +2421,8 @@ public final class ForgeBridge {
                     }
                 }
                 if (!ids.isEmpty()) {
-                    openCombat.add(addSnap("attack", active, seat, -1, null, "{\"canAttack\":[" + String.join(",", ids) + "]}"));
+                    openCombat.add(addSnap("attack", active, seat, -1, null, "{\"canAttack\":[" + String.join(",", ids) + "]}",
+                            ids.size()));
                 }
             } else if (ph == PhaseType.COMBAT_DECLARE_BLOCKERS) {
                 final Combat combat = game.getPhaseHandler().getCombat();
@@ -2385,7 +2444,8 @@ public final class ForgeBridge {
                         }
                     }
                     if (!attackers.isEmpty()) {
-                        openCombat.add(addSnap("block", p, ps, -1, null, "{\"attackers\":[" + String.join(",", attackers) + "]}"));
+                        openCombat.add(addSnap("block", p, ps, -1, null, "{\"attackers\":[" + String.join(",", attackers) + "]}",
+                                attackers.size()));
                     }
                 }
             }
@@ -3033,6 +3093,1076 @@ public final class ForgeBridge {
                 ignored(t);
                 return misplayJson(seat, false);
             }
+        }
+    }
+
+    // ------------------------------------------------------------ LLM pilot (job field decide=)
+
+    /**
+     * The in-game step of the LLM pilot (docs/llm-pilot-plan.md, "Stage 0 design"). With decide=SEATS:KINDS the
+     * tracker's decision snapshots are taken as usual; at each close decision of a deciding seat the answer is looked
+     * up in the game's answers file (answers=PATH, one line per decision: KEY, HASH, PAYLOAD). An unanswered close
+     * decision stops the game (status "pending", the case is in the result); an answer whose decision line hashes
+     * differently stops it as "diverged". An answer is carried out by PilotController; whatever cannot be carried out
+     * falls back to Forge's choice and is logged. dry=1 never stops: it records every decision with its close flag
+     * and hash (for the close-filter cross-check, the replay test and counting decisions).
+     */
+    static final class Pilot {
+        static final Set<String> KINDS = new HashSet<>(Arrays.asList("mulligan", "main", "attack", "block", "counter", "endstep"));
+
+        final Set<Integer> seats = new HashSet<>();
+        final Set<String> kinds = new HashSet<>();
+        final Map<String, String[]> answers = new HashMap<>();
+        final boolean dry;
+        Game game;
+        Tracker tracker;
+        List<String> deckNames = Collections.emptyList();
+        boolean stop = false;
+        private boolean halted = false;
+        String pendingJson = null;
+        String diverged = null;
+        final List<Entry> entries = new ArrayList<>();
+        final Order[] main = new Order[8];
+        final Order[] endstep = new Order[8];
+        final Order[] attack = new Order[8];
+        final Order[] block = new Order[8];
+        final Order[] mulligan = new Order[8];
+        final List<Order> counters = new ArrayList<>();
+
+        /** One decision reached: where it came from and what became of its answer. */
+        static final class Entry {
+            final String key;
+            final String kind;
+            final int seat;
+            final boolean close;
+            final String hash;
+            boolean answered = false;
+            final List<String> fallbacks = new ArrayList<>();
+
+            Entry(final String key, final String kind, final int seat, final boolean close, final String hash) {
+                this.key = key;
+                this.kind = kind;
+                this.seat = seat;
+                this.close = close;
+                this.hash = hash;
+            }
+
+            String json() {
+                final List<String> fb = new ArrayList<>();
+                for (final String f : fallbacks) {
+                    fb.add(quote(f));
+                }
+                return "{\"key\":" + quote(key) + ",\"kind\":" + quote(kind) + ",\"seat\":" + seat + ",\"close\":" + close
+                        + ",\"hash\":" + quote(hash) + ",\"answered\":" + answered + ",\"fallbacks\":[" + String.join(",", fb) + "]}";
+            }
+        }
+
+        /** A spell of a main or end step plan. */
+        static final class Item {
+            final String name;
+            final String timing; // before, during, after; "" for an end step
+            final String target; // card id, "opp", "me", or ""
+            boolean done = false;
+            boolean tried = false;
+
+            Item(final String name, final String timing, final String target) {
+                this.name = name;
+                this.timing = timing;
+                this.target = target;
+            }
+        }
+
+        /** An answer being carried out. */
+        static final class Order {
+            final Entry entry;
+            final String kind;
+            final int seat;
+            final int turn;
+            int spellId = -1;
+            // main, endstep
+            String land = null; // null: Forge chooses; "-": no land; else the land's name
+            boolean landDone = false;
+            boolean landTried = false;
+            final List<Item> items = new ArrayList<>();
+            // counter
+            boolean pass = false;
+            String counterWith = null;
+            boolean done = false;
+            boolean tried = false;
+            // attack: attacker id -> "opp" or a planeswalker's id; block: "blocker>attacker"
+            final Map<Integer, String> attackers = new TreeMap<>();
+            final Set<String> blocks = new TreeSet<>();
+            // mulligan
+            boolean keep = true;
+            List<String> bottom = null;
+
+            Order(final Entry entry, final String kind, final int seat, final int turn) {
+                this.entry = entry;
+                this.kind = kind;
+                this.seat = seat;
+                this.turn = turn;
+            }
+
+            void fallback(final String reason) {
+                entry.fallbacks.add(reason);
+            }
+        }
+
+        Pilot(final String decide, final String answersPath, final boolean dry) {
+            this.dry = dry;
+            final int colon = decide.indexOf(':');
+            if (colon < 0) {
+                throw new IllegalArgumentException("decide=" + decide + ": expected SEATS:KINDS");
+            }
+            for (final String s : decide.substring(0, colon).split(",")) {
+                if (!s.isEmpty()) {
+                    seats.add(Integer.parseInt(s.trim()));
+                }
+            }
+            for (final String k : decide.substring(colon + 1).split(",")) {
+                if (k.isEmpty()) {
+                    continue;
+                }
+                if (!KINDS.contains(k)) {
+                    throw new IllegalArgumentException("decide=" + decide + ": unknown kind \"" + k + "\" (known: " + KINDS + ")");
+                }
+                kinds.add(k);
+            }
+            if (answersPath != null && !answersPath.isEmpty() && new File(answersPath).isFile()) {
+                try (BufferedReader r = new BufferedReader(new InputStreamReader(
+                        new java.io.FileInputStream(answersPath), StandardCharsets.UTF_8))) {
+                    String line;
+                    while ((line = r.readLine()) != null) {
+                        if (line.isEmpty()) {
+                            continue;
+                        }
+                        final String[] f = line.split("\t", 3);
+                        if (f.length != 3) {
+                            throw new IllegalArgumentException("answers file " + answersPath + ": bad line \"" + line + "\"");
+                        }
+                        answers.put(f[0], new String[] {f[1], f[2]});
+                    }
+                } catch (final java.io.IOException e) {
+                    throw new IllegalArgumentException("cannot read answers file " + answersPath + ": " + e);
+                }
+            }
+        }
+
+        boolean decides(final int seat, final String kind) {
+            return seats.contains(seat) && kinds.contains(kind);
+        }
+
+        boolean decidesSeat(final int seat) {
+            return seats.contains(seat);
+        }
+
+        /** Ends the game at the first controller call after a stop was asked for. Returns whether the game is stopped. */
+        boolean halt() {
+            if (!stop) {
+                return false;
+            }
+            if (!halted) {
+                halted = true;
+                try {
+                    game.setGameOver(GameEndReason.Draw);
+                } catch (final Throwable t) {
+                    System.err.println("mtgsim: pilot could not end the game: " + t);
+                }
+            }
+            return true;
+        }
+
+        static String sha256(final String s) {
+            try {
+                final byte[] d = java.security.MessageDigest.getInstance("SHA-256").digest(s.getBytes(StandardCharsets.UTF_8));
+                final StringBuilder sb = new StringBuilder();
+                for (final byte b : d) {
+                    sb.append(String.format("%02x", b));
+                }
+                return sb.toString();
+            } catch (final java.security.NoSuchAlgorithmException e) {
+                throw new IllegalStateException(e);
+            }
+        }
+
+        /** Records a decision; returns the answer's payload when it is to be carried out, else null (Forge decides). */
+        private String decide(final String key, final String kind, final int seat, final String line, final boolean close) {
+            final String hash = sha256(line);
+            final Entry e = new Entry(key, kind, seat, close, hash);
+            entries.add(e);
+            if (!close || dry) {
+                return null;
+            }
+            final String[] a = answers.get(key);
+            if (a == null) {
+                pendingJson = "{\"key\":" + quote(key) + ",\"hash\":" + quote(hash) + ",\"decision\":" + line + "}";
+                stop = true;
+                return null;
+            }
+            if (!"*".equals(a[0]) && !a[0].equals(hash)) {
+                diverged = key;
+                stop = true;
+                return null;
+            }
+            e.answered = true;
+            return "forge".equals(a[1]) ? null : a[1];
+        }
+
+        Entry lastEntry() {
+            return entries.get(entries.size() - 1);
+        }
+
+        // ---------------------------------------------------------- the close filter (make_cases.close_spot)
+
+        static int handCmc(final Card c) {
+            final IPaperCard paper = c.getPaperCard();
+            if (paper == null || paper.getRules() == null) {
+                return c.getCMC();
+            }
+            final forge.card.CardRules rules = paper.getRules();
+            final int main = rules.getMainPart().getManaCost().getCMC();
+            if (rules.getSplitType() == forge.card.CardSplitType.Split && rules.getOtherPart() != null) {
+                return Math.min(main, rules.getOtherPart().getManaCost().getCMC());
+            }
+            return main;
+        }
+
+        static boolean handLand(final Card c) {
+            final IPaperCard paper = c.getPaperCard();
+            if (paper == null || paper.getRules() == null) {
+                return c.isLand();
+            }
+            return paper.getRules().getMainPart().getType().isLand();
+        }
+
+        private static int untappedCreatures(final Player p) {
+            int n = 0;
+            if (p == null) {
+                return 0;
+            }
+            for (final Card c : p.getCardsIn(ZoneType.Battlefield)) {
+                if (!c.isPhasedOut() && c.isCreature() && !c.isTapped()) {
+                    n++;
+                }
+            }
+            return n;
+        }
+
+        private Player opponentOf(final Player me) {
+            for (final Player p : game.getRegisteredPlayers()) {
+                if (p != me && tracker.seatOfPlayer(p) >= 0) {
+                    return p;
+                }
+            }
+            return null;
+        }
+
+        /** count: the attack's candidates, the attackers of a block; -1 otherwise. */
+        boolean isClose(final String kind, final Player p, final int count) {
+            switch (kind) {
+                case "main": {
+                    if (game.getPhaseHandler().getTurn() < 2) {
+                        return false;
+                    }
+                    boolean landInHand = false;
+                    for (final Card c : p.getCardsIn(ZoneType.Hand)) {
+                        landInHand |= handLand(c);
+                    }
+                    final int mana = Tracker.manaUnits(p).size() + (landInHand && p.getLandsPlayedThisTurn() == 0 ? 1 : 0);
+                    final Set<String> options = new HashSet<>();
+                    for (final Card c : p.getCardsIn(ZoneType.Hand)) {
+                        if (!handLand(c) && handCmc(c) <= mana) {
+                            options.add(Tracker.nameOf(c));
+                        }
+                    }
+                    return options.size() >= 2;
+                }
+                case "attack":
+                    return count >= 2 || untappedCreatures(opponentOf(p)) > 0;
+                case "block": {
+                    final int mine = untappedCreatures(p);
+                    return mine > 0 && (mine >= 2 || count >= 2);
+                }
+                case "counter":
+                case "endstep":
+                    return true;
+                default:
+                    return false;
+            }
+        }
+
+        // ---------------------------------------------------------- decision points
+
+        /** Called by the tracker for every snapshot it adds (not mulligans). */
+        void onSnapshot(final String kind, final Player p, final int seat, final int n, final String line, final int count,
+                        final int spellId) {
+            if (stop || p == null || !decides(seat, kind) || "mulligan".equals(kind)) {
+                return;
+            }
+            final boolean close = isClose(kind, p, count);
+            final String payload = decide("n" + n, kind, seat, line, close);
+            if (payload == null) {
+                return;
+            }
+            final Order o = new Order(lastEntry(), kind, seat, game.getPhaseHandler().getTurn());
+            try {
+                parse(o, payload);
+            } catch (final RuntimeException e) {
+                o.fallback("bad answer \"" + payload + "\": " + e.getMessage());
+                return;
+            }
+            switch (kind) {
+                case "main": main[seat] = o; break;
+                case "endstep": endstep[seat] = o; break;
+                case "attack": attack[seat] = o; break;
+                case "block": block[seat] = o; break;
+                case "counter":
+                    o.spellId = spellId;
+                    counters.add(o);
+                    break;
+                default: break;
+            }
+        }
+
+        /** A mulligan decision of a deciding seat (taken in mulliganKeepHand, as the tracker's comes too late). */
+        Order onMulligan(final Player p, final int seat, final Player firstPlayer, final int cardsToReturn) {
+            if (stop) {
+                return null;
+            }
+            int lands = 0;
+            for (final Card c : p.getCardsIn(ZoneType.Hand)) {
+                if (handLand(c)) {
+                    lands++;
+                }
+            }
+            final boolean close = lands == 2 || lands == 5 || cardsToReturn > 0;
+            final String key = "m" + seat + "." + cardsToReturn;
+            final String opponentDeck = seat == 0 && deckNames.size() > 1 ? deckNames.get(1) : seat > 0 ? deckNames.get(0) : null;
+            final String line = "{\"type\":\"decision\",\"game\":" + quote(tracker.snapGame) + ",\"n\":" + quote(key)
+                    + ",\"kind\":\"mulligan\",\"seat\":" + seat
+                    + ",\"deck\":" + quote(seat < deckNames.size() ? deckNames.get(seat) : null)
+                    + ",\"opponentDeck\":" + quote(opponentDeck)
+                    + ",\"state\":" + tracker.stateJson(p)
+                    + ",\"context\":{\"mulligansSoFar\":" + cardsToReturn + ",\"onThePlay\":" + (firstPlayer == p) + "}}";
+            final String payload = decide(key, "mulligan", seat, line, close);
+            if (payload == null) {
+                return null;
+            }
+            final Order o = new Order(lastEntry(), "mulligan", seat, 0);
+            try {
+                parse(o, payload);
+            } catch (final RuntimeException e) {
+                o.fallback("bad answer \"" + payload + "\": " + e.getMessage());
+                return null;
+            }
+            return o;
+        }
+
+        /** The payload grammar (docs/llm-pilot-plan.md, "Answer format"); throws on anything else. */
+        static void parse(final Order o, final String payload) {
+            switch (o.kind) {
+                case "mulligan":
+                    if ("mulligan".equals(payload)) {
+                        o.keep = false;
+                    } else if ("keep".equals(payload)) {
+                        o.keep = true;
+                    } else if (payload.startsWith("keep|bottom=")) {
+                        o.keep = true;
+                        o.bottom = new ArrayList<>();
+                        for (final String n : payload.substring("keep|bottom=".length()).split(";")) {
+                            if (!n.isEmpty()) {
+                                o.bottom.add(n);
+                            }
+                        }
+                    } else {
+                        throw new IllegalArgumentException("not a mulligan answer");
+                    }
+                    return;
+                case "attack":
+                    if (!payload.startsWith("attack=")) {
+                        throw new IllegalArgumentException("not an attack answer");
+                    }
+                    for (final String it : payload.substring(7).split(";")) {
+                        if (it.isEmpty()) {
+                            continue;
+                        }
+                        final String[] f = it.split(">", 2);
+                        if (f.length != 2 || !("opp".equals(f[1]) || f[1].matches("\\d+"))) {
+                            throw new IllegalArgumentException("bad attacker \"" + it + "\"");
+                        }
+                        o.attackers.put(Integer.parseInt(f[0]), f[1]);
+                    }
+                    return;
+                case "block":
+                    if (!payload.startsWith("block=")) {
+                        throw new IllegalArgumentException("not a block answer");
+                    }
+                    for (final String it : payload.substring(6).split(";")) {
+                        if (it.isEmpty()) {
+                            continue;
+                        }
+                        if (!it.matches("\\d+>\\d+")) {
+                            throw new IllegalArgumentException("bad block \"" + it + "\"");
+                        }
+                        o.blocks.add(it);
+                    }
+                    return;
+                case "counter":
+                    if ("pass".equals(payload)) {
+                        o.pass = true;
+                    } else if (payload.startsWith("counter=") && payload.length() > 8) {
+                        o.counterWith = payload.substring(8);
+                    } else {
+                        throw new IllegalArgumentException("not a counter answer");
+                    }
+                    return;
+                case "main":
+                case "endstep":
+                    for (final String part : payload.split("\\|", -1)) {
+                        if (part.startsWith("land=") && "main".equals(o.kind)) {
+                            o.land = part.substring(5);
+                            if (o.land.isEmpty()) {
+                                throw new IllegalArgumentException("empty land");
+                            }
+                        } else if (part.startsWith("cast=")) {
+                            for (final String it : part.substring(5).split(";")) {
+                                if (it.isEmpty()) {
+                                    continue;
+                                }
+                                final String[] f = it.split("@", -1);
+                                if (f.length != 3 || f[0].isEmpty()) {
+                                    throw new IllegalArgumentException("bad cast \"" + it + "\"");
+                                }
+                                if ("main".equals(o.kind) && !Arrays.asList("before", "during", "after").contains(f[1])) {
+                                    throw new IllegalArgumentException("bad timing \"" + f[1] + "\"");
+                                }
+                                if ("endstep".equals(o.kind) && !f[1].isEmpty()) {
+                                    throw new IllegalArgumentException("an end step cast has no timing");
+                                }
+                                o.items.add(new Item(f[0], f[1], f[2]));
+                            }
+                        } else {
+                            throw new IllegalArgumentException("bad part \"" + part + "\"");
+                        }
+                    }
+                    return;
+                default:
+                    throw new IllegalArgumentException("kind " + o.kind);
+            }
+        }
+
+        // ---------------------------------------------------------- bookkeeping from the tracker's events
+
+        void onCast(final int seat, final String name, final SpellAbility sa) {
+            if (seat < 0) {
+                return;
+            }
+            final Order w = window(seat);
+            if (w != null) {
+                for (final Item it : w.items) {
+                    if (!it.done && it.name.equals(name)) {
+                        it.done = true;
+                        break;
+                    }
+                }
+            }
+            for (final Order o : counters) {
+                if (o.seat == seat && !o.done && counters(sa, o.spellId)) {
+                    o.done = true;
+                }
+            }
+        }
+
+        void onLand(final int seat, final String name) {
+            final Order w = seat < 0 ? null : window(seat);
+            if (w != null && w.land != null && w.land.equals(name)) {
+                w.landDone = true;
+            }
+        }
+
+        static boolean counters(final SpellAbility sa, final int spellId) {
+            for (SpellAbility s = sa; s != null; s = s.getSubAbility()) {
+                if (s.getApi() == ApiType.Counter && s.getTargets() != null) {
+                    for (final SpellAbility t : s.getTargets().getTargetSpells()) {
+                        if (t.getId() == spellId) {
+                            return true;
+                        }
+                    }
+                }
+            }
+            return false;
+        }
+
+        static boolean isCounter(final SpellAbility sa) {
+            for (SpellAbility s = sa; s != null; s = s.getSubAbility()) {
+                if (s.getApi() == ApiType.Counter) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        /** The main or end step plan of this seat that covers the current moment, or null. */
+        Order window(final int seat) {
+            final int turn = game.getPhaseHandler().getTurn();
+            final PhaseType ph = game.getPhaseHandler().getPhase();
+            final Order m = main[seat];
+            if (m != null && m.turn == turn) {
+                return m;
+            }
+            final Order e = endstep[seat];
+            if (e != null && e.turn == turn && ph == PhaseType.END_OF_TURN) {
+                return e;
+            }
+            return null;
+        }
+
+        Order current(final Order[] orders, final int seat) {
+            final Order o = orders[seat];
+            return o != null && o.turn == game.getPhaseHandler().getTurn() ? o : null;
+        }
+    }
+
+    /** Forge's AI lobby player whose in-game controller is a {@link PilotController}; made exactly as Forge makes its own. */
+    static final class PilotLobby extends forge.ai.LobbyPlayerAi {
+        private final Pilot pilot;
+        private final int seat;
+
+        PilotLobby(final forge.ai.LobbyPlayerAi base, final Pilot pilot, final int seat) {
+            super(base.getName(), null);
+            setAiProfile(base.getAiProfile());
+            setAvatarIndex(base.getAvatarIndex());
+            setSleeveIndex(base.getSleeveIndex());
+            this.pilot = pilot;
+            this.seat = seat;
+        }
+
+        @Override
+        public Player createIngamePlayer(final Game game, final int id) {
+            final Player ai = new Player(getName(), game, id);
+            final PilotController c = new PilotController(game, ai, this, pilot, seat);
+            c.getAi().setUseSimulation(null);
+            ai.setFirstController(c);
+            return ai;
+        }
+    }
+
+    /**
+     * Forge's AI controller with the pilot's answers carried out on top. Forge always decides first (so an answer equal
+     * to Forge's choice changes nothing, not even the random stream); a different answer then replaces it where legal.
+     */
+    static final class PilotController extends forge.ai.PlayerControllerAi {
+        private final Pilot pilot;
+        private final int seat;
+        private static Method chooseFromList;
+
+        PilotController(final Game game, final Player p, final LobbyPlayer lp, final Pilot pilot, final int seat) {
+            super(game, p, lp);
+            this.pilot = pilot;
+            this.seat = seat;
+        }
+
+        @Override
+        public boolean mulliganKeepHand(final Player firstPlayer, final int cardsToReturn) {
+            if (pilot.halt()) {
+                return true;
+            }
+            final boolean forge = super.mulliganKeepHand(firstPlayer, cardsToReturn);
+            if (!pilot.decides(seat, "mulligan")) {
+                return forge;
+            }
+            final Pilot.Order o = pilot.onMulligan(player, seat, firstPlayer, cardsToReturn);
+            if (pilot.halt()) {
+                return true;
+            }
+            pilot.mulligan[seat] = o;
+            return o == null ? forge : o.keep;
+        }
+
+        @Override
+        public forge.game.card.CardCollectionView tuckCardsViaMulligan(final forge.game.card.CardCollectionView hand,
+                                                                       final int cardsToReturn) {
+            final List<Card> before = new ArrayList<>(player.getCardsIn(ZoneType.Hand));
+            final forge.game.card.CardCollectionView forge = super.tuckCardsViaMulligan(hand, cardsToReturn);
+            final Pilot.Order o = pilot.mulligan[seat];
+            if (o == null || pilot.stop) {
+                return forge;
+            }
+            if (o.bottom == null) {
+                if (cardsToReturn > 0) {
+                    o.fallback("keep without the cards to bottom: Forge chose them");
+                }
+                return forge;
+            }
+            final List<String> forgeNames = new ArrayList<>();
+            for (final Card c : forge) {
+                forgeNames.add(Tracker.nameOf(c));
+            }
+            final List<String> want = new ArrayList<>(o.bottom);
+            Collections.sort(forgeNames);
+            Collections.sort(want);
+            if (forgeNames.equals(want)) {
+                return forge;
+            }
+            if (want.size() != cardsToReturn) {
+                o.fallback("bottom names " + want.size() + " cards, " + cardsToReturn + " are needed: Forge chose them");
+                return forge;
+            }
+            final forge.game.card.CardCollection out = new forge.game.card.CardCollection();
+            for (final String name : o.bottom) {
+                Card found = null;
+                for (final Card c : before) {
+                    if (!out.contains(c) && Tracker.nameOf(c).equals(name)) {
+                        found = c;
+                        break;
+                    }
+                }
+                if (found == null) {
+                    o.fallback("bottom card not in hand: " + name + "; Forge chose them");
+                    return forge;
+                }
+                out.add(found);
+            }
+            return out;
+        }
+
+        @Override
+        public void declareAttackers(final Player attacker, final Combat combat) {
+            if (pilot.halt()) {
+                return;
+            }
+            super.declareAttackers(attacker, combat);
+            final Pilot.Order o = pilot.current(pilot.attack, seat);
+            if (o == null || attacker != player) {
+                return;
+            }
+            pilot.attack[seat] = null;
+            final Map<Card, GameEntity> forge = new java.util.LinkedHashMap<>();
+            final Map<Integer, String> forgeKeys = new TreeMap<>();
+            for (final Card c : combat.getAttackers()) {
+                if (c.getController() == player) {
+                    final GameEntity d = combat.getDefenderByAttacker(c);
+                    forge.put(c, d);
+                    forgeKeys.put(c.getId(), d instanceof Player ? "opp" : String.valueOf(d.getId()));
+                }
+            }
+            if (forgeKeys.equals(o.attackers)) {
+                return;
+            }
+            for (final Card c : forge.keySet()) {
+                combat.removeFromCombat(c);
+            }
+            for (final Map.Entry<Integer, String> e : o.attackers.entrySet()) {
+                final Card c = player.getGame().findById(e.getKey());
+                GameEntity d = null;
+                for (final GameEntity ge : combat.getDefenders()) {
+                    if ("opp".equals(e.getValue()) ? ge instanceof Player && ge != player
+                            : ge instanceof Card && String.valueOf(ge.getId()).equals(e.getValue())) {
+                        d = ge;
+                        break;
+                    }
+                }
+                if (c == null || c.getController() != player || !c.isInPlay() || d == null || !CombatUtil.canAttack(c, d)) {
+                    o.fallback("attacker " + e.getKey() + ">" + e.getValue() + " cannot attack: left out");
+                    continue;
+                }
+                combat.addAttacker(c, d);
+            }
+            if (!CombatUtil.validateAttackers(combat)) {
+                for (final Card c : new ArrayList<>(combat.getAttackers())) {
+                    if (c.getController() == player) {
+                        combat.removeFromCombat(c);
+                    }
+                }
+                for (final Map.Entry<Card, GameEntity> e : forge.entrySet()) {
+                    combat.addAttacker(e.getKey(), e.getValue());
+                }
+                o.fallback("attack is not a legal declaration: Forge's attack");
+            }
+        }
+
+        @Override
+        public void declareBlockers(final Player defender, final Combat combat) {
+            if (pilot.halt()) {
+                return;
+            }
+            super.declareBlockers(defender, combat);
+            final Pilot.Order o = pilot.current(pilot.block, seat);
+            if (o == null || defender != player) {
+                return;
+            }
+            pilot.block[seat] = null;
+            final List<Card[]> forge = new ArrayList<>();
+            final Set<String> forgeKeys = new TreeSet<>();
+            for (final Card b : combat.getAllBlockers()) {
+                if (b.getController() != player) {
+                    continue;
+                }
+                for (final Card a : combat.getAttackersBlockedBy(b)) {
+                    forge.add(new Card[] {b, a});
+                    forgeKeys.add(b.getId() + ">" + a.getId());
+                }
+            }
+            if (forgeKeys.equals(o.blocks)) {
+                return;
+            }
+            for (final Card[] ba : forge) {
+                combat.undoBlockingAssignment(ba[0]);
+            }
+            for (final String it : o.blocks) {
+                final String[] f = it.split(">");
+                final Card b = player.getGame().findById(Integer.parseInt(f[0]));
+                final Card a = player.getGame().findById(Integer.parseInt(f[1]));
+                if (b == null || a == null || b.getController() != player || !combat.getAttackers().contains(a)
+                        || !CombatUtil.canBlock(a, b, combat)) {
+                    o.fallback("block " + it + " is not possible: left out");
+                    continue;
+                }
+                combat.addBlocker(a, b);
+            }
+            if (CombatUtil.validateBlocks(combat, player) != null) {
+                for (final Card b : new ArrayList<>(combat.getAllBlockers())) {
+                    if (b.getController() == player) {
+                        combat.undoBlockingAssignment(b);
+                    }
+                }
+                for (final Card[] ba : forge) {
+                    combat.addBlocker(ba[1], ba[0]);
+                }
+                o.fallback("blocks are not a legal declaration: Forge's blocks");
+            }
+        }
+
+        @Override
+        public List<SpellAbility> chooseSpellAbilityToPlay() {
+            if (pilot.halt()) {
+                return null;
+            }
+            final List<SpellAbility> chosen = super.chooseSpellAbilityToPlay();
+            if (pilot.halt()) {
+                return null;
+            }
+            if (!pilot.decidesSeat(seat)) {
+                return chosen;
+            }
+            try {
+                return filter(chosen);
+            } catch (final RuntimeException e) {
+                System.err.println("mtgsim: pilot ignored " + e + (e.getStackTrace().length > 0 ? " at " + e.getStackTrace()[0] : ""));
+                return chosen;
+            }
+        }
+
+        private static List<SpellAbility> one(final SpellAbility sa) {
+            final List<SpellAbility> l = new ArrayList<>();
+            l.add(sa);
+            return l;
+        }
+
+        private List<SpellAbility> filter(final List<SpellAbility> chosen) {
+            final Game game = player.getGame();
+            if (!game.getStack().isEmpty()) {
+                return respond(chosen);
+            }
+            final Pilot.Order o = pilot.window(seat);
+            if (o == null) {
+                return chosen;
+            }
+            if (chosen != null && !chosen.isEmpty()) {
+                boolean ok = true;
+                for (final SpellAbility sa : chosen) {
+                    ok &= allowed(o, sa);
+                }
+                if (ok) {
+                    retarget(o, chosen);
+                    return chosen;
+                }
+                if (chosen.size() == 1 && chosen.get(0).isLandAbility() && o.land != null && !"-".equals(o.land)) {
+                    final SpellAbility land = landAbility(o.land);
+                    if (land != null) {
+                        return one(land);
+                    }
+                    o.fallback("land " + o.land + " cannot be played: Forge's land");
+                    o.land = null;
+                    return chosen;
+                }
+                final SpellAbility again = chooseAgain(o, null);
+                if (again != null) {
+                    return one(again);
+                }
+            }
+            return force(o);
+        }
+
+        /** Whether the plan lets the AI play this now. */
+        private boolean allowed(final Pilot.Order o, final SpellAbility sa) {
+            if (sa.isLandAbility()) {
+                if (o.land == null || o.landDone) {
+                    return o.land == null || !"-".equals(o.land);
+                }
+                return !"-".equals(o.land) && o.land.equals(Tracker.nameOf(sa.getHostCard()));
+            }
+            if (sa.isSpell()) {
+                final String name = Tracker.nameOf(sa.getHostCard());
+                for (final Pilot.Item it : o.items) {
+                    if (!it.done && it.name.equals(name)) {
+                        return true;
+                    }
+                }
+                return false;
+            }
+            return true;
+        }
+
+        /** Forge's own ranking over what the plan (and, for a response, a counter "pass") still allows; null to pass. */
+        private SpellAbility chooseAgain(final Pilot.Order o, final Pilot.Order pass) {
+            final Game game = player.getGame();
+            final List<SpellAbility> all = forge.ai.ComputerUtilAbility.getSpellAbilities(
+                    forge.ai.ComputerUtilAbility.getAvailableCards(game, player), player);
+            final List<SpellAbility> list = new ArrayList<>();
+            for (final SpellAbility sa : all) {
+                if (sa.isLandAbility()) {
+                    continue;
+                }
+                if (o != null && sa.isSpell() && !allowed(o, sa)) {
+                    continue;
+                }
+                if (pass != null && Pilot.isCounter(sa)) {
+                    continue;
+                }
+                list.add(sa);
+            }
+            if (list.isEmpty()) {
+                return null;
+            }
+            try {
+                if (chooseFromList == null) {
+                    chooseFromList = forge.ai.AiController.class.getDeclaredMethod("chooseSpellAbilityToPlayFromList",
+                            List.class, boolean.class);
+                    chooseFromList.setAccessible(true);
+                }
+                final SpellAbility sa = (SpellAbility) chooseFromList.invoke(getAi(), list, true);
+                if (sa == null || (o != null && !allowed(o, sa)) || (pass != null && Pilot.counters(sa, pass.spellId))) {
+                    return null;
+                }
+                return sa;
+            } catch (final ReflectiveOperationException e) {
+                throw new IllegalStateException("AiController.chooseSpellAbilityToPlayFromList: " + e, e);
+            }
+        }
+
+        /** The AI passes with an empty stack: cast what the plan says must be cast by now (each item is tried once). */
+        private List<SpellAbility> force(final Pilot.Order o) {
+            final PhaseType ph = player.getGame().getPhaseHandler().getPhase();
+            final List<Pilot.Item> due = new ArrayList<>();
+            if ("main".equals(o.kind)) {
+                if (ph != PhaseType.MAIN1 && ph != PhaseType.MAIN2 || !player.getGame().getPhaseHandler().isPlayerTurn(player)) {
+                    return null;
+                }
+                for (final Pilot.Item it : o.items) {
+                    if (!it.done && !it.tried && ("before".equals(it.timing) || ph == PhaseType.MAIN2 && "after".equals(it.timing))) {
+                        due.add(it);
+                    }
+                }
+                final boolean landDue = o.land != null && !"-".equals(o.land) && !o.landDone && !o.landTried;
+                if (landDue && (ph == PhaseType.MAIN2 || !due.isEmpty())) {
+                    o.landTried = true;
+                    final SpellAbility land = landAbility(o.land);
+                    if (land != null) {
+                        return one(land);
+                    }
+                    o.fallback("land " + o.land + " cannot be played");
+                }
+            } else if ("endstep".equals(o.kind)) {
+                if (ph != PhaseType.END_OF_TURN) {
+                    return null;
+                }
+                for (final Pilot.Item it : o.items) {
+                    if (!it.done && !it.tried) {
+                        due.add(it);
+                    }
+                }
+            }
+            for (final Pilot.Item it : due) {
+                it.tried = true;
+                final String why = castable(it.name, it.target, -1);
+                if (why == null) {
+                    return one(lastCast);
+                }
+                o.fallback("cast " + it.name + ": " + why);
+            }
+            return null;
+        }
+
+        private SpellAbility lastCast;
+
+        /** Builds a cast of the named hand card into lastCast; returns null when it can be cast, else the reason. */
+        private String castable(final String name, final String target, final int counterSpellId) {
+            Card card = null;
+            for (final Card c : player.getCardsIn(ZoneType.Hand)) {
+                if (Tracker.nameOf(c).equals(name)) {
+                    card = c;
+                    break;
+                }
+            }
+            if (card == null) {
+                return "not in hand";
+            }
+            String why = "no castable spell ability";
+            for (final SpellAbility sa : card.getAllPossibleAbilities(player, true)) {
+                if (!sa.isSpell() || sa.isLandAbility()) {
+                    continue;
+                }
+                if (counterSpellId >= 0) {
+                    if (sa.getApi() != ApiType.Counter || !sa.usesTargeting()) {
+                        why = "not a targeted counterspell";
+                        continue;
+                    }
+                    final SpellAbility spell = stackSpell(counterSpellId);
+                    if (spell == null || !sa.canTarget(spell)) {
+                        why = "cannot target the spell";
+                        continue;
+                    }
+                    sa.resetTargets();
+                    sa.getTargets().add(spell);
+                } else if (usesTargeting(sa)) {
+                    final GameObject t = resolveTarget(target);
+                    final SpellAbility tsa = firstTargeting(sa);
+                    if (t != null && tsa.canTarget(t)) {
+                        tsa.resetTargets();
+                        tsa.getTargets().add(t);
+                        if (tsa != sa && !getAi().doTrigger(sa, true)) {
+                            why = "no legal targets";
+                            continue;
+                        }
+                    } else if (!getAi().doTrigger(sa, true) || !sa.isTargetNumberValid()) {
+                        why = "no legal targets";
+                        continue;
+                    }
+                }
+                if (!forge.ai.ComputerUtilCost.canPayCost(sa, player, false)) {
+                    why = "cannot pay the cost";
+                    continue;
+                }
+                lastCast = sa;
+                return null;
+            }
+            return why;
+        }
+
+        private static boolean usesTargeting(final SpellAbility sa) {
+            return firstTargeting(sa) != null;
+        }
+
+        private static SpellAbility firstTargeting(final SpellAbility sa) {
+            for (SpellAbility s = sa; s != null; s = s.getSubAbility()) {
+                if (s.usesTargeting()) {
+                    return s;
+                }
+            }
+            return null;
+        }
+
+        private GameObject resolveTarget(final String target) {
+            if (target == null || target.isEmpty()) {
+                return null;
+            }
+            if ("me".equals(target)) {
+                return player;
+            }
+            if ("opp".equals(target)) {
+                for (final Player p : player.getGame().getRegisteredPlayers()) {
+                    if (p != player) {
+                        return p;
+                    }
+                }
+                return null;
+            }
+            try {
+                return player.getGame().findById(Integer.parseInt(target));
+            } catch (final NumberFormatException e) {
+                return null;
+            }
+        }
+
+        /** A spell Forge chose that the plan names with a target: aim it at the plan's target when that is legal. */
+        private void retarget(final Pilot.Order o, final List<SpellAbility> chosen) {
+            for (final SpellAbility sa : chosen) {
+                if (!sa.isSpell()) {
+                    continue;
+                }
+                final String name = Tracker.nameOf(sa.getHostCard());
+                for (final Pilot.Item it : o.items) {
+                    if (it.done || !it.name.equals(name)) {
+                        continue;
+                    }
+                    final SpellAbility tsa = firstTargeting(sa);
+                    final GameObject t = resolveTarget(it.target);
+                    if (tsa == null || t == null || tsa.getTargets() == null || tsa.getTargets().contains(t)) {
+                        break;
+                    }
+                    if (tsa.canTarget(t)) {
+                        tsa.resetTargets();
+                        tsa.getTargets().add(t);
+                    } else {
+                        o.fallback("target " + it.target + " of " + name + " is not legal: Forge's target");
+                    }
+                    break;
+                }
+            }
+        }
+
+        private SpellAbility landAbility(final String name) {
+            for (final Card c : player.getCardsIn(ZoneType.Hand)) {
+                if (!Tracker.nameOf(c).equals(name)) {
+                    continue;
+                }
+                for (final SpellAbility sa : c.getAllPossibleAbilities(player, true)) {
+                    if (sa.isLandAbility() && player.canPlayLand(c, false, sa)) {
+                        return sa;
+                    }
+                }
+            }
+            return null;
+        }
+
+        private SpellAbility stackSpell(final int id) {
+            for (final SpellAbilityStackInstance si : player.getGame().getStack()) {
+                if (si.getSpellAbility() != null && si.getSpellAbility().getId() == id) {
+                    return si.getSpellAbility();
+                }
+            }
+            return null;
+        }
+
+        /** With something on the stack only the counter answers apply. */
+        private List<SpellAbility> respond(final List<SpellAbility> chosen) {
+            for (final Pilot.Order o : pilot.counters) {
+                if (o.seat != seat || o.done || stackSpell(o.spellId) == null) {
+                    continue;
+                }
+                if (o.pass) {
+                    if (chosen != null) {
+                        for (final SpellAbility sa : chosen) {
+                            if (Pilot.counters(sa, o.spellId)) {
+                                final SpellAbility again = chooseAgain(null, o);
+                                return again == null ? null : one(again);
+                            }
+                        }
+                    }
+                } else if (o.counterWith != null && !o.tried) {
+                    if (chosen != null && !chosen.isEmpty()) {
+                        return chosen; // the AI acts first; the counter is forced when it would pass
+                    }
+                    o.tried = true;
+                    final String why = castable(o.counterWith, null, o.spellId);
+                    if (why == null) {
+                        return one(lastCast);
+                    }
+                    o.fallback("counter with " + o.counterWith + ": " + why);
+                }
+            }
+            return chosen;
         }
     }
 

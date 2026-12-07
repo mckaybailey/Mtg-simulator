@@ -56,6 +56,11 @@ class Job:
     first_seat: int = -1  # -1: the engine's coin flip; 0: seat 0 starts
     sideboard: bool = False
     plan_only: bool = False  # with ``sideboard``: only report the swaps, play nothing (status "plan")
+    # The LLM pilot (tools/llm_pilot, ForgeBridge "decide="): "SEATS:KINDS", the game's answers file, and ``dry``
+    # (record every decision with its close flag, never stop). Empty: off, and the job line is what it always was.
+    decide: str = ""
+    answers_path: str = ""
+    dry: bool = False
     meta: dict = field(default_factory=dict)
 
     def uses_fixed_search(self) -> bool:
@@ -88,6 +93,14 @@ class Job:
             if not self.sideboard:
                 raise ValueError("plan_only needs sideboard")
             parts.append("planonly=1")
+        if self.decide:
+            parts.append(f"decide={self.decide}")
+            if self.answers_path:
+                parts.append(f"answers={self.answers_path}")
+            if self.dry:
+                parts.append("dry=1")
+        elif self.answers_path or self.dry:
+            raise ValueError("answers_path and dry need decide")
         for part in parts:
             if "\t" in part or "\n" in part:
                 raise ValueError(f"job field may not contain tabs or newlines: {part!r}")

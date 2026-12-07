@@ -29,6 +29,35 @@ implementation of the same metrics.
 `VALIDATION.md` quotes noise ranges and intervals from 1,000 resamples (`--reps 1000`); fewer
 resamples move the interval ends by a few hundredths.
 
+## `llm_pilot/` (the in-game LLM pilot, `docs/llm-pilot-plan.md`)
+
+`pilot.py` is the orchestrator; its docstring has the run folder's layout and every command. A stage
+runs as rounds, from the main session:
+
+1. `pilot.py plan RUN --baseline runs/rr18-cal --deck jund-sacrifice --vs KEY... -n 5` (the
+   baseline's games: same ids, seeds, seats, decks, AI profiles; the seeds are recomputed and
+   checked), or `--meta decks/standard/meta --deck KEY -n 30` without the baseline run (the same
+   games: checked 7 Dec against the 510 Jund games of `runs/rr18-cal`, ids, seeds, seats, deck files
+   and AI profiles identical).
+2. `pilot.py round RUN` replays every unfinished game with the answers so far (`decisions.jsonl`)
+   and writes the round's pending cases as batch files grouped by deciding deck, about 10 cases from
+   different games each, with that deck's guide (`probe/guides/`), the Oracle text of every card
+   named, and each case rendered by the probe's `make_cases.case_text` with a JSON answer format.
+3. Give each batch to a fresh subagent with `pilot.py prompt RUN BATCH` (from `answer_prompt.txt`);
+   the subagent writes its answers to the batch's `.answers.json`.
+4. `pilot.py collect RUN [--model NAME]` parses them; a batch is appended to `decisions.jsonl` only
+   when every answer in it parses, otherwise it is listed to be asked again. Commit and push, then
+   back to 2. On a usage-limit error follow `AGENTS.md`, "LLM pilot runs": stop, commit, schedule a
+   resume, and resume with `round` (the run folder holds everything).
+
+`pilot.py status RUN` prints progress, decisions per game and fallbacks. For the stage 0 tests,
+`round RUN --oracle forge --loop` answers every case with the baseline game's own choice (the replay
+test: the finished games must equal the baseline's), and `--oracle alt` with another legal-looking
+choice, after which `pilot.py enforcement RUN` checks every answer against what the game's snapshots
+say happened. `crosscheck.py RUN_DIR... --out DIR` replays snapshot runs in dry mode and checks
+records, snapshot files and the driver's close filter against `close_spot`. `payload.py` is the
+answer grammar shared by all of them (unit tests in `tests/test_llm_pilot.py`).
+
 ## `log_analysis/`
 
 Exploratory scripts that parse the per-game text logs of a run made with `--save-logs`; they

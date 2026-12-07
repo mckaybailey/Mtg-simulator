@@ -24,6 +24,8 @@ recompile on the next run. Forge is GPL-3.0 and this driver links against it.
   `tools/sideboard_plans.py`).
   `snap=PATH` (optional, only sent with `--snapshots`) writes the game's decision snapshots to
   PATH, see below; without it no snapshot code runs.
+  `decide=SEATS:KINDS`, `answers=PATH` and `dry=1` (optional, only sent by the LLM pilot,
+  `tools/llm_pilot/`) hand a seat's close decisions to answers from a file, see "LLM pilot" below.
   Values may not contain tabs or newlines (`runner.Job.line` enforces it).
 - One result line per job: `status` (`ok|timeout|error`), `winner` and `first` (seat index or
   -1), `turns`, `endReason`, `ms`, `restart`, and per player `mainCount`, `mulligans`, `turns`,
@@ -157,6 +159,61 @@ which adds 71 `main2` / `upkeep` / `draw` / `endstep` decisions and removes none
 (Four-Color Control against Orzhov Lifegain, game 6) does not replay even on the old driver without
 snapshots (18, 22 and 16 turns in five runs): some decision in it depends on the clock, so 419 of
 420 is what to expect from that run.
+
+### LLM pilot (`decide=`; driven by `tools/llm_pilot/pilot.py`, design in `docs/llm-pilot-plan.md`)
+
+`decide=0,1:mulligan,main,attack,block,counter,endstep` (seats, then kinds; any subset) turns it on.
+Without it nothing below runs and the job line, the controllers and every record are what they were.
+
+- **Controllers.** Each seat's lobby player is a `PilotLobby` (a `LobbyPlayerAi` with the profile,
+  avatar and sleeve of the one `createAi` made, so no random number is drawn differently) whose
+  `createIngamePlayer` makes a `PilotController extends PlayerControllerAi` exactly where Forge
+  makes its own. Seats not in `decide=` pass everything to Forge. Monte Carlo settings still apply.
+- **Decisions.** Snapshots are always on (the tracker's own, as with `snap=`). Every `main`,
+  `attack`, `block`, `endstep` and `counter` snapshot of a deciding seat is a decision keyed `n<N>`
+  (the snapshot's `n`); mulligans are taken in `mulliganKeepHand` (the tracker's come too late) and
+  keyed `m<seat>.<mulligans so far>`, with a line in the snapshot format whose `n` is that key. Each
+  decision's hash is the SHA-256 of its line (the snapshot line without `forge`).
+- **Close filter** (`Pilot.isClose`, the probe's `close_spot` without its clause that reads Forge's
+  choice): mulligan = 2 or 5 lands in hand, or after a mulligan; main = turn 2 or later and two or more
+  distinct non-land hand cards with mana value (front face; cheaper half of a split card) at most the
+  free mana units, +1 if a land is in hand and none was played this turn; attack = two or more can
+  attack, or the opponent has an untapped creature; block = an untapped creature and (two or more of
+  them, or two or more attackers); endstep and counter = always. Only close decisions are answered;
+  the rest stay Forge's. Checked against `close_spot` by `tools/llm_pilot/crosscheck.py`.
+- **Answers file** (`answers=PATH`): one line per decision, `KEY<TAB>HASH<TAB>PAYLOAD`; `HASH` `*`
+  skips the check. Payload grammar in `tools/llm_pilot/payload.py`; `forge` lets Forge decide.
+- **Pausing.** At the first close decision with no answer the decision is recorded as the pending
+  case and a stop flag is set (the tracker runs inside Forge's event bus, which swallows exceptions);
+  the next call to any overridden controller method ends the game (`setGameOver(Draw)`) and returns a
+  harmless default. An answer whose hash differs stops the game the same way. Status `pending` or
+  `diverged` replaces `ok`. `dry=1` never stops: every decision is recorded with its close flag and
+  hash (the cross-check and decision counts).
+- **Carrying out an answer.** Forge always decides first, so an answer equal to Forge's choice changes
+  nothing, not even the random stream. Mulligan: keep/mulligan; the bottom cards by name. Attack and
+  block: Forge's declaration is replaced by the answer's (`CombatUtil.canAttack` / `canBlock` per
+  item; an illegal item is left out), and Forge's is restored if `validateAttackers` /
+  `validateBlocks` rejects the whole. Main (own turn, first main phase to cleanup) and endstep (that
+  end step): with an empty stack only the named spells may be cast (by name and count; counted off
+  on the tracker's cast events) and only the named land played (`-`: none; once it is played, any
+  further land drop is free). When Forge picks something else, it chooses again among what is
+  allowed with its own ranking (`AiController.chooseSpellAbilityToPlayFromList`, by reflection);
+  when it passes, the plan's due items are forced once each: in the first main phase the `before`
+  items (and the named land with them), in the second the `before` and `after` items and the land,
+  in the end step all of them; `during` items are allowed, never forced. A forced cast uses the
+  answer's target if `canTarget` allows it, else `AiController.doTrigger(sa, true)` picks one, and
+  needs `ComputerUtilCost.canPayCost`. A spell Forge casts on its own with a different target than
+  the plan's is re-aimed when the plan's target is legal. With something on the stack only counter
+  answers apply: `pass` takes counterspells aimed at that spell out of Forge's options; `counter=X`
+  lets Forge act first and casts X at the spell when Forge would pass. Everything that cannot be
+  carried out falls back to Forge and is logged with its reason.
+- **Result.** The result line adds `pilot`: `pending` (`key`, `hash`, `decision` = the case line, or
+  null), `diverged` (a key or null), `game` (the snapshot head: `first`, both seats' decks and main
+  lists, for rendering the case) and `decisions` (per decision reached: `key`, `kind`, `seat`,
+  `close`, `hash`, `answered`, `fallbacks`).
+- **Checked (7 Dec 2026).** The 60 Jund Sacrifice games of step B (`runs/probe-b3`) in dry mode are
+  identical to the originals, record and snapshot file, byte for byte; with Forge's own choices as
+  every close decision's answer they replay identically too.
 
 ## Behaviour that matters
 

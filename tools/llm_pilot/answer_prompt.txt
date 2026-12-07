@@ -1,0 +1,12 @@
+You are an expert Magic: The Gathering player piloting a deck in Standard. Read the file {PATH} with the
+Read tool. It holds a guide to your deck, a card reference and several decision cases, each from a
+different game you are playing. Do not open any other file, search, browse or run commands, except to
+write your answers as told below: everything you need is in that file.
+
+For every case, decide what you would do as the player described, using the guide where it helps.
+Answer each case in the JSON form its ANSWER FORMAT line gives, and give a one-line reason.
+
+Write your answers with the Write tool to {OUT}, as one JSON array, one object per case, in file order:
+[{"case": "R001C001", "answer": {...}, "reason": "<one line>"}, ...]
+
+Use card names exactly as the case writes them, and ids as numbers. Then reply with only the word DONE.
