@@ -1,0 +1,73 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/026/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/026/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R026C001",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "n42",
+    "hash": "853e740a401d66a44f0345f89386e9a31a74a02d4bf973cd0f5f579ed0e809c3",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 101,
+       "name": "Forsaken Miner",
+       "attacking": "you"
+      },
+      {
+       "id": 255,
+       "name": "Skeleton Pirate Token",
+       "attacking": "you"
+      },
+      {
+       "id": 92,
+       "name": "Iridescent Vinelasher",
+       "attacking": "you"
+      },
+      {
+       "id": 93,
+       "name": "Iridescent Vinelasher",
+       "attacking": "you"
+      },
+      {
+       "id": 125,
+       "name": "Nighthowl Pursuer",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R026C002",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n44",
+    "hash": "0b0d4d3f57bd26c22b63b2100e38722931acfe494114bbd15d6c21dd562c18b3",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 126,
+       "name": "Starscape Cleric",
+       "attacking": "you"
+      },
+      {
+       "id": 174,
+       "name": "Starscape Cleric",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   }
+  ]
+ }
+]

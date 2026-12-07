@@ -1,0 +1,2 @@
+[{"case": "R026C001", "answer": {"blocks": [{"blocker": 32, "attacker": 101}]}, "reason": "13 power attacks into my 1 life and one blocker cannot stop lethal; chump the biggest attacker for the slim hope of a misplay."},
+{"case": "R026C002", "answer": {"blocks": []}, "reason": "Both attackers have flying and Freebooters cannot block them, so no legal blocks exist."}]
