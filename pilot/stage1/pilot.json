@@ -1,0 +1,348 @@
+{
+ "created": "2026-12-07 07:07:16",
+ "baseline": "runs/rr18-cal",
+ "seeds_checked": true,
+ "decide": "0,1:mulligan,main,attack,block,counter,endstep",
+ "timeout": 180,
+ "guides": {
+  "boros-dragons": "69f8dc1af76aa4ef",
+  "jund-sacrifice": "ce800c81e0572c2a",
+  "boros-dwarves": "2599a275aac43894",
+  "mono-black-aggro": "7e27e4539fc6ec23",
+  "mono-green-landfall": "72ab1193624776f5",
+  "orzhov-lifegain": "f419cbecebcb7d4f",
+  "rakdos-lizards": "f2aaf87d2eab4039"
+ },
+ "games": [
+  {
+   "id": "boros-dragons|jund-sacrifice|0",
+   "seed": 6302525453364153031,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|1",
+   "seed": 7629369422997535114,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|2",
+   "seed": 1214986843026583876,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|3",
+   "seed": 4890039223003635739,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dragons"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "boros-dragons|jund-sacrifice|4",
+   "seed": 3819161063924170441,
+   "seats": [
+    "boros-dragons",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dragons",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|0",
+   "seed": 2600305596442827082,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 0
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|1",
+   "seed": 2727619040449452746,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 1
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|2",
+   "seed": 3630943794595252254,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 2
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|3",
+   "seed": 4607133924050223855,
+   "seats": [
+    "jund-sacrifice",
+    "boros-dwarves"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 3
+  },
+  {
+   "id": "boros-dwarves|jund-sacrifice|4",
+   "seed": 2204159830187202609,
+   "seats": [
+    "boros-dwarves",
+    "jund-sacrifice"
+   ],
+   "a": "boros-dwarves",
+   "b": "jund-sacrifice",
+   "game": 4
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|0",
+   "seed": 2295499982087199584,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 0
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|1",
+   "seed": 4320763687058431548,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 1
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|2",
+   "seed": 1336393438822415602,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 2
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|3",
+   "seed": 4551143057027923764,
+   "seats": [
+    "mono-black-aggro",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 3
+  },
+  {
+   "id": "jund-sacrifice|mono-black-aggro|4",
+   "seed": 4766187094345998467,
+   "seats": [
+    "jund-sacrifice",
+    "mono-black-aggro"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-black-aggro",
+   "game": 4
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|0",
+   "seed": 7020394646171003529,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 0
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|1",
+   "seed": 6254923586591595007,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 1
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|2",
+   "seed": 8764952957823777725,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 2
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|3",
+   "seed": 5783290216241735275,
+   "seats": [
+    "mono-green-landfall",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 3
+  },
+  {
+   "id": "jund-sacrifice|mono-green-landfall|4",
+   "seed": 295999712526709410,
+   "seats": [
+    "jund-sacrifice",
+    "mono-green-landfall"
+   ],
+   "a": "jund-sacrifice",
+   "b": "mono-green-landfall",
+   "game": 4
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|0",
+   "seed": 9174057599481055504,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 0
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|1",
+   "seed": 8909072035748397675,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 1
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|2",
+   "seed": 7484511835110605467,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 2
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|3",
+   "seed": 2566425676508872602,
+   "seats": [
+    "orzhov-lifegain",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 3
+  },
+  {
+   "id": "jund-sacrifice|orzhov-lifegain|4",
+   "seed": 377968972193196929,
+   "seats": [
+    "jund-sacrifice",
+    "orzhov-lifegain"
+   ],
+   "a": "jund-sacrifice",
+   "b": "orzhov-lifegain",
+   "game": 4
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|0",
+   "seed": 4064606141949618018,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 0
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|1",
+   "seed": 1140950597817481121,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 1
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|2",
+   "seed": 543801834412311144,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 2
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|3",
+   "seed": 2307245543309969806,
+   "seats": [
+    "rakdos-lizards",
+    "jund-sacrifice"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 3
+  },
+  {
+   "id": "jund-sacrifice|rakdos-lizards|4",
+   "seed": 7988930932901130544,
+   "seats": [
+    "jund-sacrifice",
+    "rakdos-lizards"
+   ],
+   "a": "jund-sacrifice",
+   "b": "rakdos-lizards",
+   "game": 4
+  }
+ ]
+}
