@@ -5,7 +5,45 @@ goal of the project: make mtgsim's Forge AI play more like real players, so simu
 rates track real ones. Numbers and methods are in `VALIDATION.md`; this note says what is done,
 what was learned and what to do next.
 
-## CHECKPOINT 26 Nov 2026, evening (latest): in-game LLM pilot planned; build next. START HERE
+## CHECKPOINT 7 Dec 2026 (latest): guides frozen; build stage 0 next. START HERE
+
+**State of the repository.** Everything is committed and pushed on `claude/relaxed-franklin-4vtvog`
+(no pull request is open for the work since PR #13). Nothing of the pilot's code exists yet.
+
+**Done since 26 Nov.**
+- **Stage G, the deck guides, is finished and frozen.** `probe/guides/<deck>.md`, one per meta deck,
+  all 18 (`probe/guides/README.md`). Written by one subagent per deck from `probe/guides/PROMPT.md`,
+  then rewritten from the primer sites on 5 Dec by fresh subagents (4–12 pages read in full per
+  deck). Checked: six headings in order, all 17 matchups, 920–1,008 words, no simulated results or
+  win-rate numbers. Mulligan advice and many matchup bullets still rest on the decklist and card
+  text (`[list]`), because no source covers them. The user saw that some matchup bullets carry
+  labels such as "favourable" or "behind in real records" (about 30, in 13 guides) and chose to
+  **keep them** (7 Dec). The guides are frozen: no edits during a stage.
+- **Network.** The environment "Mtg-simulator" allows the primer sites (draftsim, mtggoldfish,
+  cardsrealm, mtgazone, mtgrocks, tcgplayer, basemtg, magic.gg, moxgate, postboard, metafy,
+  tcgcontender). Subagents' WebFetch only sees hosts that were allowed when the container started.
+  mtgdecks.net, aetherhub.com and tcgcontender.com refuse automated requests; coolstuffinc.com was down.
+- **Stage 0 is designed, not built:** `docs/llm-pilot-plan.md`, "Stage 0 design", records how the
+  driver hook, pausing, answer application, answer format, orchestrator and tests are to work,
+  with the Forge methods to use and the traps found (mulligan snapshots come too late; event
+  handlers cannot stop a game; `setSkip` loops).
+- **Usage-limit resume, decided with the user (7 Dec):** a stage must continue after the plan's
+  usage limit without the user. The rule is in `AGENTS.md`, "LLM pilot runs: usage limits and
+  resuming": stop, commit and push, schedule a resume message (`send_later`) for about 10 minutes
+  after the reset time, resume with `--resume`; never start the next stage without the user.
+
+**Next, in order** (the user has approved stage 0 and wants the resume option in place):
+1. Stage 0: the driver hook (`ForgeBridge.java`, `decide=` / `answers=`, `PilotLobby`,
+   `PilotController`, the decider), the orchestrator in `tools/llm_pilot/` with `--resume` and the
+   usage-limit stop, unit tests. Then the close-filter cross-check, the replay test on step B's
+   games, the enforcement test, and the check that `runs/rr18-cal`'s Jund games have the stage's
+   ids and seeds. Document the new job fields in `mtgsim/bridge/AGENTS.md` and the tool in
+   `tools/README.md`. Commit after each milestone.
+2. Ask the user before stage 1 (30 games of Jund Sacrifice against the six creature decks, about
+   60 subagent batches). Stage 1 measures decisions per game for both seats, minutes per batch,
+   parse failures, fallbacks and replay divergences, and the stage 2 estimate is redone from them.
+
+## CHECKPOINT 26 Nov 2026, evening: in-game LLM pilot planned (superseded by the checkpoint above)
 
 **State of the repository.** Everything is committed and pushed on `claude/relaxed-franklin-4vtvog`.
 **PR #12** (merged 26 Nov) carried probe rounds 2–3 and step D. A

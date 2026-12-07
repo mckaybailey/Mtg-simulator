@@ -5,7 +5,7 @@ in about half of 198 logged decisions. Same-model judges preferred the subagents
 (78–93%) of the planning decks' decided cases. That figure is an upper bound, because the judges
 share the answerer's model. The in-game step answers the question without a judge. The planning
 decks play real games in which Claude makes the close decisions, and the result is a win rate.
-This note is the plan for it. Nothing here is built yet.
+This note is the plan for it. Stage G (the guides) is done and frozen; stage 0 is designed (below) but not built.
 
 **Decided by the user (26 Nov).** The decks are Jund Sacrifice, then Dimir Uldaros. Stage 2 uses
 about 500 games a deck: 30 per pairing against the 17 others, 510 games. The user will not grade
@@ -168,6 +168,111 @@ Jund has no counterspells, but several opponents in the full field do.
   table) and see whether the spread (11.4) and the rank correlation (0.11) move beyond noise. That
   is the project's metric.
 - After that, decide whether the other planning decks are worth the same treatment.
+
+## Stage 0 design (worked out 26 Nov – 7 Dec 2026; not built)
+
+What the build session settled after reading the driver and Forge's AI. Nothing below is code yet.
+Forge sources are in `~/.mtgsim/forge` (`forge-ai/src/main/java/forge/ai/`); the driver is
+`mtgsim/bridge/ForgeBridge.java` (read `mtgsim/bridge/AGENTS.md` first).
+
+**Job fields.** `decide=SEATS:KINDS` (for example `decide=0,1:mulligan,main,attack,block,counter,endstep`)
+and `answers=PATH` (one file per game, written by the orchestrator). Without `decide=` nothing
+changes: the job line, the controllers and every record stay as they are. New result statuses:
+`pending` (stopped at an unanswered close decision) and `diverged` (an answered decision's state
+hash did not match). The result gets a `pilot` object: `pending` (the case line, below), and
+`decisions` (one entry per decision reached: key, kind, seat, close, answered, applied or the
+fallback reasons).
+
+**Controllers, without changing the random stream.** `createAi` returns Forge's `LobbyPlayerAi`,
+whose `createIngamePlayer` makes a `PlayerControllerAi`. With `decide=` the driver uses its own
+`PilotLobby extends LobbyPlayerAi` (same name, profile from `createAi`, avatar and sleeve 0, so
+`GamePlayerUtil.createAiPlayer` draws no random numbers) whose `createIngamePlayer` makes a
+`PilotController extends PlayerControllerAi` in the same place and order, then calls
+`getAi().setUseSimulation(null)` as Forge does. Both seats get one; a seat not in `decide=` passes
+everything to `super`. `createMindSlaveController` stays a plain `PlayerControllerAi`. Do not swap
+controllers after `createGame`: a second `AiController` would be built at a different time.
+Monte Carlo settings (`applySeatMonteCarlo`, `applyFixedMonteCarlo`) still apply, since the
+controller is a `PlayerControllerAi`.
+
+**Decision points and keys.** With `decide=` the tracker's snapshots are always enabled
+(`enableSnapshots`; they were shown not to change games), and the decider hooks `addSnap`:
+`main`, `attack`, `block`, `endstep` and `counter` decisions are the tracker's own snapshots, keyed
+`n<N>` by the snapshot's `n`, which is deterministic. **Mulligans are different:** the tracker only
+adds mulligan snapshots at the first turn (`flushHands`), after the decisions, so the decider takes
+them in `PilotController.mulliganKeepHand` from `stateJson(player)` and keys them
+`m<seat>.<cardsToReturn>`; `onThePlay` is `firstPlayer == player`. Each key carries a hash
+(SHA-256 of the decision line) so a replay that reached a different state stops as `diverged`.
+
+**Close filter in Java.** Port `tools/probe/make_cases.py`'s `close_spot`, without its mulligan
+clause that reads Forge's choice: mulligan = 2 or 5 lands in hand, or after a mulligan; main = turn
+2 or later and at least two distinct non-land hand cards with mana value <= free mana (+1 if a land
+can still be played); attack = two or more can attack, or the opponent has an untapped creature;
+block = an untapped creature and (two or more of them, or two or more attackers); endstep and
+counter = always (the snapshot already requires a castable card). Check it against the Python
+function on the step B snapshots (`runs/probe-b3`, or `probe/run/probe-b3.tar.xz`) before relying on it.
+
+**Pausing.** The tracker's handlers run inside Forge's event bus, which swallows exceptions, so a
+handler cannot stop the game. At an unanswered close decision the decider records the case and
+sets a stop flag; the next call to any overridden `PilotController` method (mulligan, attack,
+block, `chooseSpellAbilityToPlay`) calls `game.setGameOver(GameEndReason.Draw)` and returns a
+harmless default (keep, no attackers, pass). The case is the decision line in the snapshot format
+plus the game head (`first`, both seats' decks and main lists), so `make_cases.case_text` renders
+it unchanged.
+
+**Applying answers** (each item that cannot be carried out falls back to Forge and is logged):
+- *mulligan:* keep or mulligan; the bottom cards by name in `tuckCardsViaMulligan`.
+- *attack:* call `super.declareAttackers` first and keep its result if it equals the answer (so
+  agreeing answers replay bit for bit); otherwise `removeFromCombat` Forge's attackers, add the
+  answer's with `CombatUtil.canAttack(card, defender)`, check `CombatUtil.validateAttackers`, and
+  restore Forge's set if it fails.
+- *block:* the same with `combat.undoBlockingAssignment`, `combat.addBlocker`,
+  `CombatUtil.canBlock(attacker, blocker, combat)` and `CombatUtil.validateBlocks(combat, player)`.
+- *main and endstep:* a whitelist of spells (by name and count) for spells cast with an empty
+  stack in the window (main: own turn, first main phase to cleanup; endstep: that end step);
+  responses with something on the stack stay Forge's. When `super.chooseSpellAbilityToPlay`
+  returns a spell not on the list, choose again with Forge's own ranking on the allowed list:
+  `AiController.chooseSpellAbilityToPlayFromList(list, true)` (private; call by reflection) over
+  `ComputerUtilAbility.getSpellAbilities(ComputerUtilAbility.getAvailableCards(game, player), player)`
+  minus land abilities and disallowed spells; else pass. **Do not use `SpellAbility.setSkip`:**
+  `getSpellAbilityToPlay` un-skips its previous skip list on every call, which loops. Forcing: when
+  the AI passes with an empty stack, cast a remaining "before combat" item in the first main phase,
+  and remaining "after combat" and "before combat" items in the second; "during combat" items are
+  allowed but never forced. To force: the hand card by name, its spell abilities from
+  `getAllPossibleAbilities(player, true)`, the answer's target if `sa.canTarget(it)` else
+  `getAi().doTrigger(sa, true)` to pick legal targets, then `ComputerUtilCost.canPayCost(sa, player,
+  false)`; each item is tried once. The named land replaces the AI's land choice (or is played when
+  the AI passes in the first main phase); "none" blocks land plays. Items are counted off on the
+  tracker's cast and land events.
+- *counter:* "pass" disallows `Counter` spells aimed at that spell (choose again as above);
+  "counter with X" forces X at it (top-level `Counter` API only; charms fall back).
+
+**Answer format.** Subagents answer in a strict JSON line per case (not the probe's free text, whose
+parser needed many fixes); the orchestrator turns it into the driver's per-game answers file, one
+line per key: `KEY<TAB>HASH<TAB>PAYLOAD`. Payloads: `keep` / `keep|bottom=A;B` / `mulligan`;
+`attack=ID>opp;ID>PLANESWALKER_ID` (empty: no attack); `block=BLOCKER>ATTACKER;...`; `pass` /
+`counter=NAME`; `land=NAME|cast=NAME@before|during|after@TARGET;...` (no `land=`: Forge chooses;
+`land=-`: none); `cast=NAME@@TARGET;...` for endstep. Targets are card ids, `opp` or `me`. Card
+names contain no `|`, `;`, `@` or tabs.
+
+**Orchestrator (`tools/llm_pilot/`).** Plans the stage's games with the same ids and seeds as the
+`matrix` run (`experiment.game_seed`), so the baseline arm is `runs/rr18-cal`'s games. Each round:
+run every unfinished game with its answers file; gather `pending` cases; render each with
+`make_cases.case_text`, the deciding deck's guide (`probe/guides/<deck>.md`) and the answer format;
+hand out batches of about 10 cases from different games to fresh subagents; parse; append whole
+batches to `decisions.jsonl`; commit and push. `--resume RUN_DIR` rebuilds everything from the
+folder. It follows the usage-limit rule in `AGENTS.md` ("LLM pilot runs"): on a usage-limit error
+it stops, commits, prints the reset time and the resume command, and the session schedules a
+resume message.
+
+**Tests, in order.** Unit tests (payload grammar, answers file, log, close filter, all without
+Forge); the close-filter cross-check against Python; the **replay test** (answers built from Forge's
+own choices in a snapshot run must reproduce its games bit for bit; the snapshot `n` is the same
+key). Use step B's run, `runs/probe-b3` (420 games, seed 1, the planning decks' gauntlets against the
+creature decks), which is committed packed in `probe/run/probe-b3.tar.xz`, so it survives a new
+container; `runs/snap3-*` (30-game matches of three planning decks) may be gone. Re-run step B
+from `probe/run/probe-b3.sh` if the driver changed in a way that alters snapshots; the **enforcement test** (a different legal answer, such
+as another attacker set or a random legal block, is carried out as given, with fallbacks only where
+the option is illegal); and a check that `runs/rr18-cal`'s Jund games have the stage's ids and seeds.
 
 ## Cost, time and limits
 

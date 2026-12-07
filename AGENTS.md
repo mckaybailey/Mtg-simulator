@@ -62,8 +62,33 @@ agreement 53% (46–60%), unchanged again. Step D was graded blind by Claude sub
 user's request (25 Nov, `probe/round3/grading/`): answerer better in 63 planning cases, Forge in 9,
 88% (78–93%), an upper bound because the judges share the answerer's model family. On 26 Nov the
 user chose the in-game step: Claude subagents with a deck guide make both seats' close decisions in
-real games (`docs/llm-pilot-plan.md`; Jund Sacrifice, then Dimir Uldaros, 510 games each). Nothing
-is built yet. Start from the latest checkpoint ("START HERE") in `docs/ai-pilot-status.md`.
+real games (`docs/llm-pilot-plan.md`; Jund Sacrifice, then Dimir Uldaros, 510 games each). Stage G
+is done: the 18 deck guides in `probe/guides/` were written by subagents, rewritten from the primer
+sites on 5 Dec and **frozen on 7 Dec** (the user chose to keep the matchup labels such as
+"favourable"; do not edit a guide during a stage). Stage 0 (the driver hook and orchestrator) is
+designed but not built; the design is in `docs/llm-pilot-plan.md`, "Stage 0 design". Start from the
+latest checkpoint ("START HERE") in `docs/ai-pilot-status.md`.
+
+## LLM pilot runs: usage limits and resuming (rule for every session)
+
+The pilot's subagents run on the user's plan, which has a usage limit (the stage G subagents hit
+the 5-hour limit once). A stage must survive it without the user:
+
+- All state is on disk and pushed: the run folder's `decisions.jsonl` (append-only; a batch's
+  answers are written only once every answer in it parsed) plus the seeds replay every game.
+  Commit and push after every round.
+- When a subagent fails with a usage-limit error ("You've hit your ... limit · resets HH:MM"):
+  stop sending batches, commit and push the run, then schedule a resume message into this
+  session with `mcp__claude-code-remote__send_later` (initiation `own_followup`) for about
+  10 minutes after the stated reset time, saying which stage and run to resume and the exact
+  `--resume` command. Tell the user in chat that it is scheduled.
+- When the message arrives (possibly in a fresh container: Forge is rebuilt by the setup script,
+  the run comes back from the pushed branch), run the orchestrator with `--resume`. It replays
+  the pending games and asks again for any batch that never finished.
+- Resuming continues only the stage the user already approved. Never start the next stage (for
+  example stage 1 to stage 2) without the user.
+- Without the scheduling tool (a local session), stop and tell the user to say "continue" after
+  the reset time.
 
 ## The AI pilot: what is settled, so it is not repeated
 
