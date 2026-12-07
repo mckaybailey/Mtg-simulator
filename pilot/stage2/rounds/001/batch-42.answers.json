@@ -1,0 +1,12 @@
+[
+{"case": "R001C354", "answer": {"action": "keep"}, "reason": "Two lands covering all colours with Zealot, Sackville, Biotech, Pursuit and Torch: an ideal curve."},
+{"case": "R001C355", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three lands with all colours plus Zealot, Biotech and Pursuit; the Saga is the weakest card."},
+{"case": "R001C356", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Shock Blood Crypt untapped for a turn-2 Pursuit, which gives a grindy Clue engine against a slow deck and dodges their Hex; creatures come next turn."},
+{"case": "R001C357", "answer": {"action": "keep", "bottom": ["Swamp"]}, "reason": "Three lands (Town covers green), two engines and Pursuit is a fine six; the fourth land is the extra."},
+{"case": "R001C358", "answer": {"land": "Starting Town", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Use Starting Town's untapped window and save the shocks; Elves ramps, and I hold Torch since there is no target."},
+{"case": "R001C359", "answer": {"action": "mulligan"}, "reason": "No lands at all."},
+{"case": "R001C360", "answer": {"action": "mulligan"}, "reason": "Five lands with only Dirge and a Saga, and no early plays against an aggressive deck."},
+{"case": "R001C361", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Two lands plus Elves and Pollinator for mana, Freebooter fodder and Pursuit; the Saga is the slowest card."},
+{"case": "R001C362", "answer": {"action": "keep"}, "reason": "Two dual lands, cheap blockers, Zealot and Hex for their cheap threats."},
+{"case": "R001C363", "answer": {"action": "keep"}, "reason": "Two lands plus Elves and Pollinator, Biotech on curve and Torch for their early threats."}
+]

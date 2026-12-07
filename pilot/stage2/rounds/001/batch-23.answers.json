@@ -1,0 +1,12 @@
+[
+{"case": "R001C164", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Two lands plus Pollinator, Zealot, Pursuit and Saga is a fine six; Torch has few targets against a creature-light artifact deck."},
+{"case": "R001C165", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Pay 2 for an untapped Crypt to deploy a 3/2 on turn 2 and start pressuring the slow artifact deck."},
+{"case": "R001C166", "answer": {"action": "keep"}, "reason": "Two dual lands, a one-drop fodder, Zealot, Pursuit and Dirge: a functional curve on the play."},
+{"case": "R001C167", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now (Starting Town stays untapped next turn); Pursuit is a Starcage-proof Clue engine; attack with Freebooter for 1."},
+{"case": "R001C168", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator fixing, Biotech and Zealot engines and a top end; good enough on the play."},
+{"case": "R001C169", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped now; Biotech (R from Crypt, G from Town) brings a Lander as fodder, setting up Zealot plus Pollinator next turn."},
+{"case": "R001C170", "answer": {"action": "mulligan"}, "reason": "One-lander with no card draw; the guide says mulligan one-landers."},
+{"case": "R001C171", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Untapped Stomping Ground for R plus Marsh for G casts Biotech; its Lander is fodder and lets Pollinator make mana later."},
+{"case": "R001C172", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three lands with black, Sackville and Pursuit; no red source yet, so bottom the Saga as the guide suggests."},
+{"case": "R001C173", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped on turn 2; Pursuit starts the Clue engine that survives Starcage, and next turn Crypt plus Pollinator with a Clue casts the Saga."}
+]

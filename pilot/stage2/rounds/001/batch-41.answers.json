@@ -1,0 +1,12 @@
+[
+{"case": "R001C344", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "No green source for Biotech this turn; Town untapped lets Sackville come down now (Verge B + Town C), and next turn Blood Crypt enables Verge red plus Town green for Biotech."},
+{"case": "R001C345", "answer": {"action": "keep"}, "reason": "Two lands covering all colours with Pollinator, Biotech, Zealot, Pursuit and Dirge on the draw is a strong curve."},
+{"case": "R001C346", "answer": {"action": "keep"}, "reason": "Two lands, a one-drop Pollinator that fixes black, cheap fodder, Zealot, Torch and Dirge; workable on the play."},
+{"case": "R001C347", "answer": {"action": "keep", "bottom": ["Biotech Specialist"]}, "reason": "Two lands with Town fixing, Freebooters, Biotech and Pursuit is a fine six; the second Biotech is the most redundant."},
+{"case": "R001C348", "answer": {"land": "Forest", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Forest into Elves ramps without spending Starting Town, which stays untapped through turn three; next turn Blood Crypt enables Biotech plus more."},
+{"case": "R001C349", "answer": {"action": "keep"}, "reason": "Two dual lands on the draw with Sackville, two Biotechs and payoffs; many red sources to draw into, borderline but keepable."},
+{"case": "R001C350", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped early and casts Freebooter; save Starting Town and shocks for later turns."},
+{"case": "R001C351", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator, Sackville, Pursuit, Torch and Dirge on the draw is a reasonable curve."},
+{"case": "R001C352", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Marsh untapped casts Freebooter now; next turn Stomping Ground plus Marsh casts Biotech."},
+{"case": "R001C353", "answer": {"action": "keep"}, "reason": "Two Starting Towns plus Llanowar Elves cast everything; Zealot, Sackville, Pursuit and Dirge give a real curve on the play."}
+]

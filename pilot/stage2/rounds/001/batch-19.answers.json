@@ -1,0 +1,12 @@
+[
+{"case": "R001C135", "answer": {"action": "keep", "bottom": ["Mountain"]}, "reason": "Three cheap threats with Canal and Vents covering both colors; bottom the extra land per the guide."},
+{"case": "R001C136", "answer": {"action": "keep"}, "reason": "Two lands of both colors, one- and two-drop creatures, cantrip and removal: textbook keep."},
+{"case": "R001C137", "answer": {"action": "mulligan"}, "reason": "Two Riverpyre Verge make only red, so the Otters and all blue spells are stranded until a specific land arrives."},
+{"case": "R001C138", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}]}, "reason": "Canal enters untapped now; deploy the hasty flier on an empty board and attack for 1, holding Joke/Unsummon for later."},
+{"case": "R001C139", "answer": {"action": "keep", "bottom": ["Island"]}, "reason": "Island plus Verge covers both colors with Otter, cantrip and two burn spells; bottom the extra land."},
+{"case": "R001C140", "answer": {"land": "Steam Vents", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Vents and add the hasty Slickshot; attack with it and Battlemage into an empty board, keeping Improvised Act prepared."},
+{"case": "R001C141", "answer": {"action": "keep"}, "reason": "Two lands with both colors and four cheap threats; strong aggressive start."},
+{"case": "R001C142", "answer": {"action": "keep", "bottom": ["Eddymurk Crab"]}, "reason": "Three lands, Otter and cheap spells; Crab is the slowest card with an empty graveyard."},
+{"case": "R001C143", "answer": {"action": "keep", "bottom": ["Riverpyre Verge"]}, "reason": "Canal plus Verge gives both colors with two Battlemages and two cantrips; bottom the redundant Verge."},
+{"case": "R001C144", "answer": {"action": "mulligan"}, "reason": "One-lander; the guide says mulligan these even with cantrips."}
+]

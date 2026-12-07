@@ -1,0 +1,12 @@
+[
+{"case": "R001C118", "answer": {"action": "keep"}, "reason": "Two lands on the draw with both colours and Shaper/Emeritus/Vraska at three is a fine keep per the guide."},
+{"case": "R001C119", "answer": {"action": "mulligan"}, "reason": "One land on six cards is too risky even with Scientist; guide says mulligan 0-1 landers."},
+{"case": "R001C120", "answer": {"action": "keep", "bottom": ["Virtue of Persistence"]}, "reason": "Four lands with both colours plus Duress and Charm; bottom the seven-drop."},
+{"case": "R001C121", "answer": {"action": "keep"}, "reason": "Two lands plus Scientist with Hex, Charm and Vraska is the keep the guide describes."},
+{"case": "R001C122", "answer": {"action": "keep"}, "reason": "Two lands plus Scientist on the draw, strong curve with Shaper, Emeritus, Vraska and Sheriff."},
+{"case": "R001C123", "answer": {"action": "keep"}, "reason": "Two lands with both colours, cheap Duress/Charm and a three-drop; borderline on the play but better than six."},
+{"case": "R001C124", "answer": {"action": "keep", "bottom": ["Ral Zarek, Guest Lecturer"]}, "reason": "On six a two-lander with a turn-2 Dreadknight is keepable; bottom the BB walker hardest to cast off green lands."},
+{"case": "R001C125", "answer": {"land": "Forest", "cast": [{"card": "Maelstrom Pulse", "timing": "before", "target": "#124"}]}, "reason": "Smaug is the main threat and grows with Treasures; Pulse it now, Shaper next turn."},
+{"case": "R001C126", "answer": {"action": "keep"}, "reason": "Two lands on the draw with two Shapers to fetch a Swamp and fix black; fine keep."},
+{"case": "R001C127", "answer": {"action": "keep", "bottom": ["Deadly Cover-Up"]}, "reason": "Four lands with Vraska and Charm; bottom the five-mana sweeper."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R001C184", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped on my second turn; Swamp plus Town casts Zealot for pressure, Thornspire Verge saved for next turn's Saga; attack with Freebooter into an empty board."},
+{"case": "R001C185", "answer": {"action": "mulligan"}, "reason": "Five lands and only two spells; the guide says mulligan five-plus-land hands."},
+{"case": "R001C186", "answer": {"action": "keep"}, "reason": "Two lands with Elves, a one-drop fodder, Zealot and Dirge: a fast curve against control."},
+{"case": "R001C187", "answer": {"action": "keep", "bottom": ["Blooming Marsh"]}, "reason": "Three lands covering all colours plus Biotech, Saga and Dirge; the fourth land is the surplus."},
+{"case": "R001C188", "answer": {"action": "keep"}, "reason": "Two lands including Starting Town, Freebooter, Zealot, Sackville and Saga: cheap fodder and engines."},
+{"case": "R001C189", "answer": {"action": "keep"}, "reason": "Two dual lands plus Pollinator for fixing, Sackville and Saga; on the play it curves out."},
+{"case": "R001C190", "answer": {"action": "mulligan"}, "reason": "Five lands and two spells; the guide says mulligan."},
+{"case": "R001C191", "answer": {"action": "keep"}, "reason": "Two black lands, Pursuit and two Sackvilles plus Torch; Pursuit is a strong threat against control."},
+{"case": "R001C192", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two lands with Pollinator, Zealot, Sackville and Pursuit; Dirge is weakest early with an empty graveyard."},
+{"case": "R001C193", "answer": {"action": "mulligan"}, "reason": "No black source while Zealots, Pursuit and Dirge all need black; the guide says keep six only with black."}
+]

@@ -1,0 +1,2 @@
+[{"case": "R001C011", "answer": {"action": "keep"}, "reason": "Two lands plus Irencrag on the play gives a turn-3 Snare via Castle Doom; two Snares and Battlefront are strong vs Jund, a mulligan to six is worse."},
+{"case": "R001C012", "answer": {"action": "keep", "bottom": ["Petrified Hamlet"]}, "reason": "Three colored lands with Relic, Synthesizer and Orb is a solid six; Hamlet is the weakest land with no utility land to name in Jund."}]

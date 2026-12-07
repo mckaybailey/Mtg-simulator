@@ -1,0 +1,12 @@
+[
+{"case": "R001C194", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Use Starting Town while it still enters untapped, add a two-power threat and keep Overgrown Tomb and Torch for later; no fodder worth sacrificing yet."},
+{"case": "R001C195", "answer": {"action": "keep"}, "reason": "Two lands with black, cheap threats, Pursuit and Dirge make a fine proactive hand against slow control."},
+{"case": "R001C196", "answer": {"action": "keep", "bottom": ["Smaug the Magnificent"]}, "reason": "Three lands with Starting Town fixing for two Biotechs; the guide says bottom Smaug first."},
+{"case": "R001C197", "answer": {"action": "keep", "bottom": ["Requiting Hex"]}, "reason": "Three lands, fodder and a Saga is a fine six; Hex has almost no targets against Azorius Control."},
+{"case": "R001C198", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Shock in for turn-one Elves to ramp into Sackville plus Freebooter next turn with Starting Town still untapped."},
+{"case": "R001C199", "answer": {"action": "keep", "bottom": ["The Sackville-Bagginses"]}, "reason": "Two lands plus Pollinator, fodder and both engines; the second legendary Sackville is the spare card."},
+{"case": "R001C200", "answer": {"action": "keep"}, "reason": "Two lands giving B and R, a one-drop, two two-drops and Dirge on the play is a solid curve."},
+{"case": "R001C201", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit survives sweepers and makes a Clue each turn against control; Town enters untapped now; attack with Freebooter."},
+{"case": "R001C202", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; a two-power threat starts the clock, with Misty Mountains next turn and Smaug after."},
+{"case": "R001C203", "answer": {"land": "Swamp", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Turn-one fodder on basic Swamp, saving Starting Town for an untapped turn two and Stomping Ground for red later."}
+]

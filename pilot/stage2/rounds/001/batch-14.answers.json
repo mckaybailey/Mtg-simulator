@@ -1,0 +1,8 @@
+[
+{"case": "R001C099", "answer": {"action": "keep", "bottom": ["Strategic Betrayal"]}, "reason": "Three lands with Hex, Cryomancer and Winternight is a fine six; an edict is weak against a sacrifice deck full of fodder."},
+{"case": "R001C100", "answer": {"action": "keep", "bottom": ["Uldaros Theorix"]}, "reason": "Three lands with evokable Deceits and Jace is functional on the draw; the six-drop is the most expendable card."},
+{"case": "R001C101", "answer": {"land": "Undercity Sewers", "cast": []}, "reason": "Take the tapped land now while nothing is castable cheaply, saving Passage life; next turn Marsh enters untapped for Duress plus removal."},
+{"case": "R001C102", "answer": {"land": "Undercity Sewers", "cast": []}, "reason": "Play the tapped surveil land on turn one so Swamp/Verge come in untapped next turn for Hex or Spell Snare."},
+{"case": "R001C103", "answer": {"action": "mulligan"}, "reason": "Only one colored land (Cavern can't cast removal) on the play with no dig; too risky against an aggressive sacrifice deck."},
+{"case": "R001C104", "answer": {"action": "mulligan"}, "reason": "Two lands, one of them Cavern, with five four-to-six-drops and no early interaction is far too slow against Jund Sacrifice."}
+]

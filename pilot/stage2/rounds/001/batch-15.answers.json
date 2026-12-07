@@ -1,0 +1,12 @@
+[
+{"case": "R001C105", "answer": {"action": "mulligan"}, "reason": "Two blue-only lands on the play (Mistrise enters tapped) with no red or white source for Helix or Defeat; the guide says mulligan two-landers on the play."},
+{"case": "R001C106", "answer": {"land": "Great Hall of the Biblioplex", "cast": []}, "reason": "Hall now lets me hold up Sear on their turn; Plains next turn enables Helix while Stock Up stays available."},
+{"case": "R001C107", "answer": {"land": "Godless Shrine", "cast": []}, "reason": "Nothing worth casting yet, so play Shrine tapped to save life; Coast keeps Firebending Lesson up and Tablet comes next turn."},
+{"case": "R001C108", "answer": {"action": "keep"}, "reason": "Five lands with blue and red, plus Helix and No More Lies; a solid control keep."},
+{"case": "R001C109", "answer": {"action": "mulligan"}, "reason": "Five lands with no real blue source, no early answer and no draw spell, just Flashback and No More Lies; this hand does nothing."},
+{"case": "R001C110", "answer": {"action": "mulligan"}, "reason": "Two lands on the play with clunky spells; the guide says mulligan this on the play."},
+{"case": "R001C111", "answer": {"action": "mulligan"}, "reason": "Two lands on the play, Mistrise enters tapped and Great Hall's colors only pay for spells, so Tablet stays stuck; mulligan."},
+{"case": "R001C112", "answer": {"action": "keep", "bottom": ["Cori Mountain Monastery"]}, "reason": "Good mana with all colors, plus Consult and Defeat; Cori is the least important of the five lands."},
+{"case": "R001C113", "answer": {"action": "keep", "bottom": ["Together as One"]}, "reason": "Three lands with a sweeper, card draw and Betrayal against their graveyard; bottom the clunky six-drop as the guide says."},
+{"case": "R001C114", "answer": {"land": "Sundown Pass", "cast": []}, "reason": "Nothing to cast this turn, so play the tapland now; next turn Blood Crypt comes in untapped for Tablet or held interaction."}
+]

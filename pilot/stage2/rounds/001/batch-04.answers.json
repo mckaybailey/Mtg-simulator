@@ -1,0 +1,12 @@
+[
+{"case": "R001C022", "answer": {"action": "mulligan"}, "reason": "Two Plains with no blue source and no castable creature; Scholar and Mockingbird stranded, too slow on the play."},
+{"case": "R001C023", "answer": {"action": "mulligan"}, "reason": "Five lands with no Momo or Sage and only Daydream and Offense as spells; the guide says to mulligan this."},
+{"case": "R001C024", "answer": {"action": "keep", "bottom": ["Mockingbird"]}, "reason": "Two lands with both colours, Momo into Sage and Riddler; keep the second Momo as a backup against Jund's cheap removal."},
+{"case": "R001C025", "answer": {"action": "keep", "bottom": ["Practiced Offense"]}, "reason": "Two-lander with Pixie and Drum is a keep at six; the second Offense is the weakest card."},
+{"case": "R001C026", "answer": {"action": "keep"}, "reason": "Two Plains, Momo on turn one and Drum for fixing; light on threats but a fine curve start on the play."},
+{"case": "R001C027", "answer": {"action": "mulligan"}, "reason": "Two Gleaming Bastions with no basic make coloured mana unreliable, and there is no one-drop; too clunky."},
+{"case": "R001C028", "answer": {"action": "keep"}, "reason": "Both colours, Pixie, Drum and warp threats in Shepherd and Riddler; a solid two-lander on the play."},
+{"case": "R001C029", "answer": {"land": "Gleaming Bastion", "cast": [{"card": "Starfield Shepherd", "timing": "before", "target": null}]}, "reason": "Warp Shepherd for {1}{W} to fetch Momo back after the Torch, keep the basics for later, then rebuild with a discounted re-warp next turn."},
+{"case": "R001C030", "answer": {"action": "mulligan"}, "reason": "Five lands with only Riddler and Shepherd and no Momo or Sage; the guide says to mulligan."},
+{"case": "R001C031", "answer": {"action": "keep", "bottom": ["Sage of the Skies"]}, "reason": "A two-lander with Drum is a keep at six; keep Erode for Jund's threats and bottom the second Sage."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R001C075", "answer": {"action": "keep"}, "reason": "Two lands in both colours with Beavers, Hex, Wasp and Nay: cheap curve with Kaito ninjutsu upside."},
+{"case": "R001C076", "answer": {"action": "keep"}, "reason": "Two dual-coloured lands on the draw with Siren, Drowner and three removal spells."},
+{"case": "R001C077", "answer": {"attackers": [{"id": 37, "target": "opponent"}]}, "reason": "Flying Siren cannot be blocked by Gene Pollinator; free damage."},
+{"case": "R001C078", "answer": {"action": "keep", "bottom": ["Kaito, Bane of Nightmares"]}, "reason": "Three lands with both colours, Beavers, Triumph and Curiosity; on the draw value Curiosity over Kaito."},
+{"case": "R001C079", "answer": {"action": "keep", "bottom": ["We Say Thee Nay!"]}, "reason": "Two lands with both colours on the draw, cheap flyers and Hexes for their small creatures; counter is weakest here."},
+{"case": "R001C080", "answer": {"action": "keep", "bottom": ["We Say Thee Nay!"]}, "reason": "Island enables Verge's black; two 1-drop flyers and Curiosity; drop a redundant counter vs creature deck."},
+{"case": "R001C081", "answer": {"action": "keep"}, "reason": "Low curve of 1-drops; Marsh gives both colours and Sanctuary helps, seven cards worth the land risk."},
+{"case": "R001C082", "answer": {"action": "keep", "bottom": ["Yuriko, Hope from the Shadows"]}, "reason": "Three lands, both colours, Beavers, Drowner and Hex; Yuriko is the weakest card."},
+{"case": "R001C083", "answer": {"action": "keep"}, "reason": "Two dual lands and five cheap cards including three 1-drop flyers; slow start but functional."},
+{"case": "R001C084", "answer": {"action": "keep", "bottom": ["Shoot the Sheriff"]}, "reason": "Three lands and cheap removal plus Curiosity; going to five is worse, Sheriff misses Freebooter."}
+]

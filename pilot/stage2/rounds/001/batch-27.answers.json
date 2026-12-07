@@ -1,0 +1,12 @@
+[
+{"case": "R001C204", "answer": {"action": "keep"}, "reason": "Two lands with Starting Town fixing, a one-drop, Sackville and two Pursuits for fodder: a functional curve."},
+{"case": "R001C205", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped for free; develop the one-drop and save the Blood Crypt for next turn to Torch Momo plus a play."},
+{"case": "R001C206", "answer": {"action": "keep", "bottom": ["Smaug the Magnificent"]}, "reason": "Two lands with black and red, Freebooter, Zealot and the Saga is a fine six; Smaug is the clunkiest card."},
+{"case": "R001C207", "answer": {"action": "keep", "bottom": ["Swamp"]}, "reason": "Four lands is one too many; Overgrown Tomb already turns on Blazemire Verge, so the Swamp is the redundant one."},
+{"case": "R001C208", "answer": {"action": "keep"}, "reason": "Two dual lands, a one-drop, Biotech, Zealot, Pursuit and Dirge: an ideal curve on the draw."},
+{"case": "R001C209", "answer": {"action": "keep"}, "reason": "Two lands covering all colours, two-drops and Pursuits that make Clue fodder; risky but playable on seven."},
+{"case": "R001C210", "answer": {"land": "Swamp", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Develop the one-drop with the basic and keep the shock lands for later turns; Pixie is not worth a Torch now."},
+{"case": "R001C211", "answer": {"action": "keep", "bottom": ["Llanowar Elves"]}, "reason": "Three lands, Zealot, Pursuit and removal for Momo's fliers; Elves is the least needed card."},
+{"case": "R001C212", "answer": {"action": "mulligan"}, "reason": "Two lands, no engine, and three expensive Dirges with only Freebooters as action."},
+{"case": "R001C213", "answer": {"action": "keep"}, "reason": "Two lands with black and red, Freebooter into Zealot, Saga and Dirge; Pollinator waits for a green source."}
+]

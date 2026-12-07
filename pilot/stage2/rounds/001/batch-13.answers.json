@@ -1,0 +1,12 @@
+[
+{"case": "R001C089", "answer": {"action": "keep"}, "reason": "Two lands on the draw with two Hex and Bitter Triumph covers Jund's early creatures; Overlord and Cover-Up for later."},
+{"case": "R001C090", "answer": {"action": "mulligan"}, "reason": "Six lands and two Spider-Man with nothing to copy and no early interaction is too slow against Jund."},
+{"case": "R001C091", "answer": {"action": "mulligan"}, "reason": "One-lander full of expensive cards; must mulligan even at six."},
+{"case": "R001C092", "answer": {"action": "keep", "bottom": ["Strategic Betrayal"]}, "reason": "Three lands with two Hex and Deceit; Betrayal is weakest against a deck of sac fodder tokens and creatures."},
+{"case": "R001C093", "answer": {"action": "keep", "bottom": ["Uldaros Theorix"]}, "reason": "Two lands on the draw with Hex, Charm, Mercy and Cryomancer is functional; Uldaros is the six-drop least needed."},
+{"case": "R001C094", "answer": {"action": "keep"}, "reason": "Two lands on the play but Cryomancer digs, plus Hex, Triumph and Spider-Man/Deceit synergy."},
+{"case": "R001C095", "answer": {"action": "mulligan"}, "reason": "Two tapped lands on the play, no Cryomancer or Winternight, and a top-heavy hand with only Duress early."},
+{"case": "R001C096", "answer": {"action": "keep"}, "reason": "Five lands but Cryomancer loots away extras and Deceit gives early interaction; colours are fine."},
+{"case": "R001C097", "answer": {"action": "keep", "bottom": ["Swamp"]}, "reason": "Five lands with Spell Snare and Jace is weak but better than going to five; keep blue sources."},
+{"case": "R001C098", "answer": {"land": "Undercity Sewers", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}]}, "reason": "Sewers (Island Swamp) lets Gloomlake Verge tap for B now, so Duress strips a Pursuit, Dirge or Torch; evoking Deceit has no targets."}
+]

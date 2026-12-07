@@ -1,0 +1,363 @@
+YOUR DECK'S GUIDE (Izzet Prowess)
+
+# Izzet Prowess: pilot guide
+
+## Sources
+
+Read in full: [1]–[8]. Only search summaries: [9]–[11], whose pages refused the fetch or did not render. No page covers this exact list. [1] is the closest: 4 Battlemage, 2 Wild Ride, 2 Secret Identity, 20 lands, with Hearth Elemental and Bounce Off where this list has Crab and Unsummon. [2] gives the mulligan rules and play tips, but its list and parts of its text mention cards this deck does not play (Wizard's Staff, Gandalf), so only its advice on cards in this list is used. Matchups with no source rest on the opposing lists and card text [list].
+
+1. Jonah Reyes, "Izzet Prowess Standard Deck Guide: Decklist and Matchups", basemtg.com, 24 Oct 2026.
+2. "Izzet Prowess (Standard) Deck Guide: How to Play", moxgate.com, undated (autumn 2026).
+3. Frank Karsten, "Metagame Mentor: The First Standard Results with Reality Fracture", magic.gg, 8 Oct 2026.
+4. Frank Karsten, "Metagame Mentor: Standard Win Rates and Lessons from Magic World Championship 32", magic.gg, 19 Nov 2026.
+5. Frank Karsten, "Metagame Mentor: Standard Results from Arena Championship 11 and Regional Championships", magic.gg, 26 Feb 2026.
+6. Frank Karsten, "Metagame Mentor: Standard Win Rates and Lessons from Pro Tour Secrets of Strixhaven", magic.gg, 7 May 2026.
+7. Zachary Fink, "Broken Reality Fracture One-Drop Immediately Dominates in Multiple Formats", mtgrocks.com, 4 Oct 2026.
+8. Romeu, "Standard: Reality Fracture Highlights", mtg.cardsrealm.com, 25 Sep 2026.
+9. "Standard Izzet Prowess: Deck Tech & Sideboard Guide (Secrets of Strixhaven)", mtgdecks.net, about May 2026 (summary only).
+10. "Understanding Izzet Prowess in Standard: Card Choices, Strategy, Tips and Tricks", ultimateguard.com, Strixhaven era (summary only).
+11. "Standard Izzet Prowess MTG Deck Guide", tcgplayer.com (summary only).
+
+## Game plan
+
+You are the beatdown. A normal good start is a one-drop on turn 1, Slickshot Show-Off on turn 2, then two or three cheap spells a turn while your creatures attack [1][2]. 19 of the noncreature spells cost one mana, which is why 20 lands are enough [1]. Every spell is a prowess or Slickshot trigger [1].
+
+Cantrips fill the graveyard for Flow State, Crab and Hearth Elemental, the second wave [1][2]. Burn clears blockers and finishes at the face [2]. Against faster creature decks, switch to control [2].
+
+A plotted Slickshot plus cheap spells makes an empty-looking board lethal within a turn [5].
+
+## Key cards and interactions
+
+- **Slickshot Show-Off** is the main damage source: a flying, hasty 1/2 that gets +2/+0 per noncreature spell [1]. Plot it on turn 2 and cast it free later, leaving mana for spells [1]. Plotting also dodges sweepers [2].
+- **Pompous Battlemage** replaced the banned Stormchaser's Talent "remarkably well" [3]. It enters prepared, so for R you can cast a copy of Improvised Act (discard a card, draw a card). That copy is a noncreature spell: it triggers prowess and turns a dead card into a fresh one [7].
+- **Elusive Otter**: creatures with less power can't block it, so a spell before blocks makes it nearly unblockable [1][2]. It dies to cheap removal [11].
+- **Flow State** keeps two cards only with an instant and a sorcery in your graveyard. Don't cast it with an empty or one-type graveyard [1][2].
+- **Eddymurk Crab** enters tapped on the opponent's turn. Cast it on your own turn to tap two blockers and swing [2].
+- **Hearth Elemental** gets cheaper with instants, sorceries and Adventures in your graveyard. Stoke Genius (discard your hand, draw two) refills an empty hand [1].
+- **Wild Ride** gives +3/+0 and haste and can be cast again from the graveyard [1].
+- **Secret Identity**: Conceal (1/1 base, hexproof) dodges removal; Reveal (3/4 base, flying) is for the attack [1]. It is reactive in a proactive deck: hold it for your best threat [1].
+- **Burst Lightning** is the most flexible card [2]. Vibrant Outburst (3 damage, tap a creature) is removal or a way past a blocker [1]. Impractical Joke deals 3 to a creature [1]. Unsummon removes a blocker or saves your creature [list].
+- **Mana**: Riverpyre Verge makes blue only with an Island or Mountain (Steam Vents counts). Don't lead with it [2][10]. Play Spirebluff Canal in your first three land drops [2][10]. Great Hall makes any color for instants and sorceries and becomes a 2/4 late [1]. Multiversal Passage can name Island or Mountain to turn on Verge [2].
+
+## Mulligan
+
+- **Keep seven:** 2–3 lands, a one- or two-mana creature and at least two cheap spells [2]. Also keep two lands that make both colors plus Opt or Sleight of Hand [2].
+- **Mulligan:** one-landers, even with cantrips [2]. Also hands with no creature or relying on Crab and Hearth [2].
+- **Play or draw:** the same rules apply; two lands of both colors with a cantrip is a keep on either, one land is not [2].
+- **Six cards:** keep two lands with a threat. Bottom extra lands first, then Crab or Hearth, then a second copy of a situational spell [list].
+
+## Matchups
+
+- **Azorius Artifacts**: you are the beatdown. Pinnacle Starcage exiles everything with mana value 2 or less, so don't overcommit; keep Crab and Hearth for after it [list].
+- **Azorius Control**: good for you; they start slowly and a hasty flier punishes them [1]. Plot Slickshot to avoid overcommitting into Day of Judgment [2].
+- **Azorius Momo**: one tournament player called it "hell" [1]. Burn Momo and Sage of the Skies; Reveal can block a flier [list].
+- **Boros Dragons**: about even [1]. Pressure early; Crab can tap a Dragon [2]. Magmatic Hellkite destroys a nonbasic land, so play basics first [list].
+- **Boros Dwarves**: unfavoured [2]. Play control: kill creatures on sight, cantrip once stable [2].
+- **Dimir Excruciator**: you are the beatdown. Win before Excruciator; Requiting Hex and Bitter Triumph are the removal to play around with Conceal [list].
+- **Dimir Midrange**: your worst common matchup [1]. Its cheap fliers block Slickshot, its flash creatures trade on your turn, and Kaito wins long games [1].
+- **Dimir Uldaros**: you are the beatdown. Deceit bounces a creature or strips a card, so spend spells instead of holding them [list].
+- **Four-Color Control**: good for you; they start slowly [1]. Inevitable Defeat can't be countered, so pressure early [list].
+- **Golgari Midrange**: Witherbloom Charm, Requiting Hex and Dellian Fel answer threats one at a time; protect with Conceal [list].
+- **Grixis Reanimator**: you are the beatdown. Rush before Ajani or a reanimated threat [list].
+- **Izzet Spellementals**: close [1], and a deck Prowess may falter against [5]. Sunderflock bounces every non-Elemental; Crab and Hearth are Elementals and stay [list].
+- **Jund Sacrifice**: even [1][2]. Lean on evasion from Slickshot and a pumped Otter [2].
+- **Mono-Black Aggro**: burn Vinelasher and Desolation Prowler early [list].
+- **Mono-Green Landfall**: you have the edge [1]. Slickshot is the best threat [9]. Kill Llanowar Elves and Mossborn Hydra early [list].
+- **Orzhov Lifegain**: unfavoured [1]. Kill Haliya and the creatures that gain life on sight [list].
+- **Rakdos Lizards**: bad; its cheap creatures and burn race you [1]. Burn Gev and Master of Barbs first [list].
+
+## Play tips
+
+- Cast sorcery-speed cantrips (Sleight, Flow State, Improvised Act) before combat. Hold Opt and Burst Lightning until after blocks [2].
+- Count damage before choosing burn targets [1][2].
+- Keep U open for Secret Identity when your best threat faces removal [1].
+- Don't flash Crab in on their turn to attack next turn; it enters tapped [2].
+- Common mistakes: casting Flow State with a one-type graveyard [2], leading with Verge [2], and forgetting that Dimir's flash creatures block on your turn [1].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Burst Lightning {R} — Instant
+Kicker {4} (You may pay an additional {4} as you cast this spell.)
+Burst Lightning deals 2 damage to any target. If this spell was kicked, it deals 4 damage instead.
+
+Eddymurk Crab {5}{U}{U} — Creature — Elemental Crab 5/5
+Flash
+This spell costs {1} less to cast for each instant and sorcery card in your graveyard.
+Eddymurk Crab enters tapped if it's not your turn.
+When Eddymurk Crab enters, tap up to two target creatures.
+
+Elusive Otter {U} — Creature — Otter 1/1
+Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+Creatures with power less than Elusive Otter's power can't block it.
+  (adventure) Grove's Bounty {X}{G} — Sorcery — Adventure
+Distribute X +1/+1 counters among any number of target creatures you control. (Then exile this card. You may cast the creature later from exile.)
+
+Flow State {1}{U} — Sorcery
+Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. If there is an instant card and a sorcery card in your graveyard, instead put two of them into your hand and the rest on the bottom of your library in any order.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Great Hall of the Biblioplex — Land
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell.
+{5}: If this land isn't a creature, it becomes a 2/4 Wizard creature with "Whenever you cast an instant or sorcery spell, this creature gets +1/+0 until end of turn." It's still a land.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Hearth Elemental {5}{R} — Creature — Elemental 4/5
+This spell costs {X} less to cast, where X is the number of cards in your graveyard that are instant cards, sorcery cards, and/or have an Adventure.
+  (adventure) Stoke Genius {1}{R} — Sorcery — Adventure
+Discard your hand, then draw two cards. (Then exile this card. You may cast the creature later from exile.)
+
+Impractical Joke {R} — Sorcery
+Damage can't be prevented this turn. Impractical Joke deals 3 damage to up to one target creature or planeswalker.
+
+Island — Basic Land — Island
+({T}: Add {U}.)
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Multiversal Passage — Land
+As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+This land is the chosen type.
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Opt {U} — Instant
+Scry 1.
+Draw a card.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Pompous Battlemage {R} — Creature — Goblin Sorcerer 1/1
+Prowess
+This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)
+  (other face) Improvised Act {R} — Sorcery
+You may discard a card. If you do, draw a card.
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Riverpyre Verge — Land
+{T}: Add {R}.
+{T}: Add {U}. Activate only if you control an Island or a Mountain.
+
+Secret Identity {U} — Instant
+Choose one —
+• Conceal — Until end of turn, target creature you control becomes a Citizen with base power and toughness 1/1 and gains hexproof.
+• Reveal — Until end of turn, target creature you control becomes a Hero with base power and toughness 3/4 and gains flying and vigilance.
+
+Sleight of Hand {U} — Sorcery
+Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.
+
+Slickshot Show-Off {1}{R} — Creature — Bird Wizard 1/2
+Flying, haste
+Whenever you cast a noncreature spell, Slickshot Show-Off gets +2/+0 until end of turn.
+Plot {1}{R} (You may pay {1}{R} and exile this card from your hand. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery.)
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Spirebluff Canal — Land
+Spirebluff Canal enters tapped unless you control two or fewer other lands.
+{T}: Add {U} or {R}.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Steam Vents — Land — Island Mountain
+({T}: Add {U} or {R}.)
+As Steam Vents enters, you may pay 2 life. If you don't, it enters tapped.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Unsummon {U} — Instant
+Return target creature to its owner's hand.
+
+Vibrant Outburst {U}{R} — Instant
+Vibrant Outburst deals 3 damage to any target. Tap up to one target creature.
+
+Wild Ride {R} — Sorcery
+Target creature gets +3/+0 and gains haste until end of turn.
+Harmonize {4}{R} (You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. Then exile this spell.)
+
+
+CASES
+
+=== CASE R001C145 ===
+You are playing Izzet Prowess against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 2 Eddymurk Crab, 4 Elusive Otter, 4 Flow State, 2 Great Hall of the Biblioplex, 2 Hearth Elemental, 1 Impractical Joke, 4 Island, 1 Mountain, 1 Multiversal Passage, 4 Opt, 4 Pompous Battlemage, 4 Riverpyre Verge, 2 Secret Identity, 4 Sleight of Hand, 4 Slickshot Show-Off, 4 Spirebluff Canal, 4 Steam Vents, 2 Unsummon, 1 Vibrant Outburst, 2 Wild Ride
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Great Hall of the Biblioplex, Hearth Elemental, Island, Opt, Riverpyre Verge, Spirebluff Canal, Steam Vents
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C146 ===
+You are playing Izzet Prowess against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 2 Eddymurk Crab, 4 Elusive Otter, 4 Flow State, 2 Great Hall of the Biblioplex, 2 Hearth Elemental, 1 Impractical Joke, 4 Island, 1 Mountain, 1 Multiversal Passage, 4 Opt, 4 Pompous Battlemage, 4 Riverpyre Verge, 2 Secret Identity, 4 Sleight of Hand, 4 Slickshot Show-Off, 4 Spirebluff Canal, 4 Steam Vents, 2 Unsummon, 1 Vibrant Outburst, 2 Wild Ride
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 2 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 52 cards, hand (8): Elusive Otter, Island, Opt, Sleight of Hand, Spirebluff Canal, Steam Vents, Unsummon, Wild Ride.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: none
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 53 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #46 Blooming Marsh (tapped)
+  Other permanents:
+    #4 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped; summoning sick
+  Graveyard: empty
+Spells cast last turn: you none; opponent Gene Pollinator.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R001C147 ===
+You are playing Izzet Prowess against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 2 Eddymurk Crab, 4 Elusive Otter, 4 Flow State, 2 Great Hall of the Biblioplex, 2 Hearth Elemental, 1 Impractical Joke, 4 Island, 1 Mountain, 1 Multiversal Passage, 4 Opt, 4 Pompous Battlemage, 4 Riverpyre Verge, 2 Secret Identity, 4 Sleight of Hand, 4 Slickshot Show-Off, 4 Spirebluff Canal, 4 Steam Vents, 2 Unsummon, 1 Vibrant Outburst, 2 Wild Ride
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Great Hall of the Biblioplex, Island, Mountain, Opt, Secret Identity, Spirebluff Canal, Steam Vents
+DECISION: This is your opening hand of seven. You are on the play. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C148 ===
+You are playing Izzet Prowess against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 2 Eddymurk Crab, 4 Elusive Otter, 4 Flow State, 2 Great Hall of the Biblioplex, 2 Hearth Elemental, 1 Impractical Joke, 4 Island, 1 Mountain, 1 Multiversal Passage, 4 Opt, 4 Pompous Battlemage, 4 Riverpyre Verge, 2 Secret Identity, 4 Sleight of Hand, 4 Slickshot Show-Off, 4 Spirebluff Canal, 4 Steam Vents, 2 Unsummon, 1 Vibrant Outburst, 2 Wild Ride
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 2 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 52 cards, hand (8): Burst Lightning, Elusive Otter, Flow State, Island, Mountain, Opt, Riverpyre Verge, Wild Ride.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: none
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 53 cards, 6 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #20 Stomping Ground (tapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R001C149 ===
+You are playing Izzet Prowess against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 2 Eddymurk Crab, 4 Elusive Otter, 4 Flow State, 2 Great Hall of the Biblioplex, 2 Hearth Elemental, 1 Impractical Joke, 4 Island, 1 Mountain, 1 Multiversal Passage, 4 Opt, 4 Pompous Battlemage, 4 Riverpyre Verge, 2 Secret Identity, 4 Sleight of Hand, 4 Slickshot Show-Off, 4 Spirebluff Canal, 4 Steam Vents, 2 Unsummon, 1 Vibrant Outburst, 2 Wild Ride
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 3 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 20, library 52 cards, hand (7): Burst Lightning, Elusive Otter, Great Hall of the Biblioplex, Hearth Elemental, Island, Pompous Battlemage, Slickshot Show-Off.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #102 Steam Vents (untapped)
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 52 cards, 7 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #40 Blood Crypt (tapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R001C150 ===
+You are playing Izzet Prowess against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 2 Eddymurk Crab, 4 Elusive Otter, 4 Flow State, 2 Great Hall of the Biblioplex, 2 Hearth Elemental, 1 Impractical Joke, 4 Island, 1 Mountain, 1 Multiversal Passage, 4 Opt, 4 Pompous Battlemage, 4 Riverpyre Verge, 2 Secret Identity, 4 Sleight of Hand, 4 Slickshot Show-Off, 4 Spirebluff Canal, 4 Steam Vents, 2 Unsummon, 1 Vibrant Outburst, 2 Wild Ride
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Eddymurk Crab, Island, Multiversal Passage, Opt, Opt, Sleight of Hand, Wild Ride
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}

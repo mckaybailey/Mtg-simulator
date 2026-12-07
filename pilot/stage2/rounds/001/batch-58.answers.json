@@ -1,0 +1,9 @@
+[
+{"case": "R001C504", "answer": {"action": "mulligan"}, "reason": "Five lands with only Mentor and a Charm: the guide says mulligan five-landers, no one-drop and too little action."},
+{"case": "R001C505", "answer": {"action": "keep", "bottom": ["Ingris Stingerquill"]}, "reason": "Three lands with both colours and a Claw-Gev-Warlock curve; Ingris is the least needed card."},
+{"case": "R001C506", "answer": {"land": "Mountain", "cast": [{"card": "Hired Claw", "timing": "before", "target": null}]}, "reason": "Free untapped Mountain for a turn-one Claw; next turn Blood Crypt untapped casts Vinelasher plus the second Claw."},
+{"case": "R001C507", "answer": {"land": "Swamp", "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}]}, "reason": "Best use of two mana is the two-drop payoff; save Starting Town for next turn while it still enters untapped."},
+{"case": "R001C508", "answer": {"action": "keep", "bottom": ["Ingris Stingerquill"]}, "reason": "Three lands, a one-drop and Flamecaller (castable via Cavern); Ingris needs BRR these lands can barely make."},
+{"case": "R001C509", "answer": {"land": "Starting Town", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Starting Town pays 1 life for B to land a turn-one Vinelasher; next turn Mountain pings, then Gecko's mana funds Master."},
+{"case": "R001C510", "answer": {"land": "Swamp", "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}]}, "reason": "Master first so Claw's attack ping pumps it for 3 total damage; Mentor's card would be wasted with no mana left. Attack with Claw."}
+]

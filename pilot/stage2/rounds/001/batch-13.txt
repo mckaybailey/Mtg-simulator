@@ -1,0 +1,373 @@
+YOUR DECK'S GUIDE (Dimir Uldaros)
+
+# Dimir Uldaros: pilot guide
+
+## Sources
+
+No primer for this exact list was found. The guide leans on guides and coverage of the closely related Spider-Man/Deceit shells (Dimir Excruciator, Sultai and Grixis Reanimator), on Reality Fracture card reviews, and on card text [list]. Read in full: 1–12. Search summaries only: 13–14 (MTGGoldfish deck pages return 403; mtgdecks.net refuses automated requests).
+
+1. Cardsrealm, Romeu, "Standard: Dimir Excruciator – Deck Tech & Sideboard Guide" (Mar 2026, Christoffer Larsen's Pro Tour list).
+2. Magic.gg, Frank Karsten, "Metagame Mentor: Standard Win Rates and Lessons from Pro Tour Lorwyn Eclipsed" (5 Feb 2026).
+3. Magic.gg, Frank Karsten, "Metagame Mentor: The Top Standard Decks for September 2026's RCQs" (3 Sep 2026).
+4. Draftsim, A.L. Walser, "Reality Fracture Reshapes and Revives the Dying Standard Meta" (6 Oct 2026).
+5. MTGRocks, Zachary Fink, on Seasoned Cryomancer (20 Oct 2026).
+6. Draftsim, Pedro Furtado, "The 34 Best Reality Fracture Cards for Standard" (29 Sep 2026).
+7. Cardsrealm, Romeu, "Standard: Reality Fracture Highlights" (25 Sep 2026).
+8. Magic.gg, Frank Karsten, "Metagame Mentor: Standard and Marvel's Spider-Man" (9 Oct 2025).
+9. Cardsrealm, Romeu, "Standard: Grixis Superior Spider-Man – Deck Tech & Sideboard Guide" (19 Oct 2025).
+10. Draftsim, Herko Kerghans, "New Dimir Hero Invites Busted Reanimator Combos to Standard" (7 Oct 2025).
+11. MTGRocks, Nathan Ball, on Uldaros Theorix (8 Sep 2026; written for Commander).
+12. MTGGoldfish, Standard League 2026-10-28 (two 5-0 Dimir Reanimator lists; Uldaros among the event's creatures).
+13. MTGGoldfish, "Dimir Uldaros" lists, Arena Championship 13, 24 Oct 2026 (summary only).
+14. mtgdecks.net, Seasoned Cryomancer card page: Dimir Uldaros is the Standard archetype that plays it most (summary only).
+
+## Game plan
+
+A Dimir graveyard midrange deck [12][13]: interact cheaply early, put big creatures into the graveyard, then copy them with Superior Spider-Man or rebuy spells with Uldaros Theorix [4][5]. Like Dimir Excruciator, it does not win on autopilot: the engine needs interaction or a clock beside it [1]. Against creature decks you are the control deck until a 4/4 or 5/5 holds the ground; against control and the other Dimir decks you are the beatdown with discard plus threats [list].
+
+The turns that matter: turn 2 (evoked Deceit, impending Overlord, Duress, Hex); turn 3 (Cryomancer, Winternight Stories, Bitter Triumph discarding a big creature); turn 4 (Spider-Man copying it, or Jace) [2]; turn 6 (Uldaros, Restless Reef attacks) [list].
+
+## Key cards and interactions
+
+- **Superior Spider-Man** enters as a copy of any creature card in either graveyard and exiles it [8]. He is cast, so "if cast" enter triggers still work [2][4]. Copying Deceit with {U}{U}{B}{B} paid gives bounce, discard and a 4/4 for four [1]. Copying Uldaros gets his free-spell trigger [2][list]. Copying the opponent's best dead creature also denies them that card [8][9].
+- **Deceit**: evoke it early as discard or bounce that stocks the graveyard, then copy it [1][5]; hardcast at six it is both triggers on a 5/5 [list].
+- **Uldaros Theorix**: exile up to one nonland card of each type from your graveyard and cast copies totalling mana value 6 or less free [list]; he wants self-mill and discard outlets [11]. A free Deceit spends no mana, so neither trigger fires [list].
+- **Enablers**: Cryomancer loots two and stuns a creature for each nonland discard; it is this deck's discard outlet for Uldaros and buys time against aggro [5][7]. Winternight Stories and Bitter Triumph discard big creatures early [1][2]. Theorix Charm (counter unless {2}, −2/−2, or mill three and draw) is the best charm for Standard [6]. Impending Overlord mills four and returns a creature [list]. Restless Reef's attack mills four from either player: yourself for fuel, the opponent otherwise [list].
+- **Jace** draws on each opponent's draw step; −2 bounces an attacker. Vraska's Final Mercy is removal or a card-drawing Jace token [6].
+- **Removal**: Requiting Hex (mana value 2 or less) handles aggro [1]; Bitter Triumph (creature or planeswalker); Strategic Betrayal (edict that also exiles their graveyard, so it beats hexproof and ward); Deadly Cover-Up, a wrath that also works as graveyard-and-library removal of one card name [1].
+- **Emeritus** enters prepared (Ancestral Recall); re-preparing exiles eight graveyard cards only when the graveyard is spare [list].
+- **Cavern of Souls**: name Human (Spider-Man, Cryomancer, Emeritus) by default; Sphinx when Uldaros must beat counters [list].
+
+## Mulligan
+
+- Keep seven: 2–4 lands with both colours by turn 2 (every land should produce black [1]) and one early play (Hex, Duress, Charm, evoked Deceit, impending Overlord, Cryomancer). One six-drop is fine; two six-drops and no early play is a mulligan [list].
+- On the draw, keep looser two-landers with cheap spells; on the play a two-lander needs Cryomancer or Winternight to dig [list].
+- Mulligan one-landers, five-plus lands without action, and slow hands against aggro.
+- Six: keep any functional 2–4-lander. Bottom extra lands first, then a second Uldaros (or Cover-Up against aggro, Hex against control) [list].
+
+## Matchups
+
+- **Azorius Artifacts**: Beatdown. Duress and Charm's counter mode hit Starcage and engines; Starcage exiles everything of mana value 2 or less, so keep Spider-Man threats [list].
+- **Azorius Control**: Beatdown. Duress first to strip interaction [1]; play around No More Lies and Get Lost; Cavern and Reef pressure through counters [list].
+- **Azorius Momo**: Fliers. Hex kills Momo and two-drops; Bitter Triumph for Quantum Riddler [list].
+- **Boros Dragons**: Control. Hex Momo early, save Bitter Triumph for Smaug or the Hellkites [list].
+- **Boros Dwarves**: Control. Kill equipment carriers early; Jace −2 undoes their equipment investment [list].
+- **Dimir Excruciator**: Mirror of the same engine [1]. Deceit's discard takes Excruciator; Strategic Betrayal exiles a discarded one; watch their Reef once libraries are short [1][list].
+- **Dimir Midrange**: Grind. Kaito has hexproof on their turn: answer him on yours or with Betrayal; Hex the cheap fliers [3][list].
+- **Four-Color Control**: Beatdown. Inevitable Defeat can't be countered and answers one threat; discard first, then present several threats [1][list].
+- **Golgari Midrange**: Grind. Bitter Triumph for Professor Fel [list].
+- **Grixis Reanimator**: Graveyard race. Copying their Deceit or Overlord exiles it [8]; Betrayal exiles their yard against Rewrite Regrets; Duress hits Rewrite Regrets [list].
+- **Izzet Prowess**: Control. Hex Slickshot Show-Off and two-drops; don't pay 3 life for Triumph [1][list].
+- **Izzet Spellementals**: Sunderflock bounces non-Elementals [3]: keep threats in the graveyard, not all on board; Charm and Spell Snare counter cheap spells [list].
+- **Jund Sacrifice**: Artifact aristocrats [4]. Save removal for Zealot and damage engines; Betrayal and Spider-Man shrink their recursion [list].
+- **Mono-Black Aggro**: Control. Hex everything cheap, block with 4/4s, Cover-Up after they commit [1][list].
+- **Mono-Green Landfall**: Control. They play ground creatures and little interaction, so fliers like Uldaros go over [3]; kill Mossborn Hydra at once with Charm or Triumph [list].
+- **Orzhov Lifegain**: Can start fast or grind with Haliya and Lunar Convocation [4]; kill Haliya, Hex two-drops, Cover-Up wide boards [list].
+- **Rakdos Lizards**: Aggro with burn [4]. Control: Hex/Charm cheap Lizards; Gev's ward costs 2 life [list].
+
+## Play tips
+
+- Fill the graveyard before the payoff: discard and mill first, Spider-Man or Uldaros second [2][4].
+- Pay Spider-Man with U and B for the generic when copying Deceit [1].
+- Keep Uldaros copies at total mana value 6 or less; a Bitter Triumph copy still needs its additional cost [list].
+- Hold Triumph and Charm for the opponent's turn; mill with Charm at their end step if nothing needs answering [list].
+- Cryomancer's stuns buy time against aggro: discard nonland cards to stun their biggest attackers [5][list].
+- Don't collect evidence for Cover-Up while your graveyard still holds Uldaros targets [list].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Bitter Triumph {1}{B} — Instant
+As an additional cost to cast this spell, discard a card or pay 3 life.
+Destroy target creature or planeswalker.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Cavern of Souls — Land
+As Cavern of Souls enters, choose a creature type.
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+
+Deadly Cover-Up {3}{B}{B} — Sorcery
+As an additional cost to cast this spell, you may collect evidence 6.
+Destroy all creatures. If evidence was collected, exile a card from an opponent's graveyard. Then search its owner's graveyard, hand, and library for any number of cards with that name and exile them. That player shuffles, then draws a card for each card exiled from their hand this way.
+
+Deceit {4}{UB}{UB} — Creature — Elemental Incarnation 5/5
+When this creature enters, if {U}{U} was spent to cast it, return up to one other target nonland permanent to its owner's hand.
+When this creature enters, if {B}{B} was spent to cast it, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+Evoke {U/B}{U/B}
+
+Duress {B} — Sorcery
+Target opponent reveals their hand. You choose a noncreature, nonland card from it. That player discards that card.
+
+Emeritus of Ideation {3}{U}{U} — Creature — Human Wizard 5/5
+Flying, ward {2}
+This creature enters prepared.
+Whenever this creature attacks, you may exile eight cards from your graveyard. If you do, this creature becomes prepared.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Gloomlake Verge — Land
+{T}: Add {U}.
+{T}: Add {B}. Activate only if you control an Island or a Swamp.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Multiversal Passage — Land
+As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+This land is the chosen type.
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Overlord of the Balemurk {3}{B}{B} — Enchantment Creature — Avatar Horror 5/5
+Impending 5—{1}{B} (If you cast this spell for its impending cost, it enters with five time counters and isn't a creature until the last is removed. At the beginning of your end step, remove a time counter from it.)
+Whenever Overlord of the Balemurk enters or attacks, mill four cards, then you may return a non-Avatar creature card or a planeswalker card from your graveyard to your hand.
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Restless Reef — Land
+Restless Reef enters tapped.
+{T}: Add {U} or {B}.
+{2}{U}{B}: Restless Reef becomes a 4/4 blue and black Shark creature with deathtouch until end of turn. It's still a land.
+Whenever Restless Reef attacks, target player mills 4 cards.
+
+Seasoned Cryomancer {1}{U}{U} — Creature — Human Wizard 2/2
+When this creature enters, draw two cards, then discard two cards. When you discard one or more nonland cards this way, tap up to that many target creatures and put a stun counter on each of them.
+{3}{U}{U}, Exile this card from your graveyard: Draw two cards.
+
+Shipwreck Marsh — Land
+Shipwreck Marsh enters tapped unless you control two or more other lands.
+{T}: Add {U} or {B}.
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Spell Snare {U} — Instant
+Counter target spell with mana value 2.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Strategic Betrayal {1}{B} — Sorcery
+Target opponent exiles a creature they control and their graveyard.
+
+Superior Spider-Man {2}{U}{B} — Legendary Creature — Spider Human Hero 4/4
+Mind Swap — You may have Superior Spider-Man enter as a copy of any creature card in a graveyard, except his name is Superior Spider-Man and he's a 4/4 Spider Human Hero in addition to his other types. When you do, exile that card.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+The Theorist, Jace Beleren {2}{U}{U} — Legendary Planeswalker — Jace
+At the beginning of each opponent's draw step, you draw a card.
+[+1]: Create a 1/1 blue Illusion creature token.
+[-2]: For each opponent, return up to one target artifact or creature that player controls to its owner's hand.
+[-6]: Draw three cards. Then put X +1/+1 counters on each creature you control, where X is the number of cards in your hand.
+
+Theorix Charm {U}{B} — Instant
+Choose one —
+• Counter target noncreature spell unless its controller pays {2}.
+• Target creature gets -2/-2 until end of turn.
+• Mill three cards, then draw a card. (To mill three cards, put the top three cards of your library into your graveyard.)
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Uldaros Theorix {3}{U}{B}{B} — Legendary Creature — Elder Sphinx 5/5
+Flying
+When Uldaros Theorix enters, if you cast him, exile up to one target nonland card of each card type from your graveyard. Copy those cards. You may cast any number of spells with total mana value 6 or less from among the copies without paying their mana costs. (Permanent spells cast this way become tokens.)
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Undercity Sewers — Land — Island Swamp
+({T}: Add {U} or {B}.)
+Undercity Sewers enters tapped.
+When Undercity Sewers enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Vraska's Final Mercy {B}{B} — Sorcery
+Choose one —
+• You lose 2 life. Destroy target creature or planeswalker.
+• You lose 2 life. Empower Jace 6. (Put six loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[-1]: Surveil 1" and "[-3]: Draw a card.")
+
+Watery Grave — Land — Island Swamp
+({T}: Add {U} or {B}.)
+As Watery Grave enters, you may pay 2 life. If you don't, it enters tapped.
+
+Winternight Stories {2}{U} — Sorcery
+Draw three cards. Then discard two cards unless you discard a creature card.
+Harmonize {4}{U} (You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. Then exile this spell.)
+
+
+CASES
+
+=== CASE R001C089 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Bitter Triumph, Deadly Cover-Up, Multiversal Passage, Overlord of the Balemurk, Requiting Hex, Requiting Hex, Restless Reef
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C090 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Cavern of Souls, Restless Reef, Shipwreck Marsh, Shipwreck Marsh, Superior Spider-Man, Superior Spider-Man, Swamp
+DECISION: This is your opening hand of seven. You are on the play. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C091 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Bitter Triumph, Bitter Triumph, Deadly Cover-Up, Deceit, Gloomlake Verge, The Theorist, Jace Beleren, Uldaros Theorix
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R001C092 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Deceit, Multiversal Passage, Requiting Hex, Requiting Hex, Shipwreck Marsh, Strategic Betrayal, Watery Grave
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R001C093 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Requiting Hex, Seasoned Cryomancer, Shipwreck Marsh, Swamp, Theorix Charm, Uldaros Theorix, Vraska's Final Mercy
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R001C094 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Bitter Triumph, Deceit, Requiting Hex, Restless Reef, Seasoned Cryomancer, Superior Spider-Man, Watery Grave
+DECISION: This is your opening hand of seven. You are on the play. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C095 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Deceit, Duress, Emeritus of Ideation, Restless Reef, Superior Spider-Man, The Theorist, Jace Beleren, Undercity Sewers
+DECISION: This is your opening hand of seven. You are on the play. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C096 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Cavern of Souls, Deceit, Gloomlake Verge, Restless Reef, Restless Reef, Seasoned Cryomancer, Shipwreck Marsh
+DECISION: This is your opening hand of seven. You are on the play. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C097 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Cavern of Souls, Shipwreck Marsh, Shipwreck Marsh, Spell Snare, Swamp, Swamp, The Theorist, Jace Beleren
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R001C098 ===
+You are playing Dimir Uldaros against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 3 Bitter Triumph, 2 Cavern of Souls, 1 Deadly Cover-Up, 4 Deceit, 2 Duress, 1 Emeritus of Ideation, 4 Gloomlake Verge, 1 Multiversal Passage, 2 Overlord of the Balemurk, 3 Requiting Hex, 4 Restless Reef, 3 Seasoned Cryomancer, 4 Shipwreck Marsh, 1 Spell Snare, 1 Strategic Betrayal, 4 Superior Spider-Man, 4 Swamp, 2 The Theorist, Jace Beleren, 2 Theorix Charm, 3 Uldaros Theorix, 2 Undercity Sewers, 1 Vraska's Final Mercy, 4 Watery Grave, 2 Winternight Stories
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 3 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 20, library 52 cards, hand (7): Deceit, Deceit, Deceit, Duress, Gloomlake Verge, Requiting Hex, Undercity Sewers.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #118 Gloomlake Verge (untapped)
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 52 cards, 7 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #60 Thornspire Verge (untapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)

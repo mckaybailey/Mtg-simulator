@@ -1,0 +1,12 @@
+[
+{"case": "R001C404", "answer": {"action": "mulligan"}, "reason": "Five lands with two payoffs and no fodder; the guide says mulligan five-landers and payoffs without fodder."},
+{"case": "R001C405", "answer": {"action": "keep"}, "reason": "Two lands with black, Pollinator for fixing, two engine pieces and two removal spells against aggro."},
+{"case": "R001C406", "answer": {"action": "mulligan"}, "reason": "Even after bottoming a land it is five lands with no engine piece and no blocker, so it fails the six-card rule."},
+{"case": "R001C407", "answer": {"action": "keep"}, "reason": "On the draw with a one-drop blocker and Sackville to sacrifice it to; flooding risk is acceptable since all colours are covered."},
+{"case": "R001C408", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two lands, cheap removal and engines against aggro; Dirge is the slowest card."},
+{"case": "R001C409", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit"]}, "reason": "Full engine curve with fodder on two lands; Pursuit is the grindy card that matters least against aggro."},
+{"case": "R001C410", "answer": {"action": "keep"}, "reason": "Two lands with both colours, Hex and Torch for their cheap threats, and Zealot and Sackville to follow."},
+{"case": "R001C411", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh into Freebooter for an early blocker and fodder; save shocklands and Torch for better targets than a recursive Miner."},
+{"case": "R001C412", "answer": {"action": "keep"}, "reason": "Two lands with Starting Town fixing, Freebooter, Biotech and removal for Hydra; a fine keep on the draw."},
+{"case": "R001C413", "answer": {"action": "keep", "bottom": ["Thornspire Verge"]}, "reason": "Four lands, Freebooter and two Pursuits are a workable grind against a deck with little interaction; Verge is the weakest land."}
+]

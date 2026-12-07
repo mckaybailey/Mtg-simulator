@@ -1,0 +1,11 @@
+[
+{"case": "R001C013", "answer": {"action": "mulligan"}, "reason": "One land in a six-card keep is too risky even on the draw; guide wants two to five lands at six."},
+{"case": "R001C014", "answer": {"land": "Meticulous Archive", "cast": []}, "reason": "Opponent has no board, so take the tapped land and surveil now; Fountain untapped next turn for three open mana."},
+{"case": "R001C015", "answer": {"land": "Plains", "cast": []}, "reason": "Plains enables Verge's blue and sets up Hallowed Fountain for turn-3 Starcage, which will exile Pollinator and more; hold Consult for an end step."},
+{"case": "R001C016", "answer": {"land": "Meticulous Archive", "cast": []}, "reason": "Empty board, so play the tapped land now; Plains next turn gives WW1 for Starcage on curve."},
+{"case": "R001C017", "answer": {"action": "keep", "bottom": ["Countersculpt"]}, "reason": "Three lands, Starcage and cheap interaction; Countersculpt costs three without a Jace and is the weakest card here."},
+{"case": "R001C018", "answer": {"action": "mulligan"}, "reason": "Two lands on the play (one a colourless Hamlet) with reactive cards and no removal; guide says mulligan."},
+{"case": "R001C019", "answer": {"action": "mulligan"}, "reason": "Two lands on the play, one only colourless, with Verge lacking its blue; guide says mulligan two-landers on the play."},
+{"case": "R001C020", "answer": {"action": "keep"}, "reason": "Five lands with both colours plus two cheap answers on the draw is a keep per the guide."},
+{"case": "R001C021", "answer": {"cast": []}, "reason": "Erode on a 1/1 Freebooter gives them a Treasure, scry and a land; save it for a real threat."}
+]

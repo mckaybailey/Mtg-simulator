@@ -1,0 +1,3 @@
+[{"case": "R001C115", "answer": {"action": "mulligan"}, "reason": "Two lands with no red source on the play and clunky spells (Together as One, Stock Up); the guide says to mulligan two-landers on the play."},
+{"case": "R001C116", "answer": {"action": "keep", "bottom": ["No More Lies"]}, "reason": "Four lands with blue and red plus Consult and Revelation is a fine six; No More Lies is the weakest card against Jund's cheap threats once they have spare mana."},
+{"case": "R001C117", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Opponent has no board, so play Fountain tapped for free while keeping Sundown Pass up for Firebending Lesson, and save Steam Vents to come in untapped for Stock Up next turn."}]

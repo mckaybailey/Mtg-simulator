@@ -1,0 +1,12 @@
+[
+{"case": "R001C214", "answer": {"action": "keep"}, "reason": "Two lands with both colours of black/red, Freebooters, Pursuit and Sackville give a clean fodder-into-engine curve."},
+{"case": "R001C215", "answer": {"action": "keep"}, "reason": "Two lands, Freebooter one-drop, Zealot and Sackville two-drops plus Dirge: a strong curve on the play."},
+{"case": "R001C216", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three lands, Freebooter, Pursuit and Torch for Momo; the Saga is the slowest card."},
+{"case": "R001C217", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Freebooter is ideal fodder for a turn-2 Sackville or sets up Biotech with Blood Crypt next turn."},
+{"case": "R001C218", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands with Biotech, Sackville and Torch for Momo; Dirge is weakest early with an empty graveyard."},
+{"case": "R001C219", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands, both engines and Hex for their cheap creatures; Dirge is the slowest card."},
+{"case": "R001C220", "answer": {"action": "mulligan"}, "reason": "One-lander against an aggressive deck; guide says mulligan one-landers even with dorks."},
+{"case": "R001C221", "answer": {"action": "keep", "bottom": ["Forest"]}, "reason": "Three lands plus Pollinator still cover all colours; keep Smaug as a threat and Pursuit as the grind engine."},
+{"case": "R001C222", "answer": {"action": "keep"}, "reason": "Two lands, two Pollinators to fix and serve as fodder, two Sackvilles and Torch: functional on the play."},
+{"case": "R001C223", "answer": {"action": "keep"}, "reason": "Three lands, Pollinator, Sackville, Pursuit and two removal spells for Conqueror and Hellkite."}
+]

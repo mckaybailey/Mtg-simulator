@@ -1,0 +1,12 @@
+[
+{"case": "R001C304", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Verge for R plus Tomb for G casts Biotech for the engine and a Lander; keep Tomb in hand to enter untapped later."},
+{"case": "R001C305", "answer": {"action": "keep"}, "reason": "Two lands covering all colours, two-drop engines and Pursuit; a fine keep on the draw against control."},
+{"case": "R001C306", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Shock in Stomping Ground now for R/G Biotech and save Starting Town, which still enters untapped next turn."},
+{"case": "R001C307", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Use Starting Town while it enters untapped and add a 2/2 threat as the beatdown; no fodder, so decline the sacrifice; Smaug next turns."},
+{"case": "R001C308", "answer": {"action": "keep"}, "reason": "Two lands, cheap fodder, Pollinator fixing, Smaug and removal; good keep on the draw."},
+{"case": "R001C309", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three lands with black, Biotech and Dirge; bottom the extra Saga as the guide suggests."},
+{"case": "R001C310", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; Zealot applies early pressure as the beatdown against control, with Pursuit to follow."},
+{"case": "R001C311", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Untapped Marsh and Elves ramps to three mana next turn for Zealot plus Freebooter or Pursuit."},
+{"case": "R001C312", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Starting Town untapped in its window; Zealot is the best two-mana threat and outlet, Pursuit and Freebooter next turn."},
+{"case": "R001C313", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Shock Tomb untapped for G and cast Biotech on curve with Crypt's R."}
+]

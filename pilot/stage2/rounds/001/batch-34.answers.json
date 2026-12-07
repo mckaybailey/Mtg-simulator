@@ -1,0 +1,12 @@
+[
+{"case": "R001C274", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now and gives G for Pollinator, which fixes colours; save Starting Town for a later untapped turn."},
+{"case": "R001C275", "answer": {"action": "keep"}, "reason": "Two lands plus Elves on the draw, with one-drop fodder, Biotech and Sackville: an ideal curve."},
+{"case": "R001C276", "answer": {"action": "keep"}, "reason": "Two lands providing all three colours on the draw, with engines and Zealot; a good keep."},
+{"case": "R001C277", "answer": {"action": "keep"}, "reason": "Two lands, two Freebooters and Biotech on the draw; the Dirges give late game against removal."},
+{"case": "R001C278", "answer": {"action": "keep"}, "reason": "Two lands plus Elves, Biotech, Zealot and Pursuit for the grind: a solid keep on the draw."},
+{"case": "R001C279", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Freebooter, Biotech, Pursuit and Dirge: a functional curve."},
+{"case": "R001C280", "answer": {"action": "keep", "bottom": ["Blooming Marsh"]}, "reason": "Three lands cover every colour for Zealot, Stir Up and Smaug; Marsh would enter tapped late anyway."},
+{"case": "R001C281", "answer": {"action": "mulligan"}, "reason": "Five lands and only two slow spells; the guide says to mulligan this."},
+{"case": "R001C282", "answer": {"action": "keep"}, "reason": "Two lands and a full curve of fodder, engines and outlet; Pollinator fixes green."},
+{"case": "R001C283", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Two lands plus Pollinator fixing for Biotech and Sackville; the Saga is the slowest card."}
+]

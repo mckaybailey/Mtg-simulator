@@ -1,0 +1,12 @@
+[
+{"case": "R001C476", "answer": {"action": "keep", "bottom": ["Great Arashin City"]}, "reason": "Three dual lands plus Amalia, Haliya and Moseo is a solid six; the fourth land is the spare."},
+{"case": "R001C477", "answer": {"action": "keep"}, "reason": "Two lands with both colors on the draw, Aunt May enabler and a cheap curve of payoffs."},
+{"case": "R001C478", "answer": {"action": "keep"}, "reason": "Two lands that make both colors and five spells costing two or less; Aunt May into Amalia is a strong start."},
+{"case": "R001C479", "answer": {"action": "keep", "bottom": ["Hinterland Sanctifier"]}, "reason": "Two white sources cast every card; cheap enablers plus Confidant and Erode make a fine six."},
+{"case": "R001C480", "answer": {"action": "keep"}, "reason": "Two duals, three one-drop enablers, Amalia and Bat: ideal curve."},
+{"case": "R001C481", "answer": {"action": "keep", "bottom": ["Haliya, Guided by Light"]}, "reason": "Three lands, Aunt May, Haliya and Moseo; the second legendary Haliya is the extra."},
+{"case": "R001C482", "answer": {"action": "mulligan"}, "reason": "One land with a hand of two- and three-drops is too risky even at six."},
+{"case": "R001C483", "answer": {"action": "keep"}, "reason": "Two lands on the draw with one-drop enablers, Confidant, Cleric and Convocation."},
+{"case": "R001C484", "answer": {"action": "keep", "bottom": ["Starting Town"]}, "reason": "Three lands with both colors plus Confidant, Convocation and Moseo; drop the extra land."},
+{"case": "R001C485", "answer": {"action": "keep"}, "reason": "Two lands making both colors on the draw with four one-drop enablers and Amalia."}
+]

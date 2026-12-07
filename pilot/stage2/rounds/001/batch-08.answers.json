@@ -1,0 +1,12 @@
+[
+{"case": "R001C048", "answer": {"action": "keep", "bottom": ["Lavaspur Boots"]}, "reason": "Three lands with Dwalin and Thorin is a functional six; going to five is worse."},
+{"case": "R001C049", "answer": {"action": "keep"}, "reason": "Two lands covering both colours plus Company and Kili and cheap Equipment is a textbook keep."},
+{"case": "R001C050", "answer": {"action": "keep", "bottom": ["Sunbillow Verge"]}, "reason": "Axe starts in play, Kili plus Lonely Mountains for Dwarf tokens; acceptable six over a five."},
+{"case": "R001C051", "answer": {"action": "keep"}, "reason": "Two lands with a cheap curve of carriers and Equipment on the play; Boots turn 1 lets Lonely Mountain enter untapped."},
+{"case": "R001C052", "answer": {"action": "keep"}, "reason": "Two dual lands, Leyline Axe starting in play, Kili and Dwalin; on the draw this keeps."},
+{"case": "R001C053", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}]}, "reason": "Use turn-one mana on Blade (Vantage untapped while early), setting up Company next turn."},
+{"case": "R001C054", "answer": {"action": "keep", "bottom": ["Skateboard"]}, "reason": "Three lands, Axe in play enabling untapped Lonely Mountain and cheap tokens, plus Dwalin; better than five."},
+{"case": "R001C055", "answer": {"action": "keep", "bottom": ["Lavaspur Boots"]}, "reason": "Two lands covering both colours with Company and Chainsaw for their early creature; keep the six."},
+{"case": "R001C056", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Shock Foundry to curve Mauler turn one, then Kili and cheap equips follow."},
+{"case": "R001C057", "answer": {"action": "keep"}, "reason": "Two lands with three one-drop Maulers and cheap Equipment on the play is a fast aggressive keep."}
+]

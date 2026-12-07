@@ -1,0 +1,12 @@
+[
+{"case": "R001C284", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Freebooter and Zealot castable off Marsh; Biotech and Smaug need a red source, which draws can supply."},
+{"case": "R001C285", "answer": {"action": "keep"}, "reason": "Two dual lands, two Pollinators to fix and ramp, Sackville, Pursuit and Saga: a functional curve on the play."},
+{"case": "R001C286", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Tomb untapped for Elves sets up next turn's Stomping Ground plus four mana for Biotech and Sackville sacrificing the Lander."},
+{"case": "R001C287", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator, Sackville, Saga and Dirge give a reasonable plan against a slow interactive deck."},
+{"case": "R001C288", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped and gives G with Crypt's R for the turn-two Biotech engine."},
+{"case": "R001C289", "answer": {"action": "keep", "bottom": ["Blazemire Verge"]}, "reason": "Six cards with three lands, Pursuit, Saga and Dirge is a keepable grindy hand against control; the fourth land is the extra."},
+{"case": "R001C290", "answer": {"action": "mulligan"}, "reason": "One-lander on six; the guide says mulligan one-landers and Pollinator alone does not fix it."},
+{"case": "R001C291", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Forest gives G painlessly with Crypt's R for Biotech on curve; save Starting Town for next turn while it still enters untapped."},
+{"case": "R001C292", "answer": {"action": "keep"}, "reason": "Two lands, two Pollinators to fix red, Zealot, Torch and Saga: enough action and mana."},
+{"case": "R001C293", "answer": {"action": "keep", "bottom": ["Stir Up Trouble"]}, "reason": "Two lands with cheap fodder and Zealot; keep Dirge as the only way to find engine pieces."}
+]

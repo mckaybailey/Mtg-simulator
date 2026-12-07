@@ -1,0 +1,12 @@
+[
+{"case": "R001C151", "answer": {"action": "keep"}, "reason": "Five lands with Sleight and Get Out is flooded but functional; a six-card hand is worse than this."},
+{"case": "R001C152", "answer": {"action": "keep"}, "reason": "Two dual-colour lands with Opt and Prismari Charm to dig, plus interaction; keepable even on the play."},
+{"case": "R001C153", "answer": {"action": "keep"}, "reason": "Two lands with Opt and Sleight on the draw, Crab and Sunderflock as payoffs."},
+{"case": "R001C154", "answer": {"action": "mulligan"}, "reason": "Two awkward lands (Verge makes no blue here, Coast enters tapped), no cheap cantrips, on the play."},
+{"case": "R001C155", "answer": {"action": "keep", "bottom": ["Winternight Stories"]}, "reason": "Three lands, cheap removal for their small creatures, Critique and Crab; Winternight is the least needed."},
+{"case": "R001C156", "answer": {"action": "keep", "bottom": ["Sunderflock"]}, "reason": "Three lands, Snare and Winternight; Sunderflock without an Elemental goes first per guide."},
+{"case": "R001C157", "answer": {"action": "mulligan"}, "reason": "Two Islands, no cheap spells, no red source, top-heavy Elementals: guide says mulligan."},
+{"case": "R001C158", "answer": {"action": "mulligan"}, "reason": "No lands."},
+{"case": "R001C159", "answer": {"action": "keep", "bottom": ["Eddymurk Crab"]}, "reason": "Two lands with Sleight, Snare, Joke and Critique on the draw; Crab is the expensive card to cut."},
+{"case": "R001C160", "answer": {"action": "keep"}, "reason": "Two untapped duals on the draw with Burst, Charm, Get Out, Critique and Hearth: good interactive hand."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R001C254", "answer": {"action": "keep"}, "reason": "Two lands on the draw with fodder, both engine pieces and a second Sackville; a strong keep."},
+{"case": "R001C255", "answer": {"action": "keep"}, "reason": "Two lands plus Elves and Pollinator to fix black for Sackville; good enough on seven."},
+{"case": "R001C256", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two lands plus Elves, Biotech and Zealot; the second Dirge is the extra card."},
+{"case": "R001C257", "answer": {"action": "mulligan"}, "reason": "One land, and Pollinator gives no extra mana without other permanents; the guide says to mulligan one-landers."},
+{"case": "R001C258", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three lands, Freebooter, Saga and Dirge; bottom the extra Saga as the guide says."},
+{"case": "R001C259", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Overgrown Tomb plus Elves casts Pursuit/Sackville early and the opponent is slow; Torch is the weakest card against Dimir Excruciator."},
+{"case": "R001C260", "answer": {"action": "mulligan"}, "reason": "One land and no mana creature; it cannot cast its spells."},
+{"case": "R001C261", "answer": {"action": "mulligan"}, "reason": "Five lands, Pollinator and a weak removal spell against control; the guide says to mulligan five-landers."},
+{"case": "R001C262", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Three lands, Elves, Pollinator and Zealot; Torch has few targets against Dimir Excruciator."},
+{"case": "R001C263", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Verge now and Starting Town next turn while it still enters untapped; develop pressure early with Zealot (Town B plus Verge) and Freebooter (from the Treasure) against the slow deck."}
+]

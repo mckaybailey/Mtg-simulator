@@ -1,0 +1,12 @@
+[
+{"case": "R001C036", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Momo turn 1 (Passage as Plains), Voice turn 2 and Erode; cheap curve that works, more lands come with the draw."},
+{"case": "R001C037", "answer": {"action": "mulligan"}, "reason": "Only Cavern and Maelstrom for colour: cannot cast Burst, Voice, or anything but Dragons; guide says ship."},
+{"case": "R001C038", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Foundry untapped (pay 2) gives W plus Cavern's colourless for Voice now; Mountain next turn casts Clarion."},
+{"case": "R001C039", "answer": {"action": "keep", "bottom": ["Burst Lightning"]}, "reason": "Momo turn 1 and Voice turn 2 are castable from Verge and Maelstrom; Burst needs red the hand lacks, so bottom one."},
+{"case": "R001C040", "answer": {"action": "keep"}, "reason": "Two lands on the play with Momo, Sarkhan, Clarion and Hellkite: ideal curve."},
+{"case": "R001C041", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Verge makes W untapped for turn-1 Momo; Foundry next turn turns on Verge's red for discounted warp Nova to ping Pollinator."},
+{"case": "R001C042", "answer": {"action": "keep", "bottom": ["Cavern of Souls"]}, "reason": "Lands plus Momo and Hellkite is a fine six; Jund has no counters, so Cavern is the weakest land."},
+{"case": "R001C043", "answer": {"action": "keep"}, "reason": "Five lands but Momo and Sarkhan give turn-1 and turn-2 plays; draws are mostly gas, better than a six."},
+{"case": "R001C044", "answer": {"action": "keep"}, "reason": "Two lands on the play with Voice on turn 2 and Clarions/Hellkite once the third land arrives; Maelstrom casts the Dragons."},
+{"case": "R001C045", "answer": {"action": "keep", "bottom": ["Cavern of Souls"]}, "reason": "Plains, Vantage and Passage cast Momo, Sarkhan and a discounted Smaug on curve; Cavern is the surplus land."}
+]

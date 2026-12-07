@@ -1,0 +1,12 @@
+[
+{"case": "R001C414", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; turn-one Pollinator fixes and ramps toward Zealot and the Saga."},
+{"case": "R001C415", "answer": {"action": "keep"}, "reason": "Two lands on the draw with a one-drop, Pursuit, Hex and Dirges is a functional keep against a low-interaction deck."},
+{"case": "R001C416", "answer": {"action": "mulligan"}, "reason": "Five lands and only two weak spells; the guide says to mulligan hands with five or more lands."},
+{"case": "R001C417", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Crypt for R plus untapped Marsh for G casts the engine on curve and gets a Lander."},
+{"case": "R001C418", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Marsh while it is free, Pollinator on turn one for fixing and ramp."},
+{"case": "R001C419", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Second Starting Town is untapped now and costs 1 life for B instead of 2 for the shock; Pursuit starts the Clue engine."},
+{"case": "R001C420", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Freebooter is the ideal fodder for a turn-two Sackville."},
+{"case": "R001C421", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Shock in Crypt untapped to cast Pursuit for a steady Clue stream; Pollinators follow next turn."},
+{"case": "R001C422", "answer": {"land": "Starting Town", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Starting Town is still untapped on my third turn and pays R for 1 life; the Saga makes Treasures, saving Blood Crypt to enter tapped later."},
+{"case": "R001C423", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator, a one-drop, Pursuit and the Saga on the play is a solid curve."}
+]

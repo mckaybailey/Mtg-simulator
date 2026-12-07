@@ -1,0 +1,9 @@
+[
+{"case": "R001C058", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Basilisk Collar", "timing": "before", "target": null}, {"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped now; Cavern's {C} pays Collar, equip onto Mauler #57 is free, and attack as a deathtouch lifelinker while adding a second Mauler."},
+{"case": "R001C059", "answer": {"action": "mulligan"}, "reason": "Five lands and only two expensive spells; the guide says mulligan five-land hands."},
+{"case": "R001C060", "answer": {"land": "Mountain", "cast": [{"card": "Skateboard", "timing": "before", "target": "#30"}]}, "reason": "Use the mana on a cheap Equipment toward storied; Mountain turns on Verge for a turn-two Kili next turn."},
+{"case": "R001C061", "answer": {"action": "keep"}, "reason": "Two lands with Cavern for Dwarves, two Maulers and Kili plus Equipment: a fast curve on the play."},
+{"case": "R001C062", "answer": {"action": "keep"}, "reason": "Two lands covering colours, cheap carriers, Kili and Thorin with Collar: a good keep."},
+{"case": "R001C063", "answer": {"action": "keep"}, "reason": "Two Caverns cast every Dwarf, Leyline Axe starts on the battlefield, and Kili, Company and Dwalin make a strong curve on the draw."},
+{"case": "R001C064", "answer": {"action": "keep", "bottom": ["Skateboard"]}, "reason": "Three lands, Chainsaw for their early creature and Dwalin with Boots is a workable six; Skateboard is the weakest extra Equipment."}
+]

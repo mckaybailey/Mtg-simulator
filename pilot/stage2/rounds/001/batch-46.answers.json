@@ -1,0 +1,12 @@
+[
+{"case": "R001C394", "answer": {"action": "keep"}, "reason": "Two lands plus Elves and Pollinator for mana, turn-2 Biotech on curve; the Sagas are fine later."},
+{"case": "R001C395", "answer": {"action": "keep", "bottom": ["Llanowar Elves"]}, "reason": "Three lands, Freebooter and Zealot are a solid six; Dirge gives late value against their removal, Elves is the weakest card."},
+{"case": "R001C396", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator, Zealot, Torch for their threats and Smaug as a top end; keepable on the play."},
+{"case": "R001C397", "answer": {"action": "keep"}, "reason": "Two dual lands on the draw with Biotech, Sackville and Pursuit; engine pieces and extra draw step make it fine."},
+{"case": "R001C398", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Two lands plus Pollinator (fixes red for Biotech) and both engines; bottom the slow Saga."},
+{"case": "R001C399", "answer": {"action": "keep"}, "reason": "Both engines, Zealot, Torch for an early threat and two dual lands covering all colours."},
+{"case": "R001C400", "answer": {"action": "keep"}, "reason": "Ideal curve: Freebooter, Pollinator, Biotech, Zealot, Hex for their two-drops, two lands."},
+{"case": "R001C401", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two lands, two Freebooters, Zealot and Sackville form a cheap curve against aggro; Dirge is slowest."},
+{"case": "R001C402", "answer": {"action": "mulligan"}, "reason": "Five lands with only Zealot and Pursuit; too little action against an aggro deck."},
+{"case": "R001C403", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator, Sackville, Pursuit and Torch for an early threat; workable on the play."}
+]

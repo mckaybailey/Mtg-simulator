@@ -1,0 +1,12 @@
+[
+{"case": "R001C174", "answer": {"action": "keep", "bottom": ["Gene Pollinator"]}, "reason": "Three lands with a cheap curve is a fine six; Smaug dodges Starcage, the second Pollinator is the weakest card."},
+{"case": "R001C175", "answer": {"action": "mulligan"}, "reason": "Five lands and only two spells; the guide says to mulligan five-landers."},
+{"case": "R001C176", "answer": {"action": "keep"}, "reason": "Two lands including a Swamp that enables Verge's red, plus Freebooters, Sackville and Sagas that survive Starcage."},
+{"case": "R001C177", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now and gives black; Zealot is the best two-drop, hold Torch."},
+{"case": "R001C178", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh untapped while it still can; Biotech starts the drain engine and leaves a Lander as fodder."},
+{"case": "R001C179", "answer": {"action": "mulligan"}, "reason": "Five lands with only Pollinator and Freebooter; too little action."},
+{"case": "R001C180", "answer": {"action": "mulligan"}, "reason": "Two lands with no green source to cast Elves or Biotech, and Hex/Torch have few targets against Azorius Artifacts."},
+{"case": "R001C181", "answer": {"land": "Blooming Marsh", "cast": []}, "reason": "No one-drop; lead with Marsh while it enters untapped, saving Starting Town and Crypt for later turns."},
+{"case": "R001C182", "answer": {"action": "keep"}, "reason": "Two lands with a cheap curve, Zealot, Freebooter and two Pursuits, which are strong threats against control."},
+{"case": "R001C183", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator as mana, on the draw, with fodder, Pursuit and a Saga."}
+]

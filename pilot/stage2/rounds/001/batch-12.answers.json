@@ -1,0 +1,6 @@
+[
+{"case": "R001C085", "answer": {"action": "keep", "bottom": ["Kaito, Bane of Nightmares"]}, "reason": "Two lands of both colours on the draw with Sheriff, Tidebinder and Curiosity beats going to five; bottom the second Kaito."},
+{"case": "R001C086", "answer": {"land": "Swamp", "cast": []}, "reason": "Swamp enters untapped and turns on Verge's black; attack with Siren and hold Wasp or Hex up on their turn instead of tapping out."},
+{"case": "R001C087", "answer": {"land": "Island", "cast": []}, "reason": "No board yet; play Island and hold Wasp, Hex or Sheriff at instant speed for whatever they cast."},
+{"case": "R001C088", "answer": {"action": "keep"}, "reason": "Two lands of both colours on the draw with cheap interaction (Hex, Snare, Drowner, Wasp) is a keep."}
+]

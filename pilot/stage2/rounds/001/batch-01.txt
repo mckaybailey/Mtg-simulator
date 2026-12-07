@@ -1,0 +1,365 @@
+YOUR DECK'S GUIDE (Azorius Artifacts)
+
+# Azorius Artifacts: pilot guide
+
+## Sources
+
+Read in full: [1]–[8]. Read only as search summaries (the sites refuse automated requests or are down): [9]–[11]. The magic.gg articles [1]–[3] cover this exact Castle Doom / Mind Stone / Starcage version; [4] is a Jeskai cousin of the same shell; [5]–[7] cover the 2025 version. No source discusses matchups against this meta, so most of Matchups and some interactions come from the decklists and Forge's card text [list].
+
+1. Frank Karsten, "Metagame Mentor: Mapping the Standard Frontier Before Magic World Championship 32", magic.gg, 5 Nov 2026.
+2. Frank Karsten, "Metagame Mentor: The Top Standard Decks for September 2026's RCQs", magic.gg, 3 Sep 2026.
+3. Frank Karsten, "Arena Championship 13 Standard Metagame Breakdown", magic.gg, 23 Oct 2026.
+4. The MTG Hero, "Jeskai Synthesizer: Tony Stark's Greatest Invention", mtgazone.com, 24 Jul 2026.
+5. Romeu, "Standard: Azorius Battlefront – Deck Tech & Sideboard Guide", mtg.cardsrealm.com, 2025.
+6. Zachary Fink, "Card Selection Engine Helps MTG Artifact Deck Surge Out of Nowhere", mtgrocks.com, 27 Apr 2025.
+7. SaffronOlive, "Against the Odds: Repurposing Bay (Standard)", mtggoldfish.com, 26 Feb 2025.
+8. MTGGoldfish, Azorius Artifacts archetype page (Standard Challenge list of 11 Nov 2026).
+9. Michael Flores, "There Ain't Nothing Like Collected Company into Your Wrath of God", coolstuffinc.com, 19 Aug 2025 (summary).
+10. Michael Flores, "Pinnacle Starcage Is an Artifact", coolstuffinc.com, 1 Aug 2025 (summary).
+11. mtgdecks.net, Standard Azorius Artifacts guide (summary).
+
+## Game plan
+
+An artifact midrange deck built to get the most out of United Battlefront [1][5]. With about thirty cheap noncreature permanents it almost always finds two in the top seven [1][2]. Simulacrum Synthesizer is the win condition: Battlefront hitting Synthesizer plus another 3-drop makes a Construct at once and takes the board, and the Constructs, which grow with your artifact count, overwhelm the opponent [1][2][5][6]. Early you play control with Snare, Starcage, Sawblades, Relic and Net, then switch to offense once Constructs land [2][6]. Repurposing Bay fetches The Fire Crystal for haste and a sudden kill [1][2][3][4].
+
+The deck has no one-mana plays and can fall behind, especially on the draw [9]. Turn 2: Relic, Mind Stone or Irencrag; turn 3: Synthesizer or Battlefront off Mind Stone/Irencrag [6]; turn 4: Battlefront [list].
+
+## Key cards and interactions
+
+- **Simulacrum Synthesizer**: deploy it before your other 3+ mana artifacts. Entering counts, not casting, so Battlefront, Bay and Snare all trigger it [4][5][7]. Battlefront finding two Synthesizers is backbreaking [6]. If they kill Synthesizer, the Constructs stay [6].
+- **United Battlefront**: choose hits for the matchup, removal against aggro [6]. It cannot find White Auracite or The Fire Crystal (mana value 4) [list]. A Sawblades it finds needs an already tapped creature, so it usually whiffs [list].
+- **Repurposing Bay** (sorcery speed) climbs one mana value: token (0) to Candy Trail; Candy Trail to a 2; a 2 (Relic, Mind Stone, Irencrag, Sawblades, Bricks, Orb) to Synthesizer, Snare, Starcage, Net or Bay; a 3 to Auracite or Fire Crystal [7][list]. Sacrifice tokens and artifacts that have done their job [5][7]. Sacrificing Relic also draws [list].
+- **Castle Doom**: fixing for artifacts (two of them cast Fire Crystal), and it turns spare artifacts into 3/3 Doombots at sorcery speed [4].
+- **Pinnacle Starcage** exiles every artifact and creature with mana value 2 or less, including tokens (mana value 0) [list]. The best card against aggressive creature decks and earthbent lands [4][10]. It also takes your Relics (which draw when they leave [10]), Mind Stone, Candy Trails, Irencrag, Orb and all Constructs and Doombots, so cast it before you build or when it trades favorably [list].
+- **Perilous Snare / White Auracite** answer nearly any nonland permanent [4]; the card returns if they leave [list].
+- **Cryogen Relic** draws twice and stuns a tapped creature in a pinch [4].
+- **The Mind Stone**: harnessed late, it blinks Snare/Auracite (new target; the old one returns), Relic (two cards) or Synthesizer (scry, and other 3+ artifacts blinked make a Construct). Never blink a token [list].
+- **Petrified Hamlet**: name their utility land (Restless Reef, Great Hall, Ba Sing Se, Elven Passage, Soulstone Sanctuary, Restless Cottage), never one of yours [list].
+
+## Mulligan
+
+- Battlefront and the cheap artifacts make most two- to four-land hands with a 2-drop and a 3-drop keepable [1][list]. Count Mind Stone and Irencrag as half a land [list].
+- Mulligan one-landers, five-plus lands without Synthesizer or Battlefront, and hands with no play before turn 3 [9][list].
+- On the draw against aggro, prioritize Starcage, Sawblades and Snare over Bay or Candy Trail [6][9].
+- At six, keep two lands plus a turn-2 or turn-3 play. Bottom extra lands, a second Starcage, Torpor Orb, Net or Fire Crystal [list].
+
+## Matchups
+
+- **Azorius Control**: you are the beatdown. Bait Countersculpt and No More Lies with other 3-drops before Synthesizer; Starcage, Day of Judgment, Jace's −2 and sideboard Ultima punish overcommitting [6][list].
+- **Azorius Momo**: Starcage hits Momo, Springleaf Drum and Pixie. Save Snare for Quantum Riddler or Starfield Shepherd; Clarion Conqueror after sideboarding stops Bay, Net and Relic [list].
+- **Boros Dragons**: kill Clarion Conqueror first. Torpor Orb blanks both Hellkites' enter triggers; Snare Smaug [list].
+- **Boros Dwarves**: you control. Starcage clears Dwarves and cheap Equipment; Snare Leyline Axe; Orb stops Thorin and Dáin's Company [list].
+- **Dimir Excruciator**: be the beatdown before Excruciator; hold Snare or Auracite for it. Orb stops its library-exile trigger, Deceit and Cryomancer [4][list].
+- **Dimir Midrange**: grind. Starcage hits most creatures; answer Kaito with Snare or Erode on your turn, when he is a planeswalker without hexproof [list].
+- **Dimir Uldaros**: be the beatdown. Orb stops Deceit, Cryomancer and Uldaros's cast trigger; Requiting Hex kills Constructs [4][list].
+- **Four-Color Control**: beatdown. Spread threats against Inevitable Defeat; Hamlet on Great Hall [list].
+- **Golgari Midrange**: grind. Maelstrom Pulse kills every Construct; Hex and Witherbloom Charm hit tokens. Hamlet on Ba Sing Se or Restless Cottage [list].
+- **Grixis Reanimator**: beatdown. Orb blanks Deceit and Cryomancer; Rest in Peace after sideboarding [4][list].
+- **Izzet Prowess**: you control. Starcage takes most of their board; block early [4][list].
+- **Izzet Spellementals**: Sawblades answers five-toughness Elementals; Orb is the cleanest answer to Sunderflock, which bounces (kills) tokens [4].
+- **Jund Sacrifice**: Starcage hits most of their deck; Torch the Tower exiles Constructs, so build wide [list].
+- **Mono-Black Aggro**: you control. Starcage resets their one- and two-drops; Hex kills tokens [4][list].
+- **Mono-Green Landfall**: you control. Starcage hits Elves, Cultivator, Chocobo, Curator and earthbent lands [4]; Snare or Erode the Hydra and Harmonizer. Hamlet on Elven Passage or Ba Sing Se [list].
+- **Orzhov Lifegain**: you control. Starcage clears Sanctifier, Confidant and Amalia; Orb blanks Haliya's creature triggers [4][list].
+- **Rakdos Lizards**: you control. Starcage, Sawblades and big blockers; deny early damage that powers their cards [6][list].
+
+## Play tips
+
+- Cast Sawblades with flash after attackers are declared; it needs a tapped target [4][list]. Sacrifice Relic on a tapped attacker to stun it [4].
+- Net a blocker before attacks, or a creature land on their upkeep [list].
+- Count artifacts before combat: each one lost shrinks every Construct [list].
+- Remember The Fire Crystal: opponents think they have another turn [4].
+- Don't Starcage your own board [list].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Braided Net {2}{U} — Artifact
+Braided Net enters with three net counters on it.
+{T}, Remove a net counter from Braided Net: Tap another target nonland permanent. Its activated abilities can't be activated for as long as it remains tapped.
+Craft with artifact {1}{U}
+  (back face) Braided Quipu — Artifact
+{3}{U}, {T}: Draw a card for each artifact you control, then put Braided Quipu into its owner's library third from the top.
+
+Candy Trail {1} — Artifact — Food Clue
+When Candy Trail enters, scry 2.
+{2}, {T}, Sacrifice Candy Trail: You gain 3 life and draw a card.
+
+Castle Doom — Land
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast an artifact spell.
+{3}, {T}, Sacrifice an artifact: Create a 3/3 colorless Robot Villain artifact creature token named Doombot. Activate only as a sorcery.
+
+Clay-Fired Bricks {1}{W} — Artifact
+When Clay-Fired Bricks enters, search your library for a basic Plains card, reveal it, put it into your hand, then shuffle. You gain 2 life.
+Craft with artifact {5}{W}{W} ({5}{W}{W}, Exile this artifact, Exile another artifact you control or an artifact card from your graveyard: Return this card transformed under its owner's control. Craft only as a sorcery.)
+  (back face) Cosmium Kiln — Artifact
+When Cosmium Kiln enters, create two 1/1 colorless Gnome artifact creature tokens.
+Creatures you control get +1/+1.
+
+Cryogen Relic {1}{U} — Artifact
+When this artifact enters or leaves the battlefield, draw a card.
+{1}{U}, Sacrifice this artifact: Put a stun counter on up to one target tapped creature. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+
+Erode {W} — Instant
+Destroy target creature or planeswalker. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Floodfarm Verge — Land
+{T}: Add {W}.
+{T}: Add {U}. Activate only if you control a Plains or an Island.
+
+Fomori Vault — Land
+{T}: Add {C}.
+{3}, {T}, Discard a card: Look at the top X cards of your library, where X is the number of artifacts you control. Put one of those cards into your hand and the rest on the bottom of your library in a random order.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Hallowed Fountain — Land — Plains Island
+({T}: Add {W} or {U}.)
+As Hallowed Fountain enters, you may pay 2 life. If you don't, it enters tapped.
+
+Island — Basic Land — Island
+({T}: Add {U}.)
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Meticulous Archive — Land — Plains Island
+({T}: Add {W} or {U}.)
+Meticulous Archive enters tapped.
+When Meticulous Archive enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Perilous Snare {2}{W} — Artifact
+Start your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)
+When this artifact enters, exile target nonland permanent an opponent controls until this artifact leaves the battlefield.
+Max speed — {T}: Put a +1/+1 counter on target creature or Vehicle you control. Activate only as a sorcery.
+
+Petrified Hamlet — Land
+When this land enters, choose a land card name.
+Activated abilities of sources with the chosen name can't be activated unless they're mana abilities.
+Lands with the chosen name have "{T}: Add {C}."
+{T}: Add {C}.
+
+Pinnacle Starcage {1}{W}{W} — Artifact
+When this artifact enters, exile all artifacts and creatures with mana value 2 or less until this artifact leaves the battlefield.
+{6}{W}{W}: Put each card exiled with this artifact into its owner's graveyard, then create a 2/2 colorless Robot artifact creature token for each card put into a graveyard this way. Sacrifice this artifact.
+
+Plains — Basic Land — Plains
+({T}: Add {W}.)
+
+Repurposing Bay {2}{U} — Artifact
+{2}, {T}, Sacrifice another artifact: Search your library for an artifact card with mana value equal to 1 plus the sacrificed artifact's mana value, put that card onto the battlefield, then shuffle. Activate only as a sorcery.
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Simulacrum Synthesizer {2}{U} — Artifact
+When Simulacrum Synthesizer enters, scry 2.
+Whenever another artifact you control with mana value 3 or greater enters, create a 0/0 colorless Construct artifact creature token with "This token gets +1/+1 for each artifact you control."
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Spring-Loaded Sawblades {1}{W} — Artifact
+Flash
+When Spring-Loaded Sawblades enters, it deals 5 damage to target tapped creature an opponent controls.
+Craft with artifact {3}{W} ({3}{W}, Exile this artifact, Exile another artifact you control or an artifact card from your graveyard: Return this card transformed under its owner's control. Craft only as a sorcery.)
+  (back face) Bladewheel Chariot — Artifact — Vehicle 5/5
+Tap two other untapped artifacts you control: Bladewheel Chariot becomes an artifact creature until end of turn.
+Crew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Fire Crystal {2}{R}{R} — Legendary Artifact
+Red spells you cast cost {1} less to cast.
+Creatures you control have haste.
+{4}{R}{R}, {T}: Create a token that's a copy of target creature you control. Sacrifice it at the beginning of the next end step.
+
+The Irencrag {2} — Legendary Artifact
+{T}: Add {C}.
+Whenever a legendary creature you control enters, you may have The Irencrag become a legendary Equipment artifact named Everflame, Heroes' Legacy. If you do, it gains equip {3} and "Equipped creature gets +3/+3" and loses all other abilities.
+
+The Mind Stone {1}{W} — Legendary Artifact — Infinity Stone
+Indestructible
+{T}: Add {W}.
+{5}{W}, {T}: Harness The Mind Stone. (Once harnessed, its ∞ ability is active.)
+∞ — At the beginning of your end step, exile up to one other target nonland permanent you control, then return that card to the battlefield under its owner's control.
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Torpor Orb {2} — Artifact
+Creatures entering don't cause abilities to trigger.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+United Battlefront {3}{W} — Sorcery
+Look at the top seven cards of your library. Put up to two noncreature, nonland permanent cards with mana value 3 or less from among them onto the battlefield. Put the rest on the bottom of your library in a random order.
+
+White Auracite {2}{W}{W} — Artifact
+When this artifact enters, exile target nonland permanent an opponent controls until this artifact leaves the battlefield.
+{T}: Add {W}.
+
+
+CASES
+
+=== CASE R001C001 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Island, Perilous Snare, Pinnacle Starcage, Plains, Simulacrum Synthesizer, Spring-Loaded Sawblades, United Battlefront
+DECISION: This is your opening hand of seven. You are on the play. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C002 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Hallowed Fountain, Perilous Snare, Perilous Snare, Pinnacle Starcage, Plains, The Mind Stone, White Auracite
+DECISION: This is your opening hand of seven. You are on the play. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C003 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Braided Net, Castle Doom, Erode, Hallowed Fountain, Pinnacle Starcage, Pinnacle Starcage, Simulacrum Synthesizer
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C004 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Hallowed Fountain, Meticulous Archive, Perilous Snare, Simulacrum Synthesizer, United Battlefront, United Battlefront, White Auracite
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C005 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Castle Doom, Cryogen Relic, Floodfarm Verge, Perilous Snare, Petrified Hamlet, Simulacrum Synthesizer, The Mind Stone
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R001C006 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Castle Doom, Cryogen Relic, Floodfarm Verge, Meticulous Archive, Pinnacle Starcage, Plains, United Battlefront
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R001C007 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Castle Doom, Cryogen Relic, Plains, The Mind Stone, United Battlefront, United Battlefront, United Battlefront
+DECISION: This is your opening hand of seven. You are on the play. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C008 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Castle Doom, Castle Doom, Floodfarm Verge, Hallowed Fountain, Meticulous Archive, Perilous Snare, The Fire Crystal
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R001C009 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Castle Doom, Cryogen Relic, Pinnacle Starcage, Plains, Repurposing Bay, Simulacrum Synthesizer, The Irencrag
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R001C010 ===
+You are playing Azorius Artifacts against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Braided Net, Castle Doom, Cryogen Relic, Hallowed Fountain, Pinnacle Starcage, Repurposing Bay, White Auracite
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}

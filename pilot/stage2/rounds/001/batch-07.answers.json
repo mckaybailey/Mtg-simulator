@@ -1,0 +1,2 @@
+[{"case": "R001C046", "answer": {"action": "keep", "bottom": ["Twinmaw Stormbrood"]}, "reason": "Two untapped-capable lands, turn-2 Voice and Hellkite/Smaug on the draw is fine for six; the six-drop is the clunkiest card."},
+{"case": "R001C047", "answer": {"action": "keep"}, "reason": "On the draw, Foundry plus Maelstrom casts turn-2 Sarkhan beholding a Dragon for a Treasure, ramping into Smaug/Hellkite; guide keeps Sarkhan plus Dragon."}]

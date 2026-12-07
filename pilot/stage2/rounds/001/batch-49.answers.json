@@ -1,0 +1,12 @@
+[
+{"case": "R001C424", "answer": {"action": "keep", "bottom": ["Gene Pollinator"]}, "reason": "Three lands plus mana creatures is a functional six; going to five is worse, and the Pollinators are artifact fodder for drawn payoffs."},
+{"case": "R001C425", "answer": {"action": "mulligan"}, "reason": "One-lander (Starting Town only) on six; the guide says mulligan one-landers."},
+{"case": "R001C426", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Pollinator ramps and fixes for Biotech plus Torch next turn."},
+{"case": "R001C427", "answer": {"land": "Blood Crypt", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Crypt untapped, Freebooter then Sackville (Pollinator tapping Freebooter for mana) sacrificing Freebooter for a card and two Treasures."},
+{"case": "R001C428", "answer": {"action": "keep"}, "reason": "Two lands, two mana creatures fixing black for Zealot, Torch for their early threats and Smaug on top."},
+{"case": "R001C429", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Forest plus Crypt casts Biotech, the engine with a Lander, without spending Starting Town life; Starting Town stays untapped next turn."},
+{"case": "R001C430", "answer": {"action": "keep", "bottom": ["The Sackville-Bagginses"]}, "reason": "Three lands, Hex for their cheap creatures and Dirge; the second legendary Sackville is the spare card."},
+{"case": "R001C431", "answer": {"action": "keep", "bottom": ["Greedy Freebooter"]}, "reason": "Three lands with fodder, Sackville and Zealot is a strong six; spare Freebooter goes to the bottom."},
+{"case": "R001C432", "answer": {"action": "mulligan"}, "reason": "No lands."},
+{"case": "R001C433", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh for a one-drop fodder; Starting Town plus Marsh casts Sackville or Zealot next turn."}
+]

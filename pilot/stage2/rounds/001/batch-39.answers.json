@@ -1,0 +1,12 @@
+[
+{"case": "R001C324", "answer": {"action": "keep", "bottom": ["Swamp"]}, "reason": "Three lands with all colours plus Freebooter, Smaug and Dirge is a fine six; the fourth land is the excess."},
+{"case": "R001C325", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Marsh into a turn-one Pollinator develops mana; Starting Town stays untapped for later turns."},
+{"case": "R001C326", "answer": {"action": "mulligan"}, "reason": "Five lands and only two spells, no one-drop or engine; the guide says mulligan five-landers."},
+{"case": "R001C327", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "No targets for Torch; Pursuit starts the Clue engine early, strongest against a grindy midrange deck."},
+{"case": "R001C328", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Turn-one Freebooter is ideal fodder for the Zealots coming next and starts pressure."},
+{"case": "R001C329", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Marsh and Pollinator ramps toward the Sagas and fixes red."},
+{"case": "R001C330", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands, Pollinator, Saga and Torch is a functional six; Dirge is weakest with an empty graveyard."},
+{"case": "R001C331", "answer": {"action": "keep"}, "reason": "Two lands plus two Pollinators, a two-drop engine and Zealot on the play; Town provides any colour."},
+{"case": "R001C332", "answer": {"action": "keep"}, "reason": "Two lands with two Pollinators for mana, plus Pursuit, Sackville and the Saga gives a working curve."},
+{"case": "R001C333", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Shock in Blood Crypt to cast Biotech on turn two, getting the engine and a Lander down early."}
+]

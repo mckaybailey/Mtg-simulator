@@ -1,0 +1,11 @@
+[
+{"case": "R001C457", "answer": {"action": "keep"}, "reason": "Two lands on the draw, two Prowlers, Miner and two Hexes for their Zealots and Specialists."},
+{"case": "R001C458", "answer": {"action": "keep"}, "reason": "Two lands, a full curve of cheap creatures, and Soulstone plus Swamp cast every two-drop."},
+{"case": "R001C459", "answer": {"action": "keep"}, "reason": "Two Swamps, Miner, Saboteur and two Prowlers make a fast curve with Practice for support."},
+{"case": "R001C460", "answer": {"land": "Swamp", "cast": [{"card": "Nighthowl Pursuer", "timing": "before", "target": null}]}, "reason": "Curve out: the one-drop now, Gollum or a second Pursuer next turn."},
+{"case": "R001C461", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Develop a threat first; every later land drop pings, and Pollinator does not stop the attack."},
+{"case": "R001C462", "answer": {"action": "keep"}, "reason": "Two lands, cheap creatures and two Hexes for their key two-drops; acceptable on the play."},
+{"case": "R001C463", "answer": {"action": "keep", "bottom": ["Corpses of the Lost"]}, "reason": "Two lands with cheap threats and Hex; the three-drop is the card to cut on two lands."},
+{"case": "R001C464", "answer": {"action": "keep", "bottom": ["Swamp"]}, "reason": "Going to five is worse; three lands plus cheap removal for their engines, then draw into threats."},
+{"case": "R001C465", "answer": {"action": "keep"}, "reason": "Two Swamps, Saboteur and Prowlers on curve, with Hex and Corpses behind them."}
+]

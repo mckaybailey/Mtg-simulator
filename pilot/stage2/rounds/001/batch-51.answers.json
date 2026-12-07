@@ -1,0 +1,12 @@
+[
+{"case": "R001C444", "answer": {"action": "mulligan"}, "reason": "No lands in the hand; unkeepable even at six."},
+{"case": "R001C445", "answer": {"action": "keep"}, "reason": "Two black-red lands on the play with a one-drop, two Zealots and Sackville: cheap curve and blockers versus aggro."},
+{"case": "R001C446", "answer": {"action": "keep"}, "reason": "Two lands covering B/R/G, Torch and Zealot for early interaction, Pursuit on two; fine on the play."},
+{"case": "R001C447", "answer": {"action": "mulligan"}, "reason": "Five lands with only Freebooter and a Saga: too little action against a fast aggro deck."},
+{"case": "R001C448", "answer": {"action": "keep"}, "reason": "Two lands with Freebooter, Zealot, Stir Up Trouble and cheap spells; good curve on the play."},
+{"case": "R001C449", "answer": {"action": "mulligan"}, "reason": "One-lander on six cards; the guide says to mulligan one-landers."},
+{"case": "R001C450", "answer": {"action": "mulligan"}, "reason": "No lands at all."},
+{"case": "R001C451", "answer": {"action": "keep", "bottom": ["Starting Town"]}, "reason": "Flood-heavy but has Elves into Biotech on two with all colours; better than going to five."},
+{"case": "R001C452", "answer": {"action": "mulligan"}, "reason": "Only one land (Starting Town); Pollinators need mana to start, too risky against aggro."},
+{"case": "R001C453", "answer": {"action": "keep"}, "reason": "Two lands, turn-two Biotech, cheap spells; many black sources left to draw for Hex, Zealot and Sackville."}
+]

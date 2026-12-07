@@ -1,0 +1,12 @@
+[
+{"case": "R001C234", "answer": {"action": "keep"}, "reason": "Two lands plus four Pollinators as mana on the draw; Pursuit gives fodder and draws should find the engines."},
+{"case": "R001C235", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Three lands, Freebooter into Sackville; the second Saga is the most redundant card to bottom."},
+{"case": "R001C236", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Use Starting Town while it enters untapped; Pursuit now gives a Clue each upkeep as fodder for Sackville next turn."},
+{"case": "R001C237", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator, Torch for their early threats, and Sackville/Pursuit engine on the draw."},
+{"case": "R001C238", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Pay 2 for an untapped Stomping Ground to land the engine and a 1/3 blocker for Dain's Company, plus a Lander token."},
+{"case": "R001C239", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator to make black; cheap curve with Freebooter into Sackville, though risky without a natural black source."},
+{"case": "R001C240", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Develop fodder on turn one and keep both Torches for an instant-speed kill on Mauler once Stomping Ground provides red."},
+{"case": "R001C241", "answer": {"action": "keep"}, "reason": "Cheap hand with Hex, Freebooter, Pollinator and two Pursuits; Starting Town and Pollinator fix colours."},
+{"case": "R001C242", "answer": {"action": "keep"}, "reason": "Two shocklands, Pollinator, Biotech engine and Dirge; good curve on the draw."},
+{"case": "R001C243", "answer": {"action": "keep"}, "reason": "Two lands plus Elves, Freebooter into Sackville and Zealot outlet; strong cheap curve on the draw."}
+]

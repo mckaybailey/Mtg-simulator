@@ -1,0 +1,12 @@
+[
+{"case": "R001C364", "answer": {"action": "keep"}, "reason": "Two lands plus two Pollinators for mana and fixing, Biotech on curve and Sagas for fodder; fine on the play."},
+{"case": "R001C365", "answer": {"action": "keep"}, "reason": "Two lands in both colours, both engines, Torch for their cheap threats and Dirge; strong keep on the draw."},
+{"case": "R001C366", "answer": {"action": "keep"}, "reason": "Two lands plus Elves and both engines; red is missing but the hand is cheap and on curve once a red source arrives."},
+{"case": "R001C367", "answer": {"action": "keep"}, "reason": "Two lands, Pollinator, Zealot, Pursuit and two cheap removal spells for prowess threats; ideal against aggro."},
+{"case": "R001C368", "answer": {"land": "Starting Town", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped only early; Freebooter develops fodder and can block Otter, saving Hex for Slickshot and Blood Crypt for Sackville next turn."},
+{"case": "R001C369", "answer": {"action": "mulligan"}, "reason": "Two lands with only one cheap creature and four clunky cards (two Dirges, two Sagas); too slow against prowess."},
+{"case": "R001C370", "answer": {"action": "keep"}, "reason": "Two lands, Pollinator, Biotech, Hex and Dirge; good curve and interaction on the draw."},
+{"case": "R001C371", "answer": {"action": "keep"}, "reason": "Two lands, two Pollinators and two Zealots give a fast curve with blockers."},
+{"case": "R001C372", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Three lands, Freebooter and Pursuit is a fine six; no red source yet, so the second Torch is the card to bottom."},
+{"case": "R001C373", "answer": {"action": "mulligan"}, "reason": "Six lands and one spell is a flood hand the guide says to mulligan."}
+]

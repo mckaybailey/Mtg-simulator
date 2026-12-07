@@ -1,0 +1,12 @@
+[
+{"case": "R001C434", "answer": {"action": "keep"}, "reason": "Two dual lands plus Gene Pollinator for fixing, Pursuit and Torch give early plays; a fine keep on the play."},
+{"case": "R001C435", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Marsh pays G for Pollinator while Blood Crypt stays open for Torch; Starting Town saved for next turn."},
+{"case": "R001C436", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Freebooter, Pollinator to fix red, two Biotech and Pursuit: ideal curve."},
+{"case": "R001C437", "answer": {"land": "Stomping Ground", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Pay 2 life for untapped Stomping Ground; Elves ramps to four mana next turn to deploy both Pollinators."},
+{"case": "R001C438", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Use Starting Town's untapped window for Pollinator; next turn Marsh plus Town casts Biotech."},
+{"case": "R001C439", "answer": {"action": "keep"}, "reason": "Two lands plus two Pollinators for mana, Freebooter and Biotech curve; keepable on the play."},
+{"case": "R001C440", "answer": {"land": "Starting Town", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Starting Town for B now, then Thornspire Verge plus the second Town casts Biotech next turn."},
+{"case": "R001C441", "answer": {"action": "keep"}, "reason": "Two Starting Towns make any colour with Pollinator and Biotech early; risky but a seven worth keeping."},
+{"case": "R001C442", "answer": {"action": "keep", "bottom": ["Umbral Collar Zealot"]}, "reason": "Two lands, Pollinator, Biotech, Sackville and Zealot is a strong six; the second Zealot is the spare."},
+{"case": "R001C443", "answer": {"action": "mulligan"}, "reason": "No lands at all."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R001C244", "answer": {"action": "keep"}, "reason": "Two lands on the draw with a one-drop, Zealot, Pursuit and Hex for their cheap threats is a fine keep against aggro."},
+{"case": "R001C245", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator for fixing, with Zealot and Sackville as early plays; good curve on the play."},
+{"case": "R001C246", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Four lands of all colours plus Freebooter is weak but keepable at six; bottom the second Dirge as the guide says."},
+{"case": "R001C247", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Two lands, one-drop, Pursuit and Torch is a fine six; the slow Saga is worst against aggro."},
+{"case": "R001C248", "answer": {"action": "keep"}, "reason": "Two lands plus two Pollinators for mana, two Sackvilles and Torch is a functional curve on the play."},
+{"case": "R001C249", "answer": {"action": "keep"}, "reason": "Two lands that cast Biotech on turn 2, Freebooter fodder and Stir Up removal; fine on the draw."},
+{"case": "R001C250", "answer": {"action": "keep"}, "reason": "Two lands, Freebooter and two Pursuits are a fine grindy start against control; Smaug and Saga give threats outside fragile creatures."},
+{"case": "R001C251", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Three lands with Sackville and Dirge is keepable at six; a second Torch has few targets against Excruciator."},
+{"case": "R001C252", "answer": {"action": "mulligan"}, "reason": "Five lands with only two spells and no fodder is a flood the guide says to mulligan."},
+{"case": "R001C253", "answer": {"action": "keep"}, "reason": "Starting Town casts a turn-1 Pollinator for fixing, with a second Pollinator, Sackville, Stir Up and Dirge; on the draw this is enough."}
+]

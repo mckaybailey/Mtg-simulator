@@ -1,0 +1,3 @@
+[{"case": "R001C161", "answer": {"action": "keep", "bottom": ["Sunderflock"]}, "reason": "Two lands on the draw with two Burst Lightning for their early creatures plus Snare and Winternight; Sunderflock is the least useful card without an Elemental."},
+{"case": "R001C162", "answer": {"action": "keep"}, "reason": "Two lands with Opt and two Sleight of Hand on the draw, plus removal and a Crab, is the guide's standard keep."},
+{"case": "R001C163", "answer": {"action": "mulligan"}, "reason": "Both lands are Riverpyre Verge, which make no blue without an Island or Mountain, so Opt, Snare and Critique are stuck and only about half the time does a blue land arrive in time."}]

@@ -1,0 +1,10 @@
+[
+{"case": "R001C486", "answer": {"action": "keep", "bottom": ["Moseo, Vein's New Dean"]}, "reason": "Two dual-colour lands on the draw with Amalia, Confidant and Haliya; the second Moseo is the extra legend."},
+{"case": "R001C487", "answer": {"action": "keep", "bottom": ["Starting Town"]}, "reason": "Three lands with both colours plus Sanctifier, Cleric and Moseo is a fine six; the second Starting Town is surplus."},
+{"case": "R001C488", "answer": {"action": "keep"}, "reason": "On the draw, two lands with three one- and two-drops (Aunt May, Liliana, Confidant) is a keep per the guide."},
+{"case": "R001C489", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Aunt May", "timing": "before", "target": null}]}, "reason": "Courtyard is untapped only early, so it gets Aunt May out as the first enabler; Starting Town follows next turn for Convocation."},
+{"case": "R001C490", "answer": {"action": "keep"}, "reason": "Starting Town makes any colour and the hand is full of one- and two-drop enablers and payoffs; a two-lander is cheap enough on the play."},
+{"case": "R001C491", "answer": {"action": "keep"}, "reason": "Shrine enables Dalkovan untapped; Sanctifier or Liliana on turn 1 and Amalia on turn 2 is the ideal start, with Haliya warp as a cheap follow-up."},
+{"case": "R001C492", "answer": {"action": "keep", "bottom": ["Deep-Cavern Bat"]}, "reason": "Three lands with both colours plus Sanctifier, Haliya and Convocation for the long game; the Bat is the least needed card."},
+{"case": "R001C493", "answer": {"action": "keep", "bottom": ["Godless Shrine"]}, "reason": "Five lands and three good spells; bottoming a land leaves four, with Bat, Haliya and Convocation as a solid grinding six."}
+]

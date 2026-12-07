@@ -1,0 +1,12 @@
+[
+{"case": "R001C065", "answer": {"action": "keep"}, "reason": "Two lands with both colors plus two-mana spells (Charm, Betrayal) and Excruciator with Cryomancer as outlet; guide allows it."},
+{"case": "R001C066", "answer": {"action": "keep"}, "reason": "On the draw, two dual-colored lands with Duress, Hex and Charm: cheap interaction against a creature deck."},
+{"case": "R001C067", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Nothing to target yet; play the tapped Reef now so Shipwreck Marsh enters untapped next turn for Winternight Stories, keeping Grave flexible."},
+{"case": "R001C068", "answer": {"action": "keep"}, "reason": "Two lands making both colors with Duress, Hex and evokable Deceits plus Spider-Man to copy Deceit."},
+{"case": "R001C069", "answer": {"action": "keep"}, "reason": "Two lands with both colors and cheap interaction (Charm, Betrayal, Day of Black Sun) plus the combo piece."},
+{"case": "R001C070", "answer": {"action": "keep"}, "reason": "On the draw with two Watery Graves, Hex and Triumph for early creatures and Cryomancer/Spider-Man to follow."},
+{"case": "R001C071", "answer": {"action": "keep"}, "reason": "Two lands, Duress and evoke Deceit for early disruption, Spider-Man to copy Deceit; on guide's keep line."},
+{"case": "R001C072", "answer": {"action": "keep"}, "reason": "Five lands with both colors, Triumph and Emeritus on the draw; flood-prone but functional, better than six."},
+{"case": "R001C073", "answer": {"action": "keep", "bottom": ["Emeritus of Ideation"]}, "reason": "Going to five is worse; two lands with Winternight and Betrayal on the draw, bottom the five-drop."},
+{"case": "R001C074", "answer": {"action": "mulligan"}, "reason": "Five lands with no interaction against a fast sacrifice deck; only Winternight and a five-drop."}
+]

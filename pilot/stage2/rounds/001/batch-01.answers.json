@@ -1,0 +1,12 @@
+[
+{"case": "R001C001", "answer": {"action": "keep"}, "reason": "Two lands on the play with Sawblades, Synthesizer, Snare and Starcage: a 2-drop and 3-drops, keepable per guide."},
+{"case": "R001C002", "answer": {"action": "keep"}, "reason": "Two lands plus Mind Stone, a turn-2 play and plenty of removal including Starcage against a deck of cheap creatures."},
+{"case": "R001C003", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Erode early, Synthesizer and two Starcages that wreck Jund's cheap board."},
+{"case": "R001C004", "answer": {"action": "mulligan"}, "reason": "Two lands, no play before turn 3 and top-heavy with two Battlefronts and Auracite; guide says mulligan."},
+{"case": "R001C005", "answer": {"action": "keep", "bottom": ["Cryogen Relic"]}, "reason": "Three lands plus Mind Stone with Synthesizer and Snare; Relic is the least important card."},
+{"case": "R001C006", "answer": {"action": "keep", "bottom": ["Meticulous Archive"]}, "reason": "Three lands with Relic, Starcage and Battlefront is a solid six; the tapped extra land is spare."},
+{"case": "R001C007", "answer": {"action": "keep"}, "reason": "Two lands plus Mind Stone and Relic for early plays and card draw; Battlefronts power up once lands arrive."},
+{"case": "R001C008", "answer": {"action": "keep", "bottom": ["Meticulous Archive"]}, "reason": "Flooded but going to five is worse; keep four lands with Snare and Fire Crystal and draw into spells."},
+{"case": "R001C009", "answer": {"action": "keep"}, "reason": "Two lands plus Irencrag with Relic, Synthesizer, Starcage and Bay: smooth curve."},
+{"case": "R001C010", "answer": {"action": "keep", "bottom": ["White Auracite"]}, "reason": "Two lands with Relic and three 3-drops; bottom the four-mana Auracite."}
+]

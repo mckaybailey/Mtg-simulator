@@ -1,0 +1,11 @@
+[
+{"case": "R001C466", "answer": {"action": "keep"}, "reason": "Two lands on the play with a cheap curve of Chocobo, Cultivator, Curator, Hydra and Explorer is a guide keep."},
+{"case": "R001C467", "answer": {"action": "keep", "bottom": ["Sapling Nursery"]}, "reason": "Three lands with Cultivator and Hydra is a fine six; the second Nursery is the guide's bottom."},
+{"case": "R001C468", "answer": {"action": "keep"}, "reason": "Five lands with Elves and Nursery is within the guide's keep range; Nursery and Ba Sing Se grind Jund."},
+{"case": "R001C469", "answer": {"action": "mulligan"}, "reason": "One land (a fetch) with no mana creature is unkeepable even at six."},
+{"case": "R001C470", "answer": {"land": "Ba Sing Se", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": null}]}, "reason": "Ba Sing Se enters untapped with a Forest out; Ascension ramps, makes a hasty 2/2 attacker and saves Elven Passage for when Hydra is out."},
+{"case": "R001C471", "answer": {"action": "keep"}, "reason": "Two Forests, Elves, Cultivator, Curator and Ascension is a strong curve on the play."},
+{"case": "R001C472", "answer": {"action": "keep"}, "reason": "Two lands plus two Elves on the draw with Cultivator, Curator and Ascension is a good keep."},
+{"case": "R001C473", "answer": {"action": "keep", "bottom": ["Pit of Offerings"]}, "reason": "Three lands with Chocobos and Hydra is a fine six; the tapped Pit is the least useful card."},
+{"case": "R001C475", "answer": {"action": "keep", "bottom": ["Sapling Nursery"]}, "reason": "Three lands with Elves and Hydra keeps; Nursery is too expensive with few Forests in this hand."}
+]

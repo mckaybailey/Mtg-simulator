@@ -1,0 +1,12 @@
+[
+{"case": "R001C334", "answer": {"action": "keep"}, "reason": "Two lands plus Llanowar Elves and Pollinator as mana; Starting Town and Pollinator cover black, removal and Dirge give play."},
+{"case": "R001C335", "answer": {"action": "keep", "bottom": ["Smaug the Magnificent"]}, "reason": "Four lands with Biotech and Pollinator (which makes red); Smaug is the least useful card here and the guide says bottom it first."},
+{"case": "R001C336", "answer": {"action": "mulligan"}, "reason": "One-lander with only a Swamp that cannot cast the green Pollinators; the guide says to mulligan these."},
+{"case": "R001C337", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two lands that make B and R/G, two Zealots as early plays; a third Dirge is redundant."},
+{"case": "R001C338", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Stomping Ground untapped gives G and enables Verge's R; Biotech on turn 2 is the key engine and makes a Lander."},
+{"case": "R001C339", "answer": {"action": "keep", "bottom": ["Umbral Collar Zealot"]}, "reason": "Two lands covering all colours with Pollinator, Pursuit and Torch; a second Zealot is the most redundant card."},
+{"case": "R001C340", "answer": {"action": "mulligan"}, "reason": "Zero lands; unkeepable."},
+{"case": "R001C341", "answer": {"action": "keep", "bottom": ["Smaug the Magnificent"]}, "reason": "Two lands with Biotech, Sackville, Zealot and Dirge is a strong curve; Smaug is the clunkiest card."},
+{"case": "R001C342", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator for red; Pursuit and Dirge make a fine slower hand against a slower Reanimator deck."},
+{"case": "R001C343", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit is the best two-mana play against a slow deck, starts making Clues; Blood Crypt untapped keeps B and R for Misty Mountains next turn."}
+]

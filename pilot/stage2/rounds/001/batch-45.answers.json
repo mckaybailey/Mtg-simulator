@@ -1,0 +1,12 @@
+[
+{"case": "R001C384", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator fixing, one-drop fodder, Biotech engine and Torch: a functional curve."},
+{"case": "R001C385", "answer": {"action": "keep", "bottom": ["Requiting Hex"]}, "reason": "Three lands, two one-drops and Pursuit; Hex has almost no targets against Spellementals' big creatures."},
+{"case": "R001C386", "answer": {"action": "keep"}, "reason": "Two lands on the play with Sackville, Saga and Torch castable off Blood Crypts; green for Biotech/Pollinator likely arrives (15 sources) against a slow deck."},
+{"case": "R001C387", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two lands plus Elves and Pollinator for mana and Biotech engine; second Dirge is the most redundant card."},
+{"case": "R001C388", "answer": {"action": "keep"}, "reason": "Two dual lands, Pollinator, two Freebooters, Zealot and Torch: cheap fodder and outlet, good curve on the draw."},
+{"case": "R001C389", "answer": {"action": "keep"}, "reason": "Two lands with all colours, Pollinator, Biotech, Zealot, Saga and Dirge: a strong engine hand."},
+{"case": "R001C390", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh now, Freebooter as ideal fodder for a turn-two Sackville (draw plus Treasure)."},
+{"case": "R001C391", "answer": {"action": "mulligan"}, "reason": "One-lander on six; the guide says mulligan one-land hands, especially against aggro."},
+{"case": "R001C392", "answer": {"action": "keep"}, "reason": "Two black lands, cheap interaction in Hex and Stir Up for their two-drops, plus Sackville and Pursuit; Pollinator castable once a green source arrives."},
+{"case": "R001C393", "answer": {"action": "keep"}, "reason": "Two lands on the play, Pollinator fixes black for Zealot, two Biotech blockers and Torch against aggro."}
+]

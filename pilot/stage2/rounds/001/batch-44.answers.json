@@ -1,0 +1,12 @@
+[
+{"case": "R001C374", "answer": {"action": "mulligan"}, "reason": "One-lander; the guide says to mulligan one-landers even at six."},
+{"case": "R001C375", "answer": {"action": "keep", "bottom": ["Requiting Hex"]}, "reason": "Three lands with fodder, Sackville and Torch; Hex has almost no targets against Spellementals' expensive creatures."},
+{"case": "R001C376", "answer": {"action": "keep"}, "reason": "Two lands with both red and green, Pollinator for mana and fodder, and three Biotech engines."},
+{"case": "R001C377", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Three lands, Elves, Pursuit and Dirge make a grindy hand; Torch is weak against 5/5 Crabs."},
+{"case": "R001C378", "answer": {"land": "Starting Town", "cast": []}, "reason": "Starting Town enters untapped only early, so play it now; there is no one-drop to cast."},
+{"case": "R001C379", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Three lands covering all colours plus Pollinator, Biotech and Zealot; Dirge is the least needed card early."},
+{"case": "R001C380", "answer": {"action": "keep"}, "reason": "Two lands plus Pollinator as mana, with cheap engine pieces and Smaug on the draw."},
+{"case": "R001C381", "answer": {"action": "keep"}, "reason": "Two black lands and a cheap curve of Freebooter, Zealot and Sackvilles; Dirge for later."},
+{"case": "R001C382", "answer": {"action": "keep"}, "reason": "Two lands, Pollinator for extra mana, Freebooter fodder and two Sackvilles: a cheap functional curve."},
+{"case": "R001C383", "answer": {"land": "Swamp", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Use the Swamp for a turn-one Freebooter and save Starting Town and Blood Crypt for the next turns."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R001C264", "answer": {"action": "keep", "bottom": ["Requiting Hex"]}, "reason": "Two lands plus Pollinator for black and real threats is a fine six; Hex has almost no targets against Excruciator's big creatures."},
+{"case": "R001C265", "answer": {"action": "keep"}, "reason": "Two lands plus Elves, a turn-2 Biotech and Saga/Pursuit to follow; black will come from draws."},
+{"case": "R001C266", "answer": {"action": "mulligan"}, "reason": "Zero lands; unkeepable even at six."},
+{"case": "R001C267", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Sackville eats the Treasure to drain 1, draw a card and make a new Treasure, saving Zealots for next turn."},
+{"case": "R001C268", "answer": {"action": "keep", "bottom": ["Starting Town"]}, "reason": "Four lands with Saga and Sackville is a slow but functional six against a slow control deck; ditch the extra land."},
+{"case": "R001C269", "answer": {"action": "keep"}, "reason": "Two black-green lands on the play with Pursuit and Dirge is fine against a slow control deck, per the guide."},
+{"case": "R001C270", "answer": {"action": "keep"}, "reason": "Two lands plus two Pollinators fix all colours; Biotech, Zealot and Dirge give a full curve."},
+{"case": "R001C271", "answer": {"action": "keep"}, "reason": "Two black-red lands, Zealot, Torch and Dirges; Biotech needs a green but the hand functions."},
+{"case": "R001C272", "answer": {"action": "keep"}, "reason": "Two Starting Towns make any colour; Freebooters, Biotech, Pursuit and Dirge are a strong curve."},
+{"case": "R001C273", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped Marsh for a turn-1 Freebooter, then a shockland for Biotech next turn."}
+]

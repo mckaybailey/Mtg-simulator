@@ -1,0 +1,6 @@
+[
+{"case": "R001C032", "answer": {"action": "keep", "bottom": ["Practiced Offense"]}, "reason": "Two lands with Pixie, Sage and Shepherd is a fine six; the second Practiced Offense is the weakest card."},
+{"case": "R001C033", "answer": {"action": "keep"}, "reason": "Two lands with turn-one Momo, both colours, and Shepherd/Riddler warps to follow; good keep on the play."},
+{"case": "R001C034", "answer": {"action": "keep"}, "reason": "Two dual-colour lands with the Riddler warp plus Daydream plan and Scholars; a solid keep."},
+{"case": "R001C035", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Springleaf Drum", "timing": "before", "target": null}]}, "reason": "Play Fountain tapped for free since only one mana is needed for Drum, attack with Momo, and save Seam Rip for Biotech Specialist, Zealot or Sackville rather than a Pollinator."}
+]

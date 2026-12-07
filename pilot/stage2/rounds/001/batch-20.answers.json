@@ -1,0 +1,8 @@
+[
+{"case": "R001C145", "answer": {"action": "mulligan"}, "reason": "Five lands, one cantrip and only Hearth Elemental: no early creature, the guide says mulligan hands relying on Hearth."},
+{"case": "R001C146", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}]}, "reason": "Canal untapped in the first three drops, deploy the one-drop threat; keep shocklands for later."},
+{"case": "R001C147", "answer": {"action": "mulligan"}, "reason": "Six lands with Opt and Secret Identity and no creature: a flood hand the guide says to mulligan."},
+{"case": "R001C148", "answer": {"land": "Island", "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}]}, "reason": "Don't lead with Verge; Island casts Otter now and turns on Verge later, Mountain next for red."},
+{"case": "R001C149", "answer": {"land": "Island", "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}, {"card": "Pompous Battlemage", "timing": "before", "target": null}]}, "reason": "Two prowess bodies on an empty board; next turn Slickshot plus a spell makes them all grow. Keep Great Hall for later."},
+{"case": "R001C150", "answer": {"action": "keep", "bottom": ["Wild Ride"]}, "reason": "Two lands of both colors with three cantrips to dig for threats beats going to five; Wild Ride has no early creature to use it."}
+]

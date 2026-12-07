@@ -1,0 +1,9 @@
+[
+{"case": "R001C128", "answer": {"action": "keep"}, "reason": "Two lands covering U/B/R with Ashling enabler, Deceit to bin, Regrets payoff and Triumph removal; fits the guide's keep."},
+{"case": "R001C129", "answer": {"action": "mulligan"}, "reason": "Five lands and only Cryomancer plus Deceit; guide says mulligan five-plus landers, too little action against Jund's wide board."},
+{"case": "R001C130", "answer": {"action": "keep", "bottom": ["Blazemire Verge"]}, "reason": "Three lands with Cryomancer enabler, Ajani to bin or hardcast, Spider-Man payoff; the second Verge is the most redundant card."},
+{"case": "R001C131", "answer": {"action": "mulligan"}, "reason": "Two lands with three six-mana Ajanis and no enabler; guide says mulligan six-drops without an enabler."},
+{"case": "R001C132", "answer": {"action": "mulligan"}, "reason": "Two lands with no black source for Regrets or Overlord and a top-heavy hand; too slow and colour-screwed."},
+{"case": "R001C133", "answer": {"action": "mulligan"}, "reason": "Two Verges that only make B and R on their own, no blue for Cryomancer/Spider-Man, and a hand of expensive spells on the play."},
+{"case": "R001C134", "answer": {"action": "keep"}, "reason": "Two lands giving U and B, Hex for early Jund threats, Cryomancer enabler binning Ajani/Deceit, Spider-Man payoff; acceptable two-lander."}
+]

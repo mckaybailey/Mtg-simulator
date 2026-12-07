@@ -1,0 +1,12 @@
+[
+{"case": "R001C494", "answer": {"land": "Mountain", "cast": [{"card": "Fireglass Mentor", "timing": "before", "target": null}]}, "reason": "No damage this turn so Gecko gives no mana; Mentor is the best two-drop, Mountain avoids life loss and Starting Town stays untapped next turn for Ingris."},
+{"case": "R001C495", "answer": {"action": "keep"}, "reason": "Two lands with both colours and four two-drops; a fast curve is worth the slight land risk."},
+{"case": "R001C496", "answer": {"action": "keep", "bottom": ["Valley Flamecaller"]}, "reason": "Three lands, two Vinelashers and Master on the draw is a strong curve; Flamecaller is the least needed card."},
+{"case": "R001C497", "answer": {"action": "mulligan"}, "reason": "Six lands and only one creature; the guide says mulligan five or more lands."},
+{"case": "R001C498", "answer": {"land": "Rockface Village", "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}]}, "reason": "Master first so Hired Claw's attack ping pumps it to 2/2 to beat Pollinator; save Blood Crypt to enter untapped for Warlock next turn. Attack with Hired Claw."},
+{"case": "R001C499", "answer": {"action": "mulligan"}, "reason": "Two lands that cannot make red for spells (Verge needs a Mountain), only one cheap creature; Charm and Vitriol are uncastable."},
+{"case": "R001C500", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "One-drop on turn one so later land drops ping and enable Gecko; Swamp costs no life."},
+{"case": "R001C501", "answer": {"action": "keep"}, "reason": "Two lands with both colours, two Hired Claws, Gecko and Warlock: a good aggressive curve."},
+{"case": "R001C502", "answer": {"action": "keep"}, "reason": "Two lands including Starting Town for any colour, two one-drops plus Warlock and burn."},
+{"case": "R001C503", "answer": {"action": "mulligan"}, "reason": "One creature and four burn spells; Cavern makes coloured mana only for Lizards so the Charms are hard to cast."}
+]

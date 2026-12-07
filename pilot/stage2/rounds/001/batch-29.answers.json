@@ -1,0 +1,12 @@
+[
+{"case": "R001C224", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit"]}, "reason": "Two lands plus two Pollinators for mana, Freebooter and Biotech for an early curve; Pursuit is the slowest card against an aggressive dragon deck."},
+{"case": "R001C225", "answer": {"action": "keep"}, "reason": "Two lands with black and red, Pollinator for mana, two Torches for their early creatures and Conqueror; a fine seven."},
+{"case": "R001C226", "answer": {"action": "keep"}, "reason": "Two dual lands, fodder, Biotech, Zealot and two removal spells: an ideal curve and interaction."},
+{"case": "R001C227", "answer": {"action": "keep", "bottom": ["Greedy Freebooter"]}, "reason": "Two lands plus Elves and Pollinator, which fixes black for Sackville and Stir Up; going to five is worse."},
+{"case": "R001C228", "answer": {"action": "keep"}, "reason": "Two lands in all three colours, one-drop, two Zealots, Pursuit and Torch: a good curve on the play."},
+{"case": "R001C229", "answer": {"action": "keep"}, "reason": "Two lands that cover every colour, Freebooters into Sackville and Biotech, plus Torch: strong keep."},
+{"case": "R001C230", "answer": {"action": "keep"}, "reason": "Two lands and Biotech on turn 2; black is missing but the deck has many black sources, and a mulligan is worse."},
+{"case": "R001C231", "answer": {"action": "keep", "bottom": ["Lively Dirge"]}, "reason": "Two black lands, one-drops and two Zealots give a cheap curve; Dirge is the slowest card."},
+{"case": "R001C232", "answer": {"action": "keep", "bottom": ["Starting Town"]}, "reason": "Three duals cover every colour for Biotech, Zealot and Torch; the fourth land is the spare."},
+{"case": "R001C233", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit"]}, "reason": "Three lands, Pollinator and two removal spells for their dragons; Pursuit is slowest against an aggressive deck."}
+]

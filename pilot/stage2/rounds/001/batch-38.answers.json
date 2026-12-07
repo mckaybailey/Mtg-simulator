@@ -1,0 +1,12 @@
+[
+{"case": "R001C314", "answer": {"action": "keep"}, "reason": "Two lands with Starting Town fixing, a one-drop, Zealot and two Pursuits; a slower Pursuit hand is fine against control."},
+{"case": "R001C315", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Marsh G plus Town R casts Biotech, the engine piece, and its Lander adds fodder."},
+{"case": "R001C316", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Attack with Freebooter into an empty, tapped-out board, then Sackville sacrificing Freebooter for a card and two Treasures."},
+{"case": "R001C317", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Verge R plus Marsh G casts Biotech with no life paid; Freebooter can attack the empty board."},
+{"case": "R001C318", "answer": {"action": "keep", "bottom": ["Torch the Tower"]}, "reason": "Three lands with both engine pieces and Pursuit for grinding Golgari; Torch is the least needed."},
+{"case": "R001C319", "answer": {"action": "keep", "bottom": ["Smaug the Magnificent"]}, "reason": "Two lands plus Pollinator, two Biotechs and Torch; the guide says bottom Smaug first."},
+{"case": "R001C320", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Sackville from lands, sacrificing the Treasure for a card, a new Treasure and a drain; the new Treasure casts Pollinator to fix mana."},
+{"case": "R001C321", "answer": {"action": "keep"}, "reason": "Two lands plus two Pollinators for mana, with Sackville, Pursuit and Dirge; a workable grindy hand."},
+{"case": "R001C322", "answer": {"action": "keep"}, "reason": "Two lands, two Pollinators for mana and a cheap curve of fodder, Sackville and Zealot."},
+{"case": "R001C323", "answer": {"action": "mulligan"}, "reason": "Zero lands; unkeepable."}
+]
