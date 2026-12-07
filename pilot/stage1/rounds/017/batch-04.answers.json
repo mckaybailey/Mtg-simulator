@@ -1,0 +1,1 @@
+[{"case": "R017C013", "answer": {"attackers": [{"id": 100, "target": "opponent"}, {"id": 118, "target": "opponent"}, {"id": 122, "target": "opponent"}]}, "reason": "Opponent at 7 with 8 power attacking forces blocks; Miner can't block and recurs, Prowler pumps to 4/4 to win combat, our 18 life makes the crack-back harmless."}]

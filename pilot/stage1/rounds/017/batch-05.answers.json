@@ -1,0 +1,7 @@
+[
+{"case": "R017C014", "answer": {"attackers": [{"id": 96, "target": "opponent"}, {"id": 105, "target": "opponent"}]}, "reason": "Fliers can't be blocked by Biotech Specialist; keep Pest and Liliana home rather than trade into the 1/3."},
+{"case": "R017C015", "answer": {"attackers": [{"id": 40, "target": "opponent"}]}, "reason": "Haliya either deals 3 or kills the blocking 1/3 Biotech Specialist; opponent has no cards, Sanctifier stays home."},
+{"case": "R017C016", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 96, "target": "opponent"}, {"id": 117, "target": "opponent"}, {"id": 100, "target": "opponent"}]}, "reason": "Opponent at 5 with two blockers: unblockable lifelink Bat plus Cleric drain and unblocked ground attackers threaten lethal, and we are at 28."},
+{"case": "R017C017", "answer": {"land": null, "cast": [{"card": "Aunt May", "timing": "before", "target": null}, {"card": "Case of the Uneaten Feast", "timing": "before", "target": null}]}, "reason": "Opponent at 1: Aunt May entering triggers Sanctifier and Liliana life gain, Starscape Cleric drains for the win; attack anyway if needed."},
+{"case": "R017C018", "answer": {"attackers": []}, "reason": "Four untapped blockers against a 1/2 and a 1/1; attacking only loses creatures."}
+]

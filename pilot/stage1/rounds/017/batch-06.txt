@@ -1,0 +1,344 @@
+YOUR DECK'S GUIDE (Rakdos Lizards)
+
+# Rakdos Lizards: pilot guide
+
+## Sources
+
+Read in full (4 Dec 2026): [1]–[7]. [1]'s decklist and per-matchup IN/OUT lists are images that did not load, so only its text is used. [3] is the Bloomburrow-era guide to the same core. Known only from search summaries: [8]–[10] (scryfall.com is outside the allowed network, mtgtheory.substack.com did not resolve, mtgdecks.net refuses automated requests). No source gives mulligan rules or covers all 17 of these matchups, so those parts lean on the list and card text [list].
+
+1. Romeu, "Standard: Stingerquill Lizards – Deck Tech and Sideboard Guide", Cardsrealm, 8 Oct 2026, mtg.cardsrealm.com/en-us/articles/standard-stingerquill-lizards-deck-tech-and-sideboard-guide
+2. Zachary Fink, "Extremely aggressive MTG Reality Fracture cards revive dead Standard typal deck", MTG Rocks, 2 Oct 2026, mtgrocks.com/extremely-aggressive-mtg-reality-fracture-cards-revive-dead-standard-typal-deck
+3. Romeu, "Standard: Rakdos Lizards – Deck Tech & Sideboard Guide", Cardsrealm, 2 Sep 2024, mtg.cardsrealm.com/it-it/articles/standard-rakdos-lizards-deck-tech-sideboard-guide
+4. A.L. Walser, "Reality Fracture Reshapes and Revives The Dying Standard Meta" (Rakdos Ingris list), Draftsim, 6 Oct 2026, draftsim.com/mtg-standard-meta-report-10-6-26/
+5. Pedro Furtado, "Reality Fracture Standard cards", Draftsim, 29 Sep 2026, draftsim.com/mtg-reality-fracture-standard-cards/
+6. Romeu, "Standard: Reality Fracture Highlights", Cardsrealm, 25 Sep 2026, mtg.cardsrealm.com/en-us/articles/standard-reality-fracture-highlights
+7. MTGGoldfish, Rakdos Lizards archetype page: "Rakdos Aggro by EddieWong", 19th (11-4) at Magic Spotlight: Fracture, 31 Oct 2026, with sideboard and recent results, mtggoldfish.com/archetype/28109
+8. Scryfall, Gev, Scaled Scorch rulings, scryfall.com/card/blb/214 (summary only)
+9. MTG Theory, "Mythic in two days with Rakdos Lizards", mtgtheory.substack.com (summary only)
+10. Moxfield, Rakdos Lizards primer, and MTGDecks, "Mastering Rakdos Lizards Aggro" (summaries only, older Standard)
+
+## Game plan
+
+You are the aggro deck. Go wide with cheap Lizards and deal damage every turn. The damage itself powers the payoffs: Gev's counters, Gecko's mana, Hired Claw's growth, Fireglass Mentor's cards, the Warlock's discard [1][3]. Treat every point of damage as valuable, because a single ping turns on the post-combat triggers [3]. Opponents must either trade bigger blockers with small creatures or lose a lot of life [2].
+
+Turns 1–3 decide the game: an enabler, then damage plus a payoff, so that later creatures enter bigger or bring a card [1][2]. From turn 4, Ingris turns every attacker into a ping, and the burn (Burst Lightning, Stingerquill Charm, Stinging Vitriol) is reach to finish or break a stall [2][4]. The deck needs a critical mass of creatures: cheap sweepers and removal-heavy decks are its problem [2].
+
+## Key cards and interactions
+
+- **Gev, Scaled Scorch** is the lord and main payoff [1][3]. Its cast trigger resolves before the Lizard spell, so the Lizard enters with a counter [2][8]. Creatures entering with Gev get none [list].
+- **Sequence enablers first, then rewards** [1]. Play the land before casting so Vinelasher pings. Cast Flamecache Gecko after damage: its {B}{R} works as a free spell, so you can cast another threat the same turn [1][3]. Cast Thought-Stalker Warlock after damage so you choose the discard (Thoughtseize on a menace body) [3]. Mentor needs damage before your second main phase [2].
+- **Master of Barbs** is the best Reality Fracture addition [1]: each separate noncombat damage event gives the team +1/+0 [2]. Hired Claw's and Ingris's attack pings resolve before blockers, so the pump is already on when the opponent blocks [list].
+- **Ingris Stingerquill** is not a Lizard (Cavern's coloured mana and Gev's trigger ignore it), but on a wide board with Master it snowballs [1][4]. Each attack trigger counts separately [4]. Its {4} (a Cadet and team haste) builds an army in a stall [4]. At 1/4 it survives unkicked Burst Lightning and is out of Seam Rip's range [2].
+- **Valley Flamecaller** adds 1 to each damage event from a Lizard, Ingris pings included [2][list].
+- **Hired Claw**'s {1}{R} counter is a key use of early mana and lets it survive small burn [3].
+- **Stingerquill Charm** is a stronger Lightning Strike: removal or a hasty token to attack with [1]. Its deathtouch-and-first-strike mode wins a combat [list].
+- **Stinging Vitriol** is discard that also burns, so it is never dead late [5][6].
+- **Cavern of Souls** naming Lizard protects against No More Lies [3]. Rockface Village's {R} casts only creatures [list].
+
+## Mulligan
+
+- **Keep seven:** 2–3 lands with both colours by turn 2 and at least two one- or two-drops. One land plus three one-drops is a keep only on the draw.
+- **Mulligan:** no play before turn 3, five or more lands, or burn with no creatures. The deck does not win from behind slowly [2].
+- **Six:** keep two lands and two cheap creatures. Bottom extra lands, then a third burn spell, then Ingris or Flamecaller before Gev or Master.
+
+## Matchups
+
+- **Azorius Artifacts:** Beatdown. Pinnacle Starcage exiles every creature of mana value 2 or less, so hold Warlock and Ingris back. Torpor Orb stops Gecko, Warlock and offspring triggers [list]. Duress comes in [1].
+- **Azorius Control:** Go wide early with Cavern up, and take Day of Judgment with Warlock or Vitriol. Duress comes in [1][3].
+- **Azorius Momo:** A race. Burn Momo and Sage of the Skies before lifelink takes over [list].
+- **Boros Dragons:** Master's pings make their big blockers vulnerable [2]. Charm Clarion Conqueror (it stops Hired Claw, Gecko and Ingris abilities); Voice of Victory stops your instants on their turn. Bitter Triumph comes in [1][list].
+- **Boros Dwarves:** A race. Kill equipped creatures on sight. Requiting Hex comes in [1].
+- **Dimir Excruciator:** Beatdown. Discard Doomsday Excruciator or Deceit; Day of Black Sun punishes overextending. Strategic Betrayal comes in [1][list].
+- **Dimir Midrange:** Burn Kaito on your turn, when he is a planeswalker. Floodpits Drowner and Requiting Hex trade with your two-drops. Bitter Triumph comes in [1][list].
+- **Dimir Uldaros:** Beatdown. Cryomancer stuns attackers; take Uldaros Theorix or Deceit with discard [list].
+- **Four-Color Control:** Beatdown. Inevitable Defeat and Lightning Helix gain life, so count burn. Cavern beats No More Lies [3]. Duress comes in [1].
+- **Golgari Midrange:** Witherbloom Charm and Requiting Hex kill two-drops; Vraska is a 4/4 deathtouch wall. Shoot the Sheriff hits only Master and Ingris (the rest are outlaws). Strategic Betrayal comes in [1][list].
+- **Grixis Reanimator:** Beatdown. Burn Ashling; Strategic Betrayal exiles their creature and graveyard [1][list].
+- **Izzet Prowess:** A race. Kill Slickshot Show-Off and Elusive Otter on sight; Ingris walls small fliers. Requiting Hex comes in [1][list].
+- **Izzet Spellementals:** Beatdown. Sunderflock bounces your board, so keep a Charm for a hasty Cadet. Prismari Charm kills X/1s. Bitter Triumph and Strategic Betrayal come in [1][list].
+- **Jund Sacrifice:** Torch the Tower exiles and Umbral Collar Zealot blocks well; burn Biotech Specialist [list].
+- **Mono-Black Aggro:** A race. Forsaken Miner cannot block; Dissection Practice kills X/1s; Shoot the Sheriff hits only Master and Ingris [list].
+- **Mono-Green Landfall:** Favourable: little removal, and Charm gets through four-toughness creatures like Icetill Explorer [2]. Kill Mossborn Hydra early; Bitter Triumph and Requiting Hex come in [1].
+- **Orzhov Lifegain:** Beatdown. Burn Hinterland Sanctifier and Haliya; Requiting Hex comes in [1]. Amalia's ward costs 3 life [list].
+
+## Play tips
+
+- Deal damage first, then cast payoffs [1][3].
+- Count Master triggers before attacking: a 3/3 is no wall after three pings [2][list].
+- Spend spare early mana on Hired Claw's counter [3], or on Gecko's rummage.
+- Hold burn for reach; spend it early only on creatures that stop your attacks [2].
+- Don't overcommit into a sweeper or Starcage [2].
+- Starting Town and Multiversal Passage cost life; against aggro, use basics when you can [list].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Burst Lightning {R} — Instant
+Kicker {4} (You may pay an additional {4} as you cast this spell.)
+Burst Lightning deals 2 damage to any target. If this spell was kicked, it deals 4 damage instead.
+
+Cavern of Souls — Land
+As Cavern of Souls enters, choose a creature type.
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+
+Clue Token — token Artifact Clue
+{2}, Sacrifice this token: Draw a card.
+
+Fireglass Mentor {B}{R} — Creature — Lizard Warlock 2/1
+At the beginning of your second main phase, if an opponent lost life this turn, exile the top two cards of your library. Choose one of them. Until end of turn, you may play that card.
+
+Flamecache Gecko {1}{R} — Creature — Lizard Warlock 2/2
+When Flamecache Gecko enters, if an opponent lost life this turn, add {B}{R}.
+{1}{R}, Discard a card: Draw a card.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Gev, Scaled Scorch {B}{R} — Legendary Creature — Lizard Mercenary 3/2
+Ward—Pay 2 life.
+Other creatures you control enter with an additional +1/+1 counter on them for each opponent who lost life this turn.
+Whenever you cast a Lizard spell, Gev, Scaled Scorch deals 1 damage to target opponent.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Hired Claw {R} — Creature — Lizard Mercenary 1/2
+Whenever you attack with one or more Lizards, Hired Claw deals 1 damage to target opponent.
+{1}{R}: Put a +1/+1 counter on Hired Claw. Activate only if an opponent lost life this turn and only once each turn.
+
+Ingris Stingerquill {B}{R}{R} — Legendary Creature — Elder Sphinx 1/4
+Flying
+Whenever a creature you control attacks, that creature deals 1 damage to each opponent.
+{4}: Create a 2/2 colorless Wizard Soldier creature token named Cadet. Then creatures you control gain haste until end of turn.
+
+Iridescent Vinelasher {B} — Creature — Lizard Assassin 1/2
+Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)
+Landfall — Whenever a land you control enters, this creature deals 1 damage to target opponent.
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Master of Barbs {1}{R} — Creature — Lizard Bard 2/1
+Menace
+Whenever one or more opponents are dealt noncombat damage, creatures you control get +1/+0 until end of turn.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Multiversal Passage — Land
+As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+This land is the chosen type.
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Rockface Village — Land
+{T}: Add {C}.
+{T}: Add {R}. Spend this mana only to cast a creature spell.
+{R}, {T}: Target Lizard, Mouse, Otter, or Raccoon you control gets +1/+0 and gains haste until end of turn. Activate only as a sorcery.
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stingerquill Charm {B}{R} — Instant
+Choose one —
+• Stingerquill Charm deals 3 damage to any target.
+• Target creature gains first strike and deathtouch until end of turn.
+• Create a 2/2 colorless Wizard Soldier creature token named Cadet. It gains haste until end of turn.
+
+Stinging Vitriol {B}{R} — Sorcery
+Stinging Vitriol deals 2 damage to target opponent. That player reveals their hand. You choose a nonland card from it. They discard that card.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Thought-Stalker Warlock {2}{B} — Creature — Lizard Warlock 2/2
+Menace (This creature can't be blocked except by two or more creatures.)
+When Thought-Stalker Warlock enters, choose target opponent. If they lost life this turn, they reveal their hand, you choose a nonland card from it, and they discard that card. Otherwise, they discard a card.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Treasure Token — token Artifact Treasure
+{T}, Sacrifice this token: Add one mana of any color.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Valley Flamecaller {2}{R} — Creature — Lizard Warlock 3/3
+If a Lizard, Mouse, Otter, or Raccoon you control would deal damage to a permanent or player, it deals that much damage plus 1 instead.
+
+
+CASES
+
+=== CASE R017C019 ===
+You are playing Rakdos Lizards against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Blazemire Verge, 4 Blood Crypt, 3 Burst Lightning, 2 Cavern of Souls, 2 Fireglass Mentor, 4 Flamecache Gecko, 3 Gev, Scaled Scorch, 4 Hired Claw, 3 Ingris Stingerquill, 4 Iridescent Vinelasher, 4 Master of Barbs, 4 Mountain, 1 Multiversal Passage, 2 Rockface Village, 2 Starting Town, 4 Stingerquill Charm, 3 Stinging Vitriol, 3 Swamp, 3 Thought-Stalker Warlock, 1 Valley Flamecaller
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 11 of the game (turns of both players counted together; you went first), your declare attackers step.
+YOU: life 19, library 43 cards, hand (1): Ingris Stingerquill.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #97 Blood Crypt (tapped); #107 Mountain (tapped); #94 Starting Town (untapped); #108 Mountain (tapped); #90 Blazemire Verge (untapped)
+  Other permanents:
+    #126 Ingris Stingerquill 1/4 [Legendary Creature - Elder Sphinx] — untapped
+    #119 Master of Barbs 2/1 [Creature - Lizard Bard] — untapped
+    #82 Flamecache Gecko 2/2 [Creature - Lizard Warlock] — untapped
+    #86 Iridescent Vinelasher 1/2 [Creature - Lizard Assassin] — untapped; summoning sick
+    #232 Iridescent Vinelasher (token: Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.) Landfall — Whenever a land you control enters, this creature deals 1 damage to target opponent.) 1/1 [Creature - Lizard Assassin] — untapped; summoning sick
+  Graveyard: Fireglass Mentor, Thought-Stalker Warlock, Mountain
+  Exile (face up): Gev, Scaled Scorch, Stinging Vitriol, Hired Claw, Rockface Village
+OPPONENT: life 8, library 48 cards, 2 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #60 Thornspire Verge (tapped); #48 Blooming Marsh (tapped); #7 Swamp (tapped); #8 Blazemire Verge (tapped); #47 Blooming Marsh (tapped)
+  Other permanents:
+    #58 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped; summoning sick
+    #10 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped; summoning sick
+  Graveyard: Lively Dirge, Llanowar Elves, Lively Dirge
+Spells cast last turn: you none; opponent Lively Dirge.
+Spells cast so far this turn: you Iridescent Vinelasher; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: The Sackville-Bagginses trigger: When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token..
+Abilities and triggers put on the stack so far this turn — you: Iridescent Vinelasher trigger: Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.). | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 1.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #126 Ingris Stingerquill 1/4; #119 Master of Barbs 2/1; #82 Flamecache Gecko 2/2. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R017C020 ===
+You are playing Rakdos Lizards against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Blazemire Verge, 4 Blood Crypt, 3 Burst Lightning, 2 Cavern of Souls, 2 Fireglass Mentor, 4 Flamecache Gecko, 3 Gev, Scaled Scorch, 4 Hired Claw, 3 Ingris Stingerquill, 4 Iridescent Vinelasher, 4 Master of Barbs, 4 Mountain, 1 Multiversal Passage, 2 Rockface Village, 2 Starting Town, 4 Stingerquill Charm, 3 Stinging Vitriol, 3 Swamp, 3 Thought-Stalker Warlock, 1 Valley Flamecaller
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 11 of the game (turns of both players counted together; you went first), your declare attackers step.
+YOU: life 18, library 44 cards, hand (0): empty.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #25 Blood Crypt (tapped); #49 Swamp (tapped); #31 Multiversal Passage (tapped; chose type Island); #53 Rockface Village (tapped); #21 Swamp (untapped)
+  Other permanents:
+    #30 Fireglass Mentor 2/1 [Creature - Lizard Warlock] — untapped
+    #51 Ingris Stingerquill 1/4 [Legendary Creature - Elder Sphinx] — untapped
+    #5 Flamecache Gecko 2/2 [Creature - Lizard Warlock] — untapped
+    #7 Flamecache Gecko 2/2 [Creature - Lizard Warlock] — untapped
+    #47 Master of Barbs 2/1 [Creature - Lizard Bard] — untapped; summoning sick
+  Graveyard: Burst Lightning, Stingerquill Charm
+  Exile (face up): Master of Barbs, Cavern of Souls, Hired Claw, Ingris Stingerquill
+OPPONENT: life 15, library 47 cards, 2 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 4.
+  Lands: #114 Blood Crypt (tapped); #121 Blooming Marsh (tapped); #99 Forest (tapped); #113 Blood Crypt (untapped); #103 Mountain (tapped); #83 Blazemire Verge (untapped)
+  Other permanents:
+    #119 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #94 The Misty Mountains Cold [Enchantment - Saga] — untapped; 2 lore counters
+    #170 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #201 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #128 Obsessive Pursuit [Enchantment] — untapped
+    #205 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+  Graveyard: Lively Dirge, The Sackville-Bagginses
+Spells cast last turn: you none; opponent Obsessive Pursuit, Lively Dirge.
+Spells cast so far this turn: you Stingerquill Charm, Master of Barbs; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art.; Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 1; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0; creatures died: The Sackville-Bagginses.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #30 Fireglass Mentor 2/1; #51 Ingris Stingerquill 1/4; #5 Flamecache Gecko 2/2; #7 Flamecache Gecko 2/2. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R017C021 ===
+You are playing Rakdos Lizards against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Blazemire Verge, 4 Blood Crypt, 3 Burst Lightning, 2 Cavern of Souls, 2 Fireglass Mentor, 4 Flamecache Gecko, 3 Gev, Scaled Scorch, 4 Hired Claw, 3 Ingris Stingerquill, 4 Iridescent Vinelasher, 4 Master of Barbs, 4 Mountain, 1 Multiversal Passage, 2 Rockface Village, 2 Starting Town, 4 Stingerquill Charm, 3 Stinging Vitriol, 3 Swamp, 3 Thought-Stalker Warlock, 1 Valley Flamecaller
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 12 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 10, library 48 cards, hand (1): Ingris Stingerquill.
+  Lands played this turn: 1. Untapped mana available: 4 (Cavern of Souls's other colours: Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered).
+  Lands: #90 Blazemire Verge (untapped); #114 Cavern of Souls (untapped; chose type Lizard); #123 Swamp (untapped); #99 Blood Crypt (untapped); #95 Starting Town (tapped)
+  Other permanents:
+    #130 Valley Flamecaller 3/3 [Creature - Lizard Warlock] — untapped
+    #134 Gev, Scaled Scorch 3/2 [Legendary Creature - Lizard Mercenary] — untapped
+    #125 Ingris Stingerquill 2/5 [Legendary Creature - Elder Sphinx] — untapped; 1 p1p1 counter
+  Graveyard: Burst Lightning, Master of Barbs
+  Exile (face up): Iridescent Vinelasher
+OPPONENT: life 4, library 45 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #8 Blazemire Verge (tapped); #13 Starting Town (untapped); #14 Starting Town (untapped); #38 Blood Crypt (tapped); #28 Mountain (tapped); #51 Overgrown Tomb (tapped)
+  Other permanents:
+    #55 Obsessive Pursuit [Enchantment] — untapped
+    #49 Smaug the Magnificent 5/4 [Legendary Creature - Dragon] — tapped; 1 p1p1 counter
+    #169 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+    #3 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped; summoning sick
+  Graveyard: Torch the Tower, The Sackville-Bagginses, Gene Pollinator, Lively Dirge, Greedy Freebooter
+Spells cast last turn: you none; opponent Gene Pollinator.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: Gev, Scaled Scorch trigger: Ward—Pay 2 life. (Whenever this permanent becomes the target of a spell or ability an opponent controls, counter it unless that player pays 2 life.). | opponent: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Smaug the Magnificent trigger: At the beginning of your upkeep, create a Treasure token.; Clue Token ability: Clue Token (155) - opponent draws a card.; Smaug the Magnificent trigger: Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target. (targeting Gev, Scaled Scorch (134)).; Obsessive Pursuit trigger: Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until.; Clue Token ability: Clue Token (158) - opponent draws a card..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #130 Valley Flamecaller 3/3; #134 Gev, Scaled Scorch 3/2; #125 Ingris Stingerquill 2/5. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)

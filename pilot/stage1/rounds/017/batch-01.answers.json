@@ -1,0 +1,1 @@
+[{"case": "R017C001", "answer": {"attackers": [{"id": 10, "target": "opponent"}, {"id": 34, "target": "opponent"}, {"id": 28, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "Opponent at 1 with no fliers; Smaug's attack trigger (1 Treasure) alone is lethal and every flier is unblockable here."}]
