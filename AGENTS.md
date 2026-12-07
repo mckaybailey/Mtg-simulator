@@ -65,9 +65,11 @@ user chose the in-game step: Claude subagents with a deck guide make both seats'
 real games (`docs/llm-pilot-plan.md`; Jund Sacrifice, then Dimir Uldaros, 510 games each). Stage G
 is done: the 18 deck guides in `probe/guides/` were written by subagents, rewritten from the primer
 sites on 5 Dec and **frozen on 7 Dec** (the user chose to keep the matchup labels such as
-"favourable"; do not edit a guide during a stage). Stage 0 (the driver hook and orchestrator) is
-designed but not built; the design is in `docs/llm-pilot-plan.md`, "Stage 0 design". Start from the
-latest checkpoint ("START HERE") in `docs/ai-pilot-status.md`.
+"favourable"; do not edit a guide during a stage). Stage 0 was built and tested on 7 Dec: the
+driver's `decide=` hook and the orchestrator `tools/llm_pilot/` (results in `docs/llm-pilot-plan.md`,
+"Stage 0 results": the replay test gives 60 of 60 Jund games identical, every enforced answer is
+carried out or logged, 20.9 close decisions per game). Stage 1 waits for the user's approval. Start
+from the latest checkpoint ("START HERE") in `docs/ai-pilot-status.md`.
 
 ## LLM pilot runs: usage limits and resuming (rule for every session)
 

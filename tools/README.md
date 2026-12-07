@@ -52,7 +52,7 @@ runs as rounds, from the main session:
 
 `pilot.py status RUN` prints progress, decisions per game and fallbacks. For the stage 0 tests,
 `round RUN --oracle forge --loop` answers every case with the baseline game's own choice (the replay
-test: the finished games must equal the baseline's), and `--oracle alt` with another legal-looking
+test: `pilot.py compare RUN` then checks that every finished game equals the baseline's), and `--oracle alt` with another legal-looking
 choice, after which `pilot.py enforcement RUN` checks every answer against what the game's snapshots
 say happened. `crosscheck.py RUN_DIR... --out DIR` replays snapshot runs in dry mode and checks
 records, snapshot files and the driver's close filter against `close_spot`. `payload.py` is the

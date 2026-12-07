@@ -169,9 +169,12 @@ Jund has no counterspells, but several opponents in the full field do.
   is the project's metric.
 - After that, decide whether the other planning decks are worth the same treatment.
 
-## Stage 0 design (worked out 26 Nov – 7 Dec 2026; not built)
+## Stage 0 design (worked out 26 Nov – 7 Dec 2026; built 7 Dec, see "Stage 0 results")
 
-What the build session settled after reading the driver and Forge's AI. Nothing below is code yet.
+What the build session settled after reading the driver and Forge's AI. As built, two points differ:
+mulligans after the first are decided in `tuckCardsViaMulligan` (this Forge bottoms the cards inside
+`mulligan()`, before the next keep question), and answers that never come due are closed out with a
+logged fallback. `mtgsim/bridge/AGENTS.md`, "LLM pilot", describes the code as it is.
 Forge sources are in `~/.mtgsim/forge` (`forge-ai/src/main/java/forge/ai/`); the driver is
 `mtgsim/bridge/ForgeBridge.java` (read `mtgsim/bridge/AGENTS.md` first).
 
@@ -273,6 +276,42 @@ container; `runs/snap3-*` (30-game matches of three planning decks) may be gone.
 from `probe/run/probe-b3.sh` if the driver changed in a way that alters snapshots; the **enforcement test** (a different legal answer, such
 as another attacker set or a random legal block, is carried out as given, with fallbacks only where
 the option is illegal); and a check that `runs/rr18-cal`'s Jund games have the stage's ids and seeds.
+
+## Stage 0 results (7 Dec 2026)
+
+Built: the driver hook (`mtgsim/bridge/ForgeBridge.java`, `decide=` / `answers=` / `dry=`), the
+orchestrator `tools/llm_pilot/pilot.py` (plan, round, prompt, collect, status, compare,
+enforcement), the cross-check `tools/llm_pilot/crosscheck.py` and unit tests
+(`tests/test_llm_pilot.py`). No subagent time was spent: the subagent path (batch files, prompt,
+collect, a malformed batch listed to ask again, the answer applied in the next round) was tested
+with hand-written answer files.
+
+- **Baseline ids and seeds.** `plan --baseline runs/rr18-cal --deck jund-sacrifice` recomputes all
+  510 seeds from the decks and seed 1, and `plan --meta decks/standard/meta -n 30` gives the same
+  ids, seeds, seats, deck files and AI profiles. Stage 2's Forge arm needs no new games.
+- **Hook changes nothing by itself.** Dry mode on all 420 games of step B: 419 records and snapshot
+  files identical byte for byte (the other game does not replay on any driver).
+- **Close filter.** Agrees with the probe's `close_spot` on all 12,410 decisions of those games
+  (mulligan 1,074, main 6,632, attack 2,935, block 900, endstep 510, counter 359).
+  **Close decisions per game, both seats: mean 19.7, median 17, 90th percentile 31.**
+- **Replay test.** The 60 Jund games of step B, played round by round through the full loop with
+  Forge's choice as every answer: 60 of 60 identical to the baseline, 1,252 answers, no fallback.
+  20.9 close decisions per game (28.9 decisions in all). The loop took 58 rounds: a round answers one
+  decision per unfinished game, so **the number of rounds is the longest game's close-decision
+  count, not the number of batches**. About 55 minutes of engine time on 2–4 workers, without
+  subagents. All answers at once (crosscheck `--replay`, 419 games): 417 identical; 2 stop as
+  `diverged`, probably a spell Forge tried and did not cast, whose refusal changes the random
+  stream. That is a limit of replaying Forge's own games with answers (about 0.5%); a pilot game's
+  answers are hashed against its own states, so pilot games replay.
+- **Enforcement test.** 12 games each of Dimir Uldaros and Jund Sacrifice against creature decks,
+  with a different legal-looking choice as every answer (random attack and block sets, random keeps,
+  mulligans and bottom cards, random sets of the spells in hand whose mana value fits, a random
+  land or none): every attack (156), mulligan (31) and counter answer (3) was
+  carried out as given, and every block, main and endstep answer either as given (43, 145, 8) or with
+  a logged fallback. The fallbacks are the test answers' own mistakes: "cannot pay the cost" (210),
+  "no legal targets" (30), blocks an evasive attacker forbids. One block answer was neither (a
+  Spirit token no creature could block, so Forge never asked); the driver now logs answers that never
+  came due, and that game logs it.
 
 ## Cost, time and limits
 

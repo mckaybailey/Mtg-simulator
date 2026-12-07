@@ -214,13 +214,24 @@ Without it nothing below runs and the job line, the controllers and every record
   answers apply: `pass` takes counterspells aimed at that spell out of Forge's options; `counter=X`
   lets Forge act first and casts X at the spell when Forge would pass. Everything that cannot be
   carried out falls back to Forge and is logged with its reason.
+  An answer that never comes due is closed out and logged too (`Pilot.closeOut`, at every phase
+  change and at game end): an attack or block that Forge never asked for (for example only an
+  unblockable attacker), a main or endstep item still uncast when its window ended, a counter whose
+  spell left the stack first. So every answer is either carried out or has a logged fallback.
 - **Result.** The result line adds `pilot`: `pending` (`key`, `hash`, `decision` = the case line, or
   null), `diverged` (a key or null), `game` (the snapshot head: `first`, both seats' decks and main
   lists, for rendering the case) and `decisions` (per decision reached: `key`, `kind`, `seat`,
   `close`, `hash`, `answered`, `fallbacks`).
-- **Checked (7 Dec 2026).** The 60 Jund Sacrifice games of step B (`runs/probe-b3`) in dry mode are
-  identical to the originals, record and snapshot file, byte for byte; with Forge's own choices as
-  every close decision's answer they replay identically too.
+- **Checked (7 Dec 2026, `tools/llm_pilot/crosscheck.py` on all 420 games of step B,
+  `runs/probe-b3`).** In dry mode 419 games are identical to the originals, record and snapshot file
+  byte for byte; the other is the one game that does not replay on any driver
+  (`four-color-control|orzhov-lifegain|6`). The close flag agrees with `close_spot` on all 12,410
+  decisions of those games. With Forge's own choice as the answer to every close decision, given all
+  at once, 417 of 419 replay identically with no fallback; 2 stop as `diverged` (a state hash
+  differs at n28 and n43). The likely cause: Forge tried a spell it then did not cast (no cast event),
+  the whitelist refuses that try, and the re-choice draws random numbers the original did not. Known
+  limit, about 0.5% of games; pilot games themselves replay deterministically, because their answers
+  are recorded against the pilot game's own states, not the baseline's.
 
 ## Behaviour that matters
 

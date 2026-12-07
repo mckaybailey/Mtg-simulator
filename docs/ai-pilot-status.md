@@ -5,7 +5,37 @@ goal of the project: make mtgsim's Forge AI play more like real players, so simu
 rates track real ones. Numbers and methods are in `VALIDATION.md`; this note says what is done,
 what was learned and what to do next.
 
-## CHECKPOINT 7 Dec 2026 (latest): guides frozen; build stage 0 next. START HERE
+## CHECKPOINT 7 Dec 2026, later (latest): stage 0 built and tested; ask the user before stage 1. START HERE
+
+**State of the repository.** Everything is committed and pushed on `claude/relaxed-franklin-4vtvog`.
+The test runs (`runs/pilot-*`) are not committed (`runs/` is ignored); they are not needed again.
+
+**Done: stage 0** (`docs/llm-pilot-plan.md`, "Stage 0 results", has the numbers). The driver hook
+(`decide=`, `answers=`, `dry=`; `mtgsim/bridge/AGENTS.md`, "LLM pilot"), the orchestrator
+`tools/llm_pilot/pilot.py` (`tools/README.md` has the round-by-round workflow), the cross-check and
+unit tests. Checked: `runs/rr18-cal`'s 510 Jund games are the stage's ids and seeds; dry mode leaves
+419 of 420 step B games byte-identical; the close filter agrees with `close_spot` on 12,410 of
+12,410 decisions; the replay test gives 60 of 60 Jund games identical; the enforcement test carries
+out every answer or logs why not. 20.9 close decisions per game (both seats), and a game needs as
+many rounds as its close decisions (58 rounds for the 60 Jund games). No subagent time was spent.
+
+Learned while building (all in `mtgsim/bridge/AGENTS.md`): this Forge bottoms London mulligan
+cards inside `mulligan()`, so later mulligan decisions are taken in `tuckCardsViaMulligan`; an
+answer can never come due (an unblockable attacker: Forge does not ask for blocks), so unconsumed
+answers are closed out with a logged fallback; giving a Forge game all its own choices at once
+diverges in 2 of 419 games (a spell tried and not cast), which does not affect pilot games.
+
+**Next:** ask the user before stage 1 (30 games, Jund Sacrifice against the six creature decks, 5
+each, seed 1, both seats Claude with its guide; about 630 close decisions, roughly 60 rounds, the
+early ones with one batch per deciding deck). Commands, once approved:
+`python3 tools/llm_pilot/pilot.py plan runs/pilot-stage1 --baseline runs/rr18-cal --deck
+jund-sacrifice --vs boros-dwarves boros-dragons mono-black-aggro mono-green-landfall rakdos-lizards
+orzhov-lifegain -n 5` (check the keys with `ls decks/standard/meta`), then rounds as in
+`tools/README.md`. `runs/rr18-cal` must exist (it is not in git; rebuild with `plan --meta`, which
+gives the same games). Measure minutes per batch, parse failures, fallbacks and divergences, and
+redo the stage 2 estimate.
+
+## CHECKPOINT 7 Dec 2026: guides frozen; build stage 0 next (superseded by the checkpoint above)
 
 **State of the repository.** Everything is committed and pushed on `claude/relaxed-franklin-4vtvog`
 (no pull request is open for the work since PR #13). Nothing of the pilot's code exists yet.
