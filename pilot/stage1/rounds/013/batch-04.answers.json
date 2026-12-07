@@ -1,0 +1,2 @@
+[{"case": "R013C014", "answer": {"cast": [{"card": "Torch the Tower", "target": "#117"}]}, "reason": "Kill Haliya (life gain and card draw engine feeding Amalia) at end of turn; bargain Pollinator for 3 damage plus a Biotech ping."},
+{"case": "R013C015", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug flies past Gev safely for 4; keep Freebooter home as a chump blocker at 9 life against Lizards."}]

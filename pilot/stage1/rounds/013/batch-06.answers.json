@@ -1,0 +1,5 @@
+[
+{"case": "R013C018", "answer": {"attackers": [{"id": 5, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Opponent at 5 with no creatures; 5+2 power is lethal through an empty board."},
+{"case": "R013C019", "answer": {"land": "Elven Passage", "cast": [{"card": "Icetill Explorer", "timing": "before", "target": null}]}, "reason": "Explorer first, then crack Elven Passage and replay it from the graveyard for four landfall triggers, growing Chocobo to 8/9 before attacking; attack with Chocobo."},
+{"case": "R013C020", "answer": {"land": null, "cast": [{"card": "Hard-Hitting Question", "timing": "before", "target": "#124"}, {"card": "Sazh's Chocobo", "timing": "after", "target": null}]}, "reason": "Opponent at 1 with no mana: have the 4/5 Chocobo kill Smaug, then attack with everything; one blocker cannot stop four attackers."}
+]

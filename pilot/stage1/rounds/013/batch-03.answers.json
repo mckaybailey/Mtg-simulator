@@ -1,0 +1,12 @@
+[
+{"case": "R013C004", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 117, "target": "opponent"}, {"id": 106, "target": "opponent"}, {"id": 80, "target": "opponent"}]}, "reason": "Opponent has no untapped creatures, so all 7 damage connects and puts them to 10 while I'm at a healthy 16."},
+{"case": "R013C005", "answer": {"blocks": []}, "reason": "Both attackers fly and I have no flyers or reach, so no legal useful blocks; take 5 to 7."},
+{"case": "R013C006", "answer": {"blocks": [{"blocker": 124, "attacker": 44}]}, "reason": "9 incoming is lethal at 8; trading Smaug for their Smaug leaves me at 3 and removes their growing Treasure damage engine."},
+{"case": "R013C007", "answer": {"blocks": [{"blocker": 106, "attacker": 32}]}, "reason": "Freebooter chumps the 6-power first-striker, saving 6 life and dying into a Treasure for next turn's Sackville."},
+{"case": "R013C008", "answer": {"blocks": [{"blocker": 56, "attacker": 117}, {"blocker": 9, "attacker": 132}]}, "reason": "At 1 life the trampler is lethal regardless; block both to minimise damage and hope for a misassignment."},
+{"case": "R013C009", "answer": {"blocks": [{"blocker": 80, "attacker": 26}, {"blocker": 104, "attacker": 26}]}, "reason": "At 7 life against aggro, double-block to kill Forsaken Miner; losing Freebooter only gives a Treasure."},
+{"case": "R013C010", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Haste Smaug faces no possible blocker (Miner can't block, Sanctuary can't be animated untapped); the 0/1 Pollinator adds nothing."},
+{"case": "R013C011", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Flying Smaug hits for 4 unopposed; Biotech and Freebooter stay home to block deathtouch Cultivator and Explorer at 9 life."},
+{"case": "R013C012", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 43, "target": "opponent"}, {"id": 1, "target": "opponent"}, {"id": 3, "target": "opponent"}]}, "reason": "Lethal: Smaug 4 + trigger 1 + Zealot sacrificing Treasure and both Pollinators for 6 Biotech damage = 11, plus extra attackers only one of which can be blocked."},
+{"case": "R013C013", "answer": {"blocks": []}, "reason": "Deep-Cavern Bat flies and I have no flyers or reach; take 1."}
+]

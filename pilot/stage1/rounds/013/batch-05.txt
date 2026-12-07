@@ -1,0 +1,331 @@
+YOUR DECK'S GUIDE (Mono-Black Aggro)
+
+# Mono-Black Aggro: pilot guide
+
+## Sources
+
+Read in full: [1], [2], [3] and [4]. In [1] the embedded decklist and the per-matchup in/out
+lists did not load, so only its prose is used; [3] covers an older (2025) Skeleton build and is
+cited only for cards this list shares. [5] is cited from a search summary only (mtgdecks.net
+refuses automated requests). No source gives mulligan rules or matchup-by-matchup play advice for
+this list; those parts rest on the decklist and the Forge card text, marked [list].
+
+1. Romeu, "Standard: Black Aggro Gollum – Deck Tech and Sideboard Guide", Cardsrealm
+   (mtg.cardsrealm.com), 2026.
+2. Frank Karsten, "Metagame Mentor: The Top Standard Decks for September 2026's RCQs", magic.gg,
+   3 September 2026.
+3. "Mono-Black Skeletons" (SCG Con Orlando RCQ report), mtgrocks.com, 1 September 2025.
+4. MTGGoldfish, Standard Mono-Black Aggro archetype page (bigpig, 4-1, Standard Cup, 31 October 2026).
+5. mtgdecks.net, Mono Black Aggro by Bertram, MTGO Standard League 5-0, May 2026 (summary only).
+
+## Game plan
+
+One of the most straightforward aggressive decks in the format [2], still placing in late 2026
+[4][5]: efficient creatures, not value engines [1]. You are the beatdown in nearly every matchup.
+Pursuer plus Prowler attack as a 3/3 and a 4/4 on turn three [2]; Saboteur plus Pursuer present 7
+menace damage by turn three against slow decks [1]. Cheap removal clears blockers; Miner, Corpses and the utility lands
+carry long games [1]. Against faster creature decks the deck leans on its removal [3]: kill their
+early threats, then race [list]. Otherwise curve creatures first and spend early mana on removal
+only for a blocker that stops your attack or an engine [list].
+
+## Key cards and interactions
+
+- **Ferocious.** Nighthowl Pursuer gets +2/+2 when it attacks while you control a 4-power
+  creature: Saboteur (4/1), or Prowler after paying 2 life [1][2]. Pump Prowler before attacking [list].
+- **Sunset Saboteur:** menace, ward (discard a card), protects itself and enables Pursuer on turn
+  two [1]. Its attack trigger must grow an opposing creature: kill that creature [3] or pick one
+  too small to matter [list].
+- **Forsaken Miner** cannot block and is trivial to bring back [3]: any removal on their creature,
+  Dissection Practice, Lich's Relic's trigger, Saboteur's attack trigger and **Iridescent
+  Vinelasher's landfall ping** are crimes, so pay {B} to return it [1][list]. Play your land after
+  Miner has died.
+- **Corpses of the Lost:** a menace Skeleton token and haste for later Miners [1][3]. An animated
+  Soulstone Sanctuary is a Skeleton too [list]. If a permanent card went to your graveyard this
+  turn, pay 1 life at end step to return Corpses and recast it for another token [3]; that is your
+  card advantage against removal [1]. Tokens dying do not count [list].
+- **Removal.** Shoot the Sheriff is the most versatile [1] but misses Assassins, Mercenaries,
+  Pirates, Rogues and Warlocks [list]. Requiting Hex handles small creatures [1] (mana value 2 or
+  less); blight gains 2 life, useful in aggro mirrors [1]. Dissection Practice shrinks a blocker, kills Llanowar Elves and pumps an attacker [1].
+  Triumph hits anything; Lich's Relic is 3-mana removal plus +2/+1 equipment [list].
+- **Gollum, Riddle Master** hits hard, draws cards and drains [2]; pick the parity the opponent's
+  deck casts most, which means knowing each archetype's mana patterns [1]. Each bonus comes once [list].
+- **Vinelasher:** every land drop is reach; offspring is a two-for-one in the midgame [1].
+- **Late game:** sink mana into Realm of Koh (unblockable spirits) and Soulstone [1][list].
+
+## Mulligan
+
+- **Seven:** keep 2–4 lands with at least two one- or two-mana plays, one of them a creature.
+  Mulligan 0–1 or 5+ lands, and hands with removal but no creatures [list].
+- **On the draw** a one-lander with three one-drops is a keep; on the play it is not [list].
+- **Six:** keep two or three lands with two cheap creatures. Bottom extra lands (Soulstone
+  first), then off-target removal, then a second Gollum [list].
+
+## Matchups
+
+- **Azorius Artifacts:** Beatdown. Pinnacle Starcage exiles every creature of mana value 2 or
+  less, almost your whole deck: hold threats back once they reach three mana [list].
+- **Azorius Control:** Keep two threats back for after Day of Judgment; bring in Duress [1]. Gollum
+  on even punishes counters [list].
+- **Azorius Momo:** Race their fliers; Hex or Practice on Momo, Triumph for Quantum Riddler [list].
+- **Boros Dragons:** Kill Sarkhan and Momo early, Triumph for Smaug. Clarion Conqueror stops
+  Prowler's pump and Relic's equip: kill it on sight [list].
+- **Boros Dwarves:** Hex Kíli and Dwarven Mauler before they carry equipment; Thorin's trigger
+  kills a creature [list].
+- **Dimir Excruciator:** Beatdown. Triumph for Spider-Man and Excruciator; Cryomancer stuns,
+  so go wide but not all-in [list].
+- **Dimir Midrange:** The Skeleton recursion grinds through their removal [3]. Hex Floodpits
+  Drowner; Kaito has hexproof only on their turn, so Triumph or attack him on yours [list].
+- **Dimir Uldaros:** Beatdown. Triumph or Sheriff on Deceit, Spider-Man and Uldaros; recursion
+  beats one-for-ones [3][list].
+- **Four-Color Control:** Bring in Duress and Elegy Acolyte [1]. Overload their answers with cheap
+  threats; Day of Judgment and Lightning Helix are the danger [list].
+- **Golgari Midrange:** Vraska is an Assassin: Triumph, not Sheriff. Attack Professor Dellian
+  Fel down [list].
+- **Grixis Reanimator:** Pressure before their big turns; Hex kills Ashling. Strategic Betrayal
+  is the graveyard answer [1].
+- **Izzet Prowess:** Small-threat aggro: the extra Hex comes in [1]; it kills Slickshot Show-Off
+  and Elusive Otter. Burst Lightning kills your X/1s [list].
+- **Izzet Spellementals:** Beatdown [list]. Sunderflock bounces and Eddymurk Crab taps two
+  attackers, so do not overcommit late [list].
+- **Jund Sacrifice:** Kill Umbral Collar Zealot and Biotech Specialist first. Greedy Freebooter
+  is a Pirate: Sheriff cannot target it [list].
+- **Mono-Green Landfall:** The deck to beat [2]; bring in the extra Hex [1]. Practice or Hex on
+  Llanowar Elves and Sazh's Chocobo, Sheriff or Triumph on Mossborn Hydra, before a land grows them [1][list].
+- **Orzhov Lifegain:** Kill Amalia (ward: 3 life) and Haliya early; kill engines, not every
+  body [list].
+- **Rakdos Lizards:** A race. Many of their creatures are outlaws, so Sheriff is weak; Hex and
+  Practice matter; fast red starts are this archetype's hard case [3][list].
+
+## Play tips
+
+- Menace attackers tie up double blocks; Miner cannot block anyway [3][list].
+- Pay Prowler's 2 life only for real damage, ferocious or a won combat [list].
+- Without a creature to cast, hold instant removal for their turn or for combat [list].
+- Play lands after deaths so Vinelasher's ping returns Miner [list].
+- Realm of Koh enters untapped only with a basic land in play [list].
+- Elegy Acolyte rule: if you cannot finish games faster without it, bring it in [1].
+- Mistakes: overcommitting into Day of Judgment or Starcage, growing a good blocker with
+  Saboteur, killing a body that does not stop your attack, forgetting to return Corpses [list].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Bitter Triumph {1}{B} — Instant
+As an additional cost to cast this spell, discard a card or pay 3 life.
+Destroy target creature or planeswalker.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Corpses of the Lost {2}{B} — Enchantment
+Skeletons you control get +1/+0 and have haste.
+When Corpses of the Lost enters, create a 2/2 black Skeleton Pirate creature token.
+At the beginning of your end step, if you descended this turn, you may pay 1 life. If you do, return Corpses of the Lost to its owner's hand. (You descended if a permanent card was put into your graveyard from anywhere.)
+
+Desolation Prowler {1}{B} — Creature — Wolf 2/2
+Pay 2 life: This creature gets +2/+2 until end of turn. Activate only once each turn.
+
+Dissection Practice {B} — Instant
+Target opponent loses 1 life and you gain 1 life.
+Up to one target creature gets +1/+1 until end of turn.
+Up to one target creature gets -1/-1 until end of turn.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Forsaken Miner {B} — Creature — Skeleton Rogue 2/2
+Forsaken Miner can't block.
+Whenever you commit a crime, you may pay {B}. If you do, return Forsaken Miner from your graveyard to the battlefield. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Gollum, Riddle Master {1}{B} — Legendary Creature — Halfling Horror 3/1
+As Gollum enters, choose odd or even. (Zero is even.)
+Whenever an opponent casts a spell with mana value of the chosen quality, choose one that hasn't been chosen —
+• Put a +1/+1 counter on Gollum.
+• Each opponent loses 2 life and you gain 2 life.
+• Draw a card.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Iridescent Vinelasher {B} — Creature — Lizard Assassin 1/2
+Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)
+Landfall — Whenever a land you control enters, this creature deals 1 damage to target opponent.
+
+Lich's Relic {B} — Artifact — Equipment
+When this Equipment enters, you may pay {2}. When you do, for each opponent, destroy up to one target creature or planeswalker that player controls.
+Equipped creature gets +2/+1.
+Equip {2}
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Nighthowl Pursuer {B} — Creature — Wolf 1/1
+Menace (This creature can't be blocked except by two or more creatures.)
+Ferocious — Whenever this creature attacks while you control a creature with power 4 or greater, this creature gets +2/+2 until end of turn.
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Realm of Koh — Land
+This land enters tapped unless you control a basic land.
+{T}: Add {B}.
+{3}{B}, {T}: Create a 1/1 colorless Spirit creature token with "This token can't block or be blocked by non-Spirit creatures."
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Shoot the Sheriff {1}{B} — Instant
+Destroy target non-outlaw creature. (Assassins, Mercenaries, Pirates, Rogues, and Warlocks are outlaws. Everyone else is fair game.)
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Soulstone Sanctuary — Land
+{T}: Add {C}.
+{4}: This land becomes a 3/3 creature with vigilance and all creature types. It's still a land.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Sunset Saboteur {1}{B} — Creature — Human Rogue 4/1
+Menace
+Ward—Discard a card.
+Whenever this creature attacks, put a +1/+1 counter on target creature an opponent controls.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+
+CASES
+
+=== CASE R013C016 ===
+You are playing Mono-Black Aggro against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 1 Bitter Triumph, 4 Corpses of the Lost, 4 Desolation Prowler, 3 Dissection Practice, 4 Forsaken Miner, 2 Gollum, Riddle Master, 4 Iridescent Vinelasher, 2 Lich's Relic, 4 Nighthowl Pursuer, 2 Realm of Koh, 3 Requiting Hex, 2 Shoot the Sheriff, 3 Soulstone Sanctuary, 4 Sunset Saboteur, 18 Swamp
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 8 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 11, library 50 cards, hand (2): Swamp, Swamp.
+  Lands played this turn: 1. Untapped mana available: 1.
+  Lands: #99 Swamp (tapped); #77 Realm of Koh (untapped); #81 Swamp (tapped); #79 Swamp (tapped)
+  Other permanents:
+    #92 Iridescent Vinelasher 1/2 [Creature - Lizard Assassin] — untapped
+    #101 Forsaken Miner 3/2 [Creature - Skeleton Rogue] — untapped
+    #116 Corpses of the Lost [Enchantment] — untapped
+    #192 Skeleton Pirate Token (token: no abilities) 3/2 [Creature - Skeleton Pirate] — untapped
+    #93 Iridescent Vinelasher 1/2 [Creature - Lizard Assassin] — untapped; summoning sick
+    #197 Iridescent Vinelasher (token: Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.) Landfall — Whenever a land you control enters, this creature deals 1 damage to target opponent.) 1/1 [Creature - Lizard Assassin] — untapped; summoning sick
+  Graveyard: empty
+OPPONENT: life 11, library 51 cards, 0 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #45 Blooming Marsh (tapped); #8 Blazemire Verge (tapped); #39 Blood Crypt (tapped); #24 Forest (tapped)
+  Other permanents:
+    #3 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — tapped
+    #9 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — tapped
+    #4 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — tapped
+    #43 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #56 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped; summoning sick
+  Graveyard: empty
+Spells cast last turn: you none; opponent Umbral Collar Zealot.
+Spells cast so far this turn: you Iridescent Vinelasher; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Lander Token ability: Lander Token (182) - opponent searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting you).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting you)..
+Abilities and triggers put on the stack so far this turn — you: Iridescent Vinelasher trigger: Landfall — Whenever a land you control enters, this creature deals 1 damage to target opponent. (targeting opponent).; Iridescent Vinelasher trigger: Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.). | opponent: none.
+This turn so far, you: crimes committed 1; life gained 0; life lost 0; cards drawn 1; tokens created 1.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 1; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #92 Iridescent Vinelasher 1/2; #101 Forsaken Miner 3/2; #192 Skeleton Pirate Token 3/2. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R013C017 ===
+You are playing Mono-Black Aggro against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 1 Bitter Triumph, 4 Corpses of the Lost, 4 Desolation Prowler, 3 Dissection Practice, 4 Forsaken Miner, 2 Gollum, Riddle Master, 4 Iridescent Vinelasher, 2 Lich's Relic, 4 Nighthowl Pursuer, 2 Realm of Koh, 3 Requiting Hex, 2 Shoot the Sheriff, 3 Soulstone Sanctuary, 4 Sunset Saboteur, 18 Swamp
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 8 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 18, library 50 cards, hand (3): Desolation Prowler, Nighthowl Pursuer, Swamp.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #80 Swamp (untapped); #87 Swamp (untapped); #129 Soulstone Sanctuary (untapped)
+  Other permanents:
+    #91 Iridescent Vinelasher 0/1 [Creature - Lizard Assassin] — untapped; 1 m1m1 counter
+    #100 Forsaken Miner 3/2 [Creature - Skeleton Rogue] — untapped
+    #114 Corpses of the Lost [Enchantment] — untapped
+  Graveyard: Requiting Hex
+OPPONENT: life 12, library 49 cards, 3 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #46 Blooming Marsh (tapped); #28 Mountain (tapped); #38 Blood Crypt (tapped); #24 Forest (tapped)
+  Other permanents:
+    #32 Greedy Freebooter 1/1 [Creature - Human Pirate] — tapped
+    #44 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+  Graveyard: Umbral Collar Zealot, Torch the Tower
+Spells cast last turn: you none; opponent Torch the Tower.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Lander Token ability: Lander Token (156) - opponent searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting you)..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)

@@ -1,0 +1,6 @@
+[
+{"case": "R013C024", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 126, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "Three Ingris pings trigger Master three times (+3/+0 team): 3 ping damage plus a 4-power flier, and 5/1 and 5/2 menace attackers force bad blocks or lethal."},
+{"case": "R013C025", "answer": {"attackers": [{"id": 51, "target": "opponent"}]}, "reason": "Ingris attacks safely for a ping plus 1 in the air (no fliers) and turns on Mentor's trigger; Mentor 2/1 would just die to a Biotech Specialist block."},
+{"case": "R013C026", "answer": {"land": "Starting Town", "cast": [{"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "Landfall ping to 6, then Ingris makes all three attackers ping plus Hired Claw's trigger (4 more) to 2, with at least one attacker unblocked vs two blockers; leaves opp at 1 or dead and Ingris for next turn."},
+{"case": "R013C027", "answer": {"land": null, "cast": [{"card": "Hired Claw", "timing": "before", "target": null}, {"card": "Flamecache Gecko", "timing": "after", "target": null}]}, "reason": "Claw before combat so Mentor's attack makes it ping, then post-combat Gecko gives BR to pump Claw's counter (and Mentor's card); attack with Mentor."}
+]
