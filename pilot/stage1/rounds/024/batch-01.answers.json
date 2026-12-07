@@ -1,0 +1,6 @@
+[
+{"case": "R024C001", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug's attack trigger deals 3 (three Treasures) and his 4 flying damage is unblockable by their ground team: exactly lethal from 7, keeping the rest home as blockers."},
+{"case": "R024C002", "answer": {"blocks": [{"blocker": 44, "attacker": 129}, {"blocker": 32, "attacker": 166}]}, "reason": "No instant-speed outs; block the largest blockable attackers to minimise damage, though the remaining damage is likely lethal."},
+{"case": "R024C003", "answer": {"blocks": [{"blocker": 116, "attacker": 37}, {"blocker": 105, "attacker": 21}]}, "reason": "At 1 life with four attackers and two blockers there is no way to survive; block the biggest threats anyway."},
+{"case": "R024C004", "answer": {"blocks": [{"blocker": 84, "attacker": 6}]}, "reason": "Only one blocker against 9 power and Master of Barbs has menace; block and kill Flamecache Gecko to minimise damage, no outs in hand."}
+]

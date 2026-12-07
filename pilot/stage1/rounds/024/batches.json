@@ -1,0 +1,215 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/024/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/024/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R024C001",
+    "game": "jund-sacrifice|mono-black-aggro|3",
+    "key": "n45",
+    "hash": "8099fd618baab95f1315713f814d3d80b5d839d1641c9cf743390c7575adc27e",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      78,
+      124,
+      133,
+      77
+     ]
+    },
+    "hand": [
+     "Gene Pollinator"
+    ]
+   },
+   {
+    "case": "R024C002",
+    "game": "jund-sacrifice|mono-black-aggro|4",
+    "key": "n45",
+    "hash": "477b34acc63e2f90340c0472486f23d6836bf18b7b9f1f2b5b8e8877f66955b5",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 100,
+       "name": "Forsaken Miner",
+       "attacking": "you"
+      },
+      {
+       "id": 122,
+       "name": "Nighthowl Pursuer",
+       "attacking": "you"
+      },
+      {
+       "id": 129,
+       "name": "Soulstone Sanctuary",
+       "attacking": "you"
+      },
+      {
+       "id": 166,
+       "name": "Skeleton Pirate Token",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Obsessive Pursuit"
+    ]
+   },
+   {
+    "case": "R024C003",
+    "game": "jund-sacrifice|orzhov-lifegain|1",
+    "key": "n37",
+    "hash": "bebb7305323c8f005e52e3481e0ab2f540881d4fa2943b26c3e5da35013915ff",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 37,
+       "name": "Amalia Benavides Aguirre",
+       "attacking": "you"
+      },
+      {
+       "id": 23,
+       "name": "Hinterland Sanctifier",
+       "attacking": "you"
+      },
+      {
+       "id": 21,
+       "name": "Deep-Cavern Bat",
+       "attacking": "you"
+      },
+      {
+       "id": 33,
+       "name": "Liliana the Faultless",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Gene Pollinator"
+    ]
+   },
+   {
+    "case": "R024C004",
+    "game": "jund-sacrifice|rakdos-lizards|3",
+    "key": "n43",
+    "hash": "4f4fceef2a627b11372ffed8bc6debdba3413c734c93908a15b85f9010e1df2f",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 41,
+       "name": "Hired Claw",
+       "attacking": "you"
+      },
+      {
+       "id": 6,
+       "name": "Flamecache Gecko",
+       "attacking": "you"
+      },
+      {
+       "id": 46,
+       "name": "Master of Barbs",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Mono-Black Aggro",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/024/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/024/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R024C005",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "n40",
+    "hash": "e2efd246af27bcfb9e6c23f54bb5b6e070ce7c86a156a655092f1b0f8febc3cf",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {},
+    "hand": [
+     "Corpses of the Lost",
+     "Iridescent Vinelasher"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/024/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/024/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R024C006",
+    "game": "jund-sacrifice|orzhov-lifegain|0",
+    "key": "n37",
+    "hash": "e2990e18d85734da51ccc1cee2e049667fa7befb2d00c21df48175e5f87f9299",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {},
+    "hand": [
+     "Aunt May",
+     "Moseo, Vein's New Dean",
+     "Starscape Cleric"
+    ]
+   },
+   {
+    "case": "R024C007",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n41",
+    "hash": "c5c3acf5bca4733373b2a7ff1b2885278cbf5eb6da41f4f09e9eeda355a83daf",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "attackers": [
+      {
+       "id": 2,
+       "name": "Gene Pollinator",
+       "attacking": "you"
+      },
+      {
+       "id": 5,
+       "name": "Gene Pollinator",
+       "attacking": "you"
+      },
+      {
+       "id": 43,
+       "name": "Biotech Specialist",
+       "attacking": "you"
+      },
+      {
+       "id": 49,
+       "name": "Smaug the Magnificent",
+       "attacking": "you"
+      },
+      {
+       "id": 59,
+       "name": "Umbral Collar Zealot",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   }
+  ]
+ }
+]
