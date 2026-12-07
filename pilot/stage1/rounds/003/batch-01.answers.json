@@ -1,0 +1,2 @@
+[{"case": "R003C001", "answer": {"land": "Sunbillow Verge", "cast": []}, "reason": "Verge is the only land that makes coloured mana for non-Dragons; nothing worth casting yet (Erode on Pollinator just ramps them), set up turn-2 Voice with Maelstrom next turn."},
+{"case": "R003C002", "answer": {"action": "mulligan"}, "reason": "One land among six kept cards full of three- to five-drops is too likely to stumble; ship it."}]

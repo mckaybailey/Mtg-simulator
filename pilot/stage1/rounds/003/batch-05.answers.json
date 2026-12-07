@@ -1,0 +1,1 @@
+[{"case": "R003C019", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}, {"card": "Nighthowl Pursuer", "timing": "before", "target": null}]}, "reason": "Empty opposing board: deploy two one-drops to start pressure, keep second Miner and Relic (3-mana removal whose crime returns dead Miners) for next turn."}]

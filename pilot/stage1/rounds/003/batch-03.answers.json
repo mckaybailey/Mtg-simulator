@@ -1,0 +1,12 @@
+[
+{"case": "R003C006", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped this early; Pursuit on turn 2 maximises Clues and saves shock life."},
+{"case": "R003C007", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold"]}, "reason": "Two lands, cheap fodder, Zealot and Pursuit is a fine six; the three-drop Saga is the least needed."},
+{"case": "R003C008", "answer": {"attackers": [{"id": 106, "target": "opponent"}]}, "reason": "A Freebooter for Momo trade is great for me (I get a Treasure); otherwise 1 free damage."},
+{"case": "R003C009", "answer": {"land": "Blood Crypt", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#107"}]}, "reason": "Kill Dwalin before Boots give it ward and haste; Crypt untapped gives the R and keeps black for later."},
+{"case": "R003C010", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Sackville is the best two-mana body, saving Starting Town for next turn."},
+{"case": "R003C011", "answer": {"action": "keep", "bottom": ["Obsessive Pursuit", "Obsessive Pursuit"]}, "reason": "Two lands with Pollinators and Sackville is a playable five against aggro; Pursuits cost life and are slow."},
+{"case": "R003C012", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "No green for Pollinator; against aggro a body that can block is better than Pursuit's life cost."},
+{"case": "R003C013", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Town is untapped now; Pollinator develops fodder and fixing for Biotech/Zealot next turn while no target exists for Hex."},
+{"case": "R003C014", "answer": {"land": "Mountain", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot outclasses Vinelasher and gives a sac outlet; keep Torch for a bargained kill on a bigger threat; no attack."},
+{"case": "R003C015", "answer": {"land": "Forest", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Sackville eats Freebooter for a card and two Treasures; one Treasure casts Pollinator and drains 1."}
+]

@@ -1,0 +1,5 @@
+[
+{"case": "R003C016", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Tomb for a turn-one Pollinator that blocks Chocobo and fixes; Blood Crypt next turn enables Biotech."},
+{"case": "R003C017", "answer": {"attackers": []}, "reason": "Keep Pollinator untapped so it plus Elves can make R for an instant-speed Torch on their Hydra or Cultivator; 1 damage is not worth it."},
+{"case": "R003C018", "answer": {"action": "keep", "bottom": ["The Misty Mountains Cold", "Gene Pollinator"]}, "reason": "Two lands, Elves, Biotech and Zealot is a functional five; Starting Town covers red, and a mulligan to four is worse."}
+]

@@ -1,0 +1,2 @@
+[{"case": "R003C020", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Opponent is tapped out; a 2/3 Chocobo attacks safely past a 1/1 Freebooter, and Cultivator can still come down after combat."},
+{"case": "R003C021", "answer": {"land": "Elven Passage", "cast": [{"card": "Sazh's Chocobo", "timing": "before", "target": null}]}, "reason": "Crack Elven Passage beholding Cultivator from hand to get an untapped Forest, then cast Chocobo so it grows from every later landfall."}]

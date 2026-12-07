@@ -1,0 +1,6 @@
+[
+{"case": "R003C022", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Courtyard enters untapped; Amalia on two mana is the strongest play and her ward taxes Torch, next turn Liliana/Haliya feed her explores."},
+{"case": "R003C023", "answer": {"attackers": [{"id": 100, "target": "opponent"}]}, "reason": "Their only creature is a 1/2 Pollinator that just bounces off; free point of damage with little risk."},
+{"case": "R003C024", "answer": {"land": "Starting Town", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}]}, "reason": "Starting Town is untapped early; turn-one Sister first so every later creature gains life; Shrine comes next turn."},
+{"case": "R003C025", "answer": {"land": "Plains", "cast": [{"card": "Liliana the Faultless", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Plains untapped gives 3 mana: Liliana then Confidant for two Sister triggers and life gain to turn on Confidant's surveil, keeping Passage for later."}
+]

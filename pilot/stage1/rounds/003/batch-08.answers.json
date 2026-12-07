@@ -1,0 +1,7 @@
+[
+{"case": "R003C026", "answer": {"land": "Starting Town", "cast": [{"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "Use Starting Town while it still enters untapped; Ingris first so Mentor's attack pings (Zealot block is a trade) and turns on Mentor's second-main trigger."},
+{"case": "R003C027", "answer": {"land": "Swamp", "cast": [{"card": "Fireglass Mentor", "timing": "before", "target": null}]}, "reason": "Deploy a two-drop on an empty board; next turn Mentor's attack enables Gecko mana and Mentor's card, keeping Passage's life cost for later."},
+{"case": "R003C028", "answer": {"land": "Starting Town", "cast": [{"card": "Iridescent Vinelasher", "timing": "after", "target": null}]}, "reason": "Play Starting Town while untapped, attack with Hired Claw for 2, then add Vinelasher so next turn's Mountain pings."},
+{"case": "R003C029", "answer": {"action": "keep", "bottom": ["Stinging Vitriol", "Stinging Vitriol"]}, "reason": "Going to four is worse; keep the land, cheap creature and flexible burn on the draw and hope to hit lands."},
+{"case": "R003C030", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}]}, "reason": "Cavern naming Lizard plus Verge's B casts Master without paying 2 life for Blood Crypt; develop the key two-drop now."}
+]
