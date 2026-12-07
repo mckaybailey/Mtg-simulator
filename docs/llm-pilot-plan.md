@@ -5,7 +5,7 @@ in about half of 198 logged decisions. Same-model judges preferred the subagents
 (78–93%) of the planning decks' decided cases. That figure is an upper bound, because the judges
 share the answerer's model. The in-game step answers the question without a judge. The planning
 decks play real games in which Claude makes the close decisions, and the result is a win rate.
-This note is the plan for it. Stage G (the guides) is done and frozen; stage 0 is built and tested ("Stage 0 results"); stage 1 waits for the user (runbook in `docs/ai-pilot-status.md`).
+This note is the plan for it. Stage G (the guides) is done and frozen; stage 0 is built and tested ("Stage 0 results"); stage 1 ran on 7 Dec ("Stage 1 results"); stage 2 waits for the user.
 
 **Decided by the user (26 Nov).** The decks are Jund Sacrifice, then Dimir Uldaros. Stage 2 uses
 about 500 games a deck: 30 per pairing against the 17 others, 510 games. The user will not grade
@@ -312,6 +312,52 @@ with hand-written answer files.
   "no legal targets" (30), blocks an evasive attacker forbids. One block answer was neither (a
   Spirit token no creature could block, so Forge never asked); the driver now logs answers that never
   came due, and that game logs it.
+
+## Stage 1 results (7 Dec 2026)
+
+Run folder `pilot/stage1` (committed after every round): Jund Sacrifice against the six creature
+decks, 5 games each, seed 1, the games of `runs/rr18-cal`, Claude with its deck's frozen guide on
+both seats, decide `mulligan,main,attack,block,counter,endstep`. **The mechanics work; the result
+says nothing about strength** (30 games).
+
+- **Games:** 30 of 30 finished `ok`, **0 diverged**, no timeout or error. Mean 12.4 turns.
+- **Jund's record (mechanics check only):** 7–23 (23%); Forge on both seats won 9 of the same 30
+  seeds. By opponent: Boros Dwarves 2–3, Boros Dragons 2–3, Mono-Black Aggro 2–3, Orzhov Lifegain
+  1–4, Mono-Green Landfall 0–5, Rakdos Lizards 0–5. With 30 games each rate is about ±15 points;
+  the difference from Forge's 9 is noise.
+- **Decisions per game:** 27.0 in all, **18.4 close** (all answered by Claude), median 17.5,
+  range 11–26. Per seat: Jund 14.0 decisions, 9.6 close; the creature deck 13.0, 8.8 close. Stage 0's
+  estimate from Forge's own games was 19.7–20.9.
+- **Answers:** 552 decisions in **160 batches** over **26 rounds** (the longest game had 26 close
+  decisions). Batches are grouped by deck, so a round of 30 games gave 7–8 batches of 1–10 cases
+  (3.5 cases a batch on average), not 10-case batches: the estimate of about 60 batches assumed full ones.
+- **Subagent time:** each batch is one fresh subagent reading its batch file (guide, card
+  reference, cases) and writing the answers: about 80–115k tokens and 7–45 s each, Jund's
+  10-case batches up to about 2 minutes. All of a round's batches ran at once; the answer phase of a
+  round took 13–213 s (mean 75 s), set by the slowest batch.
+- **Parse failures:** 1 of 160 batches (round 8, a Jund batch of 10 that left out one case). It was
+  asked again whole and parsed. No usage-limit error.
+- **Fallbacks:** 54 of 552 answers (9.8%), 1.8 per game; Jund 1.2 per game, the creature decks 0.6.
+  By kind and reason: main "cannot pay the cost" 44 (Jund 28, opponents 16: the plan named more
+  spells than the mana allowed, so Forge cast what fit); block, not asked because no creature could
+  block 5; main, never due because the game ended 4; block, a pair that was not possible 3; block,
+  not a legal declaration 2; main, an illegal target 2; main, a land that could not be played 1;
+  main, a card no longer in hand 1. Each is logged in the game's `pilot.fallbacks` (games.jsonl).
+- **Wall time:** 52 minutes from round 1 to the end: 33 minutes of answer phases, 20 of collect,
+  commit and replay (20–62 s a round, replay of 30 games on 4 workers).
+
+**Stage 2 estimate, redone from these numbers.** 510 games, about 18.4 close decisions each:
+**about 9,400 decisions**. Rounds: the longest game, about 30–35 for 510 games (26 here). Each
+round groups one case per pending game by deck: early rounds have about 510 Jund cases and 30 per
+opponent, so **about 100 batches a round** (51 Jund, 3 for each of the 17 opponents) and **about
+1,000 batches in all** at up to 10 cases a batch, about 85–100M subagent tokens (stage 1: 160 batches,
+about 14M). Replay: about 1.2 s per pending game per round on 4 workers, so about 10 minutes for
+the first rounds, 3–4 hours over the stage. Answers: about 1,000 batches at 40–120 s each, about 15–25
+hours of subagent time, which is 2–3 hours of wall time at 10 batches at once. **Total: about
+6 hours of wall time without pauses, over several sittings.** At about 7 times stage 1's token use,
+stage 2 is likely to hit the plan's usage limit more than once; the resume rule in `AGENTS.md`
+covers that. The main session also starts each subagent itself, about 1,000 launches, so expect
+several context compactions; the run folder carries the state through them.
 
 ## Cost, time and limits
 

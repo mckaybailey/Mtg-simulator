@@ -69,7 +69,9 @@ sites on 5 Dec and **frozen on 7 Dec** (the user chose to keep the matchup label
 "favourable"; do not edit a guide during a stage). Stage 0 was built and tested on 7 Dec: the
 driver's `decide=` hook and the orchestrator `tools/llm_pilot/` (results in `docs/llm-pilot-plan.md`,
 "Stage 0 results": the replay test gives 60 of 60 Jund games identical, every enforced answer is
-carried out or logged, 20.9 close decisions per game). Stage 1 waits for the user's approval. Start
+carried out or logged, 20.9 close decisions per game). Stage 1 ran on 7 Dec (`pilot/stage1`, 30 games,
+0 diverged, 18.4 close decisions per game, 160 batches, 1 parse failure, 9.8% fallbacks, 52 minutes;
+"Stage 1 results" in `docs/llm-pilot-plan.md`). Stage 2 (510 games) waits for the user's approval. Start
 from the latest checkpoint ("START HERE") in `docs/ai-pilot-status.md`.
 
 ## LLM pilot runs: usage limits and resuming (rule for every session)

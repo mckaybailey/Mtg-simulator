@@ -5,7 +5,29 @@ goal of the project: make mtgsim's Forge AI play more like real players, so simu
 rates track real ones. Numbers and methods are in `VALIDATION.md`; this note says what is done,
 what was learned and what to do next.
 
-## CHECKPOINT 7 Dec 2026, later (latest): stage 0 built and tested; ask the user before stage 1. START HERE
+## CHECKPOINT 7 Dec 2026, latest: stage 1 done; ask the user before stage 2. START HERE
+
+**State.** Everything is committed and pushed on `claude/relaxed-franklin-4vtvog`. The user approved
+stage 1 and it ran the same day: `pilot/stage1` (committed after each of its 26 rounds), Jund
+Sacrifice against the six creature decks, 5 games each, Claude with a guide on both seats.
+
+**Result** (`docs/llm-pilot-plan.md`, "Stage 1 results"): 30 of 30 games finished, 0 diverged;
+18.4 close decisions per game (Jund 9.6, opponent 8.8), all answered; 552 answers in 160 batches
+over 26 rounds; 1 parse failure (a batch that skipped a case, asked again); 54 fallbacks (9.8%, 44 of
+them a main-phase plan naming more spells than the mana paid for); 52 minutes of wall time; no
+usage-limit error. Jund went 7–23, Forge's own games on the same seeds 9–21: a mechanics check,
+not a measurement.
+
+**Next: ask the user whether to start stage 2** (510 games, Jund against all 17 decks; estimate
+redone from stage 1: about 9,400 decisions, about 1,000 batches, about 85–100M subagent tokens,
+about 6 hours of wall time without usage-limit pauses, which are likely). Do not start it without
+the user. If approved: `pilot.py plan pilot/stage2 --baseline runs/rr18-cal --deck jund-sacrifice`
+(or `--meta decks/standard/meta --deck jund-sacrifice -n 30` in a container without the baseline
+run), then the stage 1 runbook below with `pilot/stage2`. Worth deciding with the user first:
+whether the frequent "cannot pay the cost" main fallbacks need a line in the case prompt about the
+mana available (it would change the prompt between stages 1 and 2, which is allowed; the guides stay frozen).
+
+## CHECKPOINT 7 Dec 2026, later: stage 0 built and tested; ask the user before stage 1
 
 **State of the repository.** Everything is committed and pushed on `claude/relaxed-franklin-4vtvog`.
 The test runs (`runs/pilot-*`) are not committed (`runs/` is ignored); they are not needed again.
