@@ -1,0 +1,277 @@
+YOUR DECK'S GUIDE (Orzhov Lifegain)
+
+# Orzhov Lifegain: pilot guide
+
+## Sources
+
+Read in full: [1]–[10]. [7] has exactly this 75 but is internally inconsistent (its text mentions Ajani Resolute and Emptiness, which the list does not play); only its advice that fits this list is used. [3]'s sideboard in/out tables did not load. [9] and [10] are older formats, used only for general Soul Sisters play. Search summary only: [11] (mtgdecks.net refuses automated requests). No source covers most of the seventeen matchups; those bullets are written from the lists and card text [list].
+
+1. Draftsim, "Recent MTG Bans Unexpectedly Resurrect Beloved Lifegain Archetype" (17 Aug 2026): draftsim.com/mtg-post-ban-lifegain-deck/
+2. MTGRocks, Enlightened Confidant (15 Oct 2026): mtgrocks.com/enlightened-confidant-mtg/
+3. CardsRealm, "Standard: Orzhov Lifegain – Deck Tech & Sideboard Guide" (31 Aug 2026): mtg.cardsrealm.com/en-us/articles/standard-orzhov-lifegain-deck-tech-sideboard-guide
+4. CardsRealm, "Standard: Reality Fracture Highlights" (25 Sep 2026): mtg.cardsrealm.com/en-us/articles/standard-reality-fracture-highlights
+5. Draftsim, Standard meta report (6 Oct 2026): draftsim.com/mtg-standard-meta-report-10-6-26/
+6. MTGRocks, "Lifegain deck wins $10,000 in major MTG event" (26 Oct 2026): mtgrocks.com/lifegain-deck-wins-10000-in-major-mtg-event/
+7. Moxgate, "Lifegain (Standard) Deck Guide: How to Play" (undated): moxgate.com/guides/lifegain-standard/
+8. CardsRealm, Orzhov Lifegain meta-deck page (lists to 28 Nov 2026): mtg.cardsrealm.com/en-us/meta-decks/standard/orzhov-lifegain
+9. MTGGoldfish, "Budget Magic: Good in Soul Sisters?" (30 Nov 2021): mtggoldfish.com/articles/budget-magic-good-in-soul-sisters-crimson-vow-standard
+10. MTGAzone, "Brewing in a Top Hat: Orzhov Cleric Combo" (12 Jun 2022): mtgazone.com/brewing-in-a-top-hat-orzhov-cleric-combo-in-standard-and-historic/
+11. mtgdecks.net, "Orzhov Lifegain in Standard: Deck Tech & Sideboard Guide": mtgdecks.net/guides/orzhov-lifegain-standard-deck-tech-sideboard-guide-mtg-433
+
+## Game plan
+
+A low-curve creature deck that plays aggro off an early Amalia or grinds with Haliya and Lunar Convocation [5]. The Soul Sisters (Sanctifier, Aunt May, Liliana, Haliya, Case) turn each entering creature into life-gain events; Amalia, Starscape Cleric and Convocation pay them off, and Haliya, Confidant, Convocation and Moseo supply the card flow the archetype used to lack [1][2][6].
+
+- Against creature decks you are the control deck: drains and life gain make racing you "a nightmare" [6]; block, outlast, then drain [10].
+- Against control you are the beatdown: speed matters more than value [9], but don't overextend into sweepers and keep Case for after one [7].
+- It wins by stacking triggers faster than removal answers any one piece; turns 1–3 and turns with two creatures cast matter most [7].
+
+## Key cards and interactions
+
+- **Each trigger is separate:** two Sisters plus an entering creature means two explores and two Cleric drains [list].
+- **Haliya** is the MVP: she sees herself enter, Warp ({W}) adds early triggers and she returns later, and her draw is easy to turn on [1][7].
+- **Amalia** can attack as a 6/6 on turn 3 [1]. Ward (3 life) taxes removal [7]. At exactly 20 power she destroys all other creatures, yours too [7]; count her counters.
+- **Moseo** is two bodies, two triggers; Infusion returns a creature of mana value up to the life gained that turn [1][7].
+- **Enlightened Confidant** is close to a free card each turn in a deck that gains life every turn [2].
+- **Lunar Convocation:** gain life first, then pay 2 life to draw; the Bat comes at end step if you both gained and lost life [3]. The easiest loss is tapping Starting Town for color or shocking with Godless Shrine or Multiversal Passage [1][7].
+- **Case** is solved on any 5-life turn; it is hard to interact with once solved [6]. Don't sacrifice it the turn it is solved for nothing: the permission lasts only that turn [7]. Save it to recast your graveyard after a sweeper [7].
+- **Liliana** ({1}, tap, discard) gives a payoff hexproof, a pseudo-Mother of Runes [4]; keep her up against spot removal [7].
+- **Deep-Cavern Bat** is disruption on a body; spells don't trigger the Sisters [1].
+- **Erode** is the main-deck removal; its extra land for them matters, so spend it when your clock is not enough [3].
+
+## Mulligan
+
+- Keep seven: a one-mana enabler (Sanctifier, Liliana, Aunt May or Case) and two or three lands with both colors, or Amalia with two cheap creatures [7].
+- Ship five-plus lands with no early creatures, and payoff-only hands with one land [7]; be skeptical of hands without a payoff [9].
+- Against control keep only fast hands [9]; on the draw a two-lander with cheap plays is fine [list].
+- Keep six with 2–3 lands and a castable curve. Bottom extra legends (Amalia, Haliya, Moseo, Aunt May, Liliana), then lands past three, then Erode against control [list].
+
+## Matchups
+
+- **Azorius Artifacts:** Hard: Pinnacle Starcage exiles your wide board and Torpor Orb stops enter triggers [6]. Hold Haliya and Moseo as refills; Bat the Starcage [list].
+- **Azorius Control:** Don't overextend into Day of Judgment and Starcage; keep Case for the rebuild [7]. Get Lost also hits Case and Convocation [list].
+- **Azorius Momo:** A flier race; Sage of the Skies' lifelink offsets drains. Erode Quantum Riddler [list].
+- **Boros Dragons:** Go under their fliers with a fast ground board and save Erode for the first Dragon [7]. Voice of Victory stops spells on their turn; Clarion Conqueror shuts off Liliana [list].
+- **Boros Dwarves:** Be the control deck. Dragonfire Blade gives hexproof from monocolored, so Erode in response to the equip; chump Leyline Axe's double strike [list].
+- **Dimir Excruciator:** Pressure early; Requiting Hex kills anything costing 2 or less, Day of Black Sun sweeps. After Excruciator you race a 6/6 flier: Erode it or Bat it [list].
+- **Dimir Midrange:** Spot removal hits payoffs; spread value and keep Liliana ready [7]. Erode Kaito on your turn, when he has no hexproof [list].
+- **Dimir Uldaros:** Win before six mana; Deceit strips your hand. Bat their key spell [list].
+- **Four-Color Control:** Beatdown; play around Day of Judgment and No More Lies, hold Case and creatures for after the sweeper [7][list].
+- **Golgari Midrange:** Requiting Hex and Witherbloom Charm kill your cheap creatures; Erode Vraska or Professor Dellian Fel, Bat Deadly Cover-Up [list].
+- **Grixis Reanimator:** October coverage calls Reanimator "still great" for you, August's poor [6][3]. Ajani Unrelenting's −3 deals 4 to each creature: don't overcommit [list].
+- **Izzet Prowess:** Stabilize with blockers and lifelink, then drain with Cleric [7]; life gain blanks their burn [list].
+- **Izzet Spellementals:** Amalia's ward taxes removal; Bat their best spell and deploy two cheap creatures a turn [7]. Sunderflock bounces your board [list].
+- **Jund Sacrifice:** A long game; Moseo keeps threats coming back [7].
+- **Mono-Black Aggro:** Be the control deck; block Desolation Prowler and Nighthowl Pursuer; Dissection Practice kills x/1s [list].
+- **Mono-Green Landfall:** Good for you, since they play little removal [6][11]; respect Mossborn Hydra and Mightform Harmonizer and pass with {W} up for Erode on key turns [11].
+- **Rakdos Lizards:** Be the control deck; life gain offsets their reach [list].
+
+## Play tips
+
+- Turn one enabler, turn two payoff [7]; play Soul Sisters before other creatures so each later one counts [list].
+- Midgame, cast two cheap creatures rather than one big spell: each entry triggers every Sister [7].
+- Losing life is fine on turns you also gain it; it makes Convocation's Bat [7]. Against burn, pay carefully [list].
+- Against removal-heavy decks, wait a turn with a payoff to hold up protection [9].
+- Don't count on life you don't have yet [10]; count Cleric drains before attacking [list].
+- Block with Sanctifier, Aunt May and tokens, not payoffs [list].
+- Check Amalia's power before each life-gain trigger [7].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Amalia Benavides Aguirre {W}{B} — Legendary Creature — Vampire Scout 2/2
+Ward—Pay 3 life.
+Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)
+
+Aunt May {W} — Legendary Creature — Human Citizen 0/2
+Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Case of the Uneaten Feast {W} — Enchantment — Case
+Whenever a creature you control enters, you gain 1 life.
+To solve — You've gained 5 or more life this turn. (If unsolved, solve at the beginning of your end step.)
+Solved — Sacrifice this Case: Creature cards in your graveyard gain "You may cast this card from your graveyard" until end of turn.
+
+Concealed Courtyard — Land
+Concealed Courtyard enters tapped unless you control two or fewer other lands.
+{T}: Add {W} or {B}.
+
+Dalkovan Encampment — Land
+This land enters tapped unless you control a Swamp or a Mountain.
+{T}: Add {W}.
+{2}{W}, {T}: Whenever you attack this turn, create two 1/1 red Warrior creature tokens that are tapped and attacking. Sacrifice them at the beginning of the next end step.
+
+Deep-Cavern Bat {1}{B} — Creature — Bat 1/1
+Flying, lifelink
+When Deep-Cavern Bat enters, look at target opponent's hand. You may exile a nonland card from it until Deep-Cavern Bat leaves the battlefield.
+
+Enlightened Confidant {1}{W} — Creature — Kor Cleric 2/1
+Lifelink
+At the beginning of your end step, if you gained life this turn, surveil 1. If you put a card with mana value less than or equal to the amount of life you gained this turn into your graveyard this way, put that card into your hand.
+
+Erode {W} — Instant
+Destroy target creature or planeswalker. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Godless Shrine — Land — Plains Swamp
+({T}: Add {W} or {B}.)
+As Godless Shrine enters, you may pay 2 life. If you don't, it enters tapped.
+
+Great Arashin City — Land
+This land enters tapped unless you control a Forest or a Plains.
+{T}: Add {B}.
+{1}{B}, {T}, Exile a creature card from your graveyard: Create a 1/1 white Spirit creature token.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Haliya, Guided by Light {2}{W} — Legendary Creature — Human Soldier 3/3
+Whenever Haliya or another creature or artifact you control enters, you gain 1 life.
+At the beginning of your end step, draw a card if you've gained 3 or more life this turn.
+Warp {W} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+
+Hinterland Sanctifier {W} — Creature — Rabbit Cleric 1/2
+Whenever another creature you control enters, you gain 1 life.
+
+Liliana the Faultless {W} — Legendary Creature — Human Cleric 1/1
+Whenever another creature or planeswalker you control enters, you gain 1 life.
+{1}, {T}, Discard a card: Another target creature or planeswalker you control gains hexproof until end of turn.
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Lunar Convocation {W}{B} — Enchantment
+At the beginning of your end step, if you gained life this turn, each opponent loses 1 life.
+At the beginning of your end step, if you gained and lost life this turn, create a 1/1 black Bat creature token with flying.
+{1}{B}, Pay 2 life: Draw a card.
+
+Moseo, Vein's New Dean {2}{B} — Legendary Creature — Bird Skeleton Warlock 2/1
+Flying
+When Moseo enters, create a 1/1 black and green Pest creature token with "Whenever this token attacks, you gain 1 life."
+Infusion — At the beginning of your end step, if you gained life this turn, return up to one target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Multiversal Passage — Land
+As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+This land is the chosen type.
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Plains — Basic Land — Plains
+({T}: Add {W}.)
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Starscape Cleric {1}{B} — Creature — Bat Cleric 2/1
+Offspring {2}{B} (You may pay an additional {2}{B} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)
+Flying
+This creature can't block.
+Whenever you gain life, each opponent loses 1 life.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+
+CASES
+
+=== CASE R005C028 ===
+You are playing Orzhov Lifegain against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 6 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 17, library 51 cards, hand (6): Concealed Courtyard, Dalkovan Encampment, Deep-Cavern Bat, Haliya, Guided by Light, Liliana the Faultless, Moseo, Vein's New Dean.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #123 Godless Shrine (untapped); #93 Concealed Courtyard (untapped)
+  Other permanents: none
+  Graveyard: empty
+  Exile (face up): Amalia Benavides Aguirre
+OPPONENT: life 16, library 50 cards, 4 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #14 Starting Town (tapped); #47 Blooming Marsh (tapped); #7 Swamp (tapped); #8 Blazemire Verge (tapped)
+  Other permanents:
+    #43 Biotech Specialist 1/3 [Creature - Insect Scientist] — tapped
+  Graveyard: Torch the Tower
+Spells cast last turn: you none; opponent Torch the Tower.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: Amalia Benavides Aguirre trigger: Ward—Pay 3 life. (Whenever this permanent becomes the target of a spell or ability an opponent controls, counter it unless that player pays 3 life.). | opponent: Lander Token ability: Lander Token (155) - opponent searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting you)..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)

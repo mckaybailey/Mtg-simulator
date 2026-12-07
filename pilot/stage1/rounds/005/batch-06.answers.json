@@ -1,0 +1,5 @@
+[
+{"case": "R005C025", "answer": {"land": "Forest", "cast": [{"card": "Keen-Eyed Curator", "timing": "after", "target": null}]}, "reason": "Forest grows Chocobo and counts for Nursery; attack Chocobo past the tapped Freebooter, then add a 3/3 Curator and save Cultivator for a turn with G spare for Enroot."},
+{"case": "R005C026", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 100, "target": "opponent"}]}, "reason": "Opponent is tapped out and their 1/1 and 2/2 cannot block either attacker profitably, so both swing safely."},
+{"case": "R005C027", "answer": {"attackers": [{"id": 6, "target": "opponent"}, {"id": 7, "target": "opponent"}]}, "reason": "Opponent has no creatures, so attacking with both Chocobos is free damage."}
+]

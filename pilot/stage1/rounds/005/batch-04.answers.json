@@ -1,0 +1,11 @@
+[
+{"case": "R005C015", "answer": {"attackers": []}, "reason": "Deathtouch Cultivator can block for free; keep Freebooter home as a chump blocker and sacrifice fodder for Biotech."},
+{"case": "R005C016", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "No land; Biotech with Stomping Ground and Forest, then Pollinator taps the Lander for B plus Elves for Zealot, holding Torch for a Mossborn Hydra."},
+{"case": "R005C017", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped only on early turns; it supplies R so Elves plus Town cast Biotech."},
+{"case": "R005C018", "answer": {"attackers": []}, "reason": "Untapped Amalia 2/2 would block and kill Pollinator for no gain."},
+{"case": "R005C019", "answer": {"attackers": [{"id": 78, "target": "opponent"}]}, "reason": "Only Hinterland Sanctifier 1/2 can block and can't kill Pollinator, so the attack is free damage."},
+{"case": "R005C020", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Pollinator off Starting Town, then Blood Crypt R plus old Pollinator tapping the new one for G casts Biotech, building mana and the engine."},
+{"case": "R005C021", "answer": {"land": "Swamp", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Swamp enters untapped without the shock life cost against burn; Elves plus Sackville uses all 3 mana, adding blockers and a card."},
+{"case": "R005C022", "answer": {"land": "Mountain", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Mountain plus Forest casts Biotech, a good blocker against Lizards, without paying 2 life for Blood Crypt."},
+{"case": "R005C023", "answer": {"attackers": []}, "reason": "Against aggro we are the control deck; keep Freebooter untapped to chump-block or trade with Master of Barbs."}
+]

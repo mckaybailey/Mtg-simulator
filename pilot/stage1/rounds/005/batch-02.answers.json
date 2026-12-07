@@ -1,0 +1,5 @@
+[
+{"case": "R005C002", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": "#9"}]}, "reason": "Cavern (Dwarf) gives 4 mana for Thorin; his ETB attaches Boots to himself (5 power, haste) and kills the Sackville-Bagginses engine, then attack for 5 trample."},
+{"case": "R005C003", "answer": {"land": null, "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "No land to play; Kíli is the card engine that digs for lands and makes future Mauler/Boots draw cards, better than a sick Mauler into Torch."},
+{"case": "R005C004", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Lavaspur Boots", "timing": "before", "target": null}, {"card": "Dragonfire Blade", "timing": "before", "target": null}, {"card": "Skateboard", "timing": "before", "target": "#152"}]}, "reason": "Lonely Mountain enters untapped; no creatures, so deploy all cheap Equipment to drop the Dwarf-token cost to {R} next turn and arm future carriers."}
+]

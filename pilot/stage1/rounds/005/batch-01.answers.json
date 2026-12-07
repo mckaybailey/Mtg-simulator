@@ -1,0 +1,1 @@
+[{"case": "R005C001", "answer": {"land": "Maelstrom of the Spirit Dragon", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Only red-less mana available (Verge gives W only, Maelstrom colors only Dragons), so Voice of Victory via W + colorless is the one castable two-drop; no attack."}]
