@@ -1,0 +1,5 @@
+[
+{"case": "R010C001", "answer": {"attackers": [{"id": 7, "target": "opponent"}, {"id": 45, "target": "opponent"}]}, "reason": "Opponent has no untapped flier and an empty hand; 6 in the air puts them to 8 and I have more Dragons to follow, so race."},
+{"case": "R010C002", "answer": {"attackers": [{"id": 120, "target": "opponent"}]}, "reason": "Smaug flies over their ground creatures for free; Voice would just die to an Umbral Collar Zealot block and is better kept home as a blocker and to stop instant-speed Torch."},
+{"case": "R010C003", "answer": {"attackers": [{"id": 21, "target": "opponent"}]}, "reason": "Only Gene Pollinator 1/2 can block, which cannot kill Voice; mobilize gets free chip damage with no risk."}
+]

@@ -1,0 +1,7 @@
+[
+{"case": "R010C014", "answer": {"blocks": [{"blocker": 3, "attacker": 80}]}, "reason": "Going to 6 against a growing landfall board is too risky; chump the bigger Chocobo to stay at 9."},
+{"case": "R010C015", "answer": {"attackers": []}, "reason": "Untapped Haliya 3/3 eats Zealot and walls Biotech; no profitable attack, keep blockers."},
+{"case": "R010C016", "answer": {"attackers": []}, "reason": "1 damage into 25 life with two untapped blockers is pointless; keep Pollinator home as a blocker and mana source."},
+{"case": "R010C017", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Tap Elves for mana, sac it to Zealot, then 5-mana Dirge: tutor Biotech Specialist and return Biotech plus Elves (Lander comes with it); no attack into their untapped blockers."},
+{"case": "R010C018", "answer": {"land": "Mountain", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Saga makes a Treasure, Sackville sacrifices it to draw and make another Treasure while Biotech and Sackville drain 3; Biotech stays home to block."}
+]

@@ -1,0 +1,5 @@
+[
+{"case": "R010C022", "answer": {"land": "Elven Passage", "cast": [{"card": "Icetill Explorer", "timing": "before", "target": null}, {"card": "Sazh's Chocobo", "timing": "before", "target": null}]}, "reason": "Crack Elven Passage beholding Cultivator for an untapped Forest, cast Explorer with 4 mana, use its extra drop to replay Fabled Passage from the graveyard for an untapped Forest and cast Chocobo; attack with Cultivator."},
+{"case": "R010C023", "answer": {"attackers": [{"id": 6, "target": "opponent"}, {"id": 7, "target": "opponent"}, {"id": 55, "target": "opponent"}, {"id": 54, "target": "opponent"}]}, "reason": "Opponent has no mana and one 1/1 blocker; 12 power with trample Hydras puts them to 1 at worst, and nothing can punish the attack."},
+{"case": "R010C024", "answer": {"land": "Fabled Passage", "cast": [{"card": "Mightform Harmonizer", "timing": "before", "target": "#117"}]}, "reason": "Warp Harmonizer with the 3 Forests, play and crack Fabled Passage: each landfall puts the Ascension counter on Forest #117 then doubles it (2->3->6->7->14 trample); with both Elves attacking into an all-tapped board that's 16, lethal."}
+]

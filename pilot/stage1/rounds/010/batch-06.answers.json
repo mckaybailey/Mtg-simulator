@@ -1,0 +1,5 @@
+[
+{"case": "R010C025", "answer": {"attackers": []}, "reason": "Untapped Zealot 3/2 would trade with Amalia and Biotech walls the board; keep the payoff growing and block as the control deck."},
+{"case": "R010C026", "answer": {"land": "Plains", "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Warp Haliya for {W} then Confidant: six life-gain triggers grow Amalia to about 10/10 before attacking, Haliya draws and returns later; Plains enables the city later."},
+{"case": "R010C027", "answer": {"land": "Godless Shrine", "cast": [{"card": "Liliana the Faultless", "timing": "before", "target": null}, {"card": "Deep-Cavern Bat", "timing": "before", "target": "opponent"}]}, "reason": "Shrine untapped; Liliana then Bat gives three gains and three Cleric drains, strips their best card, then attack into their tapped board."}
+]
