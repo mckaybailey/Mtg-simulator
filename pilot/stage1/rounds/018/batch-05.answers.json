@@ -1,0 +1,4 @@
+[
+{"case": "R018C014", "answer": {"land": null, "cast": [{"card": "Stinging Vitriol", "timing": "before", "target": "opponent"}]}, "reason": "Opponent is at 1; Stinging Vitriol (B from Starting Town, R from Mountain) deals 2 and wins, with Ingris-pinging attacks as backup."},
+{"case": "R018C015", "answer": {"attackers": []}, "reason": "Four untapped blockers including Zealot 3/2 make attacks bad trades for a single Claw ping; hold back and add Valley Flamecaller after combat."}
+]

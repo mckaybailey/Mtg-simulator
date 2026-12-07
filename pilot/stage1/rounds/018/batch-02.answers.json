@@ -1,0 +1,12 @@
+[
+{"case": "R018C002", "answer": {"attackers": []}, "reason": "At 5 life facing three Vinelashers' landfall pings plus a hasty Skeleton, I need every blocker home; attacks into 1/2s gain little."},
+{"case": "R018C003", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Only Forsaken Miner (can't block) is untapped: Smaug's trigger deals 2, combat 6, then sacrificing both Treasures with Biotech deals 4 = 12, lethal."},
+{"case": "R018C004", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Nothing of theirs flies, so Smaug hits for 4 safely while the Zealots and Pollinator stay back as blockers."},
+{"case": "R018C005", "answer": {"blocks": [{"blocker": 58, "attacker": 100}, {"blocker": 56, "attacker": 118}, {"blocker": 44, "attacker": 118}]}, "reason": "Unblocked plus a Prowler pump is lethal; trade a Zealot with Miner and double up on Prowler so even a 4/4 dies, taking only 1 from the menace Pursuer."},
+{"case": "R018C006", "answer": {"cast": []}, "reason": "Spending the Treasure kills nothing useful; next turn Smaug upkeep Treasure + Saga Treasure gives 3 Treasures: Smaug trigger 3 plus three Biotech sacrifices 6 = exactly 9, lethal."},
+{"case": "R018C007", "answer": {"blocks": []}, "reason": "Both attackers fly and Biotech has no reach, so no legal useful block; I take 3 at 14 life."},
+{"case": "R018C008", "answer": {"attackers": []}, "reason": "At 5 life against a 29-life board of four creatures, a 4-point Smaug hit races nothing; Smaug and Biotech must stay back to block."},
+{"case": "R018C009", "answer": {"blocks": [{"blocker": 4, "attacker": 111}, {"blocker": 43, "attacker": 117}]}, "reason": "Must stop Amalia and Haliya to survive at 5; take only the Bat and Sanctifier (plus Cleric drain) and stay alive."},
+{"case": "R018C010", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Lively Dirge", "timing": "after", "target": null}]}, "reason": "Both engines are out: Saga and Freebooter Treasures (3 each), Pollinators tapped for mana then sacrificed to Zealot (2 each), then Dirge returns Freebooter+Pollinator to sacrifice again for about 15 drain plus attacks with Zealot/Biotech."},
+{"case": "R018C011", "answer": {"blocks": [{"blocker": 58, "attacker": 82}]}, "reason": "Flying Ingris plus the menace Master of Barbs deal lethal whatever I do; Zealot at least trades with the Gecko."}
+]
