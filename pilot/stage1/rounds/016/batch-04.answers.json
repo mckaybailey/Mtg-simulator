@@ -1,0 +1,2 @@
+[{"case": "R016C015", "answer": {"attackers": [{"id": 101, "target": "opponent"}]}, "reason": "No lethal into four blockers; Miner can't block anyway so it attacks for free, Vinelashers stay home as blockers and landfall reach for next turn's lethal pings."},
+{"case": "R016C016", "answer": {"attackers": [{"id": 46, "target": "opponent"}]}, "reason": "Only Freebooter can block and Smaug flies over anyway; attack and pump if unblocked to put them to 2, or trade off the Freebooter."}]

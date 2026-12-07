@@ -1,0 +1,6 @@
+[
+{"case": "R016C019", "answer": {"land": null, "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Haliya then Confidant uses all 5 mana for 4 life (Haliya draws, Confidant surveils); attack with the Pest and the Bat if it's safe."},
+{"case": "R016C020", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Deep-Cavern Bat", "timing": "before", "target": "opponent"}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Bat strips their last card, and the two creatures make 8 life over two Cases, Sanctifier and Haliya: both Cases solve and Haliya draws."},
+{"case": "R016C021", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Starscape Cleric", "timing": "before", "target": null}]}, "reason": "Passage enters untapped as a Swamp (pay 2) for 5 mana; Cleric with offspring and three Sisters triggering twice drains about 12, lethal against 8 life."},
+{"case": "R016C022", "answer": {"blocks": []}, "reason": "At 23 life take 3; a double block lets the Zealot split 2+1 and kill both enablers, and a chump wastes one."}
+]
