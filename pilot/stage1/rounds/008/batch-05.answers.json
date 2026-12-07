@@ -1,0 +1,7 @@
+[
+{"case": "R008C022", "answer": {"blocks": []}, "reason": "Forsaken Miner can't block, so no blocks are possible; take 4."},
+{"case": "R008C023", "answer": {"attackers": [{"id": 26, "target": "opponent"}]}, "reason": "Opponent has no creatures; Miner hits for 2, the 0/1 Vinelasher adds nothing so it stays home."},
+{"case": "R008C024", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Empty board: deploy Saboteur, attack with both Miners, hold Bitter Triumph for their next threat (Zealot/Specialist)."},
+{"case": "R008C025", "answer": {"attackers": [{"id": 58, "target": "opponent"}]}, "reason": "Menace 4-power attack: either 4 damage or a double block where Saboteur kills Biotech Specialist; counter goes on Pollinator."},
+{"case": "R008C026", "answer": {"blocks": []}, "reason": "Miner can't block and the 0/1 Vinelasher would just die without killing Freebooter; take 1."}
+]

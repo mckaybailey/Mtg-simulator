@@ -1,0 +1,11 @@
+[
+{"case": "R008C013", "answer": {"blocks": [{"blocker": 116, "attacker": 6}]}, "reason": "Taking 11 drops me to 5 against a growing board; chump the 4/5 (no trample) to stay at 9 and rebuild with Dirge later."},
+{"case": "R008C014", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "No flyers or good blockers on their side; Smaug hits for 4 and Biotech either connects or eats the lone untapped Elf."},
+{"case": "R008C015", "answer": {"attackers": []}, "reason": "1 damage into Amalia/Sanctifier blockers gains nothing; keep Biotech untapped as a blocker."},
+{"case": "R008C016", "answer": {"blocks": []}, "reason": "Neither block kills the 4/4; at 19 life take 4 and keep the engine pieces."},
+{"case": "R008C017", "answer": {"attackers": [{"id": 78, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "Only Sanctifier can block and nothing dies; chip damage helps the drain plan against lifegain with little crack-back risk."},
+{"case": "R008C018", "answer": {"blocks": [{"blocker": 3, "attacker": 82}, {"blocker": 5, "attacker": 82}]}, "reason": "Trade a Pollinator for the lifelinking card-advantage Confidant; double block guarantees the kill."},
+{"case": "R008C019", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped; Pollinator adds a blocker and mana for Sackville plus Saga next turn. No attack into Gev."},
+{"case": "R008C020", "answer": {"land": "Blood Crypt", "cast": [{"card": "Requiting Hex", "timing": "before", "target": "#30"}]}, "reason": "Untapped Crypt lets me Hex Fireglass Mentor, their card-advantage two-drop, before it starts generating value."},
+{"case": "R008C021", "answer": {"blocks": []}, "reason": "Flamecaller makes Barbs deal 3, so a double block loses two creatures including the Pollinator; at 18 life take 3."}
+]
