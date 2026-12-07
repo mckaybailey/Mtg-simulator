@@ -1,0 +1,8 @@
+[
+{"case": "R004C016", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#112"}]}, "reason": "Kill Amalia (paying 3 life for ward) while she is still a 2/2, before lifegain explores grow her; Verge makes R off the Swamp; attack with Biotech after."},
+{"case": "R004C017", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Starting Town still enters untapped on my second turn; land the key engine now (R from Town, G from Marsh) and Torch Amalia next turn bargaining the Lander."},
+{"case": "R004C018", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Second Starting Town enters untapped; Town for R plus Pollinator tapping the other Town for G casts Biotech for just 1 life."},
+{"case": "R004C019", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; Biotech (R from Crypt, G from Marsh) is the best blocker versus Lizards and the core engine."},
+{"case": "R004C020", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Forest plus Stomping Ground gives RG for Biotech, the engine and a 1/3 blocker against their small lizards."},
+{"case": "R004C021", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Last turn Starting Town enters untapped; Sackville eats Freebooter for a card and two Treasures, and Pollinator uses the third mana."}
+]

@@ -1,0 +1,6 @@
+[
+{"case": "R004C022", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Turn-one Vinelasher gets the most landfall pings over the game; keep Realm of Koh for later so it enters untapped beside a basic."},
+{"case": "R004C023", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}, {"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Their board is empty, so I spend both mana on threats: Vinelasher first, then the Swamp for a ping, then Miner; Hex waits for Zealot or Specialist."},
+{"case": "R004C024", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "after", "target": null}]}, "reason": "Attack with the Miner already in play and add a second body; Lich's Relic waits until it can kill a Zealot or Specialist when it enters."},
+{"case": "R004C025", "answer": {"land": "Swamp", "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Saboteur is the best two-drop on curve, and it sets up Prowler plus Miner next turn with ferocious threats."}
+]

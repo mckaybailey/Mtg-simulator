@@ -1,0 +1,6 @@
+[
+{"case": "R004C001", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Passage only makes blue, so Foundry untapped gives W plus generic for Voice, my best 2-mana play on curve."},
+{"case": "R004C002", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped now; Voice on curve, keep Mountain for turn-3 Smaug and don't burn Freebooter into a Treasure."},
+{"case": "R004C003", "answer": {"action": "keep", "bottom": ["Twinmaw Stormbrood", "Voice of Victory"]}, "reason": "Three lands with Sarkhan and Voice is a fine five; Twinmaw is too expensive and the second Voice is surplus."},
+{"case": "R004C004", "answer": {"attackers": [{"id": 10, "target": "opponent"}]}, "reason": "Opponent has no fliers or reach, so Momo attacks freely for 1."}
+]

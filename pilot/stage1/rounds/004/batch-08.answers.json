@@ -1,0 +1,2 @@
+[{"case": "R004C029", "answer": {"attackers": [{"id": 104, "target": "opponent"}]}, "reason": "Ingris pings on attack so Mentor's second-main trigger turns on; a Zealot block is an even trade, no block is 3 damage plus a card."},
+{"case": "R004C030", "answer": {"land": "Starting Town", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Only land; deploy the one-drop enabler now so later land drops ping, holding burn for real targets."}]
