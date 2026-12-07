@@ -1,0 +1,7 @@
+[
+{"case": "R021C001", "answer": {"blocks": [{"blocker": 4, "attacker": 92}, {"blocker": 43, "attacker": 93}, {"blocker": 30, "attacker": 197}]}, "reason": "At 2 life I must stop three of the four 1-power attackers; menace Pursuer can't be single-blocked, so block the three Vinelashers and go to 1, with Freebooter dying into a Treasure and a Biotech ping."},
+{"case": "R021C002", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug flies over for 4 plus 1 from its Treasure trigger; keep Zealot home as blocker and sacrifice outlet against the Skeleton and Miner crackback."},
+{"case": "R021C003", "answer": {"blocks": [{"blocker": 31, "attacker": 129}]}, "reason": "Chump the 3/3 Sanctuary with Freebooter (Treasure, Biotech deals 2), take only 1 from the menace Pursuer, and keep Biotech alive."},
+{"case": "R021C004", "answer": {"blocks": [{"blocker": 124, "attacker": 40}, {"blocker": 116, "attacker": 8}]}, "reason": "At 5 life facing 7 plus a Lunar Convocation drain, block the two biggest: Smaug trades with Haliya, Biotech kills Confidant and survives; I take 2."},
+{"case": "R021C005", "answer": {"blocks": [{"blocker": 133, "attacker": 55}, {"blocker": 106, "attacker": 55}, {"blocker": 105, "attacker": 6}]}, "reason": "Zealot plus a Freebooter kill Valley Flamecaller, the other Freebooter chumps Gecko for a Treasure, and Sackville stays alive while I take only 2 from Hired Claw."}
+]

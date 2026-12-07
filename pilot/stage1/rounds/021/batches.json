@@ -1,0 +1,223 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/021/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/021/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R021C001",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "n35",
+    "hash": "5c2acf05e5f14b5c9a369839616dfae285cd8efdf0f357ffa4f06dcb96916f39",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 92,
+       "name": "Iridescent Vinelasher",
+       "attacking": "you"
+      },
+      {
+       "id": 93,
+       "name": "Iridescent Vinelasher",
+       "attacking": "you"
+      },
+      {
+       "id": 125,
+       "name": "Nighthowl Pursuer",
+       "attacking": "you"
+      },
+      {
+       "id": 197,
+       "name": "Iridescent Vinelasher",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R021C002",
+    "game": "jund-sacrifice|mono-black-aggro|3",
+    "key": "n37",
+    "hash": "07cbc0b2fb158595f7f9496d30059526180ccf14e1ff18758b62ea5b27341e94",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      78,
+      124,
+      133,
+      77
+     ]
+    },
+    "hand": [
+     "Greedy Freebooter"
+    ]
+   },
+   {
+    "case": "R021C003",
+    "game": "jund-sacrifice|mono-black-aggro|4",
+    "key": "n38",
+    "hash": "f6032c180b12ba9a0110bb21eebd617bc5c8ebfebed402dd283fc2273ec80883",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 122,
+       "name": "Nighthowl Pursuer",
+       "attacking": "you"
+      },
+      {
+       "id": 129,
+       "name": "Soulstone Sanctuary",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R021C004",
+    "game": "jund-sacrifice|orzhov-lifegain|1",
+    "key": "n31",
+    "hash": "b0995c1e46065062ae883b43a934007d082a046a2e79aa70505ba9c01e318a1e",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 8,
+       "name": "Enlightened Confidant",
+       "attacking": "you"
+      },
+      {
+       "id": 21,
+       "name": "Deep-Cavern Bat",
+       "attacking": "you"
+      },
+      {
+       "id": 23,
+       "name": "Hinterland Sanctifier",
+       "attacking": "you"
+      },
+      {
+       "id": 40,
+       "name": "Haliya, Guided by Light",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R021C005",
+    "game": "jund-sacrifice|rakdos-lizards|3",
+    "key": "n36",
+    "hash": "198998a9a85a5147e283a2e615f1dc0e25723619793a53802dc2f41cc71f1dab",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 6,
+       "name": "Flamecache Gecko",
+       "attacking": "you"
+      },
+      {
+       "id": 41,
+       "name": "Hired Claw",
+       "attacking": "you"
+      },
+      {
+       "id": 55,
+       "name": "Valley Flamecaller",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Mono-Green Landfall",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/021/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/021/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R021C006",
+    "game": "jund-sacrifice|mono-green-landfall|0",
+    "key": "n39",
+    "hash": "18e38a27aa1495f4eef9456d7e73e47d10abc8e9a9a1e3370216b30fe58571ae",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Mono-Green Landfall",
+    "context": {},
+    "hand": [
+     "Earthbender Ascension",
+     "Elven Passage",
+     "Fabled Passage",
+     "Icetill Explorer"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/021/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/021/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R021C007",
+    "game": "jund-sacrifice|orzhov-lifegain|0",
+    "key": "n32",
+    "hash": "3133a1ab42c93b0e2ed3cfdf79d66023818644bf586f3ad0ebb1557254e8df65",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "canAttack": [
+      109,
+      96,
+      105,
+      162,
+      85,
+      114
+     ]
+    },
+    "hand": [
+     "Moseo, Vein's New Dean"
+    ]
+   },
+   {
+    "case": "R021C008",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n37",
+    "hash": "5b93a5b814c32cb295f4c2a7a430d2df89d3b94b7fca33b8ede5a84e84a0d8cd",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "canAttack": [
+      108
+     ]
+    },
+    "hand": [
+     "Godless Shrine",
+     "Starscape Cleric"
+    ]
+   }
+  ]
+ }
+]
