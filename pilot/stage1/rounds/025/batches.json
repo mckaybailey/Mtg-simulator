@@ -1,0 +1,77 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Mono-Black Aggro",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/025/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/025/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R025C001",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "n41",
+    "hash": "6b4472f4c505996075ec41a623bac25b6659dd4532dd8f9ea108d89a837cfba6",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "canAttack": [
+      92,
+      93,
+      125,
+      101,
+      255
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R025C002",
+    "game": "jund-sacrifice|mono-black-aggro|3",
+    "key": "n46",
+    "hash": "6d8090cdc17f4e410c5244734f494c0cf11a41000b1bc7f0e0ed18fcc1cf22f8",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "attackers": [
+      {
+       "id": 124,
+       "name": "Smaug the Magnificent",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Swamp"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/025/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/025/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R025C003",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n43",
+    "hash": "f36a341d913f8dded86fceaab00b9bd1cf5e0312b66993dea343d9ee4148c1eb",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "canAttack": [
+      108,
+      126,
+      174
+     ]
+    },
+    "hand": [
+     "Deep-Cavern Bat"
+    ]
+   }
+  ]
+ }
+]

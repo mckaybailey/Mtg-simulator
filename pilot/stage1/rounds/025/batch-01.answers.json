@@ -1,0 +1,2 @@
+[{"case": "R025C001", "answer": {"attackers": [{"id": 92, "target": "opponent"}, {"id": 93, "target": "opponent"}, {"id": 125, "target": "opponent"}, {"id": 101, "target": "opponent"}, {"id": 255, "target": "opponent"}]}, "reason": "Opponent at 1 with one untapped blocker and no hand; five attackers (one with menace) guarantee lethal."},
+{"case": "R025C002", "answer": {"blocks": [{"blocker": 171, "attacker": 124}]}, "reason": "Must block Smaug or die at 4 life; one 3/2 Skeleton kills the 4/3 Smaug, so double blocking would only lose the second token too."}]
