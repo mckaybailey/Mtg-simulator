@@ -1,0 +1,676 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Boros Dragons",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R002C001",
+    "game": "boros-dragons|jund-sacrifice|0",
+    "key": "n3",
+    "hash": "19ce96544c23598170f6b891d9b494b77c2a6011af7472576123255783c6e91d",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Boros Dragons",
+    "context": {},
+    "hand": [
+     "Cavern of Souls",
+     "Erode",
+     "Magmatic Hellkite",
+     "Momo, Friendly Flier",
+     "Multiversal Passage",
+     "Voice of Victory",
+     "Voice of Victory",
+     "Voice of Victory"
+    ]
+   },
+   {
+    "case": "R002C002",
+    "game": "boros-dragons|jund-sacrifice|1",
+    "key": "m1.1",
+    "hash": "03c7e602ff83fc11e40c31e5931b9fefe65152c0fe6462afd015defefea16f62",
+    "kind": "mulligan",
+    "seat": 1,
+    "deck": "Boros Dragons",
+    "context": {
+     "mulligansSoFar": 1,
+     "onThePlay": false
+    },
+    "hand": [
+     "Inspiring Vantage",
+     "Maelstrom of the Spirit Dragon",
+     "Mountain",
+     "Nova Hellkite",
+     "Sacred Foundry",
+     "Smaug the Magnificent",
+     "Voice of Victory"
+    ]
+   },
+   {
+    "case": "R002C003",
+    "game": "boros-dragons|jund-sacrifice|2",
+    "key": "m0.0",
+    "hash": "4650206d245d02839061de075453cb1c1200b42a2684f0f9fb643578c7d00abc",
+    "kind": "mulligan",
+    "seat": 0,
+    "deck": "Boros Dragons",
+    "context": {
+     "mulligansSoFar": 0,
+     "onThePlay": false
+    },
+    "hand": [
+     "Burst Lightning",
+     "Erode",
+     "Maelstrom of the Spirit Dragon",
+     "Magmatic Hellkite",
+     "Sarkhan, Dragon Ascendant",
+     "Sunbillow Verge",
+     "Twinmaw Stormbrood"
+    ]
+   },
+   {
+    "case": "R002C004",
+    "game": "boros-dragons|jund-sacrifice|3",
+    "key": "m1.0",
+    "hash": "b4d4d6a331f565444ca58a1a046cf30b46d0cb37229622644a70a74490503e46",
+    "kind": "mulligan",
+    "seat": 1,
+    "deck": "Boros Dragons",
+    "context": {
+     "mulligansSoFar": 0,
+     "onThePlay": false
+    },
+    "hand": [
+     "Cavern of Souls",
+     "Clarion Conqueror",
+     "Maelstrom of the Spirit Dragon",
+     "Multiversal Passage",
+     "Multiversal Passage",
+     "Multiversal Passage",
+     "Voice of Victory"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Boros Dwarves",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R002C005",
+    "game": "boros-dwarves|jund-sacrifice|4",
+    "key": "n3",
+    "hash": "53441c6dbdcfaed5c54382feee2ae859144bec65bf963c5360f70d960a576dc1",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Boros Dwarves",
+    "context": {},
+    "hand": [
+     "Dwarven Mauler",
+     "Inspiring Vantage",
+     "Plains",
+     "Plains",
+     "Skateboard",
+     "Sunbillow Verge",
+     "The Lonely Mountain"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R002C006",
+    "game": "boros-dragons|jund-sacrifice|4",
+    "key": "n7",
+    "hash": "c293cb84a50ebd855b89a36bb7d827515567fb5654f7459c40ee8ce8108b262e",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Biotech Specialist",
+     "Blood Crypt",
+     "Mountain",
+     "Starting Town",
+     "The Misty Mountains Cold",
+     "The Sackville-Bagginses"
+    ]
+   },
+   {
+    "case": "R002C007",
+    "game": "boros-dwarves|jund-sacrifice|0",
+    "key": "m1.0",
+    "hash": "7c6e09228125d3db016adf4c54e91ec1e74cef982657cef893a7a3fbcb9d1917",
+    "kind": "mulligan",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "mulligansSoFar": 0,
+     "onThePlay": false
+    },
+    "hand": [
+     "Biotech Specialist",
+     "Blooming Marsh",
+     "Lively Dirge",
+     "Llanowar Elves",
+     "Starting Town",
+     "The Sackville-Bagginses",
+     "Umbral Collar Zealot"
+    ]
+   },
+   {
+    "case": "R002C008",
+    "game": "boros-dwarves|jund-sacrifice|1",
+    "key": "n4",
+    "hash": "fe984cfe1d76cce4bb3fe87566409ab29d3e8c1cd7fa47215dde3c4f2e45d3d9",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Blood Crypt",
+     "Forest",
+     "Gene Pollinator",
+     "Obsessive Pursuit",
+     "Stomping Ground",
+     "The Misty Mountains Cold",
+     "The Sackville-Bagginses",
+     "Torch the Tower"
+    ]
+   },
+   {
+    "case": "R002C009",
+    "game": "boros-dwarves|jund-sacrifice|2",
+    "key": "n6",
+    "hash": "8f540956481a812486f01f901bb3db8a15349107b6b184e0b4f4341485f5e42c",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Overgrown Tomb",
+     "Starting Town",
+     "Stomping Ground",
+     "The Sackville-Bagginses",
+     "The Sackville-Bagginses",
+     "Umbral Collar Zealot"
+    ]
+   },
+   {
+    "case": "R002C010",
+    "game": "boros-dwarves|jund-sacrifice|3",
+    "key": "n5",
+    "hash": "4d074f10ee989f35e54c3524f36f84ea57a5970c6791b0def1b6f86e3cd918e1",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Lively Dirge",
+     "Lively Dirge",
+     "Requiting Hex",
+     "Stomping Ground",
+     "Stomping Ground",
+     "Torch the Tower"
+    ]
+   },
+   {
+    "case": "R002C011",
+    "game": "jund-sacrifice|mono-green-landfall|0",
+    "key": "n4",
+    "hash": "ae0aae299e8a2ef39ccc1058fd4ccff03954c428416aedc6eb740cf50e80c1e7",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Biotech Specialist",
+     "Greedy Freebooter",
+     "Smaug the Magnificent",
+     "Starting Town",
+     "Stir Up Trouble",
+     "The Misty Mountains Cold",
+     "Thornspire Verge",
+     "Torch the Tower"
+    ]
+   },
+   {
+    "case": "R002C012",
+    "game": "jund-sacrifice|mono-green-landfall|3",
+    "key": "m1.0",
+    "hash": "9c42e92e8dd4e90b02a49737891c517825e8bc4fbaeb8c3c939e2e162f00b305",
+    "kind": "mulligan",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "mulligansSoFar": 0,
+     "onThePlay": false
+    },
+    "hand": [
+     "Blood Crypt",
+     "Gene Pollinator",
+     "Gene Pollinator",
+     "Greedy Freebooter",
+     "Lively Dirge",
+     "Obsessive Pursuit",
+     "Overgrown Tomb"
+    ]
+   },
+   {
+    "case": "R002C013",
+    "game": "jund-sacrifice|mono-green-landfall|4",
+    "key": "n6",
+    "hash": "a9cfe30142186cbe5b4dd189d100695ca9512314940369c9cc8a93c94d27fe6a",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Biotech Specialist",
+     "Llanowar Elves",
+     "Smaug the Magnificent",
+     "Stomping Ground",
+     "Torch the Tower",
+     "Umbral Collar Zealot"
+    ]
+   },
+   {
+    "case": "R002C014",
+    "game": "jund-sacrifice|orzhov-lifegain|0",
+    "key": "n5",
+    "hash": "ce6d6755a59cbf4951d4fb46b62a7a834bfb1aec6daa487124470546df6329cd",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Biotech Specialist",
+     "Blazemire Verge",
+     "Blooming Marsh",
+     "Blooming Marsh",
+     "Forest",
+     "Stir Up Trouble",
+     "Torch the Tower"
+    ]
+   },
+   {
+    "case": "R002C015",
+    "game": "jund-sacrifice|rakdos-lizards|0",
+    "key": "n6",
+    "hash": "478f8131bea4d31fd07ae0b1ff1a62cb3585773d0f9a731a05dd4a7c30bf43de",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Blazemire Verge",
+     "Blooming Marsh",
+     "Lively Dirge",
+     "Llanowar Elves",
+     "Obsessive Pursuit",
+     "Stomping Ground",
+     "The Sackville-Bagginses",
+     "Umbral Collar Zealot"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R002C016",
+    "game": "jund-sacrifice|rakdos-lizards|1",
+    "key": "m1.0",
+    "hash": "5328f957b97a6790aa21e75109683c07eb1f1b19fed389ee1cdd95e33304e6aa",
+    "kind": "mulligan",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "mulligansSoFar": 0,
+     "onThePlay": false
+    },
+    "hand": [
+     "Biotech Specialist",
+     "Blooming Marsh",
+     "Lively Dirge",
+     "Mountain",
+     "Obsessive Pursuit",
+     "The Sackville-Bagginses",
+     "The Sackville-Bagginses"
+    ]
+   },
+   {
+    "case": "R002C017",
+    "game": "jund-sacrifice|rakdos-lizards|2",
+    "key": "m0.1",
+    "hash": "07faee8d47e3e1e7fb4b17aa274ab653ab9de1b38226040685e63aeeb096ab13",
+    "kind": "mulligan",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "mulligansSoFar": 1,
+     "onThePlay": false
+    },
+    "hand": [
+     "Biotech Specialist",
+     "Forest",
+     "Greedy Freebooter",
+     "Obsessive Pursuit",
+     "Smaug the Magnificent",
+     "Stomping Ground",
+     "The Misty Mountains Cold"
+    ]
+   },
+   {
+    "case": "R002C018",
+    "game": "jund-sacrifice|rakdos-lizards|4",
+    "key": "n9",
+    "hash": "eca1226981513f2faebed67e19716b5a1aea3afba3df8deaa381951a0a89d911",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Blood Crypt",
+     "Obsessive Pursuit",
+     "Starting Town",
+     "Starting Town",
+     "The Sackville-Bagginses",
+     "Torch the Tower"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-05",
+  "deck": "Mono-Black Aggro",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-05.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-05.answers.json",
+  "cases": [
+   {
+    "case": "R002C019",
+    "game": "jund-sacrifice|mono-black-aggro|0",
+    "key": "m1.1",
+    "hash": "9ae6f090bf59f95ca34c4f90b2ebd347485c0902c8168da55b71bad671d00c7d",
+    "kind": "mulligan",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "mulligansSoFar": 1,
+     "onThePlay": false
+    },
+    "hand": [
+     "Corpses of the Lost",
+     "Forsaken Miner",
+     "Iridescent Vinelasher",
+     "Realm of Koh",
+     "Realm of Koh",
+     "Swamp",
+     "Swamp"
+    ]
+   },
+   {
+    "case": "R002C020",
+    "game": "jund-sacrifice|mono-black-aggro|1",
+    "key": "n3",
+    "hash": "fe71202aad3b3f4825189168546dcb246c15768a16d7d15881ec5d8349b5c7fb",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Mono-Black Aggro",
+    "context": {},
+    "hand": [
+     "Forsaken Miner",
+     "Iridescent Vinelasher",
+     "Iridescent Vinelasher",
+     "Requiting Hex",
+     "Swamp",
+     "Swamp",
+     "Swamp",
+     "Swamp"
+    ]
+   },
+   {
+    "case": "R002C021",
+    "game": "jund-sacrifice|mono-black-aggro|2",
+    "key": "n3",
+    "hash": "d09e1b76ad3dbbd9d30ae7150e75a40b6bba21b575502cc1537738610117901d",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {},
+    "hand": [
+     "Forsaken Miner",
+     "Forsaken Miner",
+     "Iridescent Vinelasher",
+     "Lich's Relic",
+     "Nighthowl Pursuer",
+     "Soulstone Sanctuary",
+     "Swamp",
+     "Swamp"
+    ]
+   },
+   {
+    "case": "R002C022",
+    "game": "jund-sacrifice|mono-black-aggro|3",
+    "key": "m0.0",
+    "hash": "13c84067c787afe51b67c01077cff3f181876d9da77d2f0bdb77ca08ce8d0ed7",
+    "kind": "mulligan",
+    "seat": 0,
+    "deck": "Mono-Black Aggro",
+    "context": {
+     "mulligansSoFar": 0,
+     "onThePlay": false
+    },
+    "hand": [
+     "Desolation Prowler",
+     "Nighthowl Pursuer",
+     "Soulstone Sanctuary",
+     "Swamp",
+     "Swamp",
+     "Swamp",
+     "Swamp"
+    ]
+   },
+   {
+    "case": "R002C023",
+    "game": "jund-sacrifice|mono-black-aggro|4",
+    "key": "n5",
+    "hash": "2bc3b1b17b01b0faa617b03bf5562c22eac640aa879ccc630b66d0c1b7bbb740",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Mono-Black Aggro",
+    "context": {},
+    "hand": [
+     "Corpses of the Lost",
+     "Forsaken Miner",
+     "Iridescent Vinelasher",
+     "Requiting Hex",
+     "Swamp",
+     "Swamp",
+     "Swamp"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-06",
+  "deck": "Mono-Green Landfall",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-06.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-06.answers.json",
+  "cases": [
+   {
+    "case": "R002C024",
+    "game": "jund-sacrifice|mono-green-landfall|1",
+    "key": "m0.0",
+    "hash": "bb291cdec6d89744bce9015254b5eb0f376b32bea011208c7331eaca2f9ca901",
+    "kind": "mulligan",
+    "seat": 0,
+    "deck": "Mono-Green Landfall",
+    "context": {
+     "mulligansSoFar": 0,
+     "onThePlay": false
+    },
+    "hand": [
+     "Ba Sing Se",
+     "Carnivorous Cultivator",
+     "Elven Passage",
+     "Hard-Hitting Question",
+     "Keen-Eyed Curator",
+     "Mightform Harmonizer",
+     "Sazh's Chocobo"
+    ]
+   },
+   {
+    "case": "R002C025",
+    "game": "jund-sacrifice|mono-green-landfall|2",
+    "key": "n6",
+    "hash": "e3fe8f1adb66e6ed01c88b2ef6a074807d53ef7dd24bb4284df7d731966105b3",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Mono-Green Landfall",
+    "context": {
+     "canAttack": [
+      80
+     ]
+    },
+    "hand": [
+     "Demolition Field",
+     "Escape Tunnel",
+     "Icetill Explorer",
+     "Keen-Eyed Curator",
+     "Sapling Nursery"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-07",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-07.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-07.answers.json",
+  "cases": [
+   {
+    "case": "R002C026",
+    "game": "jund-sacrifice|orzhov-lifegain|1",
+    "key": "m0.0",
+    "hash": "c01279bf283a0b092345ae754534e7c60dabdf2f966fdd27610e2ef510858d83",
+    "kind": "mulligan",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "mulligansSoFar": 0,
+     "onThePlay": false
+    },
+    "hand": [
+     "Amalia Benavides Aguirre",
+     "Case of the Uneaten Feast",
+     "Case of the Uneaten Feast",
+     "Concealed Courtyard",
+     "Concealed Courtyard",
+     "Enlightened Confidant",
+     "Hinterland Sanctifier"
+    ]
+   },
+   {
+    "case": "R002C027",
+    "game": "jund-sacrifice|orzhov-lifegain|2",
+    "key": "n5",
+    "hash": "6e8e40f905c1629781313966602d7938f0428c7ecbcdacac34ef67c0f9dd3c01",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {},
+    "hand": [
+     "Amalia Benavides Aguirre",
+     "Aunt May",
+     "Concealed Courtyard",
+     "Deep-Cavern Bat",
+     "Enlightened Confidant",
+     "Plains"
+    ]
+   },
+   {
+    "case": "R002C028",
+    "game": "jund-sacrifice|orzhov-lifegain|3",
+    "key": "m0.0",
+    "hash": "f78cb233675e35d660c066bd1afbde444a18fa2913f8739485639001bb5de266",
+    "kind": "mulligan",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "mulligansSoFar": 0,
+     "onThePlay": false
+    },
+    "hand": [
+     "Deep-Cavern Bat",
+     "Godless Shrine",
+     "Hinterland Sanctifier",
+     "Liliana the Faultless",
+     "Moseo, Vein's New Dean",
+     "Starscape Cleric",
+     "Starting Town"
+    ]
+   },
+   {
+    "case": "R002C029",
+    "game": "jund-sacrifice|orzhov-lifegain|4",
+    "key": "n6",
+    "hash": "053a35ebf649eaec01b6558241e750f923747011bad501cc7e689b44588a4d12",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Orzhov Lifegain",
+    "context": {},
+    "hand": [
+     "Amalia Benavides Aguirre",
+     "Case of the Uneaten Feast",
+     "Concealed Courtyard",
+     "Dalkovan Encampment",
+     "Enlightened Confidant",
+     "Liliana the Faultless"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-08",
+  "deck": "Rakdos Lizards",
+  "file": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-08.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage1/rounds/002/batch-08.answers.json",
+  "cases": [
+   {
+    "case": "R002C030",
+    "game": "jund-sacrifice|rakdos-lizards|3",
+    "key": "m0.1",
+    "hash": "a7f1355b3cf4897abfa5d797ac809278b259fbc73e21aa5059edc90943c6eed7",
+    "kind": "mulligan",
+    "seat": 0,
+    "deck": "Rakdos Lizards",
+    "context": {
+     "mulligansSoFar": 1,
+     "onThePlay": false
+    },
+    "hand": [
+     "Blazemire Verge",
+     "Gev, Scaled Scorch",
+     "Ingris Stingerquill",
+     "Stingerquill Charm",
+     "Stingerquill Charm",
+     "Stinging Vitriol",
+     "Thought-Stalker Warlock"
+    ]
+   }
+  ]
+ }
+]

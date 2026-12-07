@@ -1,0 +1,287 @@
+YOUR DECK'S GUIDE (Boros Dragons)
+
+# Boros Dragons: pilot guide
+
+## Sources
+
+Sources 1–12 were read in full. [1] and [12] lost their decklist and sideboard tables when fetched, so only their text is used. Moxgate's Mono-Green Landfall and Azorius Control guides were also read; they do not mention Boros Dragons. No source covers this exact list card by card or all 17 matchups; claims from the decklists and Forge's card text alone are marked [list]. Opponent guides rate matchups from their side, and two disagree with [2] (noted below).
+
+1. Cardsrealm, "Standard: Boros Dragons – Deck Tech & Sideboard Guide" (2026), mtg.cardsrealm.com/en-au/articles/standard-boros-dragons-deck-tech-sideboard-guide
+2. Moxgate, "Boros Dragons (Standard) Deck Guide", moxgate.com/guides/boros-dragons-standard/
+3. Moxgate, "Dimir Midrange (Standard) Deck Guide", moxgate.com/guides/dimir-midrange-standard/
+4. Moxgate, "Izzet Spellementals (Standard) Deck Guide", moxgate.com/guides/izzet-spellementals-standard/
+5. Moxgate, "Jund Sacrifice (Standard) Deck Guide", moxgate.com/guides/jund-sacrifice-standard/
+6. Moxgate, "Boros Dwarves (Standard) Deck Guide", moxgate.com/guides/boros-dwarves-standard/
+7. Moxgate, "Izzet Prowess (Standard) Deck Guide", moxgate.com/guides/izzet-prowess-standard/
+8. Moxgate, "Golgari Midrange (Standard) Deck Guide", moxgate.com/guides/golgari-midrange-standard/
+9. Moxgate, "Rakdos Lizards (Standard) Deck Guide", moxgate.com/guides/rakdos-lizards-standard/
+10. MTG Rocks, "Boros Dragons Standard" (17 Dec 2025), mtgrocks.com/mtg-boros-dragons-standard/
+11. Frank Karsten, "Metagame Mentor: Standard After the Bans and Four Pillars for the RCQs", magic.gg (13 Aug 2026)
+12. Cardsrealm, "Standard: Mono Red Dragons (2026) – Deck Tech & Sideboard Guide" (20 Aug 2026)
+
+## Game plan
+
+A proactive midrange deck of Dragons with strong enter effects [1]. It wins in the air: a 3/3 or 4/5 flier by turn three, then more Dragons faster than the opponent can answer them, while Clarion Conqueror, Magmatic Hellkite and Voice of Victory disrupt [2]. The ideal curve is Momo or Sarkhan, then Clarion Conqueror or Magmatic Hellkite [1]; Sarkhan lets Smaug come down on turn three [11]. It lacks card advantage [1], so against control it is the beatdown without overcommitting into sweepers [2]. Against faster creature decks, Hellkite's 5 toughness and Twinmaw's life make it the control deck [2].
+
+## Key cards and interactions
+
+- **Momo:** the first non-Lemur flying creature spell each of your turns costs {1} less: Clarion on turn 2, Hellkite or Smaug on turn 3 [2]. Sarkhan gets no discount; save it for Hellkite, Smaug or warped Nova [2].
+- **Momo + Nova:** turn-1 Momo, turn-2 warped Nova pings a creature and both attack in the air; recast Nova from exile later for another ping [2].
+- **Sarkhan:** behold a Dragon for a Treasure, so a turn-2 Sarkhan makes a turn-3 four-drop; each later Dragon grows him and makes him fly that turn [2]. Sarkhan into hasty Smaug on turn 3 attacks with both [2][11].
+- **Smaug:** makes a Treasure each upkeep; his attack trigger deals damage equal to your Treasures to any target, so unspent Treasures are damage [2][list].
+- **Clarion Conqueror** shuts off activated abilities of artifacts, creatures and planeswalkers for both players, mana abilities included [1][2]: mana creatures, Treasures, Clues, equip, loyalty. Spend your own Treasures before casting it; your lands still work [2].
+- **Magmatic Hellkite:** destroys a nonbasic land; the basic arrives tapped and stunned. Hit a dual against control, the best utility land against creature decks [2].
+- **Voice of Victory:** opponents cannot cast spells on your turn; strong on turn 2 against interactive decks [2].
+- **Cavern / Maelstrom:** their coloured mana casts only Dragons (and Omens for Maelstrom) [2]. Name Dragon on Cavern [2]. Late, Maelstrom tutors: Twinmaw against aggro, Hellkite against control [2].
+- **Burst Lightning:** early, kill a mana creature or a blocker that trades with Momo or Sarkhan; late, kick it at a threat or face [1][2].
+- **Charring Bite** (Twinmaw's Omen) cannot target fliers; use it on ground blockers early [2].
+
+## Mulligan
+
+- **Keep** two or three lands that cast your spells plus a one- or two-drop (Momo, Sarkhan, Voice) [2], or Sarkhan plus a Dragon [2].
+- **Ship** hands whose coloured mana is only Cavern and Maelstrom: they cannot cast Momo, Sarkhan, Voice, Burst or Erode [2]. Ship hands of only four-drops and up [2].
+- Ship 0–1 and 5+ landers on seven [list]. On six, keep any two- or three-lander that casts a turn-2 play; bottom extra five-drops, Twinmaw, then surplus Dragon-only lands [list].
+
+## Matchups
+
+- **Azorius Artifacts:** Beatdown. Clarion shuts off Repurposing Bay, Braided Net and their Relics; Pinnacle Starcage exiles Momo, Sarkhan and Voice, so lean on Dragons [list].
+- **Azorius Control:** Favourable [2]. Hellkite a turn-3 dual, name Dragon on Cavern, keep a threat in hand for after Day of Judgment; side in Boros Charm, Erode and Burst out [2].
+- **Azorius Momo:** Flier race your 4/5s win; Nova kills their Momo, Clarion stops Springleaf Drum [list].
+- **Boros Dwarves:** A ground race, even per [2]; their guide favours them: kill your early creatures and race before the Dragons stabilize [6]. Burn engine pieces, wall with Hellkite, Twinmaw swings the race; Seam Rip in, Hellkite out [2].
+- **Dimir Excruciator:** Beatdown before Deceit and Spider-Man; Requiting Hex cannot touch Dragons [3]. Keep a spare creature against Strategic Betrayal [list].
+- **Dimir Midrange:** Unfavourable [2][3]. They pressure with one-drop fliers and ninjutsu and answer Dragons with Bitter Triumph or Kaito into Drowner [3]. Deploy steadily, recast Nova, use Voice to stop flash plays [2].
+- **Dimir Uldaros:** Beatdown before Uldaros and Overlord; save Erode or kicked Burst for Spider-Man; Hellkite their Restless Reef [list].
+- **Four-Color Control:** Beatdown. Voice stops Inevitable Defeat on your turn; Clarion stops Tablet. Side in Legend of Roku and Get Lost for Erode and Burst [2].
+- **Golgari Midrange:** Their guide rates it bad for them: Hex cannot touch Dragons, so they save Bitter Triumph and Dellian Fel's −3 for them [8]. Keep a spare creature against Strategic Betrayal [list].
+- **Grixis Reanimator:** Beatdown; Rest in Peace after sideboarding [10][11]. Your 4/5s survive Ajani's sweep [list].
+- **Izzet Prowess:** Unfavourable per [2]; their guide calls it even [7]. Voice shuts off their tricks; burn prowess creatures early; they board Disdainful Stroke and Flashfreeze [7].
+- **Izzet Spellementals:** Even [2][4]. Voice and Cavern beat their counters [2]; they answer with Get Out, Traumatic Critique and Sunderflock's bounce [4], so do not overcommit.
+- **Jund Sacrifice:** Even [2]; their guide favours them [5]. Clarion shuts off their activations, fliers go over ground fodder; Rest in Peace after sideboarding [2].
+- **Mono-Black Aggro:** All basics, so Hellkite is only a body. Kill X/1s, block with Voice, race in the air [list].
+- **Mono-Green Landfall:** Burst or Clarion against Llanowar Elves [1]; Charring Bite or Erode Mossborn Hydra; Hellkite Ba Sing Se [list].
+- **Orzhov Lifegain:** Seam Rip and Desolation of Smaug in, Hellkite and Erode out; cast Desolation before your non-Dragons [2].
+- **Rakdos Lizards:** They are the aggressor and save Burst or Bitter Triumph for your first Dragon [9]. Block with Voice and 4/5s, burn Gev [list].
+
+## Play tips
+
+- Lands: open with dual lands, not Cavern or Maelstrom [2]. Vantage is untapped only with two or fewer other lands; Verge makes red only with a Mountain or Plains [2].
+- When ahead, hold a Dragon back to rebuild after a sweeper [2].
+- Burst is an instant: kill a blocker and cast a discounted Dragon in the same turn [2].
+- Against edict decks (Strategic Betrayal), keep a cheap creature beside your best Dragon [list].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Burst Lightning {R} — Instant
+Kicker {4} (You may pay an additional {4} as you cast this spell.)
+Burst Lightning deals 2 damage to any target. If this spell was kicked, it deals 4 damage instead.
+
+Cavern of Souls — Land
+As Cavern of Souls enters, choose a creature type.
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+
+Clarion Conqueror {2}{W} — Creature — Dragon 3/3
+Flying
+Activated abilities of artifacts, creatures, and planeswalkers can't be activated.
+
+Erode {W} — Instant
+Destroy target creature or planeswalker. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Inspiring Vantage — Land
+Inspiring Vantage enters tapped unless you control two or fewer other lands.
+{T}: Add {R} or {W}.
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Maelstrom of the Spirit Dragon — Land
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a Dragon spell or an Omen spell.
+{4}, {T}, Sacrifice this land: Search your library for a Dragon card, reveal it, put it into your hand, then shuffle.
+
+Magmatic Hellkite {2}{R}{R} — Creature — Dragon 4/5
+Flying
+When this creature enters, destroy target nonbasic land an opponent controls. Its controller searches their library for a basic land card, puts it on the battlefield tapped with a stun counter on it, then shuffles. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+
+Momo, Friendly Flier {W} — Legendary Creature — Lemur Bat Ally 1/1
+Flying
+The first non-Lemur creature spell with flying you cast during each of your turns costs {1} less to cast.
+Whenever another creature you control with flying enters, Momo gets +1/+1 until end of turn.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Multiversal Passage — Land
+As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+This land is the chosen type.
+
+Nova Hellkite {3}{R}{R} — Creature — Dragon 4/5
+Flying, haste
+When this creature enters, it deals 1 damage to target creature an opponent controls.
+Warp {2}{R} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Plains — Basic Land — Plains
+({T}: Add {W}.)
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Sacred Foundry — Land — Mountain Plains
+({T}: Add {R} or {W}.)
+As Sacred Foundry enters, you may pay 2 life. If you don't, it enters tapped.
+
+Sarkhan, Dragon Ascendant {1}{R} — Legendary Creature — Human Druid 2/2
+When Sarkhan enters, you may behold a Dragon. If you do, create a Treasure token. (To behold a Dragon, choose a Dragon you control or reveal a Dragon card from your hand.)
+Whenever a Dragon you control enters, put a +1/+1 counter on Sarkhan. Until end of turn, Sarkhan becomes a Dragon in addition to its other types and gains flying.
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Sunbillow Verge — Land
+{T}: Add {W}.
+{T}: Add {R}. Activate only if you control a Mountain or a Plains.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Twinmaw Stormbrood {5}{W} — Creature — Dragon 5/4
+Flying
+When this creature enters, you gain 5 life.
+  (other face) Charring Bite {1}{R} — Sorcery — Omen
+Charring Bite deals 5 damage to target creature without flying. (Then shuffle this card into its owner's library.)
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Voice of Victory {1}{W} — Creature — Human Bard 1/3
+Mobilize 2 (Whenever this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.)
+Your opponents can't cast spells during your turn.
+
+
+CASES
+
+=== CASE R002C001 ===
+You are playing Boros Dragons against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 3 Cavern of Souls, 4 Clarion Conqueror, 2 Erode, 4 Inspiring Vantage, 3 Maelstrom of the Spirit Dragon, 4 Magmatic Hellkite, 4 Momo, Friendly Flier, 1 Mountain, 4 Multiversal Passage, 4 Nova Hellkite, 1 Plains, 4 Sacred Foundry, 4 Sarkhan, Dragon Ascendant, 4 Smaug the Magnificent, 4 Sunbillow Verge, 2 Twinmaw Stormbrood, 4 Voice of Victory
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 2 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 52 cards, hand (8): Cavern of Souls, Erode, Magmatic Hellkite, Momo, Friendly Flier, Multiversal Passage, Voice of Victory, Voice of Victory, Voice of Victory.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: none
+  Other permanents: none
+  Graveyard: empty
+OPPONENT: life 20, library 53 cards, 6 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #115 Blood Crypt (tapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R002C002 ===
+You are playing Boros Dragons against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 3 Cavern of Souls, 4 Clarion Conqueror, 2 Erode, 4 Inspiring Vantage, 3 Maelstrom of the Spirit Dragon, 4 Magmatic Hellkite, 4 Momo, Friendly Flier, 1 Mountain, 4 Multiversal Passage, 4 Nova Hellkite, 1 Plains, 4 Sacred Foundry, 4 Sarkhan, Dragon Ascendant, 4 Smaug the Magnificent, 4 Sunbillow Verge, 2 Twinmaw Stormbrood, 4 Voice of Victory
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Inspiring Vantage, Maelstrom of the Spirit Dragon, Mountain, Nova Hellkite, Sacred Foundry, Smaug the Magnificent, Voice of Victory
+DECISION: This is your opening hand of seven after 1 mulligan. You are on the draw. London mulligan rules: if you keep after 1 mulligan, you put 1 card from this hand on the bottom of your library.
+OPTIONS: KEEP or MULLIGAN. If KEEP, also name the 1 card you put on the bottom.
+ANSWER FORMAT: {"action": "keep", "bottom": [<the 1 card name you put on the bottom>]} or {"action": "mulligan"}
+
+=== CASE R002C003 ===
+You are playing Boros Dragons against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 3 Cavern of Souls, 4 Clarion Conqueror, 2 Erode, 4 Inspiring Vantage, 3 Maelstrom of the Spirit Dragon, 4 Magmatic Hellkite, 4 Momo, Friendly Flier, 1 Mountain, 4 Multiversal Passage, 4 Nova Hellkite, 1 Plains, 4 Sacred Foundry, 4 Sarkhan, Dragon Ascendant, 4 Smaug the Magnificent, 4 Sunbillow Verge, 2 Twinmaw Stormbrood, 4 Voice of Victory
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Burst Lightning, Erode, Maelstrom of the Spirit Dragon, Magmatic Hellkite, Sarkhan, Dragon Ascendant, Sunbillow Verge, Twinmaw Stormbrood
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}
+
+=== CASE R002C004 ===
+You are playing Boros Dragons against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Burst Lightning, 3 Cavern of Souls, 4 Clarion Conqueror, 2 Erode, 4 Inspiring Vantage, 3 Maelstrom of the Spirit Dragon, 4 Magmatic Hellkite, 4 Momo, Friendly Flier, 1 Mountain, 4 Multiversal Passage, 4 Nova Hellkite, 1 Plains, 4 Sacred Foundry, 4 Sarkhan, Dragon Ascendant, 4 Smaug the Magnificent, 4 Sunbillow Verge, 2 Twinmaw Stormbrood, 4 Voice of Victory
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Your hand: Cavern of Souls, Clarion Conqueror, Maelstrom of the Spirit Dragon, Multiversal Passage, Multiversal Passage, Multiversal Passage, Voice of Victory
+DECISION: This is your opening hand of seven. You are on the draw. London mulligan rules apply.
+OPTIONS: KEEP or MULLIGAN.
+ANSWER FORMAT: {"action": "keep"} or {"action": "mulligan"}

@@ -1,0 +1,6 @@
+[
+{"case": "R002C026", "answer": {"action": "keep"}, "reason": "Two dual lands, one-drop enablers (Sanctifier, Case), Confidant and Amalia: an ideal curve on the draw."},
+{"case": "R002C027", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Courtyard enters untapped now; turn-two Amalia gets an immediate explore from Sanctifier's trigger and threatens to grow fast."},
+{"case": "R002C028", "answer": {"action": "keep"}, "reason": "Two lands covering both colors with a full cheap curve (Sanctifier, Liliana, Bat, Cleric, Moseo); fine two-lander on the draw."},
+{"case": "R002C029", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Courtyard enters untapped for black (Encampment would be tapped); Amalia with Sanctifier out explores right away."}
+]

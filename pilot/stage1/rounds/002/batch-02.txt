@@ -1,0 +1,273 @@
+YOUR DECK'S GUIDE (Boros Dwarves)
+
+# Boros Dwarves: pilot guide
+
+## Sources
+
+Read in full: [1]–[9]. Read only as search summaries: [10]–[12] (CoolStuffInc was down; magic.gg's August-data article was not fetched). No source has a full sideboard guide for this exact 75. [1] plays the same main deck; [5] plays a different list (Warden of the Inner Sky, Raubahn, Erode), so its swaps are adapted to this sideboard. Claims from the decklist and Forge's card text alone are marked [list].
+
+1. Moxgate, "Boros Dwarves (Standard) Guide" (undated; same main deck).
+2. Magic.gg, Frank Karsten, "Metagame Mentor: Hottest Standard Decks Winning September 2026 RCQs".
+3. MTGGoldfish, "Much Abrew: Dwarves with Chainsaws (The Hobbit Standard)".
+4. MTGRocks, "Dwarf Typal in MTG Standard" (13 Aug 2026).
+5. Postboard.gg, "Boros Dwarves: Standard Sideboard Guide" (28 Nov 2026).
+6. CardsRealm, Standard Boros Dwarves meta-deck page (strengths, weaknesses, tracked matchups).
+7. Moxgate, "Boros Dragons (Standard) Deck Guide" (the Dwarves matchup from Dragons' side).
+8. Draftsim, "MTG The Hobbit Standard cards" (11 Aug 2026).
+9. MTGGoldfish, Standard League 2026-11-02 (Boros Dwarves 5-0).
+10. CoolStuffInc, "Dwarven Mauler: best Jackal Pup" (3 Sep 2026).
+11. CardsRealm, "Standard: Boros Planeswalkers Deck Tech and Sideboard Guide".
+12. Magic.gg, "Metagame Mentor: the top Standard decks for September 2026's RCQs".
+
+## Game plan
+
+You are the beatdown. The core idea: "build one huge threat fast and protect it", Equipment as tempo, not a late payoff [1][4]. The dream draw is Leyline Axe in the opening hand with Kíli or Thorin to equip it for free; Axe on Dáin's Company makes a 3/3 double-striking lifelinker that swings 12 life a turn [2].
+
+- **Turns 1–2:** Mauler or Dáin's Company; Mauler with a pre-game Axe attacks for 6 on turn 2 [1][3][10].
+- **Turns 2–3:** Kíli; storied comes easily by turn three or four, making the first equip each turn free [3].
+- **Turn 4+:** Thorin moves all your Equipment onto one creature and fights with its power, as removal [1][3][8].
+- **Late:** Equipment stays and makes every top-decked creature a threat [4][6]; The Lonely Mountain makes Dwarves [2].
+
+It is weak to sweepers, early removal, big blockers and lifegain [6].
+
+## Key cards and interactions
+
+- **Equip costs:** onto Mauler, Axe, Chainsaw and Dragonfire Blade cost {1}, and Boots, Skateboard and Collar cost {0} [1][list]. Blade costs {2} on the two-colour Dáin's Company and Dwalin [list].
+- **Kíli:** the card engine; protect him [3].
+- **Thorin:** best with two or three Equipment out [1]. Collar's deathtouch makes his damage kill anything [3]. He only deals damage if at least one Equipment newly becomes attached, and Tishana's Tidebinder can counter the trigger [list].
+- **Dragonfire Blade:** hexproof from monocolored stops Get Lost, Erode, Bitter Triumph, Requiting Hex, Shoot the Sheriff and Burst Lightning, but not Stingerquill Charm, Lightning Helix, Inevitable Defeat, Witherbloom Charm or wraths [list].
+- **Leyline Axe:** always start it on the battlefield. Trample beats chump blocks [1]; with Collar, 1 deathtouch damage kills each blocker [list].
+- **Dwalin:** hones each Equipment on entering and attacking; cast him after your Equipment [list].
+- **Chainsaw** deals 3 on entry and grows as creatures die [1][3]; **Skateboard** taps a blocker [list].
+- **Lands:** Cavern names Dwarf. Its coloured mana cannot cast Equipment, but its {C} can [1][list]. Play The Lonely Mountain once you control an Equipment, so it enters untapped. Verge needs a Mountain or Plains first, and The Lonely Mountain counts [1][list].
+
+## Mulligan
+
+- **Keep 7:** two or three lands covering both colours plus a cheap carrier (Mauler, Company, Kíli), or Leyline Axe plus Mauler or a two-drop [1].
+- **Mulligan:** mostly Equipment with few creatures, land-light or colour-screwed hands [1][6], and five or more lands [list].
+- **Six cards:** keep two or three lands and two creatures; bottom extra lands, then extra Thorins or Collars [list].
+
+## Matchups
+
+- **Azorius Artifacts:** You are the beatdown. Pinnacle Starcage exiles every artifact and creature with mana value 2 or less, and Torpor Orb stops your enter triggers. Acolyte or Sheltered by Ghosts on Starcage returns everything; Anzrag's Rampage is a blowout [list].
+- **Azorius Control:** The hardest matchup [3][6]. Don't overextend; rebuild with Lonely Mountain tokens and Cavern-cast Dwarves [1]. Collar is weak here [5]; bring in Bofur [list].
+- **Azorius Momo:** Race. Chainsaw and Thorin kill Momo and Sage of the Skies; sideboard Clarion Conqueror stops equips [list].
+- **Boros Dragons:** A ground race [7]. Kill early threats, then race with a double striker [1]. They Burst Lightning your engine pieces, wall with Magmatic Hellkite and bring in Seam Rip [7]. Hellkite's land destruction hurts: you run three basics. Clarion Conqueror stops equip abilities but not The Lonely Mountain [list].
+- **Dimir Excruciator:** Rest in Peace comes in against Dimir graveyard decks [5]. Blade on a gold Dwarf blanks their black removal [list].
+- **Dimir Midrange:** Bring in Rest in Peace and Acolyte, take out Collar [5]. With sideboard Bofur, hold Concerted Care mana before equipping [1]. Tidebinder and Drowner punish all-in turns [list].
+- **Dimir Uldaros:** Bring in Rest in Peace [5]. Win before Deceit and Uldaros take over; Deadly Cover-Up is a wrath [list].
+- **Four-Color Control:** Play it like Azorius Control [1][3]. Inevitable Defeat and Lightning Helix get through Blade; Giant Cindermaw stops their lifegain [list].
+- **Golgari Midrange:** Witherbloom Charm and Requiting Hex kill your cheap cards; press before Vraska and Dellian Fel take over [list].
+- **Grixis Reanimator:** Beatdown. Rest in Peace stops Rewrite Regrets and Spider-Man; Ajani's −3 punishes a wide board [list].
+- **Izzet Prowess:** A hard race [1]. Prioritise blockers and lifelink over greedy equips, Chainsaw their first threat, and put Axe on a lifelinking Company [1]. Bring in the sideboard Chainsaws [5].
+- **Izzet Spellementals:** Cast Dwarves through Cavern, spread Equipment across carriers, and use Company's lifelink against burn [1]. Rest in Peace comes in [5]. Sunderflock bounces every creature; don't overcommit [list].
+- **Jund Sacrifice:** Unfavoured [1][6]. Chainsaw and Thorin kill engine pieces. After sideboarding, Rest in Peace stops their recursion [1]. Acolyte comes in [5], and they bring artifact removal [11].
+- **Mono-Black Aggro:** Lifelink wins races; Blade blanks most of their removal. Bring in Seam Rip and Chainsaws [list].
+- **Mono-Green Landfall:** A good matchup [6], but the deck to beat in September [12]. Acolyte comes in [5]. Chainsaw early creatures; Collar or Thorin answers Mossborn Hydra [list].
+- **Orzhov Lifegain:** Lifegain is a weakness [6]. Giant Cindermaw stops it; kill Haliya and Amalia early; Acolyte answers Case of the Uneaten Feast [list].
+- **Rakdos Lizards:** Often you are the control. Stingerquill Charm beats Blade; Collar and Dwalin hold the ground [list].
+
+## Play tips
+
+- Don't load Equipment onto an unprotected creature when one removal spell would waste the turn [1]. Pick a gold Dwarf with Blade or one with Boots' ward [list].
+- Against spot removal, spread Equipment across cheap carriers [1]. Against wraths, hold creatures back; the Equipment survives [1][list].
+- Never cast a Dwarf and an Equipment in one turn just for two Kíli draws [1].
+- Lead with Foundry, Vantage or a basic, not The Lonely Mountain or Verge [1].
+- Company has lifelink only while you control another Dwarf [list].
+- Spend leftover main-phase mana on The Lonely Mountain [1][list].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Basilisk Collar {1} — Artifact — Equipment
+Equipped creature has deathtouch and lifelink.
+Equip {2}
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Cavern of Souls — Land
+As Cavern of Souls enters, choose a creature type.
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+
+Chainsaw {1}{R} — Artifact — Equipment
+When Chainsaw enters, it deals 3 damage to up to one target creature.
+Whenever one or more creatures die, put a rev counter on Chainsaw.
+Equipped creature gets +X/+0, where X is the number of rev counters on Chainsaw.
+Equip {3}
+
+Dragonfire Blade {1} — Artifact — Equipment
+Equipped creature gets +2/+2 and has hexproof from monocolored.
+Equip {4}. This ability costs {1} less to activate for each color of the creature it targets.
+
+Dwalin, Weaponmaster {1}{RW} — Legendary Creature — Dwarf Warrior 2/1
+First strike
+Whenever Dwalin enters or attacks, put a hone counter on each Equipment you control. (Each hone counter on an Equipment grants +1/+0 to equipped creature.)
+
+Dwarven Mauler {R} — Creature — Dwarf Warrior 2/1
+Equip abilities you activate that target this creature cost {2} less to activate.
+
+Dáin's Company {R}{W} — Creature — Dwarf Warrior 2/2
+This creature has lifelink as long as you control another Dwarf.
+When this creature enters, look at the top four cards of your library. You may reveal a Dwarf or Equipment card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Inspiring Vantage — Land
+Inspiring Vantage enters tapped unless you control two or fewer other lands.
+{T}: Add {R} or {W}.
+
+Kíli the Resourceful {1}{W} — Legendary Creature — Dwarf Scout 1/2
+Storied (If you control three or more artifacts, legendaries, and/or Sagas, you have an enduring story for the rest of the game.)
+As long as you have an enduring story, you may pay {0} rather than pay the equip cost of the first equip ability you activate each turn.
+Whenever another Dwarf or Equipment you control enters, draw a card. This ability triggers only once each turn.
+
+Lavaspur Boots {1} — Artifact — Equipment
+Equipped creature gets +1/+0 and has haste and ward {1}.
+Equip {1}
+
+Leyline Axe {4} — Artifact — Equipment
+If this card is in your opening hand, you may begin the game with it on the battlefield.
+Equipped creature gets +1/+1 and has double strike and trample.
+Equip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Plains — Basic Land — Plains
+({T}: Add {W}.)
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Sacred Foundry — Land — Mountain Plains
+({T}: Add {R} or {W}.)
+As Sacred Foundry enters, you may pay 2 life. If you don't, it enters tapped.
+
+Skateboard {1} — Artifact — Equipment
+When this Equipment enters, tap target permanent.
+Equipped creature gets +1/+0 and has haste.
+Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Sunbillow Verge — Land
+{T}: Add {W}.
+{T}: Add {R}. Activate only if you control a Mountain or a Plains.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Lonely Mountain — Land — Mountain
+({T}: Add {R}.)
+This land enters tapped unless you control an Equipment.
+{4}{R}, {T}: Create a 2/2 red Dwarf creature token. This ability costs {1} less to activate for each Equipment you control. Activate only as a sorcery.
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thorin, Mountain-king {3}{R} — Legendary Creature — Dwarf Noble 3/4
+Trample
+When Thorin enters, attach any number of target Equipment you control to target creature you control. When one or more Equipment become attached to that creature this way, that creature deals damage equal to its power to up to one target creature.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+
+CASES
+
+=== CASE R002C005 ===
+You are playing Boros Dwarves against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Basilisk Collar, 4 Cavern of Souls, 2 Chainsaw, 4 Dragonfire Blade, 3 Dwalin, Weaponmaster, 4 Dwarven Mauler, 4 Dáin's Company, 4 Inspiring Vantage, 4 Kíli the Resourceful, 4 Lavaspur Boots, 4 Leyline Axe, 1 Mountain, 2 Plains, 4 Sacred Foundry, 2 Skateboard, 4 Sunbillow Verge, 4 The Lonely Mountain, 4 Thorin, Mountain-king
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 2 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 52 cards, hand (7): Dwarven Mauler, Inspiring Vantage, Plains, Plains, Skateboard, Sunbillow Verge, The Lonely Mountain.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: none
+  Other permanents:
+    #12 Leyline Axe [Artifact - Equipment] — untapped
+  Graveyard: empty
+OPPONENT: life 20, library 53 cards, 6 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #103 Mountain (untapped)
+  Other permanents: none
+  Graveyard: empty
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)

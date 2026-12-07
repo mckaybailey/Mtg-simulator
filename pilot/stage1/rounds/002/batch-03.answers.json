@@ -1,0 +1,12 @@
+[
+{"case": "R002C006", "answer": {"land": "Mountain", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Mountain gives R for free with Marsh's G to land Biotech on curve; keep Starting Town and Blood Crypt for later turns."},
+{"case": "R002C007", "answer": {"action": "keep"}, "reason": "Two lands plus Llanowar Elves on the draw, with Biotech, Zealot and Sackville as cheap engine pieces and blockers."},
+{"case": "R002C008", "answer": {"land": "Forest", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Turn-one Pollinator off a painless Forest fixes colours and blocks; save shocklands to come in untapped when needed."},
+{"case": "R002C009", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot is a 3/2 blocker and free sac outlet against aggro; keep Pollinator rather than feeding it to Sackville now."},
+{"case": "R002C010", "answer": {"land": "Stomping Ground", "cast": []}, "reason": "No creatures to answer yet; play the shock tapped to save life and hold Hex (Marsh) for their next two-drop, Dirge later."},
+{"case": "R002C011", "answer": {"land": "Starting Town", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Develop fodder on turn one via Starting Town's black; save Torch for Mossborn Hydra or a bigger threat."},
+{"case": "R002C012", "answer": {"action": "keep"}, "reason": "Two dual lands, two Pollinators and Freebooter for fodder, Pursuit and Dirge for the grind against a low-interaction deck."},
+{"case": "R002C013", "answer": {"land": "Stomping Ground", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Forest casts Elves, then Stomping Ground (untapped) plus Pollinator tapping itself and the new Elves pays for Biotech."},
+{"case": "R002C014", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Marsh must come down early to enter untapped; Marsh G plus Starting Town R casts Biotech on curve."},
+{"case": "R002C015", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped now; Zealot 3/2 walls Fireglass Mentor and is a sac outlet; Stomping Ground next turn for green."}
+]

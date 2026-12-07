@@ -1,0 +1,5 @@
+[
+{"case": "R002C016", "answer": {"action": "keep"}, "reason": "Two lands on the draw with turn-2 Biotech (Marsh+Mountain), Sackville and Pursuit; Biotech blocks well against Lizards."},
+{"case": "R002C017", "answer": {"action": "keep", "bottom": ["Smaug the Magnificent"]}, "reason": "Two lands with turn-2 Biotech and Saga treasures to fix black; mulligan to five is worse, and Smaug is the first card to bottom."},
+{"case": "R002C018", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#87"}]}, "reason": "Sackville eats Freebooter for a card and two Treasures, then a Treasure pays for Torch (draining 1) to kill Vinelasher before it pings; no attack."}
+]

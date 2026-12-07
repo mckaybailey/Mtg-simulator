@@ -1,0 +1,2 @@
+[{"case": "R002C024", "answer": {"action": "keep"}, "reason": "Two lands on the draw with Chocobo, Cultivator, Curator and Harmonizer is a strong curve; Elven Passage beholds Cultivator."},
+{"case": "R002C025", "answer": {"attackers": [{"id": 80, "target": "opponent"}]}, "reason": "Chocobo 1/2 survives a Freebooter block and trades favourably; otherwise free damage while beating down."}]

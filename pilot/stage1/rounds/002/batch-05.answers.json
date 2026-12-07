@@ -1,0 +1,7 @@
+[
+{"case": "R002C019", "answer": {"action": "keep", "bottom": ["Realm of Koh"]}, "reason": "Four lands, two one-drops and Corpses is a fine six; the second Realm is the surplus land."},
+{"case": "R002C020", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Vinelasher first so every later land drop pings; hold Hex for Zealot or Biotech Specialist."},
+{"case": "R002C021", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Black source first and Vinelasher on turn one to turn later lands into damage; two one-drops next turn."},
+{"case": "R002C022", "answer": {"action": "keep"}, "reason": "On the draw, Pursuer and Prowler give a real curve and Soulstone is a mana sink; a six is likely worse."},
+{"case": "R002C023", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Develop Vinelasher for landfall pings; do not waste Hex on Freebooter, save it for Zealot or Specialist."}
+]

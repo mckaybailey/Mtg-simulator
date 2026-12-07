@@ -1,0 +1,6 @@
+[
+{"case": "R002C001", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Passage as Plains (pay 2) casts Momo now; Cavern plus Passage casts Voice next turn and Momo discounts later Dragons."},
+{"case": "R002C002", "answer": {"action": "keep", "bottom": ["Nova Hellkite"]}, "reason": "Four lands with Voice and Smaug is a solid six; the five-drop is the card to bottom per the guide."},
+{"case": "R002C003", "answer": {"action": "keep"}, "reason": "Two lands on the draw with a 24-land deck plus Sarkhan, Burst and Erode; any red source or basic unlocks the hand."},
+{"case": "R002C004", "answer": {"action": "mulligan"}, "reason": "Five lands and two spells, one of them a Dragon-only/Cavern mana base; guide ships 5+ landers on seven."}
+]
