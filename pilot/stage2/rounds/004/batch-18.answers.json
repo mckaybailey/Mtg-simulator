@@ -1,0 +1,8 @@
+[
+{"case": "R004C119", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Opponent is tapped out so No More Lies is a hard counter on Zealot, their key sacrifice outlet."},
+{"case": "R004C120", "answer": {"land": null, "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "No land in hand: Tablet before the land drop may mill a playable land and ramps toward Revelation."},
+{"case": "R004C121", "answer": {"cast": []}, "reason": "Unkicked Lesson cannot kill the 1/3 Specialist; save mana and Sear it next turn."},
+{"case": "R004C122", "answer": {"land": "Steam Vents", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Turn-3 Tablet is the plan; Steam Vents untapped supplies the red the artifact needs and blue for Avatar later."},
+{"case": "R004C123", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Stock Up", "timing": "before", "target": null}, {"card": "Strategic Betrayal", "timing": "after", "target": "opponent"}]}, "reason": "Use Tablet's RR on Stock Up, then Betrayal to strip a creature for good, saving Defeat for Pursuit, Smaug or a Saga."},
+{"case": "R004C124", "answer": {"land": "Steam Vents", "cast": []}, "reason": "No targets now; play Vents untapped to hold Firebending Lesson for their next creature."}
+]

@@ -1,0 +1,8 @@
+[
+{"case": "R004C443", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Crypt (also enables Verge's green) and deploy a 3/2 blocker against the aggro deck; no attack."},
+{"case": "R004C444", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech is the best 2-drop here: 1/3 blocker for their small Lizards plus a Lander for fodder; no black source for Freebooter."},
+{"case": "R004C445", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped on turn two; Town's B plus Forest casts Pursuit for a Clue; Stir Up would cost my Pollinator for a 1/2."},
+{"case": "R004C446", "answer": {"land": "Forest", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Free turn-one Pollinator ramps into Crypt plus Freebooter and Zealot/Sackville next turn without paying life now."},
+{"case": "R004C447", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Freebooter then Sackville sacrificing it gives a card and two Treasures; use one Treasure plus the last land for Zealot to block Gev; no attack."},
+{"case": "R004C448", "answer": {"land": "Swamp", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "At 10 life take the untapped Swamp without paying life and add a chump blocker that leaves a Treasure; no attack."}
+]

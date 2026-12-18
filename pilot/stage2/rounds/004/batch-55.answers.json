@@ -1,0 +1,12 @@
+[
+{"case": "R004C462", "answer": {"land": "Forest", "cast": [{"card": "Carnivorous Cultivator", "timing": "before", "target": null}]}, "reason": "Forest grows Chocobo; Cultivator is the best 2-drop blocker/attacker vs Jund's small creatures; attack with Chocobo."},
+{"case": "R004C463", "answer": {"land": "Fabled Passage", "cast": [{"card": "Hard-Hitting Question", "timing": "before", "target": "#119"}]}, "reason": "Crack Passage to ramp for Hydra+Tunnel next turn; deathtouch Question kills Biotech, then Cultivator hits to return Passage."},
+{"case": "R004C464", "answer": {"attackers": []}, "reason": "1/1 Elves would just die to an untapped 3/2 Zealot block; keep it for mana."},
+{"case": "R004C465", "answer": {"land": "Forest", "cast": [{"card": "Sazh's Chocobo", "timing": "after", "target": null}]}, "reason": "Forest first so Ba Sing Se enters untapped later; Chocobo is the only 1-drop."},
+{"case": "R004C466", "answer": {"land": "Elven Passage", "cast": [{"card": "Mossborn Hydra", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Hydra first, then Passage gives two landfalls making both Hydras 4/4; beholding Elves untaps the Forest to cast Elves."},
+{"case": "R004C467", "answer": {"attackers": [{"id": 58, "target": "opponent"}]}, "reason": "Deathtouch Cultivator attacks freely; a Biotech block just loses Biotech."},
+{"case": "R004C468", "answer": {"land": "Forest", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#102"}]}, "reason": "No Elf to untap Elven Passage, so Forest for 3 mana; Ascension ramps, makes a threat and starts quest counters."},
+{"case": "R004C469", "answer": {"land": "Elven Passage", "cast": [{"card": "Hard-Hitting Question", "timing": "before", "target": "#4"}]}, "reason": "Cultivator's deathtouch kills the only blocker; Passage + crack doubles Harmonizer to 16 power, and opponent is tapped out: lethal attack."},
+{"case": "R004C470", "answer": {"attackers": [{"id": 50, "target": "opponent"}]}, "reason": "If Zealot blocks, the earthbended Forest returns, giving landfall for Ascension's 4th counter and a Hydra doubling; otherwise 2 damage."},
+{"case": "R004C471", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Opponent is tapped out and Biotech 1/3 cannot kill a 1/2 Chocobo, so the attack is free damage."}
+]

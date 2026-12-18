@@ -1,0 +1,12 @@
+[
+{"case": "R004C490", "answer": {"attackers": [{"id": 104, "target": "opponent"}]}, "reason": "Ingris pings on attack; Mentor either connects for a card or trades with their Zealot."},
+{"case": "R004C491", "answer": {"attackers": [{"id": 88, "target": "opponent"}]}, "reason": "Pollinator block is a harmless bounce; otherwise 1 free damage."},
+{"case": "R004C492", "answer": {"action": "keep", "bottom": ["Ingris Stingerquill", "Thought-Stalker Warlock"]}, "reason": "Going to four is worse; keep the cheap curve with the one land and bottom the three-drops."},
+{"case": "R004C493", "answer": {"land": "Blood Crypt", "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}]}, "reason": "Rockface can't cast Vinelasher or Burst; untapped Crypt plus Rockface casts the two-drop Master."},
+{"case": "R004C494", "answer": {"land": "Rockface Village", "cast": [{"card": "Flamecache Gecko", "timing": "before", "target": null}, {"card": "Flamecache Gecko", "timing": "before", "target": null}, {"card": "Burst Lightning", "timing": "before", "target": "#56"}]}, "reason": "Landfall ping, chain Geckos off their BR, use the last R to kill Zealot, then attack with Vinelasher."},
+{"case": "R004C495", "answer": {"land": "Mountain", "cast": [{"card": "Flamecache Gecko", "timing": "before", "target": null}, {"card": "Gev, Scaled Scorch", "timing": "before", "target": null}]}, "reason": "Landfall ping turns on Gecko, whose BR casts Gev: two threats on turn two; attack with Vinelasher."},
+{"case": "R004C496", "answer": {"land": null, "cast": [{"card": "Flamecache Gecko", "timing": "after", "target": null}, {"card": "Hired Claw", "timing": "after", "target": null}]}, "reason": "Attack with Claw for damage, then Gecko's free BR adds a second Hired Claw."},
+{"case": "R004C497", "answer": {"action": "mulligan"}, "reason": "One land and only one one-drop at six cards is too likely to stall; guide wants two lands."},
+{"case": "R004C498", "answer": {"land": "Rockface Village", "cast": [{"card": "Gev, Scaled Scorch", "timing": "before", "target": null}]}, "reason": "Rockface's creature R plus Crypt's B casts Gev without life loss; save Starting Town for next turn."},
+{"case": "R004C499", "answer": {"land": "Mountain", "cast": [{"card": "Flamecache Gecko", "timing": "before", "target": null}, {"card": "Gev, Scaled Scorch", "timing": "before", "target": null}]}, "reason": "Land pings via Vinelasher, Gecko's BR then casts Gev for two threats this turn."}
+]

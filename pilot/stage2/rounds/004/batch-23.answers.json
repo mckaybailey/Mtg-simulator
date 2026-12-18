@@ -1,0 +1,8 @@
+[
+{"case": "R004C159", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Pompous Battlemage", "timing": "before", "target": null}]}, "reason": "Canal enters untapped early and a turn-1 one-drop starts the beatdown; hold Burst Lightning and Flow State."},
+{"case": "R004C160", "answer": {"attackers": [{"id": 40, "target": "opponent"}]}, "reason": "If Pollinator blocks, Opt from the open Verge makes Battlemage 2/2 to win the trade; otherwise 1 free damage."},
+{"case": "R004C161", "answer": {"attackers": [{"id": 83, "target": "opponent"}]}, "reason": "Flying Slickshot cannot be blocked by Pollinators and opponent is tapped out."},
+{"case": "R004C162", "answer": {"attackers": [{"id": 92, "target": "opponent"}]}, "reason": "6-power Otter cannot be blocked by the 1-power Biotech Specialist; opponent tapped out."},
+{"case": "R004C163", "answer": {"attackers": [{"id": 7, "target": "opponent"}]}, "reason": "Flier against a ground 1/1 with opponent tapped out: free damage."},
+{"case": "R004C164", "answer": {"attackers": [{"id": 95, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "Opponent has no creatures and no untapped mana, so swing with everything."}
+]

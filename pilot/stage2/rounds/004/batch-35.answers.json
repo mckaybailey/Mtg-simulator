@@ -1,0 +1,12 @@
+[
+{"case": "R004C273", "answer": {"land": "Stomping Ground", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Only Blood Crypt makes B and the Saga needs 3, so play Stomping Ground tapped to save life and cast one Freebooter."},
+{"case": "R004C274", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pay 2 for an untapped Crypt to land the engine plus a second Pursuit, spreading threats against a removal-heavy control deck."},
+{"case": "R004C275", "answer": {"land": "Stomping Ground", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Three lands plus Pollinator (tapping a Clue) pay for both; Stomping Ground tapped saves life and the Treasure stays for the Saga's Dragon."},
+{"case": "R004C276", "answer": {"attackers": [{"id": 78, "target": "opponent"}, {"id": 76, "target": "opponent"}]}, "reason": "Opponent has no creatures and one open mana; free 2 damage."},
+{"case": "R004C277", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "Empty board and Restless Reef can't animate with 2 mana; attack with everything."},
+{"case": "R004C278", "answer": {"land": "Stomping Ground", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pay 2 for an untapped shock: Pollinator ramps to Smaug next turn and Pursuit is a non-creature clue engine against control."},
+{"case": "R004C279", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped only now; Biotech and Torch can't be paid yet, so start the Clue engine for Sackville fodder."},
+{"case": "R004C280", "answer": {"attackers": [{"id": 5, "target": "opponent"}]}, "reason": "Beavers can't profitably block the 1/2 and flies over anyway; take a free point."},
+{"case": "R004C281", "answer": {"attackers": [{"id": 105, "target": "opponent"}]}, "reason": "A trade with Yuriko is good for me since Freebooter leaves a Treasure; otherwise 1 damage."},
+{"case": "R004C282", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Any block trades their creature for Freebooter, which leaves a Treasure; otherwise 1 damage."}
+]

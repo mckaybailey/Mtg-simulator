@@ -1,0 +1,8 @@
+[
+{"case": "R004C024", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#134"}]}, "reason": "Untapped Verge, Seam Rip the Zealot sac outlet, keep UU up for Countersculpt (beholding Jace in hand)."},
+{"case": "R004C025", "answer": {"action": "keep", "bottom": ["Meticulous Archive", "Restless Anchorage"]}, "reason": "Five cards of three untapped-ish duals, Get Lost and Theorist is a fine keep; bottom the tapped lands."},
+{"case": "R004C026", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Empty opposing board: Starcage would hit nothing, so play the untapped land and hold Get Lost up; Theorist next turn."},
+{"case": "R004C027", "answer": {"action": "pass"}, "reason": "Save No More Lies for a real threat like Misty Mountains or Sackville; a mana elf is a poor target."},
+{"case": "R004C028", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Opponent is tapped out so it is a hard counter on their treasure/Dragon value engine."},
+{"case": "R004C029", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Cannot cast Countersculpt off W+U anyway; use the mana at end step to dig for lands and action."}
+]

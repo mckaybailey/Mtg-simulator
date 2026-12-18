@@ -1,0 +1,12 @@
+[
+{"case": "R004C109", "answer": {"cast": []}, "reason": "Unkicked Lesson deals 2 and cannot kill the 1/3 Biotech Specialist; save it."},
+{"case": "R004C110", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Turn-three Tablet is the engine; Great Hall's colorless pays its generic cost and keeps the Verge for later."},
+{"case": "R004C111", "answer": {"land": "Plains", "cast": []}, "reason": "No board to act on; play the basic and hold No More Lies up (W from Plains, U from Great Hall) while they are short on mana."},
+{"case": "R004C112", "answer": {"land": "Island", "cast": [{"card": "Inevitable Defeat", "target": "#55", "timing": "after"}]}, "reason": "Exile Obsessive Pursuit, their card-advantage and pump engine, before more Clues pile up; Deadly Cover-Up sweeps the small creatures next turn."},
+{"case": "R004C113", "answer": {"land": "Steam Vents", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Second Tablet before the land drop (in case it mills a land) sets up Revelation next turn, and the leftover mana can still pay for a kicked Consult at their end step."},
+{"case": "R004C114", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are tapped out, so No More Lies is a hard counter on the Zealot sac outlet, and I have nothing else to spend the mana on."},
+{"case": "R004C115", "answer": {"cast": []}, "reason": "2 damage cannot kill the 1/3 Biotech Specialist; keep Lesson, and Day of Judgment comes later."},
+{"case": "R004C116", "answer": {"land": "Great Hall of the Biblioplex", "cast": []}, "reason": "Great Hall lets me hold up either Lightning Helix for a two-drop or Consult at their end step."},
+{"case": "R004C117", "answer": {"land": "Sundown Pass", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "No black source yet for Defeat or Betrayal; develop Tablet with an untapped Sundown Pass and keep the shockland for later."},
+{"case": "R004C118", "answer": {"land": "Cori Mountain Monastery", "cast": []}, "reason": "Cori enters untapped thanks to Shrine's Plains type; hold Sear for a real threat and save Betrayal for Lively Dirge graveyards rather than a 1-drop."}
+]

@@ -1,0 +1,7 @@
+[
+{"case": "R004C040", "answer": {"land": "Gleaming Bastion", "cast": [{"card": "Steamcore Scholar", "timing": "before", "target": null}]}, "reason": "Bastion works off the Plains; Scholar is the only play using 3 mana and digs, discarding Sage or Offense if needed; Sage alone gets no copy."},
+{"case": "R004C041", "answer": {"land": "Plains", "cast": [{"card": "Quantum Riddler", "timing": "before", "target": null}, {"card": "Daydream", "timing": "before", "target": null}]}, "reason": "Plains turns on Verge's blue; warp Riddler for U with Momo, Daydream it into a permanent 5/7 flier that survives Torch and draws two; Momo attacks pumped."},
+{"case": "R004C042", "answer": {"land": "Island", "cast": []}, "reason": "Second Momo is redundant; save Seam Rip for Zealot, Sackville or Obsessive Pursuit rather than a Pollinator; attack with Momo."},
+{"case": "R004C043", "answer": {"land": "Plains", "cast": [{"card": "Starfield Shepherd", "timing": "before", "target": null}, {"card": "Sage of the Skies", "timing": "before", "target": null}]}, "reason": "Warp Shepherd for W via Momo (fetch Pixie), Drum taps the Shepherd, then Sage copies for two lifelink fliers; Momo attacks as a 4/4."},
+{"case": "R004C044", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Steamcore Scholar", "timing": "before", "target": null}, {"card": "Daydream", "timing": "before", "target": null}]}, "reason": "Verge enters untapped with blue off the Plains; Scholar plus Daydream (Drum tapping Pixie) gives a 3/3 flier and four cards seen."}
+]

@@ -1,0 +1,5 @@
+[
+{"case": "R004C459", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Basic Swamp first so Realm of Koh enters untapped later; Vinelasher turn one turns every later land drop into damage, Miners follow next turn."},
+{"case": "R004C460", "answer": {"land": "Swamp", "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Empty opposing board: Corpses makes a hasty 3/2 Skeleton to attack now; hold Bitter Triumph for Zealot or Specialist."},
+{"case": "R004C461", "answer": {"land": "Swamp", "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Corpses before combat gives a hasty 3/2 token and pumps Miner to 2/1, attack with both into an empty board for 5."}
+]

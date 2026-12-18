@@ -1,0 +1,5 @@
+[
+{"case": "R004C055", "answer": {"attackers": [{"id": 10, "target": "opponent"}]}, "reason": "Opponent has no fliers or untapped mana; Momo attacks for free damage, then Sarkhan beholding Smaug after combat."},
+{"case": "R004C056", "answer": {"land": null, "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "No land and only 3 mana: Clarion (spending the Treasure first) shuts off their Lander, Pollinator and sac outlets, and makes Sarkhan a 3/3 flier to attack."},
+{"case": "R004C057", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Verge enters usable with Foundry; Clarion on curve shuts off Llanowar Elves, the Clue and future Treasures/Landers while flying over their ground board."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R004C045", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Foundry untapped plus Momo now sets up a discounted turn-3 Magmatic Hellkite with Cavern on Dragon."},
+{"case": "R004C046", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped now; develop Voice and keep Burst for a better target than the Freebooter, whose death gives them value."},
+{"case": "R004C047", "answer": {"land": "Maelstrom of the Spirit Dragon", "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Momo discount plus Maelstrom pays Clarion on turn 2, shutting off Zealot's sacrifice ability; Momo pumps and attacks in the air."},
+{"case": "R004C048", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}]}, "reason": "Passage as Mountain lets Verge make red; Sarkhan beholding Clarion adds a body while Verge stays open for Burst; attack with Clarion."},
+{"case": "R004C049", "answer": {"land": "Inspiring Vantage", "cast": []}, "reason": "No white source is untapped and Vantage enters tapped, so nothing is castable; next turn Momo plus discounted Hellkite."},
+{"case": "R004C050", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "Opponent has no creatures; warped Nova is exiled at end of turn anyway, so swing with both."},
+{"case": "R004C051", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Turn-1 Momo curves into discounted Clarion on turn 2 and Hellkite on turn 3; Vantage is untapped early."},
+{"case": "R004C052", "answer": {"attackers": [{"id": 83, "target": "opponent"}]}, "reason": "Llanowar Elves cannot block a flier; free damage."},
+{"case": "R004C053", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Nova Hellkite", "timing": "before", "target": null}]}, "reason": "Warp Nova for 4 hasty flying damage on an empty board and keep it castable from exile; Passage next turn for Smaug."},
+{"case": "R004C054", "answer": {"action": "keep", "bottom": ["Twinmaw Stormbrood", "Voice of Victory"]}, "reason": "Three lands with both colours plus Sarkhan and Voice is a fine five; Twinmaw is too expensive."}
+]

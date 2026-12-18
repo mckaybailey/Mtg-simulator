@@ -1,0 +1,12 @@
+[
+{"case": "R004C098", "answer": {"land": "Swamp", "cast": []}, "reason": "Only one blue source so no Cryomancer; hold Theorix Charm up for their turn (counter/-2/-2, else mill at end step)."},
+{"case": "R004C099", "answer": {"land": "Restless Reef", "cast": [{"card": "Deceit", "timing": "before", "target": "opponent"}]}, "reason": "Evoke Deceit with BB to strip their best card and stock the graveyard; tapped Reef costs nothing this turn and Marsh comes in untapped later."},
+{"case": "R004C100", "answer": {"land": "Watery Grave", "cast": [{"card": "Deceit", "timing": "before", "target": "opponent"}]}, "reason": "Turn-2 evoked Deceit for BB discard while their board is empty, fuelling a later Spider-Man copy."},
+{"case": "R004C101", "answer": {"cast": [{"card": "Requiting Hex", "target": "#76"}]}, "reason": "Kill the mana elf at end step with mana that untaps anyway."},
+{"case": "R004C102", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#2"}]}, "reason": "Pay 2 for untapped Passage, cast Spider-Man with UUBB copying Deceit: bounce Gene Pollinator and make them discard from a 2-card hand, leaving a 4/4."},
+{"case": "R004C103", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Overlord of the Balemurk", "timing": "before", "target": null}]}, "reason": "Impending Overlord on turn 2 mills four and starts filling the graveyard for Spider-Man and Uldaros."},
+{"case": "R004C104", "answer": {"land": "Restless Reef", "cast": []}, "reason": "No targets and Gloomlake can't make B yet; play the tapped Reef now so Marsh enters untapped next turn."},
+{"case": "R004C105", "answer": {"land": "Multiversal Passage", "cast": []}, "reason": "No targets for Mercy; play Passage tapped and keep two Hexes up for Zealot, saving Mercy for Smaug."},
+{"case": "R004C106", "answer": {"land": "Swamp", "cast": []}, "reason": "Hold Theorix Charm up on their turn to kill Gene Pollinator or tax a Pursuit, whichever matters more."},
+{"case": "R004C107", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "A second Obsessive Pursuit is a clue engine and attack pump; Snare is a clean answer."}
+]

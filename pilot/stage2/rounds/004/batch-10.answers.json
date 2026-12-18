@@ -1,0 +1,3 @@
+[{"case": "R004C068", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Lonely Mountain would enter tapped; Cavern (Dwarf) plus Vantage's W casts Kíli, the card engine, now."},
+{"case": "R004C069", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Foundry untapped for W plus Cavern's Dwarf mana casts Kíli on curve."},
+{"case": "R004C070", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Lavaspur Boots", "timing": "before", "target": null}]}, "reason": "Cast Boots off Foundry first so The Lonely Mountain then enters untapped, setting up Kíli/Chainsaw plus Dwalin next turns."}]

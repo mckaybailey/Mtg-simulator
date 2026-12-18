@@ -1,0 +1,11 @@
+[
+{"case": "R004C140", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Ashling, Rekindled", "timing": "before", "target": null}]}, "reason": "Verge makes R off Steam Vents; Ashling on curve, loot away Deceit to set up Regrets."},
+{"case": "R004C141", "answer": {"land": "Watery Grave", "cast": [{"card": "Rewrite Regrets", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Grave and Regrets Deceit back as a 5/5 plus a Jace token; keeps Spider-Man for later."},
+{"case": "R004C142", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Verge enters untapped free; no graveyard targets yet, so a 4/4 Spider-Man is the best play to block their small creatures."},
+{"case": "R004C143", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#118"}]}, "reason": "Pay UUBB and copy Deceit from my graveyard: bounce Biotech Specialist and strip their best card, leaving a 4/4."},
+{"case": "R004C144", "answer": {"cast": [{"card": "Requiting Hex", "target": "#5"}]}, "reason": "Unused mana at their end step; kill the mana-fixing Gene Pollinator."},
+{"case": "R004C145", "answer": {"cast": [{"card": "Bitter Triumph", "target": "#118"}]}, "reason": "Mana is otherwise wasted; kill Biotech Specialist, their artifact-sacrifice damage engine, discarding a spare card."},
+{"case": "R004C146", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Near-empty board: land Theorist and +1 for an Illusion blocker, drawing on each of their draw steps."},
+{"case": "R004C147", "answer": {"attackers": [{"id": 157, "target": "opponent"}, {"id": 160, "target": "opponent"}]}, "reason": "Opponent has no creatures; both hasty 3/2 Cadets attack freely."},
+{"case": "R004C148", "answer": {"land": "Island", "cast": [{"card": "Ashling, Rekindled", "timing": "before", "target": null}]}, "reason": "Island turns on Verge's U; no B for Hex, so Ashling now, looting away Deceit for Spider-Man or Regrets later."}
+]

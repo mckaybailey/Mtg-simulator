@@ -1,0 +1,6 @@
+[
+{"case": "R004C486", "answer": {"attackers": []}, "reason": "A 1/2 into an untapped 1/2 Pollinator achieves nothing; keep the Sister home as a blocker."},
+{"case": "R004C487", "answer": {"land": null, "cast": [{"card": "Aunt May", "timing": "before", "target": null}, {"card": "Liliana the Faultless", "timing": "before", "target": null}]}, "reason": "No land to play; two Soul Sisters for 2 mana gain 1 now and turn every later creature into double triggers."},
+{"case": "R004C488", "answer": {"land": "Plains", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}]}, "reason": "Turn-one enabler first so Amalia/Haliya next turn trigger it."},
+{"case": "R004C489", "answer": {"land": "Plains", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}, {"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Sanctifier then warp Haliya for {W}: two life-gain triggers grow Amalia twice before she attacks past the 1/3."}
+]

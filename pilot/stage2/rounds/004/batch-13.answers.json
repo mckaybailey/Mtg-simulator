@@ -1,0 +1,12 @@
+[
+{"case": "R004C085", "answer": {"land": "Island", "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Untapped Island into a turn-1 flyer starts the Kaito plan; Reef can come down tapped later."},
+{"case": "R004C086", "answer": {"land": "Swamp", "cast": []}, "reason": "Attack with Siren and hold Drowner/Sheriff/Triumph with U+B open; flash Drowner at end step if nothing needs answering."},
+{"case": "R004C087", "answer": {"land": "Island", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}, {"card": "Spyglass Siren", "timing": "after", "target": null}]}, "reason": "Siren can't be blocked by their ground creatures: ninjutsu Kaito, recast Siren for a new Map, then Kaito 0 to draw."},
+{"case": "R004C088", "answer": {"land": "Swamp", "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}]}, "reason": "Develop the 1-mana flyer for a turn-3 Kaito setup; don't waste Triumph on a Freebooter that leaves a Treasure."},
+{"case": "R004C089", "answer": {"land": "Gloomlake Verge", "cast": []}, "reason": "Attack with Siren and hold Nay or flash Wasp at their end step, per the turn-2 hold-up plan."},
+{"case": "R004C090", "answer": {"land": "Soulstone Sanctuary", "cast": []}, "reason": "Only colorless mana is available, so play the land and cast nothing."},
+{"case": "R004C091", "answer": {"land": "Watery Grave", "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}]}, "reason": "Untapped Grave turns on Verge's black; Beavers drains and sets up ninjutsu Kaito next turn, keeping Hex up."},
+{"case": "R004C092", "answer": {"attackers": [{"id": 111, "target": "opponent"}]}, "reason": "The 2/2 flyer can't be blocked by Freebooter; keep the damage going."},
+{"case": "R004C093", "answer": {"land": "Restless Reef", "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Reef has to come in tapped, so use Marsh for a flyer that brings a Map."},
+{"case": "R004C094", "answer": {"land": "Gloomlake Verge", "cast": []}, "reason": "No basic, so only C+U: hold Wasp to flash in on their turn and tap or blank a creature such as the Elves."}
+]

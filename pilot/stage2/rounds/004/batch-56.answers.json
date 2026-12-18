@@ -1,0 +1,6 @@
+[
+{"case": "R004C472", "answer": {"land": "Fabled Passage", "cast": [{"card": "Sazh's Chocobo", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Chocobo before cracking Fabled Passage gets two counters, then the second Elves ramps to Ascension plus Cultivator next turn."},
+{"case": "R004C473", "answer": {"land": "Elven Passage", "cast": [{"card": "Keen-Eyed Curator", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Curator with Forest+Elves, then crack Elven Passage beholding Elves for an untapped Forest to cast the second Elves; Hydra waits for next turn's fetch."},
+{"case": "R004C474", "answer": {"land": "Forest", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#43"}]}, "reason": "Forest plus Ascension gives two landfall counters on Chocobo, a hasty 2/2 land and ramps toward Explorer/Nursery."},
+{"case": "R004C475", "answer": {"land": "Forest", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#44"}]}, "reason": "Ascension uses all mana, ramps to five lands next turn for Explorer or Harmonizer, and makes a resilient land creature; no attack into Zealot."}
+]

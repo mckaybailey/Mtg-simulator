@@ -1,0 +1,5 @@
+[
+{"case": "R004C011", "answer": {"land": "Castle Doom", "cast": [{"card": "The Mind Stone", "timing": "before", "target": null}]}, "reason": "Short on lands: Mind Stone ramps to 4 mana next turn (with Hamlet) for Battlefront or Starcage; opponent has no creatures to fear yet."},
+{"case": "R004C012", "answer": {"land": "Island", "cast": [{"card": "Cryogen Relic", "timing": "after", "target": null}]}, "reason": "Island enables blue; Relic draws toward lands and is Bay fodder, setting up Synthesizer next turn."},
+{"case": "R004C013", "answer": {"land": "Petrified Hamlet", "cast": [{"card": "The Irencrag", "timing": "after", "target": null}]}, "reason": "Only land in hand; Irencrag ramps toward Snare/Battlefront next turn."}
+]

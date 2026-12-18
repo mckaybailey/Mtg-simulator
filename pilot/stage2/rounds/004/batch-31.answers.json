@@ -1,0 +1,12 @@
+[
+{"case": "R004C233", "answer": {"attackers": []}, "reason": "Sarkhan 2/2 can block and kill the 1/2 Pollinator for nothing; keep it as mana and fodder."},
+{"case": "R004C234", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Empty board for both; deploy Pollinator (G from Tomb) and Sackville (Crypt+Mountain) to build the engine, holding removal for their dragons."},
+{"case": "R004C235", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Blood Crypt untapped for a turn-two Pursuit, which starts the Clue stream; no green yet for Pollinator."},
+{"case": "R004C236", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Forest plus Stomping Ground casts Biotech on curve without paying life."},
+{"case": "R004C237", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech now gives a blocker and a Lander to bargain Torch on Voice next turn; Blooming Marsh still enters untapped next turn."},
+{"case": "R004C238", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "No black source yet; two mana dorks (Pollinator makes any colour) set up Sackville and more next turn."},
+{"case": "R004C239", "answer": {"land": "Stomping Ground", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#84"}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Pay 2 for an untapped Stomping Ground: Torch kills Momo before it discounts dragons, then add Zealot and Pollinator."},
+{"case": "R004C240", "answer": {"blocks": []}, "reason": "Both attackers fly and Biotech has no reach, so it cannot block."},
+{"case": "R004C241", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Forest plus Stomping Ground casts the two-drop engine on curve."},
+{"case": "R004C242", "answer": {"attackers": [{"id": 132, "target": "opponent"}, {"id": 106, "target": "opponent"}]}, "reason": "Pressure early: a Sarkhan block trades or turns Freebooter into a Treasure for Biotech, and Biotech stays home to block."}
+]

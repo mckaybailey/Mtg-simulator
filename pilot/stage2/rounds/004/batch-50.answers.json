@@ -1,0 +1,12 @@
+[
+{"case": "R004C423", "answer": {"attackers": []}, "reason": "One chip damage isn't worth leaving no blocker against a growing Hydra and Elves; keep Pollinator home."},
+{"case": "R004C424", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#112"}]}, "reason": "Verge gives untapped R free; kill Amalia (paying 3 for ward) while she is a 2/2 and the opponent is tapped out."},
+{"case": "R004C425", "answer": {"attackers": []}, "reason": "Attacking gains 1 damage but lets Amalia hit for 2 unblocked; keep the engine home as a blocker."},
+{"case": "R004C426", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#38"}]}, "reason": "Cast Pollinator, then bargain it into Torch for 3 damage to exile the 3/3 Amalia, and attack with Zealot and Sackville into an empty board."},
+{"case": "R004C427", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Opponent's board is empty; shock in Crypt and use Treasure to add a 3-power threat that is also a free sacrifice outlet."},
+{"case": "R004C428", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "No land in hand: Biotech's Lander fixes mana next turn and it starts the engine and blocks."},
+{"case": "R004C429", "answer": {"land": "Swamp", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#96"}]}, "reason": "Sac Freebooter to Stir Up to kill the Bat: Pollinator returns to hand and the Treasure gives red for Biotech next turn."},
+{"case": "R004C430", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Develop the engine now; next turn bargain the Lander into Torch to kill Amalia with a Biotech ping and add Sackville."},
+{"case": "R004C431", "answer": {"action": "keep", "bottom": ["Lively Dirge", "The Misty Mountains Cold"]}, "reason": "At five, two lands with Pollinator, Sackville and Pursuit is a functional curve; bottom the expensive cards."},
+{"case": "R004C432", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Verge enters untapped for free; Zealot (B from Starting Town) blocks Confidant well and turns Freebooter into a sacrifice outlet."}
+]

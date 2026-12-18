@@ -1,0 +1,12 @@
+[
+{"case": "R004C165", "answer": {"action": "pass"}, "reason": "Riverpyre Verge makes only red without an Island or Mountain, so Spirebluff Canal plus Verge cannot pay Get Out's UU; let it resolve."},
+{"case": "R004C166", "answer": {"land": "Spirebluff Canal", "cast": []}, "reason": "Canal enters untapped now; hold Get Out/Spell Pierce up on turn two as the guide says, Opt at their end step if unused."},
+{"case": "R004C167", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "No targets on their board; keep Charm and Burst Lightning up at instant speed for their creatures or an end-step Charm draw."},
+{"case": "R004C168", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Impractical Joke", "timing": "before", "target": "#1"}]}, "reason": "Sleight before the land drop, then Verge (Island makes it dual) and Joke the Llanowar Elves to slow their mana and fill the yard."},
+{"case": "R004C169", "answer": {"land": "Island", "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#78"}]}, "reason": "Island turns on Verge's blue for free; kill Gene Pollinator (mana and sac fodder) early and add a sorcery to the yard for Crab."},
+{"case": "R004C170", "answer": {"cast": []}, "reason": "Opponent has no creatures; save Burst Lightning for a real target."},
+{"case": "R004C171", "answer": {"land": "Stormcarved Coast", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Sleight before the land; Coast enters untapped, leaving Island+Coast for Get Out or an end-step Critique X=0."},
+{"case": "R004C172", "answer": {"land": "Island", "cast": []}, "reason": "Hold Spell Snare/Spell Pierce for their two-drops (Biotech, Sackville, Zealot, Pursuit); Winternight comes next turn."},
+{"case": "R004C173", "answer": {"action": "keep", "bottom": ["Island", "Flow State"]}, "reason": "At five, three lands with Snare for their two-drops and Winternight for card flow is a fine keep; bottom the extra land and the weak Flow State."},
+{"case": "R004C174", "answer": {"cast": []}, "reason": "Burst Lightning's 2 damage does not kill the 1/3 Biotech Specialist; hold it."}
+]

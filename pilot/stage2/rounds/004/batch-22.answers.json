@@ -1,0 +1,12 @@
+[
+{"case": "R004C149", "answer": {"attackers": [{"id": 10, "target": "opponent"}]}, "reason": "Slickshot flies over the Pollinator; a 1/1 Battlemage would just trade badly into the 1/2."},
+{"case": "R004C150", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}]}, "reason": "Verge works with the Island; hasty Slickshot adds a flying clock now, Battlemage plus Sleight next turn."},
+{"case": "R004C151", "answer": {"land": "Island", "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}]}, "reason": "Turn-one Otter off Island, keeping Verge (enabled by Island) and Vents for Slickshot next turn."},
+{"case": "R004C152", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Opt", "timing": "after", "target": null}]}, "reason": "Island turns on Verge; dig for threats and get a sorcery and an instant in the graveyard for Flow State."},
+{"case": "R004C153", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Opt", "timing": "during", "target": null}]}, "reason": "Opt before blocks makes Otter 2/2 so the 1/1 Freebooter can't block; keep R up for Burst Lightning."},
+{"case": "R004C154", "answer": {"land": "Steam Vents", "cast": [{"card": "Pompous Battlemage", "timing": "before", "target": null}, {"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Add a threat and pump Slickshot with Sleight (and the new Battlemage's Improvised Act with the third mana) for a big flying hit."},
+{"case": "R004C155", "answer": {"land": "Steam Vents", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}]}, "reason": "Hasty flier starts the clock immediately; second Slickshot and Otter follow next turn."},
+{"case": "R004C156", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Opt", "timing": "after", "target": null}]}, "reason": "Verge enters untapped free with the Mountain; no creatures to pump, so just Opt to find a threat."},
+{"case": "R004C157", "answer": {"attackers": [{"id": 116, "target": "opponent"}]}, "reason": "Pumped 2/2 Battlemage kills the 1/2 Pollinator if it blocks and survives."},
+{"case": "R004C158", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "Verge comes in untapped for free with the Island; hold Burst Lightning and Joke for their next creature."}
+]

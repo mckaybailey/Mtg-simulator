@@ -1,0 +1,5 @@
+[
+{"case": "R004C095", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Spyglass Siren", "timing": "after", "target": null}]}, "reason": "Attack with Kaito into the empty board, use his 0 after combat to draw; add Siren post-combat and keep 3 open for Wasp or Yuriko on their turn; second Kaito stays in hand (legendary)."},
+{"case": "R004C096", "answer": {"land": null, "cast": [{"card": "Spyglass Siren", "timing": "after", "target": null}]}, "reason": "Attack with Tidebinder into an empty board, add a cheap flyer after combat and keep 2 mana up for Hex, Triumph or Wasp on their turn."},
+{"case": "R004C097", "answer": {"land": "Gloomlake Verge", "cast": []}, "reason": "Opponent has no creatures; play Verge and hold Drowner, Spell Snare or Hex up on their turn rather than tapping out at sorcery speed."}
+]

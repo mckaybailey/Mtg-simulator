@@ -1,0 +1,12 @@
+[
+{"case": "R004C001", "answer": {"cast": []}, "reason": "Opponent has no creatures, so Sawblades has no tapped target."},
+{"case": "R004C002", "answer": {"land": "Fomori Vault", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Deploy Synthesizer first so next turn's Battlefront and Snares make Constructs."},
+{"case": "R004C003", "answer": {"land": null, "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles Zealot, Freebooter (no death trigger) and both Clues while Synthesizer survives and makes a 3/3 Construct after."},
+{"case": "R004C004", "answer": {"land": "Fomori Vault", "cast": [{"card": "Cryogen Relic", "timing": "before", "target": null}]}, "reason": "Turn-2 Relic develops an artifact and draws; Sawblades on a 1/2 is a waste."},
+{"case": "R004C005", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Synthesizer on curve before Battlefront and the second Synthesizer."},
+{"case": "R004C006", "answer": {"land": "Plains", "cast": [{"card": "United Battlefront", "timing": "before", "target": null}]}, "reason": "Untapped Plains gives four mana for Battlefront, the strongest play."},
+{"case": "R004C007", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Synthesizer needs only three mana, so Fountain can enter tapped; Snare and second Synth then make Constructs."},
+{"case": "R004C008", "answer": {"land": "Plains", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Synthesizer first so Snare, Fire Crystal and later artifacts create Constructs."},
+{"case": "R004C009", "answer": {"land": "Plains", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Their board is only Elves and a Clue; develop Synthesizer and hold Starcage for a bigger board."},
+{"case": "R004C010", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Braided Net", "timing": "before", "target": null}]}, "reason": "Add an artifact and keep Snare for a real threat; Castle Doom next turn enables Fire Crystal."}
+]

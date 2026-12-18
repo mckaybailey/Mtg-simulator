@@ -1,0 +1,12 @@
+[
+{"case": "R004C058", "answer": {"land": "Mountain", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Mountain enables Verge's red later; Kíli on turn 2 so next turn's Company/Mauler and Equipment draw cards."},
+{"case": "R004C059", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Chainsaw", "timing": "before", "target": "#119"}, {"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Chainsaw kills the Biotech Specialist engine, Mauler gives Company lifelink; attack with Company into an empty board."},
+{"case": "R004C060", "answer": {"land": "Mountain", "cast": [{"card": "Chainsaw", "timing": "before", "target": "#105"}, {"card": "Skateboard", "timing": "after", "target": "#91"}]}, "reason": "Remove their only attacker and grow Chainsaw, add an artifact for Thorin next turn (Mountain enables Verge)."},
+{"case": "R004C061", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "Verge makes W with Lonely Mountain; Company digs and becomes a carrier, Dwalin follows to hone Axe and Blade."},
+{"case": "R004C062", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Chainsaw", "timing": "before", "target": "#131"}]}, "reason": "Lonely Mountain enters untapped; Chainsaw kills Umbral Collar Zealot, their sacrifice engine."},
+{"case": "R004C063", "answer": {"attackers": []}, "reason": "Freebooter would happily chump-trade with my only creature; keep the deathtouch-lifelink Mauler as a blocker while my hand is all lands."},
+{"case": "R004C064", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped now; Kíli is the card engine and Boots can follow cheaply."},
+{"case": "R004C065", "answer": {"attackers": [{"id": 34, "target": "opponent"}]}, "reason": "5/3 first-striking Dwalin with hexproof from monocolored loses nothing to 1/1 blockers."},
+{"case": "R004C066", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "No Equipment in hand; Company digs for one, Vantage enters untapped while I have few lands."},
+{"case": "R004C067", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Dwalin, Weaponmaster", "timing": "before", "target": null}]}, "reason": "Lonely Mountain is untapped with Axe out; Dwalin hones Axe and becomes the carrier next turn."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R004C403", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Untapped Tomb gives G with Crypt's R for Biotech, a 1/3 blocker and Lander against aggro; Tomb keeps B/G flexible."},
+{"case": "R004C404", "answer": {"attackers": []}, "reason": "We are the control deck here; keep Freebooter home as a blocker and sacrifice fodder rather than chip for 1."},
+{"case": "R004C405", "answer": {"land": "Mountain", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Empty boards; Zealot is the best two-drop body, and Sackville has no fodder yet."},
+{"case": "R004C406", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Stomping Ground untapped plus Marsh casts Biotech, the engine and a good blocker; Sackville has no fodder."},
+{"case": "R004C407", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Crypt R + Forest G pays for Biotech, so Stomping Ground can enter tapped to save life; Smaug next turn."},
+{"case": "R004C408", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#132"}, {"card": "Torch the Tower", "timing": "before", "target": "#82"}]}, "reason": "Stir Up sacrificing Freebooter kills Cultivator, and its Treasure bargains Torch for 3 to exile the growing Chocobo, clearing their board."},
+{"case": "R004C409", "answer": {"attackers": [{"id": 105, "target": "opponent"}]}, "reason": "The 0/1 Chocobo can't block profitably (it would die), so it's a free point."},
+{"case": "R004C410", "answer": {"attackers": []}, "reason": "Pollinator would die to the deathtouch Cultivator and is needed for mana."},
+{"case": "R004C411", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Develop two pieces of fodder with Blazemire and Town, keeping Thornspire's R up for Torch on a Hydra."},
+{"case": "R004C412", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#56"}]}, "reason": "Kill Mossborn Hydra before it grows, sacrificing a Clue for 2 Biotech damage; second sacrifice puts 2 Pursuit counters on an attacking Biotech."}
+]

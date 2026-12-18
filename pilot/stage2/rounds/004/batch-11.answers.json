@@ -1,0 +1,12 @@
+[
+{"case": "R004C071", "answer": {"land": null, "cast": []}, "reason": "No land and no targets; hold Requiting Hex up for their next creature rather than waste Betrayal on an empty board."},
+{"case": "R004C072", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Take the tapped land now so Watery Grave and Marsh are both untapped later; keep Swamp up for Hex on Zealot/Sackville/Biotech."},
+{"case": "R004C073", "answer": {"land": "Swamp", "cast": [{"card": "Duress", "target": "opponent", "timing": "before"}]}, "reason": "Duress strips Pursuit/Dirge/Torch from a full hand while keeping Hex mana open."},
+{"case": "R004C074", "answer": {"land": "Swamp", "cast": [{"card": "Strategic Betrayal", "target": "opponent", "timing": "before"}]}, "reason": "Betrayal is best while they have a single creature; exiling the mana dork keeps Charm for later."},
+{"case": "R004C075", "answer": {"land": "Restless Reef", "cast": [{"card": "Seasoned Cryomancer", "target": null, "timing": "before"}]}, "reason": "Tapped land on an empty board and dig with Cryomancer toward Excruciator/outlet, building to Uldaros at six."},
+{"case": "R004C076", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Play the tapped land now with nothing to cast, keeping Hex/Triumph up; Swamp next turn enables Spider-Man/Theorist."},
+{"case": "R004C077", "answer": {"cast": [{"card": "Requiting Hex", "target": "#78"}]}, "reason": "Use the spare mana at end step to kill the mana fixer and sac fodder."},
+{"case": "R004C078", "answer": {"action": "keep", "bottom": ["Undercity Sewers"]}, "reason": "Five lands with Cover-Up and Betrayal plus Reef finishers beats going to five; bottom the weakest land."},
+{"case": "R004C079", "answer": {"land": "Swamp", "cast": [{"card": "Requiting Hex", "target": "#76", "timing": "before"}]}, "reason": "Kill Llanowar Elves immediately to slow their ramp; Marsh and Verge follow for Winternight on turn three."},
+{"case": "R004C080", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Strategic Betrayal", "target": "opponent", "timing": "before"}]}, "reason": "Biotech Specialist is their only creature and their damage engine; Betrayal exiles it cleanly, Cavern names Human for Spider-Man/Cryomancer."}
+]

@@ -1,0 +1,7 @@
+[
+{"case": "R004C135", "answer": {"land": "Deathcap Glade", "cast": [{"card": "Professor Dellian Fel", "timing": "before", "target": null}]}, "reason": "Glade enters untapped with three lands; four mana deploys a walker to grind card advantage while their board is small."},
+{"case": "R004C136", "answer": {"land": "Forest", "cast": [{"card": "Simulacrum Shaper", "timing": "before", "target": null}]}, "reason": "Shaper ramps toward Cover-Up/Virtue and replaces itself; keep Overgrown Tomb for next turn's untapped drop."},
+{"case": "R004C137", "answer": {"land": "Swamp", "cast": [{"card": "Simulacrum Shaper", "timing": "before", "target": null}]}, "reason": "Swamp enables the Verges' black; Shaper ramps to Dellian Fel next turn and gives a blocker."},
+{"case": "R004C138", "answer": {"land": "Swamp", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}, {"card": "Requiting Hex", "timing": "before", "target": "#10"}]}, "reason": "Use both mana: strip a Dirge/Pursuit and kill Sackville-Bagginses, the token-drain engine."},
+{"case": "R004C139", "answer": {"land": "Swamp", "cast": [{"card": "Ral Zarek, Guest Lecturer", "timing": "before", "target": null}]}, "reason": "Opponent's board is empty, so the walker is safe and starts generating value."}
+]

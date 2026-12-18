@@ -1,0 +1,10 @@
+[
+{"case": "R004C175", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "Don't feed a Treasure by killing Freebooter; hold Spell Snare up for their two-drop (Zealot, Sackville, Biotech, Pursuit)."},
+{"case": "R004C176", "answer": {"land": "Island", "cast": []}, "reason": "Untapped Island keeps Get Out/Charm open on their turn; Charm to draw at their end step if unused, save Vents for later."},
+{"case": "R004C177", "answer": {"land": "Stormcarved Coast", "cast": []}, "reason": "Coast enters untapped; hold Opt and Charm for their turn (end step draw) to grow the yard so Hearth/Crab come cheap next turn."},
+{"case": "R004C178", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "No targets; Verge plus Canal keeps Prismari Charm up for their turn or an end-step draw, saving Vents' life."},
+{"case": "R004C179", "answer": {"cast": []}, "reason": "Burning Freebooter gives them a Treasure and scry; save Burst Lightning for Zealot, Sackville or Biotech."},
+{"case": "R004C180", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Need lands: Verge makes U with Island, Sleight digs and grows the yard toward a cheap Crab."},
+{"case": "R004C181", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Island turns on Verge's blue; Sleight with Island, keep Verge for Opt or Spell Pierce on their turn; Canal still untapped next turn."},
+{"case": "R004C182", "answer": {"land": "Island", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Empty board: draw three and discard spells to fill the yard so Crab is cheap next turn, keeping Charms for later."}
+]

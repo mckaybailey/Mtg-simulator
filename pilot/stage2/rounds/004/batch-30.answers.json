@@ -1,0 +1,12 @@
+[
+{"case": "R004C223", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "No green source for Pollinator; untapped Blood Crypt casts Zealot, the free sac outlet and a 3/2 body."},
+{"case": "R004C224", "answer": {"attackers": [{"id": 42, "target": "opponent"}]}, "reason": "Biotech 1/3 can't block the flying Mockingbird anyway, and a 1/1 block just loses their creature; free damage."},
+{"case": "R004C225", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville eating Freebooter draws a card and leaves two Treasures, ramping into next turn's plays."},
+{"case": "R004C226", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Untapped Stomping Ground plus Marsh casts the key two-drop engine on curve, making a Lander."},
+{"case": "R004C227", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville sacrificing Freebooter nets a card and two Treasures, setting up a big next turn."},
+{"case": "R004C228", "answer": {"land": "Stomping Ground", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit is the best two-mana play: a Clue every upkeep; Stomping Ground adds the green source."},
+{"case": "R004C229", "answer": {"land": "Swamp", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Opponent's board is empty; use all four mana to deploy the outlet and the Clue engine."},
+{"case": "R004C230", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Deploy the engine and keep Blazemire Verge up for Requiting Hex on Sarkhan, Momo or Voice."},
+{"case": "R004C231", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Either 4 damage or a trade with Clarion Conqueror, which shuts off our deck; Smaug can come back with Dirge."},
+{"case": "R004C232", "answer": {"land": "Blood Crypt", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Play Blood Crypt tapped to save life against burn, cast Elves off Stomping Ground and ramp to four mana next turn."}
+]

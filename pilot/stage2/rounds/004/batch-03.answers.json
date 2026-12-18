@@ -1,0 +1,12 @@
+[
+{"case": "R004C014", "answer": {"land": "Plains", "cast": []}, "reason": "No creatures to answer; Starcage on tokens alone is poor value, so hold Countersculpt mana up and save Starcage/Day of Judgment for real threats."},
+{"case": "R004C015", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Verge cannot make blue yet so Countersculpt is off; hold Erode for a real threat rather than firing it into an empty board."},
+{"case": "R004C016", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Two-mana hard counter thanks to Jace in hand stops their sacrifice payoff and makes a Jace token; I have no cheap spot removal in hand."},
+{"case": "R004C017", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "One 3/3 is not worth Starcage yet with them holding 7 cards; keep Countersculpt/Three Steps up and Starcage for a wider board."},
+{"case": "R004C018", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Get Lost on a 1/1 Freebooter feeds them Maps and a Treasure; use the spare mana to dig at end step instead."},
+{"case": "R004C019", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Only a Gene Pollinator on board, so pay 2 life for an untapped Fountain and hold No More Lies/Countersculpt, saving Starcage for more targets."},
+{"case": "R004C020", "answer": {"land": "Island", "cast": []}, "reason": "Untapped Island leaves two mana for Consult at their end step; Deserted Beach will enter untapped next turn."},
+{"case": "R004C021", "answer": {"land": "Restless Anchorage", "cast": []}, "reason": "Take the tapped land on a turn with nothing to cast; a 1/1 Freebooter is not worth an answer."},
+{"case": "R004C022", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Pinnacle Starcage", "target": null, "timing": "before"}]}, "reason": "Untapped Fountain gives WW for Starcage, which exiles Sackville-Bagginses, Umbral Collar Zealot and both Maps; Theorist follows next turn."},
+{"case": "R004C023", "answer": {"action": "pass"}, "reason": "No Jace to behold so Countersculpt costs 3; Biotech is a cheap threat best left to Get Lost or Starcage."}
+]

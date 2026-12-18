@@ -1,0 +1,12 @@
+[
+{"case": "R004C433", "answer": {"attackers": [{"id": 29, "target": "opponent"}]}, "reason": "Either 1 free damage or they block with Sanctifier and Freebooter dies into a Treasure, which is still token fodder."},
+{"case": "R004C434", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Starscape Cleric can't block, so the opponent has no blockers and the damage is free."},
+{"case": "R004C435", "answer": {"attackers": []}, "reason": "Haliya 3/3 can block and would just eat Freebooter; keep it as fodder for Sackville."},
+{"case": "R004C436", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#37"}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Sackville sacrifices a Clue (draw, Treasure, drain), Stir Up sacrifices the other Clue to kill the growing Amalia (paying ward), and the Treasure casts Pollinator; Smaug comes next turn."},
+{"case": "R004C437", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Untapped Starting Town lets me cast Biotech on curve; I save Stir Up Trouble for Haliya or Amalia rather than Sanctifier. I won't attack."},
+{"case": "R004C438", "answer": {"attackers": []}, "reason": "Amalia 2/2 can block and kill Freebooter for nothing; keep it as sacrifice fodder now that Biotech is out."},
+{"case": "R004C439", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#21"}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Verge's R lets Torch kill the Bat with no shock cost, which gets Sackville back; Marsh plus Elves then cast one Sackville."},
+{"case": "R004C440", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Blood Crypt R plus untapped Marsh G cast Biotech on curve, the best blocker against Lizards, and it brings a Lander."},
+{"case": "R004C441", "answer": {"attackers": []}, "reason": "Against aggro I'm the control deck; keep Pollinator home as a blocker and mana source."},
+{"case": "R004C442", "answer": {"action": "keep", "bottom": ["Lively Dirge", "Obsessive Pursuit", "Greedy Freebooter"]}, "reason": "Going to three is worse; two lands plus Freebooter and Zealot is a functional four-card start."}
+]

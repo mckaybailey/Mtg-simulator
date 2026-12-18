@@ -1,0 +1,6 @@
+[
+{"case": "R004C081", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Marsh enters tapped with one other land, so only one mana is up and nothing is castable; hold removal."},
+{"case": "R004C082", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "At 9 life facing 5 power, stabilize first with a warded 5/5 flier blocker; set up Winternight into Excruciator copy afterwards."},
+{"case": "R004C083", "answer": {"attackers": [{"id": 9, "target": "opponent"}]}, "reason": "Reef is already animated; a 4/4 deathtouch attack mills 4 and only a 2/2 can block, which would die."},
+{"case": "R004C084", "answer": {"land": "Swamp", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#44"}]}, "reason": "Cryomancer discards Excruciator (stunning Biotech) so Spider-Man can copy it next turn for the fast combo."}
+]

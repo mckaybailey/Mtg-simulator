@@ -1,0 +1,12 @@
+[
+{"case": "R004C500", "answer": {"attackers": [{"id": 118, "target": "opponent"}]}, "reason": "Claw's attack ping turns on Mentor's second-main trigger; a Pollinator block bounces off harmlessly."},
+{"case": "R004C501", "answer": {"land": "Rockface Village", "cast": [{"card": "Hired Claw", "target": null, "timing": "before"}, {"card": "Master of Barbs", "target": null, "timing": "before"}]}, "reason": "Two Lizards = two Gev pings and both enter with counters; then Gev attacks with Claw ping pumping via Master."},
+{"case": "R004C502", "answer": {"land": "Blood Crypt", "cast": [{"card": "Hired Claw", "target": null, "timing": "before"}, {"card": "Iridescent Vinelasher", "target": null, "timing": "before"}]}, "reason": "Develop two cheap Lizards; second Claw before combat doubles attack pings; next turn's land pings with Vinelasher."},
+{"case": "R004C503", "answer": {"land": "Starting Town", "cast": [{"card": "Flamecache Gecko", "target": null, "timing": "before"}]}, "reason": "Use Starting Town's untapped window and get a body down; save Burst+Gecko+Vitriol chain for next turn."},
+{"case": "R004C504", "answer": {"attackers": [{"id": 120, "target": "opponent"}]}, "reason": "Menace Master can't be blocked by a lone Freebooter."},
+{"case": "R004C505", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Flamecache Gecko", "target": null, "timing": "after"}, {"card": "Flamecache Gecko", "target": null, "timing": "after"}, {"card": "Thought-Stalker Warlock", "target": "opponent", "timing": "after"}]}, "reason": "Attack with Master first, then chain Gecko mana into Gecko and Warlock choosing their discard."},
+{"case": "R004C506", "answer": {"land": "Starting Town", "cast": [{"card": "Iridescent Vinelasher", "target": null, "timing": "before"}]}, "reason": "Only land; turn-one Vinelasher sets up landfall pings."},
+{"case": "R004C507", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Master of Barbs", "target": null, "timing": "after"}]}, "reason": "Land pings via Vinelasher; Cavern (Lizard) pays for Master without life, Vinelasher stays home vs 2/2."},
+{"case": "R004C508", "answer": {"attackers": [{"id": 14, "target": "opponent"}]}, "reason": "Vinelasher survives a Freebooter block; free damage otherwise."},
+{"case": "R004C509", "answer": {"land": "Swamp", "cast": [{"card": "Flamecache Gecko", "target": null, "timing": "before"}]}, "reason": "Swamp enables Verge's red for Gecko; keep Starting Town for its untapped window next turn."}
+]
