@@ -1,0 +1,12 @@
+[
+{"case": "R005C048", "answer": {"land": "Maelstrom of the Spirit Dragon", "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Clarion shuts off their Clue, Lander and sacrifice outlets; play Maelstrom to keep Foundry's life for later, attack nothing this turn."},
+{"case": "R005C049", "answer": {"attackers": [{"id": 85, "target": "opponent"}]}, "reason": "Momo flies over the Zealot for 2 free damage."},
+{"case": "R005C050", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Momo then discounted Clarion uses all three mana and shuts off their Lander and future activations."},
+{"case": "R005C051", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Magmatic Hellkite", "timing": "before", "target": "#115"}]}, "reason": "Momo-discounted Hellkite for 3 hits Blood Crypt to strain their black/red; Foundry can enter tapped, then attack with Momo."},
+{"case": "R005C052", "answer": {"land": "Inspiring Vantage", "cast": []}, "reason": "Only 3 usable mana with no white source for Momo or Voice and Hellkite needs 4; play the land and cast Hellkite next turn."},
+{"case": "R005C053", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 48, "target": "opponent"}]}, "reason": "Both fly this turn and they have no fliers, so 7 unblockable damage."},
+{"case": "R005C054", "answer": {"attackers": [{"id": 123, "target": "opponent"}]}, "reason": "No fliers on their side; Nova hits for 4 safely."},
+{"case": "R005C055", "answer": {"cast": []}, "reason": "No creature targets; keep Burst for an Umbral Collar Zealot or Biotech Specialist."},
+{"case": "R005C056", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 51, "target": "opponent"}]}, "reason": "Opponent has no creatures; 6 free damage."},
+{"case": "R005C057", "answer": {"attackers": [{"id": 96, "target": "opponent"}, {"id": 125, "target": "opponent"}]}, "reason": "No blockers and Voice stops instant-speed responses on my turn; 7 damage with mobilize."}
+]

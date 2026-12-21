@@ -1,0 +1,6 @@
+[
+{"case": "R005C507", "answer": {"attackers": []}, "reason": "A 1/2 into Freebooter and Sackville-Bagginses only risks the landfall pinger for 1 damage; keep it home."},
+{"case": "R005C508", "answer": {"land": "Mountain", "cast": [{"card": "Stinging Vitriol", "timing": "before", "target": "opponent"}, {"card": "Flamecache Gecko", "timing": "before", "target": null}, {"card": "Fireglass Mentor", "timing": "before", "target": null}]}, "reason": "Vitriol deals damage and strips a card, Gecko then makes BR for a free Mentor whose trigger gives a card in main 2; no attack with fresh creatures."},
+{"case": "R005C509", "answer": {"land": "Swamp", "cast": [{"card": "Stinging Vitriol", "timing": "before", "target": "opponent"}, {"card": "Fireglass Mentor", "timing": "before", "target": null}]}, "reason": "Vitriol burns and takes their best card, then Mentor triggers Gev's ping and enters 3/2 and digs a card in main 2; hold Gev back from trading with Sackville."},
+{"case": "R005C510", "answer": {"land": null, "cast": [{"card": "Stinging Vitriol", "timing": "before", "target": "opponent"}]}, "reason": "Vitriol plus Claw's ping pump Master twice; attack with both (menace Master 4/1 unblockable by lone Freebooter) puts them near 3 and strips removal."}
+]

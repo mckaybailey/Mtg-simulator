@@ -1,0 +1,8 @@
+[
+{"case": "R005C103", "answer": {"attackers": [{"id": 50, "target": "opponent"}, {"id": 36, "target": "opponent"}]}, "reason": "Opponent has no creatures and no open mana; free 4 damage toward lethal."},
+{"case": "R005C104", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Requiting Hex", "target": "#119", "timing": "before"}]}, "reason": "Kill the Biotech Specialist sacrifice payoff without blighting, attack with Kaito, hold Drowner with 2 open."},
+{"case": "R005C105", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Dream Beavers", "target": null, "timing": "before"}]}, "reason": "Marsh enters untapped; deploy a flyer and keep 1U up to flash Wasp onto Biotech Specialist on their turn."},
+{"case": "R005C106", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "Opponent is tapped out so Nay is a hard counter on their key sacrifice payoff."},
+{"case": "R005C107", "answer": {"land": "Island", "cast": [{"card": "Dream Beavers", "target": null, "timing": "before"}]}, "reason": "Beavers off Marsh while Island holds up Spell Snare for their 2-drop; save Watery Grave for later."},
+{"case": "R005C108", "answer": {"cast": [{"card": "Tishana's Tidebinder", "target": null}]}, "reason": "Use the unspent mana for a body on an empty board, setting up a ninjutsu Kaito attack next turn; second copy stays for triggers."}
+]

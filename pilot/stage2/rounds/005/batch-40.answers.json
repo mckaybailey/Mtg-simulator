@@ -1,0 +1,12 @@
+[
+{"case": "R005C331", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug flies over the reachless Dreadknight; the attack trigger deals 2 and pressures 13 life."},
+{"case": "R005C332", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Misty Mountains Cold", "timing": "after", "target": null}]}, "reason": "Marsh enters untapped only now; Starting Town gives R so the Saga starts making Treasures, keep Hex."},
+{"case": "R005C333", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Marsh untapped while it still can; develop two creatures to pressure Ral next turn."},
+{"case": "R005C334", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "after", "target": null}]}, "reason": "Biotech turns the Clue stream into damage; a second Pursuit is a removal-proof engine against Golgari; Torch can't kill the 3/4."},
+{"case": "R005C335", "answer": {"attackers": []}, "reason": "Vraska 4/4 deathtouch can block and would kill the Zealot for nothing."},
+{"case": "R005C336", "answer": {"cast": [{"card": "Torch the Tower", "target": "#12"}]}, "reason": "Unbargained Torch for 2 kills Dellian Fel at 2 loyalty before it can grind; don't sacrifice the Saga."},
+{"case": "R005C337", "answer": {"attackers": []}, "reason": "The 2/2 Scientist can block and kill the 1/2 Pollinator for no gain."},
+{"case": "R005C338", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville eats Freebooter for a card and two Treasures, then Clues/Treasures drain; sacrifices before combat feed Pursuit; hold Hex."},
+{"case": "R005C339", "answer": {"land": "Stomping Ground", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Stomping Ground plus Pollinator mana deploys the free sac outlet next to Biotech and more fodder."},
+{"case": "R005C340", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Pay 2 for untapped Crypt to deploy the outlet and a mana elf against a slow Golgari deck."}
+]

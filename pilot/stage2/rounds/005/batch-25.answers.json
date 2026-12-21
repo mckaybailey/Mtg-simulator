@@ -1,0 +1,3 @@
+[{"case": "R005C188", "answer": {"land": "Island", "cast": []}, "reason": "Coast would enter tapped now but untapped next turn; Island leaves U open for Spell Snare on their two-drop."},
+{"case": "R005C189", "answer": {"land": "Steam Vents", "cast": []}, "reason": "Pay 2 for untapped Vents and hold Spell Snare / Get Out against their two- and three-drops; no targets for Joke yet."},
+{"case": "R005C190", "answer": {"land": "Steam Vents", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Board is small; draw three and fill the yard so Crab/Hearth come down cheap next turn, discarding a creature if hand allows."}]

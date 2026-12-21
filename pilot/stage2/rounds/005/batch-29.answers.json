@@ -1,0 +1,12 @@
+[
+{"case": "R005C221", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Blood Crypt tapped saves life; Pursuit off the two Towns starts the Clue engine, then attack with Zealot into an empty board."},
+{"case": "R005C222", "answer": {"land": "Swamp", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Swamp plus Town casts Zealot, the best two-drop pressure against an empty board without paying shock life."},
+{"case": "R005C223", "answer": {"attackers": [{"id": 107, "target": "opponent"}]}, "reason": "A Freebooter for Pixie trade is good for me (Treasure on death); unblocked it chips 1."},
+{"case": "R005C224", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Marsh enters tapped anyway so play it now and keep Forest; four mana casts Saga (Treasures for Biotech pings) plus Elves."},
+{"case": "R005C225", "answer": {"land": "Starting Town", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#42"}]}, "reason": "Kill Momo early as the guide says, before it discounts their fliers; Town is my only red source."},
+{"case": "R005C226", "answer": {"attackers": [{"id": 56, "target": "opponent"}]}, "reason": "Zealot trades with the lifelink Sage if blocked or hits for 3; Pollinators would die to a Sage block."},
+{"case": "R005C227", "answer": {"attackers": [{"id": 107, "target": "opponent"}]}, "reason": "Freebooter trading with Pixie leaves me a Treasure; otherwise 1 damage."},
+{"case": "R005C228", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Shock untapped to deploy the Biotech engine plus Lander and ideal fodder Freebooter on an empty opposing board."},
+{"case": "R005C229", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Biotech plus Pollinator uses all three mana, develops the engine and an artifact mana source."},
+{"case": "R005C230", "answer": {"attackers": [{"id": 29, "target": "opponent"}]}, "reason": "Freebooter for Pixie trade favours me (Treasure); unblocked chips 1."}
+]

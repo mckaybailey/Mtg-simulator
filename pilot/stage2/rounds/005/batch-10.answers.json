@@ -1,0 +1,7 @@
+[
+{"case": "R005C075", "answer": {"land": "Plains", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Basic Plains enables Sunbillow Verge's red next turn; Kíli is the engine and the only castable creature."},
+{"case": "R005C076", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Lavaspur Boots", "timing": "before", "target": null}, {"card": "Dragonfire Blade", "timing": "before", "target": null}, {"card": "Skateboard", "timing": "before", "target": "#11"}]}, "reason": "Lonely Mountain enters untapped; deploying all Equipment makes the Mountain's Dwarf tokens cost just {R} next turn and arms any future creature."},
+{"case": "R005C077", "answer": {"attackers": []}, "reason": "Freebooter blocks and trades with Mauler while giving them a Treasure; keep Mauler to carry a cheap Collar next turn."},
+{"case": "R005C078", "answer": {"attackers": [{"id": 58, "target": "opponent"}]}, "reason": "Beatdown; a trade with their mana-fixing Pollinator is acceptable and they likely take 2."},
+{"case": "R005C079", "answer": {"attackers": [{"id": 109, "target": "opponent"}]}, "reason": "Dwalin with first strike becomes 5/1 on attack and kills Biotech Specialist before it deals damage; Boots' ward protects."}
+]

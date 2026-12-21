@@ -1,0 +1,9 @@
+[
+{"case": "R005C490", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Pay 2 for Passage, hardcast Haliya as a lasting 3/3 Sister (drain via Cleric); next turn Sanctifier plus Moseo makes 5 life and a draw."},
+{"case": "R005C491", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Courtyard enters tapped so 3 mana; Amalia enters with Haliya out and explores, then grows twice next turn off Moseo."},
+{"case": "R005C492", "answer": {"attackers": []}, "reason": "A 1/1 Liliana into an untapped 1/3 Biotech Specialist just dies or deals nothing."},
+{"case": "R005C493", "answer": {"land": "Great Arashin City", "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Only one usable mana; warp Haliya for 2 life gained with Aunt May while opponent is tapped out, recast her later."},
+{"case": "R005C494", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}, {"card": "Liliana the Faultless", "timing": "before", "target": null}, {"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Three one-drops (Haliya warped) stack triggers: four life gains mean four Amalia explores and a Haliya draw."},
+{"case": "R005C495", "answer": {"attackers": [{"id": 111, "target": "opponent"}]}, "reason": "4/4 Amalia attacks safely; their only blocker is a 1/3 that dies to her and they have no mana open."},
+{"case": "R005C496", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Lunar Convocation", "timing": "before", "target": null}, {"card": "Haliya, Guided by Light", "timing": "after", "target": null}]}, "reason": "Paying 2 for Passage plus Haliya warp gain means Convocation drains and makes a Bat this turn; Haliya is recast from exile later."}
+]

@@ -1,0 +1,6 @@
+[
+{"case": "R005C119", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Spider-Man copying Uldaros gives a 5/5 flier plus free Requiting Hex on Sackville-Bagginses and free Winternight Stories (total MV 4)."},
+{"case": "R005C120", "answer": {"land": "Swamp", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Empty opposing board: Cryomancer loots to dig and discards Deceit/Uldaros into the yard as fuel for Spider-Man and Uldaros."},
+{"case": "R005C121", "answer": {"land": "Watery Grave", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}, {"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Watery Grave untapped for 4 mana: Duress takes the known Stir Up Trouble, then Cryomancer loots and fills the yard."},
+{"case": "R005C122", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Turn-3 Cryomancer on an empty board digs and stocks the graveyard; Verge gives the third blue source."}
+]

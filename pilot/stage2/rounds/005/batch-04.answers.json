@@ -1,0 +1,11 @@
+[
+{"case": "R005C028", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Board is only Elves and Maps, so Starcage waits for a bigger board; I keep 4 mana up for a kicked Consult or Machinations at instant speed."},
+{"case": "R005C029", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only 1 mana open and can't pay 3, and Pursuit is their card-advantage engine; I can answer Zealot later."},
+{"case": "R005C030", "answer": {"land": "Plains", "cast": []}, "reason": "No creatures to answer; I hold Countersculpt (two mana, since I behold the Theorist in hand) and Get Lost, and save Starcage for a real board."},
+{"case": "R005C031", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are tapped out, and a fully paid Dirge would return two creatures; No More Lies is a hard counter here and exiles it."},
+{"case": "R005C032", "answer": {"action": "pass"}, "reason": "A one-mana Freebooter isn't worth a counter; I save No More Lies for real threats."},
+{"case": "R005C033", "answer": {"land": "Plains", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles both Freebooter and Sackville-Bagginses, and exile means no death trigger: a clean two-for-one."},
+{"case": "R005C034", "answer": {"land": "Plains", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#9"}]}, "reason": "With only two lands a third-turn Starcage isn't certain, so I exile the Sackville-Bagginses engine cheaply now."},
+{"case": "R005C035", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Their board is small; Beach comes in untapped and I hold up counters (No More Lies, Countersculpt, Three Steps) for their threats."},
+{"case": "R005C036", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "I hold up Countersculpt for two mana (beholding the Theorist) against their 5-card hand, then land Theorist when it is safe."}
+]

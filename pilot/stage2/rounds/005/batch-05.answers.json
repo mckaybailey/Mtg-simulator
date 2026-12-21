@@ -1,0 +1,12 @@
+[
+{"case": "R005C037", "answer": {"land": "Plains", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Sage of the Skies", "timing": "before", "target": null}]}, "reason": "Plains turns on Bastion; Momo then discounted Sage copies itself for two lifelink fliers with all 3 mana."},
+{"case": "R005C038", "answer": {"attackers": [{"id": 42, "target": "opponent"}]}, "reason": "No flying blockers and no open mana; free 3 damage in the air."},
+{"case": "R005C039", "answer": {"attackers": [{"id": 116, "target": "opponent"}]}, "reason": "Opponent has no fliers and no mana; chip in for 1."},
+{"case": "R005C040", "answer": {"land": "Plains", "cast": [{"card": "Springleaf Drum", "timing": "before", "target": null}]}, "reason": "Play basic, deploy Drum, hold Erode and Seam Rip for a real threat like Biotech Specialist or Zealot rather than a Freebooter."},
+{"case": "R005C041", "answer": {"attackers": [{"id": 116, "target": "opponent"}]}, "reason": "Biotech Specialist can't block a flier and they have no mana; attack for 2."},
+{"case": "R005C042", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Springleaf Drum", "timing": "before", "target": null}]}, "reason": "Pay 2 for an untapped Fountain to land Drum now so next turn has 4 mana for Scholar plus Daydream; Pixie attacks."},
+{"case": "R005C043", "answer": {"land": "Plains", "cast": [{"card": "Starfield Shepherd", "timing": "before", "target": null}, {"card": "Daydream", "timing": "before", "target": null}, {"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "Warp Shepherd (fetch Momo), Drum-tap it to Daydream it permanently (fetch Plains), play the fetched Plains and cast Momo."},
+{"case": "R005C044", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Steamcore Scholar", "timing": "before", "target": null}]}, "reason": "Momo then discounted Scholar off three lands, keeping Drum plus Momo for an instant-speed Erode on a real threat."},
+{"case": "R005C045", "answer": {"attackers": [{"id": 39, "target": "opponent"}]}, "reason": "Zealot can't block a flier and they have no mana; attack for 3."},
+{"case": "R005C046", "answer": {"attackers": [{"id": 115, "target": "opponent"}]}, "reason": "Elves can't block a flier; free 3 damage."}
+]

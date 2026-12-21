@@ -1,0 +1,8 @@
+[
+{"case": "R005C133", "answer": {"land": "Plains", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Plains turns on Sunbillow Verge's red; Tablet on curve ramps to Revelation, Helix can wait for a better target than Elves."},
+{"case": "R005C134", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Inevitable Defeat", "timing": "before", "target": "#54"}, {"card": "Consult the Star Charts", "timing": "after", "target": null}]}, "reason": "Guide says Defeat Obsessive Pursuit, their card engine; Tablet RR plus lands leave UU for Consult afterwards."},
+{"case": "R005C135", "answer": {"land": "Steam Vents", "cast": [{"card": "Sear", "timing": "before", "target": "#117"}]}, "reason": "Biotech Specialist is their damage engine with the Lander; Sear kills the 1/3 and leaves R up for Firebending Lesson."},
+{"case": "R005C136", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Mana is otherwise unused at their end step; a free card selection."},
+{"case": "R005C137", "answer": {"land": null, "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "No land in hand: Tablet before land drop may mill a playable land and ramps to Revelation next turn; empty board needs no removal."},
+{"case": "R005C138", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "No white for No More Lies, so use the open mana at end step to dig for removal."}
+]

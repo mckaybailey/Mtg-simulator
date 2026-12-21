@@ -1,0 +1,12 @@
+[
+{"case": "R005C093", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "Opponent is tapped out so Nay is a hard counter on their card-draw and sacrifice-payoff engine."},
+{"case": "R005C094", "answer": {"land": "Island", "cast": [{"card": "Spyglass Siren", "timing": "after", "target": null}]}, "reason": "Attack with flying Beavers, then add a second flyer to set up ninjutsu Kaito next turn."},
+{"case": "R005C095", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Dream Beavers", "timing": "before", "target": "opponent"}]}, "reason": "Verge enters untapped and gives B, so I can deploy the flyer now and still use the Map; Reef can come in tapped later."},
+{"case": "R005C096", "answer": {"land": "Soulstone Sanctuary", "cast": []}, "reason": "Sanctuary gives two usable mana now to hold up Nay or Snare; Marsh comes in untapped next turn."},
+{"case": "R005C097", "answer": {"blocks": []}, "reason": "Freebooter wants to die for a Treasure; my flyers are worth more for ninjutsu than 1 life."},
+{"case": "R005C098", "answer": {"attackers": [{"id": 37, "target": "opponent"}]}, "reason": "They have no flyers, so the Siren connects and I can ninjutsu Kaito with 4 open mana."},
+{"case": "R005C099", "answer": {"land": "Watery Grave", "cast": []}, "reason": "Untapped Grave gives UU; hold Curiosity for their end step and Drowner for any creature."},
+{"case": "R005C100", "answer": {"land": "Swamp", "cast": [{"card": "Requiting Hex", "timing": "before", "target": "#12"}, {"card": "Spyglass Siren", "timing": "after", "target": null}]}, "reason": "Kill the Sackville sacrifice engine while it costs only Hex, then develop a flyer for later Kaito."},
+{"case": "R005C101", "answer": {"attackers": [{"id": 34, "target": "opponent"}]}, "reason": "Pollinator can't block a flyer; the attack is free damage."},
+{"case": "R005C102", "answer": {"land": "Restless Reef", "cast": [{"card": "Dream Beavers", "timing": "before", "target": "opponent"}]}, "reason": "Reef taps for B now; Beavers sets up ninjutsu Kaito next turn, and Verge stays open for Spell Snare."}
+]

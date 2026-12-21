@@ -1,0 +1,12 @@
+[
+{"case": "R005C465", "answer": {"land": "Forest", "cast": [{"card": "Carnivorous Cultivator", "timing": "before", "target": null}]}, "reason": "Forest grows Chocobo and lowers Nursery's cost; deathtouch Cultivator is the best 2-drop vs Jund; attack with the 1/1 Chocobo into no untapped blockers."},
+{"case": "R005C466", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 133, "target": "opponent"}]}, "reason": "Any block by Zealot or Pollinator trades down or evenly for them; keep the pressure on, then cast Explorer after combat as a blocker."},
+{"case": "R005C467", "answer": {"land": null, "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#50"}]}, "reason": "No land in hand; Ascension ramps to 4 lands for Explorer/Harmonizer next turn and adds a land creature."},
+{"case": "R005C468", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Their only blocker is a 1/1 Elves that would die to Chocobo without killing it."},
+{"case": "R005C469", "answer": {"attackers": [{"id": 130, "target": "opponent"}]}, "reason": "Opponent is tapped out; a 4/4 trampler beats the 1/3 Biotech in any block, and the other creatures stay home."},
+{"case": "R005C470", "answer": {"land": "Fabled Passage", "cast": [{"card": "Icetill Explorer", "timing": "before", "target": null}, {"card": "Keen-Eyed Curator", "timing": "after", "target": null}]}, "reason": "Explorer, then crack Fabled Passage and replay the graveyard Passage for 5 untapped Forests, which leaves GG for Curator and makes Nursery cheap next turn."},
+{"case": "R005C471", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 100, "target": "opponent"}]}, "reason": "Their 1/1 and 2/2 cannot block profitably and they are tapped out."},
+{"case": "R005C472", "answer": {"attackers": [{"id": 77, "target": "opponent"}, {"id": 134, "target": "opponent"}, {"id": 90, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana; 19 damage against 16 life is lethal."},
+{"case": "R005C473", "answer": {"land": "Fabled Passage", "cast": [{"card": "Mossborn Hydra", "timing": "before", "target": null}, {"card": "Carnivorous Cultivator", "timing": "before", "target": null}]}, "reason": "Hydra before the fetch gives two doublings (to 4/4); the fetched Forest enters untapped at four lands, which pays for Cultivator."},
+{"case": "R005C474", "answer": {"attackers": [{"id": 47, "target": "opponent"}]}, "reason": "The 2/2 land survives a Pollinator block and returns if it dies; Elves stays home for mana."}
+]

@@ -1,0 +1,1 @@
+[{"case": "R005C158", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Cast Spider-Man as a plain 4/4 precombat, then Ajani +1 (new Cadet, all haste +1/+0): 3 Cadets at 3 plus Spider-Man at 5 is exactly 14 into an empty board, and Torch/Hex can't kill a 4-toughness MV4 creature; attack with everything."}]

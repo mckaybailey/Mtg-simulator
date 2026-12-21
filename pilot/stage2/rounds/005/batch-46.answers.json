@@ -1,0 +1,12 @@
+[
+{"case": "R005C391", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Verge enters untapped at no life cost; Pursuit makes Clues so next turn's Sackville has fodder for a card and a Treasure."},
+{"case": "R005C392", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#18"}]}, "reason": "No green for Pollinator; Pursuit's Clue pays Stir Up's sacrifice to kill the landfall pinger, since Miner would just recur."},
+{"case": "R005C393", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Two bodies can double-block the menace Saboteur; Biotech also starts the engine and brings a Lander."},
+{"case": "R005C394", "answer": {"attackers": [{"id": 105, "target": "opponent"}]}, "reason": "Forsaken Miner can't block, so the attack is free damage."},
+{"case": "R005C395", "answer": {"attackers": [{"id": 31, "target": "opponent"}]}, "reason": "If Saboteur blocks it dies to its 1 toughness; trading Freebooter for it is great, otherwise 1 free damage."},
+{"case": "R005C396", "answer": {"land": "Swamp", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Swamp still lets us pay 2RR with no life cost; Smaug's haste flier hits for 4 and starts making Treasures. Will attack with Smaug."},
+{"case": "R005C397", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Stuck on two lands: Biotech's 1/3 walls the Miners, and its Lander can fetch a land later."},
+{"case": "R005C398", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Pay 2 life for Biotech on turn 2: a sturdy blocker against aggro, plus the engine and a Lander."},
+{"case": "R005C399", "answer": {"attackers": [{"id": 12, "target": "opponent"}]}, "reason": "A 2/2 into a 1/2 Vinelasher: a block kills their pinger and Sackville survives, otherwise 2 damage."},
+{"case": "R005C400", "answer": {"blocks": []}, "reason": "Menace stops a single block on Saboteur, and trading the Sackville engine for a recursive Miner is bad; take 6 at 18 life."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R005C271", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Stuck on two lands against control; Pursuit's Clues dig for lands and give a grindy threat that survives creature removal."},
+{"case": "R005C272", "answer": {"action": "keep", "bottom": ["Lively Dirge", "Umbral Collar Zealot"]}, "reason": "Two lands with Starting Town and Pollinator fixing plus cheap engine pieces is a fine five; drop the expensive and redundant cards."},
+{"case": "R005C273", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Shock in Stomping Ground untapped to curve out the key two-drop engine."},
+{"case": "R005C274", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Use all four mana: the Saga is a threat that survives creature removal, and Freebooter adds fodder that dies into a Treasure."},
+{"case": "R005C275", "answer": {"land": "Overgrown Tomb", "cast": []}, "reason": "No targets for removal and Dirge into an empty graveyard is poor value; play the Tomb tapped for free and hold."},
+{"case": "R005C276", "answer": {"attackers": []}, "reason": "The untapped 5/5 would eat an attacker; wait for Emeritus to attack and swing past it next turn while keeping Sackville for drains."},
+{"case": "R005C277", "answer": {"cast": []}, "reason": "Even bargained, Torch's 3 damage can't kill the 4/4 Reef, so save it."},
+{"case": "R005C278", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Only one black mana is open: add the ideal sacrifice fodder; Hex can't hit the MV-3 Cryomancer."},
+{"case": "R005C279", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "There's no fodder for Sackville yet; Pollinator ramps and fixes so next turn Sackville can eat a Clue with mana to spare."},
+{"case": "R005C280", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville sacrificing Freebooter draws a card and makes two Treasures, the guide's ideal line."}
+]

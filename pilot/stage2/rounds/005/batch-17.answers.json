@@ -1,0 +1,12 @@
+[
+{"case": "R005C123", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Turn-3 Tablet is the plan; Lesson can't kill the 1/3 Specialist, and Verge adds R/W while keeping Island for later."},
+{"case": "R005C124", "answer": {"land": "Plains", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "No threats on board; cast Tablet with the three lands I have before the land drop so a milled land can be played, then Plains."},
+{"case": "R005C125", "answer": {"land": "Stormcarved Coast", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Coast enters untapped and gives R; develop Tablet now and use Sear/Revelation with the extra mana next turn."},
+{"case": "R005C126", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}]}, "reason": "Smaug is their only creature: Betrayal exiles it and their graveyard (Dirge targets); the spare mana has no use, so the shock land can come in tapped."},
+{"case": "R005C127", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "No land in hand; use the open mana at end step to dig for a land."},
+{"case": "R005C128", "answer": {"cast": []}, "reason": "Unkicked Lesson can't kill the 1/3 Specialist; nothing worth hitting."},
+{"case": "R005C129", "answer": {"land": "Stormcarved Coast", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Empty opposing board; Coast enters untapped, so cast Tablet on curve."},
+{"case": "R005C130", "answer": {"land": "Gloomlake Verge", "cast": []}, "reason": "Play the untapped land and hold Consult for the opponent's end step; Deserted Beach enters untapped next turn for Tablet."},
+{"case": "R005C131", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Develop Tablet on curve; Great Hall gives the B for Deadly Cover-Up later."},
+{"case": "R005C132", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Defeat needs 4 mana anyway; use the idle mana at end step to dig."}
+]

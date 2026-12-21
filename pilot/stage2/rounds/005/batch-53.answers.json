@@ -1,0 +1,9 @@
+[
+{"case": "R005C458", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Opponent has no creatures, so both attack freely for 6 and Saboteur's trigger has no creature to grow."},
+{"case": "R005C459", "answer": {"land": "Swamp", "cast": []}, "reason": "No creature to cast; attack with Pursuer and hold Sheriff/Practice for their next creature, saving Relic for its removal mode."},
+{"case": "R005C460", "answer": {"land": null, "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Empty board on their side; Saboteur is the biggest clock and ward protects it, Hexes wait for targets."},
+{"case": "R005C461", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Swamp for black mana (Vinelasher pings), then add Miner as the better attacker."},
+{"case": "R005C462", "answer": {"land": "Realm of Koh", "cast": []}, "reason": "Realm enters untapped; attack with the hasty Skeleton (equip Relic with spare mana) while holding Bitter Triumph for their next threat."},
+{"case": "R005C463", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "No targets for Relic's removal; deploy a threat with the one black mana."},
+{"case": "R005C464", "answer": {"cast": []}, "reason": "-1/-1 does nothing to a 1/3; keep Practice for a 1-toughness creature or a combat trick."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R005C080", "answer": {"land": "Swamp", "cast": []}, "reason": "Only a 1/1 Freebooter on board; hold both sweepers for a real board of Jund threats."},
+{"case": "R005C081", "answer": {"attackers": []}, "reason": "A 1/1 attack only trades with Freebooter (giving them a Treasure) for 1 damage; keep the blocker."},
+{"case": "R005C082", "answer": {"land": "Swamp", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Fast line: discard Doomsday Excruciator to Winternight now, copy it with Superior Spider-Man next turn."},
+{"case": "R005C083", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Bitter Triumph", "timing": "before", "target": "#116"}]}, "reason": "Kill Biotech Specialist (its sac pings) discarding a spare Gloomlake Verge, keep Theorix Charm up, hardcast Deceit next turn."},
+{"case": "R005C084", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Bin Doomsday Excruciator with Winternight so Superior Spider-Man copies it next turn."},
+{"case": "R005C085", "answer": {"land": "Watery Grave", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Cryomancer loots and discards Doomsday Excruciator, setting up Superior Spider-Man next turn."},
+{"case": "R005C086", "answer": {"land": "Swamp", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "No threats to answer; dig for combo pieces with Winternight."},
+{"case": "R005C087", "answer": {"land": "Watery Grave", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}, {"card": "Requiting Hex", "timing": "before", "target": "#78"}]}, "reason": "Pay 2 for Watery Grave: Duress their small hand and kill the Gene Pollinator mana creature."},
+{"case": "R005C088", "answer": {"cast": [{"card": "Bitter Triumph", "target": "#118"}]}, "reason": "Kill Biotech Specialist before it turns their Clues and Lander into damage, discarding a spare Swamp."},
+{"case": "R005C089", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Discard Doomsday Excruciator to Winternight, then copy it with Superior Spider-Man next turn."}
+]

@@ -1,0 +1,9 @@
+[
+{"case": "R005C058", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 51, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana; swing with both flying Dragons for 7."},
+{"case": "R005C059", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped now; Clarion is a flier that shuts off Zealot sacrifices, Landers, Treasures and Clues."},
+{"case": "R005C060", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Momo discounts hasty Smaug to 3; their only creature is tapped, so Smaug and pumped Momo hit for 6, opponent to 7."},
+{"case": "R005C061", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Momo makes Clarion a 2-drop; it shuts off the Lander and their sacrifice engine, and pumps Momo for the attack."},
+{"case": "R005C062", "answer": {"blocks": [{"blocker": 37, "attacker": 132}]}, "reason": "Trade Sarkhan for Umbral Collar Zealot, their sacrifice outlet; blocking Freebooter only gives them a Treasure."},
+{"case": "R005C063", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Vantage enters untapped; Momo-discounted hasty Smaug attacks with Momo in the air for 6."},
+{"case": "R005C064", "answer": {"attackers": [{"id": 38, "target": "opponent"}]}, "reason": "Sarkhan flies this turn and they have no fliers; free 3 damage while Clarion stays back."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R005C109", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "opponent"}]}, "reason": "Spider-Man paid UUBB copying Deceit from my graveyard: discard from their full hand plus a 4/4 on an empty board; hold nothing else (no bounce target worth it)."},
+{"case": "R005C110", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Overlord of the Balemurk", "timing": "before", "target": null}]}, "reason": "No answer to Smaug at four mana; impend Overlord to mill and dig, keep Charm/Hex up, and Deadly Cover-Up next turn on five lands."},
+{"case": "R005C111", "answer": {"land": "Gloomlake Verge", "cast": []}, "reason": "Verge enters untapped with B via Swamp and sets up untapped Shipwreck Marsh for turn-3 Cryomancer; hold Hex/Triumph for their creatures."},
+{"case": "R005C112", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Deceit", "timing": "before", "target": "opponent"}]}, "reason": "Evoke Deceit with BB to strip their best card and stock the graveyard for Spider-Man next turn, keeping Spell Snare up."},
+{"case": "R005C113", "answer": {"land": "Swamp", "cast": []}, "reason": "Freebooter is not worth removal; hold Bitter Triumph at instant speed for Zealot or Biotech and save Final Mercy as removal."},
+{"case": "R005C114", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#41"}]}, "reason": "At 5 life Biotech plus artifact sacrifices kills me; Spider-Man copies Uldaros (cast trigger) to cast a free Bitter Triumph copy on Biotech Specialist (discard the spare Spider-Man) and leaves a 4/4 flier blocker."},
+{"case": "R005C115", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped; Cryomancer develops a body and loots toward Uldaros fuel while their board is empty."},
+{"case": "R005C116", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Cavern naming Human casts Cryomancer; loot away Deceit to set up Spider-Man copying it next turn."},
+{"case": "R005C117", "answer": {"cast": []}, "reason": "Killing Freebooter only gives them a Treasure for their sacrifice plan; save Hex for Zealot, Sackville or Biotech."},
+{"case": "R005C118", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Second Marsh gives UU for Jace next turn; nothing to do at sorcery speed now, hold Hex and Spell Snare up."}
+]

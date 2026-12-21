@@ -1,0 +1,12 @@
+[
+{"case": "R005C448", "answer": {"land": "Swamp", "cast": [{"card": "Sunset Saboteur", "timing": "after", "target": null}]}, "reason": "Board is empty on their side; add the warded 4-power menace threat and attack with Miner."},
+{"case": "R005C449", "answer": {"land": "Swamp", "cast": [{"card": "Sunset Saboteur", "timing": "after", "target": null}]}, "reason": "Saboteur enables ferocious Pursuer next turn for 7 menace damage; Pursuer attacks now since Specialist alone cannot block menace."},
+{"case": "R005C450", "answer": {"attackers": [{"id": 27, "target": "opponent"}, {"id": 59, "target": "opponent"}]}, "reason": "Pollinator alone cannot block menace Saboteur; if it blocks Miner, Dissection Practice wins the combat."},
+{"case": "R005C451", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Saboteur precombat turns on ferocious so Pursuer attacks as a 3/3 menace; hold Practice as a trick."},
+{"case": "R005C452", "answer": {"attackers": [{"id": 102, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Opponent has no creatures; swing with everything."},
+{"case": "R005C453", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Only one mana available after the land; develop a creature that turns future land drops into damage."},
+{"case": "R005C454", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "after", "target": null}]}, "reason": "Use the one mana on another 2-power threat; attack with the damaged Miner since it recurs cheaply."},
+{"case": "R005C455", "answer": {"land": "Swamp", "cast": [{"card": "Lich's Relic", "timing": "before", "target": "#131"}]}, "reason": "Relic with the {2} payment kills Umbral Collar Zealot, their engine, then Miner attacks into an empty board."},
+{"case": "R005C456", "answer": {"land": "Swamp", "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Corpses makes a hasty 3/2 menace Skeleton to attack an empty board; Sheriff held for later."},
+{"case": "R005C457", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}, {"card": "Desolation Prowler", "timing": "before", "target": null}]}, "reason": "Cast Vinelasher before the land drop for a landfall ping, then Prowler with the remaining two mana; attack with both Miners."}
+]

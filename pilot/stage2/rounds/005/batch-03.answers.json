@@ -1,0 +1,12 @@
+[
+{"case": "R005C018", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are tapped out so No More Lies is a hard counter on the Saga that ramps treasures and threatens a 6/6 Dragon."},
+{"case": "R005C019", "answer": {"land": "Deserted Beach", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#134"}]}, "reason": "Beach enters untapped; Seam Rip exiles the 3/2 Zealot sac outlet, holding Consult for their end step and Theorist next turn."},
+{"case": "R005C020", "answer": {"land": "Island", "cast": []}, "reason": "Empty opposing board; hold Countersculpt up with four lands and use Machinations at their end step if nothing needs countering."},
+{"case": "R005C021", "answer": {"land": "Petrified Hamlet", "cast": []}, "reason": "Nothing to answer; hold Get Lost and Consult up, Theorist next turn."},
+{"case": "R005C022", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Board is empty; keep mana for Jace's Machinations at their end step to empower the Jace token and draw."},
+{"case": "R005C023", "answer": {"land": "Petrified Hamlet", "cast": []}, "reason": "Free land keeping Get Lost up; save the Fountain to come in untapped for Theorist UU next turn; Freebooter not worth removal."},
+{"case": "R005C024", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Board empty; play untapped land and hold Erode/Three Steps."},
+{"case": "R005C025", "answer": {"land": "Petrified Hamlet", "cast": [{"card": "Get Lost", "timing": "before", "target": "#127"}]}, "reason": "Obsessive Pursuit is their card and pump engine; Get Lost is the only answer castable with Beach plus Hamlet."},
+{"case": "R005C026", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are tapped out; Biotech Specialist is their damage engine and countering it uses mana that would otherwise idle."},
+{"case": "R005C027", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Unused mana at their end step; dig for a card."}
+]

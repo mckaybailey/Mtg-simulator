@@ -1,0 +1,12 @@
+[
+{"case": "R005C241", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Tomb untapped gives G with Blood Crypt's R for Biotech, the engine that works through Clarion Conqueror; no attack."},
+{"case": "R005C242", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Starting Town enters untapped for free now; Verge B plus Town colourless casts Zealot, saving the shock for later."},
+{"case": "R005C243", "answer": {"land": "Starting Town", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Conqueror shuts off sacrifice outlets, but the Saga still piles Treasures toward a 6/6 flyer; Town is free untapped this turn; no attack into the 3/3."},
+{"case": "R005C244", "answer": {"attackers": []}, "reason": "1-power attackers bounce off an untapped 1/3 Voice; keep both home to block the mobilize attack."},
+{"case": "R005C245", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Opponent has no creatures and no untapped mana, so 4 free damage."},
+{"case": "R005C246", "answer": {"land": "Blooming Marsh", "cast": []}, "reason": "Marsh enters tapped anyway; nothing useful to cast into an empty graveyard and Hex can't hit Conqueror, so hold Dirge for five mana and Hex for a cheap threat."},
+{"case": "R005C247", "answer": {"land": "Stomping Ground", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#83"}]}, "reason": "Kill Kíli before Dragonfire Blade gives it hexproof from monocolored; play the shock tapped since spare mana has no use."},
+{"case": "R005C248", "answer": {"attackers": []}, "reason": "Pollinator is needed untapped to make B for Freebooter after combat, and 1 damage is not worth it."},
+{"case": "R005C249", "answer": {"land": "Stomping Ground", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#135"}]}, "reason": "Kill the hasty booted Mauler paying ward from lands, keeping the Treasure as Sackville fodder next turn."},
+{"case": "R005C250", "answer": {"land": null, "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#84"}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Kíli with Axe hits for 6 double strike; Stir Up sacrificing Freebooter (into a Treasure) plus ward kills it, then the Treasure/Pollinator recasts Freebooter."}
+]

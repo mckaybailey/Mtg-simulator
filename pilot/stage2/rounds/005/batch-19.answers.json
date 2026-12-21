@@ -1,0 +1,11 @@
+[
+{"case": "R005C139", "answer": {"land": "Swamp", "cast": [{"card": "Vraska, the Cutting Glare", "timing": "before", "target": null}]}, "reason": "Swamp gives BBG for a 4/4 deathtouch Vraska that walls Biotech and Sackville; no attack with Scientist."},
+{"case": "R005C140", "answer": {"attackers": []}, "reason": "Scientist bounces off Biotech 1/3 or trades with Freebooter, which hands them a Treasure; keep it home."},
+{"case": "R005C141", "answer": {"land": "Swamp", "cast": [{"card": "Deadly Cover-Up", "timing": "after", "target": null}]}, "reason": "Sweeping four of their creatures is a big card swing, and Shaper draws when it dies; attack with Shaper first since it dies anyway."},
+{"case": "R005C142", "answer": {"attackers": [{"id": 76, "target": "opponent"}]}, "reason": "A trade with Zealot is fine because Dreadknight comes back as an Adventure; Pollinator can only chump."},
+{"case": "R005C143", "answer": {"land": "Deathcap Glade", "cast": [{"card": "Simulacrum Shaper", "timing": "before", "target": null}]}, "reason": "Shaper ramps (fetch Swamp), so Vraska's six-land trigger arrives a turn sooner, and it replaces itself in a grindy matchup."},
+{"case": "R005C144", "answer": {"attackers": [{"id": 76, "target": "opponent"}]}, "reason": "If Biotech 1/3 blocks it dies to 3 damage while Dreadknight survives, so attack."},
+{"case": "R005C145", "answer": {"land": "Deathcap Glade", "cast": [{"card": "Simulacrum Shaper", "timing": "before", "target": null}]}, "reason": "Glade enters untapped; Shaper fetches a Swamp (turning on Verge's B) and ramps toward Vraska's six-land trigger."},
+{"case": "R005C146", "answer": {"land": "Swamp", "cast": [{"card": "Emeritus of Abundance", "timing": "before", "target": null}]}, "reason": "Their board is empty, so develop the 3/4 and keep a basic for Verge and Ba Sing Se; attack with Scientist."},
+{"case": "R005C147", "answer": {"land": "Forest", "cast": [{"card": "Vraska, the Cutting Glare", "timing": "before", "target": null}]}, "reason": "Forest gives BBG for an on-curve 4/4 deathtouch that holds off their small creatures."}
+]

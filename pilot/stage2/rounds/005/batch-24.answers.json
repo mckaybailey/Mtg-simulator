@@ -1,0 +1,12 @@
+[
+{"case": "R005C178", "answer": {"land": "Island", "cast": []}, "reason": "Hearth needs 5 mana; play Island and hold Get Out plus Traumatic Critique (loot at X=0) for their turn."},
+{"case": "R005C179", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "Verge enters untapped and makes U with Steam Vents; hold Get Out for their creature, else Charm to draw at end step."},
+{"case": "R005C180", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Island enables Verge's blue; Sleight now to find more, keep Verge up for Spell Snare on their two-drop."},
+{"case": "R005C181", "answer": {"cast": []}, "reason": "No targets worth it; keep Burst Lightning for a creature."},
+{"case": "R005C182", "answer": {"land": "Island", "cast": []}, "reason": "Can't reach Winternight; hold Snare/Get Out up and Opt at end step if unused."},
+{"case": "R005C183", "answer": {"land": "Island", "cast": []}, "reason": "Empty board; hold Get Out, Pierce and Charm/Burst at instant speed, Charm to draw at end step if unused."},
+{"case": "R005C184", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Sleight with Island before the land drop, then Verge and hold Snare/Pierce."},
+{"case": "R005C185", "answer": {"land": "Island", "cast": []}, "reason": "Hold Spell Snare for their two-drop or Charm at end step."},
+{"case": "R005C186", "answer": {"land": null, "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#118"}]}, "reason": "No land to play; kill the Biotech Specialist engine with the one mana, adding a spell to the yard."},
+{"case": "R005C187", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Biotech Specialist is a key sacrifice-damage engine at exactly mana value 2."}
+]

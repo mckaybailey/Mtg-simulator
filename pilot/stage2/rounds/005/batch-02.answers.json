@@ -1,0 +1,9 @@
+[
+{"case": "R005C011", "answer": {"land": "Plains", "cast": [{"card": "The Mind Stone", "timing": "before", "target": null}]}, "reason": "Turn-2 mana rock that makes W, setting up a turn-3 United Battlefront."},
+{"case": "R005C012", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles Freebooter (no death trigger) and Sackville-Bagginses; losing my Relic only draws a card."},
+{"case": "R005C013", "answer": {"land": "Plains", "cast": [{"card": "White Auracite", "timing": "before", "target": "#17"}]}, "reason": "Exile the Misty Mountains saga before it makes a 6/6 Dragon; Auracite also triggers Synthesizer for a Construct and ramps."},
+{"case": "R005C014", "answer": {"land": "Plains", "cast": [{"card": "Perilous Snare", "timing": "before", "target": "#49"}]}, "reason": "Snare Smaug, the main threat, and make a Construct off Synthesizer."},
+{"case": "R005C015", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Empty opposing board: deploy Synthesizer first so later 3-drops make Constructs; hold Sawblades."},
+{"case": "R005C016", "answer": {"land": "Plains", "cast": [{"card": "The Mind Stone", "timing": "before", "target": null}]}, "reason": "Ramp to five mana next turn for Battlefront plus a spare; Mind Stone is indestructible and makes W."},
+{"case": "R005C017", "answer": {"land": "Plains", "cast": [{"card": "United Battlefront", "timing": "before", "target": null}]}, "reason": "Battlefront with Synthesizer out can drop two 3-drops (Snare, Starcage) for Constructs and answers; keep Snares for later threats."}
+]
