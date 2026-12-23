@@ -1,0 +1,7 @@
+[
+{"case": "R009C119", "answer": {"cast": []}, "reason": "Only 2 mana: Flashback now could not be followed by the 3-mana Stock Up, so keep it."},
+{"case": "R009C120", "answer": {"land": "Godless Shrine", "cast": [{"card": "Inevitable Defeat", "timing": "before", "target": "#55"}]}, "reason": "Exile the Obsessive Pursuit engine and drain 3, keep two lands up for an instant-speed Sear, with Revelation next turn."},
+{"case": "R009C121", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}, {"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "Tablet off the three lands, then Great Hall's blue plus Tablet's RR casts Stock Up the same turn and sets up Revelation."},
+{"case": "R009C122", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Firebending Lesson", "timing": "before", "target": "#124"}]}, "reason": "Kicked Lesson (5 mana, Fountain untapped) kills Smaug while the opponent is tapped out and before he makes a Treasure."},
+{"case": "R009C123", "answer": {"land": "Shattered Sanctum", "cast": [{"card": "Deadly Cover-Up", "timing": "before", "target": null}, {"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Cover-Up (Blood Crypt and Sanctum for BB, Tablet RR, one land) kills Smaug and Freebooter, and the other three lands cast a second Tablet for a big Revelation turn next."}
+]

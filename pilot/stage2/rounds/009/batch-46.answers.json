@@ -1,0 +1,12 @@
+[
+{"case": "R009C384", "answer": {"attackers": [{"id": 4, "target": "opponent"}]}, "reason": "No possible blockers (Vinelasher tapped, Miner can't block), so it is a free point; Biotech stays home to block."},
+{"case": "R009C385", "answer": {"attackers": []}, "reason": "Biotech is the engine and best blocker against the Skeleton; we are the control deck here and tapped out."},
+{"case": "R009C386", "answer": {"blocks": [{"blocker": 84, "attacker": 56}, {"blocker": 132, "attacker": 56}]}, "reason": "Double-block kills the menace Saboteur, their best threat, for at most a two-drop, and we take only 1."},
+{"case": "R009C387", "answer": {"attackers": []}, "reason": "Keep two untapped blockers so a menace Saboteur can be double-blocked, with Torch for the other one."},
+{"case": "R009C388", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Lively Dirge", "timing": "after", "target": null}, {"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Attack with Smaug first, his Treasure trigger killing Gollum, then five lands pay for both Dirge modes: tutor Sackville and return it with Zealot; the Treasure casts Freebooter."},
+{"case": "R009C389", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "They have no flyers, so Smaug hits freely for 4 and we are ahead in the race at 17 life."},
+{"case": "R009C390", "answer": {"land": null, "cast": []}, "reason": "No red mana for Biotech, not enough mana for a Dirge mode, and a second legendary Sackville would just be lost to the legend rule; no attack."},
+{"case": "R009C391", "answer": {"attackers": []}, "reason": "One damage is not worth exposing the Biotech engine or losing our only blocker at 11 life."},
+{"case": "R009C392", "answer": {"land": "Blood Crypt", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Crypt allows both Dirge modes: tutor Biotech, return it with Sackville, sacrifice Freebooter for a card and two Treasures, then a Treasure casts Pollinator and drains 3."},
+{"case": "R009C393", "answer": {"blocks": [{"blocker": 30, "attacker": 185}, {"blocker": 10, "attacker": 174}, {"blocker": 41, "attacker": 100}]}, "reason": "Facing 16 at 11 life: three single blocks take only 4, trade with both Skeletons, and leave a Treasure plus a graveyard for Dirge."}
+]

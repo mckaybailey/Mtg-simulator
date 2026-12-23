@@ -1,0 +1,1 @@
+[{"case": "R009C166", "answer": {"attackers": [{"id": 92, "target": "opponent"}, {"id": 82, "target": "opponent"}]}, "reason": "Opponent has no untapped blockers; 3+5 damage plus Opt off Riverpyre Verge (+1 and +2) is exactly 11, lethal."}]

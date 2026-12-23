@@ -1,0 +1,5 @@
+[
+{"case": "R009C500", "answer": {"land": null, "cast": [{"card": "Flamecache Gecko", "timing": "before", "target": null}, {"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "Gev's ping turns on Gecko's mana and the counters, which pays for a 2/5 flying Ingris and also enables Mentor in the second main phase"},
+{"case": "R009C501", "answer": {"blocks": []}, "reason": "A double block risks losing both creatures for one Zealot with 4 open mana against me; at 18 life I keep my board and swing back while Zealot is tapped"},
+{"case": "R009C502", "answer": {"land": null, "cast": [{"card": "Gev, Scaled Scorch", "timing": "before", "target": null}]}, "reason": "Attack with Claw and Master: Claw's ping makes it 2 life and Master is a 3-power menace attacker that lone Smaug cannot block, so it is lethal; Gev is a free backup body"}
+]

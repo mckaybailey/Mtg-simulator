@@ -1,0 +1,7 @@
+[
+{"case": "R009C062", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Leyline Axe", "timing": "before", "target": null}]}, "reason": "Axe draws off Kíli and dodges creature removal; next turn Thorin attaches it, fights and turns on storied."},
+{"case": "R009C063", "answer": {"land": null, "cast": [{"card": "Lavaspur Boots", "timing": "before", "target": null}, {"card": "Basilisk Collar", "timing": "before", "target": null}]}, "reason": "Boots and Collar equip Mauler for 0 and the last mana equips Blade: a protected 5/4 deathtouch lifelinker attacks while the opponent is tapped out."},
+{"case": "R009C064", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Basilisk Collar", "timing": "before", "target": null}, {"card": "Dwalin, Weaponmaster", "timing": "before", "target": null}, {"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Collar first so The Lonely Mountain enters untapped; Dwalin then hones it and turns on storied for a free equip, and Mauler uses the last mana."},
+{"case": "R009C065", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": "#119"}]}, "reason": "Thorin takes the Boots, kills Biotech Specialist, draws off Kíli, turns on storied and attacks with haste into a tapped-out opponent."},
+{"case": "R009C066", "answer": {"attackers": [{"id": 109, "target": "opponent"}]}, "reason": "A 15-power double-striking trampler with hexproof from monocolored and ward is lethal against 4 life and one small blocker."}
+]

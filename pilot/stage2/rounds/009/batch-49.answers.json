@@ -1,0 +1,12 @@
+[
+{"case": "R009C414", "answer": {"attackers": []}, "reason": "One damage is likely chump-walled by Aunt May; keep Pollinator for Torch mana and Biotech as a blocker."},
+{"case": "R009C415", "answer": {"attackers": []}, "reason": "Untapped 4/4 Amalia blocks and kills Elves even with two Clues cracked for Pursuit."},
+{"case": "R009C416", "answer": {"attackers": [{"id": 31, "target": "opponent"}, {"id": 56, "target": "opponent"}]}, "reason": "The opponent's only creature is tapped, so four free damage; more plays follow after combat."},
+{"case": "R009C417", "answer": {"land": "Stomping Ground", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Untapped Stomping Ground plus the Saga's new Treasure pays for both Dirge modes: tutor The Sackville-Bagginses and return them with Greedy Freebooter."},
+{"case": "R009C418", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Either one damage goes through or Freebooter dies into a useful Treasure; it is a poor blocker anyway."},
+{"case": "R009C419", "answer": {"attackers": []}, "reason": "Amalia blocks for free; keep the Biotech engine home as a blocker while the combo comes online."},
+{"case": "R009C420", "answer": {"attackers": []}, "reason": "Biotech at home holds off the lifelinking Confidant, worth more than one damage."},
+{"case": "R009C421", "answer": {"land": "Blooming Marsh", "cast": []}, "reason": "Marsh enters tapped, leaving one mana; Stir Up Trouble would cost our only Biotech, so hold everything."},
+{"case": "R009C422", "answer": {"attackers": [{"id": 116, "target": "opponent"}]}, "reason": "The opponent has no mana and only a 1/2 blocker, so the attack is safe, and Zealot stays home to block."},
+{"case": "R009C423", "answer": {"land": "Forest", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Sackville sacrifices the Lander for 5 damage and a card, then the Treasure pays for Zealot for 5 more, leaving a full engine board."}
+]

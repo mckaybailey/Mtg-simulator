@@ -1,0 +1,12 @@
+[
+{"case": "R009C124", "answer": {"land": "Forest", "cast": [{"card": "Mosswood Dreadknight", "timing": "after", "target": null}]}, "reason": "Two mana left: a recursive body beats Duress against a one-card hand."},
+{"case": "R009C125", "answer": {"attackers": []}, "reason": "Keep Vraska and Scientist home to protect Dellian at 2 loyalty; card advantage wins this grindy matchup."},
+{"case": "R009C126", "answer": {"land": "Restless Cottage", "cast": [{"card": "Vraska, the Cutting Glare", "timing": "before", "target": "#128"}]}, "reason": "Cottage is the sixth land, so Vraska's trigger destroys an Obsessive Pursuit and leaves a 4/4 on an empty board."},
+{"case": "R009C127", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}, {"card": "Vraska, the Cutting Glare", "timing": "before", "target": "#43"}, {"card": "Ral Zarek, Guest Lecturer", "timing": "before", "target": null}]}, "reason": "Uses all seven mana: Duress, Vraska kills Biotech Specialist, Ral makes them discard; then attack with the Shapers and play Doom next turn."},
+{"case": "R009C128", "answer": {"attackers": []}, "reason": "Scientists stay back as blockers to protect Dellian at 2 loyalty from Sackville and the Pollinators."},
+{"case": "R009C129", "answer": {"land": "Swamp", "cast": [{"card": "Professor Dellian Fel", "timing": "before", "target": "#57"}]}, "reason": "Dellian kills Umbral Collar Zealot, their best attacker and sacrifice outlet, on curve while keeping my board."},
+{"case": "R009C130", "answer": {"attackers": [{"id": 133, "target": "opponent"}]}, "reason": "Only a 1/1 Elves can block, Shaper draws if it dies, and Vraska plus the other Shaper stay home as blockers."},
+{"case": "R009C131", "answer": {"land": null, "cast": [{"card": "Vraska, the Cutting Glare", "timing": "before", "target": null}]}, "reason": "A 4/4 deathtouch body survives the known Torch and stops the ground; Pulse is saved for Smaug."},
+{"case": "R009C132", "answer": {"attackers": [{"id": 89, "target": "opponent"}]}, "reason": "Vraska beats any block by Zealot, Requiting Hex cannot hit her, and Dellian can kill Zealot after combat."},
+{"case": "R009C133", "answer": {"land": "Restless Cottage", "cast": [{"card": "Virtue of Persistence", "timing": "before", "target": null}]}, "reason": "Opponent is empty-handed; Virtue returns Smaug next upkeep and takes over, and the tapped Cottage costs nothing this turn."}
+]

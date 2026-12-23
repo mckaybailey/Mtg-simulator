@@ -1,0 +1,12 @@
+[
+{"case": "R009C442", "answer": {"attackers": [{"id": 18, "target": "opponent"}, {"id": 26, "target": "opponent"}]}, "reason": "Opponent has no creatures, so 3 free damage while far ahead on life."},
+{"case": "R009C443", "answer": {"land": null, "cast": [{"card": "Nighthowl Pursuer", "timing": "before", "target": null}, {"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Short on lands: use both mana to widen the board; Saboteur and Pursuer attack for 7 into a tapped, lone blocker."},
+{"case": "R009C444", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 160, "target": "opponent"}]}, "reason": "Their only creature is tapped, so both attack freely for 6."},
+{"case": "R009C445", "answer": {"cast": []}, "reason": "Practice kills neither Pollinator now; hold it for combat or as a crime with {B} to return Miner."},
+{"case": "R009C446", "answer": {"cast": [{"card": "Dissection Practice", "target": "opponent"}]}, "reason": "Opponent is at 1 life and tapped out: the life loss wins the game now."},
+{"case": "R009C447", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 103, "target": "opponent"}]}, "reason": "Empty opposing board and no open mana; Miners cannot block anyway, so attack for 6."},
+{"case": "R009C448", "answer": {"land": "Swamp", "cast": [{"card": "Nighthowl Pursuer", "timing": "before", "target": null}, {"card": "Nighthowl Pursuer", "timing": "before", "target": null}, {"card": "Dissection Practice", "timing": "during", "target": "#11"}]}, "reason": "Deploy both Pursuers, attack with the 2/2 Miner and use Practice to win combat if Sackville-Bagginses block."},
+{"case": "R009C449", "answer": {"attackers": [{"id": 123, "target": "opponent"}, {"id": 131, "target": "opponent"}]}, "reason": "Both have menace and there is only one blocker, so 7 unblockable damage with ferocious."},
+{"case": "R009C450", "answer": {"blocks": []}, "reason": "Smaug flies and the Vinelashers cannot block it; 22 life absorbs 4."},
+{"case": "R009C451", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 57, "target": "opponent"}, {"id": 15, "target": "opponent"}, {"id": 164, "target": "opponent"}]}, "reason": "Exactly 11 power against 11 life forces chump blocks, and at 17 life the counterattack is no threat."}
+]

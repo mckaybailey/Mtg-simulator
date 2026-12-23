@@ -1,0 +1,10 @@
+[
+{"case": "R009C434", "answer": {"land": "Forest", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Pollinator is a blocker and mana for a full Dirge next turn; use the other two lands to crack a Clue, keep the Treasure, and avoid more Pursuit life loss at 10."},
+{"case": "R009C435", "answer": {"blocks": [{"blocker": 107, "attacker": 6}]}, "reason": "Master has menace; chumping Gecko saves 3 life and gives a Treasure while I am stuck on two lands."},
+{"case": "R009C436", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Tomb tapped; lands plus Pollinator pay for blocker/engine and card flow while Treasures stay for the Saga's Dragon; no attack."},
+{"case": "R009C437", "answer": {"blocks": [{"blocker": 118, "attacker": 57}, {"blocker": 106, "attacker": 41}]}, "reason": "Only blocking both Gev and Claw survives: 6 from the menace Master leaves me at 1."},
+{"case": "R009C438", "answer": {"blocks": [{"blocker": 31, "attacker": 116}]}, "reason": "Freebooter dying gives a Treasure, enabling a four-mana Dirge for Biotech plus Freebooter next turn."},
+{"case": "R009C439", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Crypt tapped, Saga off the three lands; keeping the Treasure makes the 6/6 Dragon in two turns."},
+{"case": "R009C440", "answer": {"attackers": []}, "reason": "One damage is not worth losing a blocker; Freebooter plus Biotech hold off Mentor and the menace Master."},
+{"case": "R009C441", "answer": {"attackers": [{"id": 87, "target": "opponent"}]}, "reason": "Their only blocker is a 1/1, so Sackville attacks safely for 2 while Pollinator stays home for mana and blocking."}
+]

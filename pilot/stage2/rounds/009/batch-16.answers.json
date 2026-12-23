@@ -1,0 +1,12 @@
+[
+{"case": "R009C109", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only 2 mana so it is a hard counter, and Obsessive Pursuit is their best grinding engine."},
+{"case": "R009C110", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They cannot pay 3; exiling Lively Dirge stops the Smaug reanimation cleanly."},
+{"case": "R009C111", "answer": {"cast": [{"card": "Jeskai Revelation", "target": "#132"}]}, "reason": "All 7 mana is free at their end step; remove the Zealot and hit a second permanent, gain 4, make blockers and draw 2, then untap."},
+{"case": "R009C112", "answer": {"land": "Steam Vents", "cast": [{"card": "Sear", "timing": "before", "target": "#116"}, {"card": "North Wind Avatar", "timing": "before", "target": null}]}, "reason": "Uses all 8 mana: Tablet helps pay Sear on Biotech, the lands cast Avatar, and both Revelations stay for later turns."},
+{"case": "R009C113", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}, {"card": "Lightning Helix", "timing": "before", "target": "#116"}]}, "reason": "No land in hand: Consult with the two Steam Vents to find a white land, play it, then Helix Biotech with Blood Crypt if possible."},
+{"case": "R009C114", "answer": {"cast": []}, "reason": "Flashback now would be wasted with no mana left to recast anything; save it for Revelation."},
+{"case": "R009C115", "answer": {"land": "Mistrise Village", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}, {"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "Biotech is their only creature, so Betrayal is clean; Stock Up refuels, Lesson stays up, and Revelation follows next turn."},
+{"case": "R009C116", "answer": {"land": null, "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "At 2 life the whole board must go; Day removes Biotech, Zealot and Pollinator at once and leaves the fewest lethal follow-ups."},
+{"case": "R009C117", "answer": {"land": "Steam Vents", "cast": [{"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "Little pressure at 20 life: Stock Up with Tablet mana finds lands and answers, leaving 4 lands for a kicked Consult at their end step."},
+{"case": "R009C118", "answer": {"cast": [{"card": "Inevitable Defeat", "target": "#116"}]}, "reason": "The 4 mana is otherwise wasted and a second Defeat is in hand; exile Biotech, their damage engine, for a 3-point drain."}
+]

@@ -1,0 +1,5 @@
+[
+{"case": "R009C011", "answer": {"attackers": [{"id": 174, "target": "opponent"}, {"id": 180, "target": "opponent"}]}, "reason": "Opponent has no hand and even a double block deals only 6 to a 7/7; post-combat I still have 7 mana for Irencrag and Bay into Snare on Smaug."},
+{"case": "R009C012", "answer": {"land": null, "cast": [{"card": "The Irencrag", "timing": "before", "target": null}, {"card": "United Battlefront", "timing": "before", "target": null}]}, "reason": "Pay for Irencrag with the two Castle Dooms, then its mana plus the three coloured lands casts Battlefront, with Synthesizer already out to make Constructs."},
+{"case": "R009C013", "answer": {"attackers": [{"id": 166, "target": "opponent"}, {"id": 168, "target": "opponent"}]}, "reason": "24 damage against 18 life with no blockers and no untapped mana is lethal."}
+]

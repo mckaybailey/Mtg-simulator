@@ -1,0 +1,10 @@
+[
+{"case": "R009C085", "answer": {"attackers": [{"id": 51, "target": "opponent"}, {"id": 24, "target": "opponent"}]}, "reason": "Opponent has no creatures; both connect and Enduring Curiosity draws two cards, with vigilance Drowner and Curiosity still able to block."},
+{"case": "R009C086", "answer": {"attackers": [{"id": 103, "target": "opponent"}, {"id": 130, "target": "opponent"}]}, "reason": "Both fly over the Zealot for 3 free damage and our life total is healthy in the race."},
+{"case": "R009C087", "answer": {"land": null, "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Siren adds a flyer and a Map, one mana can crack a Map to look for a land, and two mana stay up for Drowner on their turn; attack with the flying Siren, then Kaito's 0."},
+{"case": "R009C088", "answer": {"attackers": [{"id": 29, "target": "opponent"}]}, "reason": "Free evasive damage; the opponent has no flyer and Beavers is a poor blocker anyway."},
+{"case": "R009C089", "answer": {"land": "Watery Grave", "cast": []}, "reason": "Play Watery Grave untapped and hold Tidebinder to counter Smaug's upkeep Treasure trigger, which strips his flying and abilities."},
+{"case": "R009C090", "answer": {"land": null, "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Siren now for a flyer and Map, keeping exactly three mana for Tidebinder on Smaug's upkeep trigger to blank him and slow the Treasures."},
+{"case": "R009C091", "answer": {"attackers": [{"id": 126, "target": "opponent"}, {"id": 109, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "No untapped blockers and no open mana: 4+1+1 is exactly lethal for 6."},
+{"case": "R009C092", "answer": {"land": null, "cast": []}, "reason": "Hold everything: keep Spell Snare up and flash in Wasp or Drowner on their turn, then ninjutsu Kaito next turn with three lands."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R009C394", "answer": {"blocks": []}, "reason": "Biotech would die without killing either 3/2; at 18 life the engine is worth more than 3 damage"},
+{"case": "R009C395", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Pay with the two lands for a blocker and outlet, keep the Treasure so Dirge can return Biotech plus Sackville next turn; no attack"},
+{"case": "R009C396", "answer": {"blocks": [{"blocker": 105, "attacker": 57}]}, "reason": "Freebooter chump leaves a Treasure, saves 2 life and stops Cultivator returning Elven Passage"},
+{"case": "R009C397", "answer": {"cast": []}, "reason": "Only mana is the Treasure and unbargained Torch kills nothing here; keep both for my turn"},
+{"case": "R009C398", "answer": {"attackers": [{"id": 106, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "Freebooters either connect with a Pursuit counter or die into Treasures that ping with Biotech and fund a Dirge or Clue; Biotech stays home"},
+{"case": "R009C399", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Untapped Crypt plus Pollinator gives five mana for two token engines that feed Zealot, Sackville and Pursuit counters"},
+{"case": "R009C400", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sacrifice Freebooter to Sackville for a card and two Treasures, held to pay for a both-modes Dirge next turn"},
+{"case": "R009C401", "answer": {"blocks": [{"blocker": 44, "attacker": 129}, {"blocker": 42, "attacker": 129}, {"blocker": 31, "attacker": 130}]}, "reason": "Two Biotechs kill the 2/2 Hydra and survive, Freebooter becomes a Treasure, I stay at 8 with lethal pings next turn"},
+{"case": "R009C402", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Saga builds Treasures and leaves mana to crack a Clue; Dirge is poor into an empty graveyard and an active Curator"},
+{"case": "R009C403", "answer": {"blocks": [{"blocker": 32, "attacker": 118}]}, "reason": "Freebooter absorbs the non-trampler and leaves a Treasure towards a Dragon next turn; killing the Forest would only give them another landfall"}
+]

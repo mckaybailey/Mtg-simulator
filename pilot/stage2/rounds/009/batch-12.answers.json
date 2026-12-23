@@ -1,0 +1,12 @@
+[
+{"case": "R009C075", "answer": {"attackers": [{"id": 103, "target": "opponent"}, {"id": 111, "target": "opponent"}]}, "reason": "No flying blockers and the opponent is tapped out: connect with both and ninjutsu Kaito with the 3 open mana."},
+{"case": "R009C076", "answer": {"attackers": [{"id": 29, "target": "opponent"}]}, "reason": "Free evasive damage: no flyers, no open mana, and a 1/1 is a poor blocker anyway."},
+{"case": "R009C077", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Enduring Curiosity", "timing": "before", "target": null}]}, "reason": "Curiosity before attacking with Kaito and Siren draws cards at once and leaves a 4/3 blocker to protect Kaito; the fifth mana can use the Map."},
+{"case": "R009C078", "answer": {"cast": [{"card": "Enduring Curiosity", "target": null}]}, "reason": "Empty board and unused mana: flash in the 4/3 at end step so it can attack next turn."},
+{"case": "R009C079", "answer": {"action": "pass"}, "reason": "A one-drop mana creature is not worth the only counter, and the opponent has mana to pay the tax."},
+{"case": "R009C080", "answer": {"land": "Island", "cast": []}, "reason": "Attack with Wasp and hold Drowner or Nay for the opponent's turn; Drowner has no worthwhile target now."},
+{"case": "R009C081", "answer": {"attackers": []}, "reason": "Yuriko would just run into the untapped 1/3 Biotech Specialist, with no ninjutsu or trick available."},
+{"case": "R009C082", "answer": {"land": null, "cast": []}, "reason": "The opponent's board is empty: keep five mana for Nay and a flashed Drowner that stuns a real creature, losing no attack."},
+{"case": "R009C083", "answer": {"land": "Restless Reef", "cast": [{"card": "Enduring Curiosity", "timing": "before", "target": null}]}, "reason": "A 4/3 body guards Kaito against the widening ground board and any unblocked Kaito hit draws a card."},
+{"case": "R009C084", "answer": {"cast": [{"card": "Enduring Curiosity", "target": null}]}, "reason": "Flash in one Curiosity at end step, then untap and attack with Beavers and the team to draw cards."}
+]

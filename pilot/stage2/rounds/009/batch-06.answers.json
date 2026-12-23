@@ -1,0 +1,6 @@
+[
+{"case": "R009C035", "answer": {"attackers": [{"id": 135, "target": "opponent"}]}, "reason": "No untapped flier can block, and a post-combat Daydream brings Mockingbird back untapped and bigger as a blocker."},
+{"case": "R009C036", "answer": {"attackers": [{"id": 104, "target": "opponent"}]}, "reason": "Flying and vigilance: free damage with no possible flying blocker and it still defends."},
+{"case": "R009C037", "answer": {"attackers": [{"id": 31, "target": "opponent"}]}, "reason": "Opponent has no fliers and no open mana; four free damage in the air, with Sages and Scholars to follow after combat."},
+{"case": "R009C038", "answer": {"land": null, "cast": [{"card": "Daydream", "timing": "before", "target": "#47"}, {"card": "Seam Rip", "timing": "before", "target": "#116"}, {"card": "Sage of the Skies", "timing": "before", "target": null}]}, "reason": "Daydream Pixie to return Seam Rip and re-aim it at Biotech Specialist, then a discounted Sage with a copy pumps Momo, who attacks; hold the spare Momo."}
+]

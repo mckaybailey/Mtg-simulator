@@ -1,0 +1,12 @@
+[
+{"case": "R009C052", "answer": {"land": null, "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": "#56"}]}, "reason": "Keep one Thorin with Boots and Axe attached (6/5 haste, double strike, trample), kill one blocker with the trigger, then attack for lethal through the single remaining blocker"},
+{"case": "R009C053", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Double strike, trample, deathtouch and lifelink with more hone counters is lethal through any block"},
+{"case": "R009C054", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Skateboard", "timing": "before", "target": "#3"}, {"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "Foundry untapped: Skateboard taps the only blocker, Company refuels, last mana equips Blade to Mauler plus free Skateboard equip, attack for 5"},
+{"case": "R009C055", "answer": {"land": "Mountain", "cast": [{"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Mauler takes Boots for 0 and Axe for 1, then attacks at once as a hasty 4/2 double-striking trampler while the opponent is tapped out"},
+{"case": "R009C056", "answer": {"attackers": [{"id": 134, "target": "opponent"}, {"id": 123, "target": "opponent"}, {"id": 135, "target": "opponent"}]}, "reason": "Opponent is tapped out with one small blocker; press for at least 5 damage while the counterattack is negligible"},
+{"case": "R009C057", "answer": {"attackers": [{"id": 122, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana, so this is free damage with lifelink active"},
+{"case": "R009C058", "answer": {"attackers": []}, "reason": "Behind 10 to 20 with no other creature, a double-striking Kíli holds off Zealot and Sackville-Bagginses until Thorin and Dwalin take over"},
+{"case": "R009C059", "answer": {"attackers": [{"id": 40, "target": "opponent"}]}, "reason": "Protected 8/6 trampler hits hard into a lone 2/2; Kíli stays home safe as the card engine"},
+{"case": "R009C060", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": "#43"}]}, "reason": "Thorin draws off Kíli, turns on storied, takes Boots for haste and kills a Biotech Specialist, then attacks as a 4/4 trampler"},
+{"case": "R009C061", "answer": {"attackers": [{"id": 133, "target": "opponent"}]}, "reason": "Opponent is tapped out; 5 damage or an even trade with Zealot is fine because the Equipment stays and I have more Dwarves"}
+]

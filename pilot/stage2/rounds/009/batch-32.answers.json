@@ -1,0 +1,12 @@
+[
+{"case": "R009C244", "answer": {"blocks": []}, "reason": "Both attackers fly, so Pollinator cannot block, and 18 life absorbs 7 damage."},
+{"case": "R009C245", "answer": {"attackers": []}, "reason": "Two untapped 3/3 blockers would eat Biotech or Freebooter for no gain; keep the engine home."},
+{"case": "R009C246", "answer": {"attackers": [{"id": 106, "target": "opponent"}, {"id": 119, "target": "opponent"}]}, "reason": "Their only creature is tapped, so the damage is free; Zealot and Sackville follow after combat as blockers."},
+{"case": "R009C247", "answer": {"attackers": [{"id": 3, "target": "opponent"}]}, "reason": "Pursuit puts a permanent +1/+1 counter on it, and a 2/3 survives a block by the 1/3 Voice."},
+{"case": "R009C248", "answer": {"land": "Blood Crypt", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Conqueror shuts off Treasures, so the untapped fourth land casts Smaug: haste into a tapped board, 2 Treasure damage, and it sets up the Saga dragon next turn."},
+{"case": "R009C249", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Pollinators tapping the Lander, Clue and Pursuit pay for everything: a second Biotech, fodder worth 4 each and extra blockers against three Voices."},
+{"case": "R009C250", "answer": {"cast": []}, "reason": "Torch cannot kill a 4/5 alone; hold it to combine with combat and keep Treasures for the Saga and Zealot drain."},
+{"case": "R009C251", "answer": {"blocks": []}, "reason": "Clarion Conqueror flies and none of my creatures can block it; 3 damage at 15 life is fine."},
+{"case": "R009C252", "answer": {"blocks": []}, "reason": "Both attackers fly, so Sackville cannot block; at 16 life I take 7 and keep the engine."},
+{"case": "R009C253", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Second Biotech first, then Sackville sacrifices the Lander for 5 damage, a card and a Treasure that Zealot can turn into 5 more."}
+]

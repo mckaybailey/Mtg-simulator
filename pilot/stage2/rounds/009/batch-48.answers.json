@@ -1,0 +1,12 @@
+[
+{"case": "R009C404", "answer": {"blocks": []}, "reason": "At 14 life, 4 damage is affordable; the Pollinators are my mana and would trade badly with an earthbent land or a deathtoucher."},
+{"case": "R009C405", "answer": {"blocks": [{"blocker": 58, "attacker": 89}]}, "reason": "Zealot's 4 power kills Harmonizer, their best threat, and stops 8 damage; I only take 3."},
+{"case": "R009C406", "answer": {"attackers": []}, "reason": "The untapped 7/9 Icetill Explorer would eat Zealot even with a Pursuit counter; keep the sacrifice outlet home."},
+{"case": "R009C407", "answer": {"attackers": [{"id": 44, "target": "opponent"}]}, "reason": "Biotech survives a block by the 2/4 Explorer, while Freebooter, Pollinator and Sackville stay back as chump blockers for the Chocobo."},
+{"case": "R009C408", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "All their creatures and lands are tapped, so 5 damage is free and the crack-back is small at 13 life."},
+{"case": "R009C409", "answer": {"attackers": [{"id": 119, "target": "opponent"}]}, "reason": "Biotech survives a block by the 2/4 Explorer, and holding it back does nothing against a 32/32 trampler."},
+{"case": "R009C410", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Amalia is tapped and only Confidant can block; a trade with it is fine and I must pressure before their life engine takes over."},
+{"case": "R009C411", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Untapped Blood Crypt lets me deploy the outlet, two fodder blockers and keep the Treasure; no attack into Haliya and Aunt May."},
+{"case": "R009C412", "answer": {"blocks": [{"blocker": 2, "attacker": 169}]}, "reason": "Pollinator 1/2 kills the 1/1 Pest and survives, with the opponent tapped out; Moseo flies and cannot be blocked."},
+{"case": "R009C413", "answer": {"attackers": []}, "reason": "Aunt May blocks Biotech all day; keep the key engine home to deter the lifelinking Confidant."}
+]

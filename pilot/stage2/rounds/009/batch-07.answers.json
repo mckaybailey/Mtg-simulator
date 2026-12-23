@@ -1,0 +1,12 @@
+[
+{"case": "R009C039", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Discounted hasty Smaug plus Momo hits for 6 while their Smaug is tapped, setting up lethal next turn."},
+{"case": "R009C040", "answer": {"attackers": [{"id": 85, "target": "opponent"}, {"id": 107, "target": "opponent"}]}, "reason": "They have no fliers, so 4 free damage in the air; Voice stays home to block."},
+{"case": "R009C041", "answer": {"attackers": [{"id": 34, "target": "opponent"}]}, "reason": "Clarion is unblockable in the air, Voice stops tricks, and their ground counterattack is weak."},
+{"case": "R009C042", "answer": {"cast": []}, "reason": "2 damage does not kill the 1/3 Biotech Specialist; save Burst for a real target or a kicked finish."},
+{"case": "R009C043", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Momo, Friendly Flier", "timing": "after", "target": null}]}, "reason": "Attack with both Hellkites for lethal in the air; if one is removed, Momo adds a follow-up flier and discounts Twinmaw."},
+{"case": "R009C044", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}, {"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: discounted hasty Smaug joins Hellkite and Momo for a big air attack, and Voice uses the remaining mana."},
+{"case": "R009C045", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "No flying blockers and they are tapped out; 6 damage halves their life and I win the race."},
+{"case": "R009C046", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "The land enters tapped, so Momo is the only play and it discounts next turn's Dragon."},
+{"case": "R009C047", "answer": {"attackers": []}, "reason": "Zealot would block and kill Voice for little damage; keep Voice and cast the discounted Hellkite after combat."},
+{"case": "R009C048", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Nova Hellkite", "timing": "before", "target": "#86"}]}, "reason": "Pay 2 life for an untapped Passage: Momo plus discounted Nova from exile, then Nova and a flying 4/4 Sarkhan attack for 8."}
+]

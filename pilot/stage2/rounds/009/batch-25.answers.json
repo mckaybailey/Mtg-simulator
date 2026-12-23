@@ -1,0 +1,9 @@
+[
+{"case": "R009C177", "answer": {"cast": [{"card": "Eddymurk Crab", "target": "#131"}]}, "reason": "Crab costs UU, taps their only blocker through my turn and untaps to attack with Hearth for 9, leaving mana for Sunderflock."},
+{"case": "R009C178", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "One-mana answer to a key two-drop that would draw a card and make a Treasure."},
+{"case": "R009C179", "answer": {"land": "Spirebluff Canal", "cast": []}, "reason": "Play the tapped land now so Island gives five mana next turn for harmonized Stories; hold Burst Lightning and Critique for their turn."},
+{"case": "R009C180", "answer": {"land": null, "cast": [{"card": "Flow State", "timing": "before", "target": null}, {"card": "Impractical Joke", "timing": "before", "target": "#117"}]}, "reason": "No land in hand: Flow State takes two of three cards to find one, and an untapped land then pays for Joke on Biotech Specialist."},
+{"case": "R009C181", "answer": {"attackers": [{"id": 105, "target": "opponent"}]}, "reason": "Only a 1/3 can block and they have no untapped mana; their crack-back is tiny and Sunderflock follows next turn."},
+{"case": "R009C182", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "Fourth untapped land without paying life; hold four mana to flash in Crab on their turn (or Pierce/Critique), then Sunderflock for UU next turn."},
+{"case": "R009C183", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Eddymurk Crab", "timing": "before", "target": "#77"}, {"card": "Winternight Stories", "timing": "after", "target": null}]}, "reason": "Opponent is tapped out: Sleight, Crab for UU, then harmonize Stories from the graveyard for U by tapping Crab, using all four mana."}
+]

@@ -1,0 +1,10 @@
+[
+{"case": "R009C452", "answer": {"land": null, "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Opponent has no hand, so ward cannot be paid; land a sticky 4-power threat now and keep Relic for a 3-mana kill next turn"},
+{"case": "R009C453", "answer": {"attackers": [{"id": 50, "target": "opponent"}]}, "reason": "Menace makes Pursuer unblockable by a lone Freebooter, so the damage is free"},
+{"case": "R009C454", "answer": {"attackers": [{"id": 57, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "Opponent is tapped out with only Llanowar Elves; menace gets Saboteur through and Prowler can pump to win any block"},
+{"case": "R009C455", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Iridescent Vinelasher", "timing": "after", "target": null}]}, "reason": "Attack with Miner into an empty board, then use all 3 mana for Vinelasher with offspring; Swamp next turn pings twice"},
+{"case": "R009C456", "answer": {"land": "Swamp", "cast": [{"card": "Requiting Hex", "timing": "before", "target": "#32"}, {"card": "Iridescent Vinelasher", "timing": "after", "target": null}]}, "reason": "Hex the only untapped blocker so Miner hits for 4 (10 to 6), then Vinelasher with offspring sets up lethal pings next turn"},
+{"case": "R009C457", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}, {"card": "Nighthowl Pursuer", "timing": "before", "target": null}]}, "reason": "Empty board: deploy both creatures, use spare mana to equip, and hold the second Relic as removal"},
+{"case": "R009C458", "answer": {"attackers": [{"id": 103, "target": "opponent"}, {"id": 122, "target": "opponent"}]}, "reason": "Opponent is tapped out with one 1/1; Pursuer has menace and Miner cannot block anyway and is recursive"},
+{"case": "R009C459", "answer": {"attackers": [{"id": 46, "target": "opponent"}]}, "reason": "If Biotech Specialist blocks, the 2-life pump makes Prowler 4/4 and kills it; otherwise free damage"}
+]

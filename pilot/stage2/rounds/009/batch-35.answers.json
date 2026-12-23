@@ -1,0 +1,12 @@
+[
+{"case": "R009C274", "answer": {"attackers": [{"id": 56, "target": "opponent"}, {"id": 42, "target": "opponent"}]}, "reason": "Opponent has no creatures; attack with both and let Pursuit add counters to push toward lethal."},
+{"case": "R009C275", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Rebuild the board with cheap fodder and chump-blockers, leaving mana to crack the Clue."},
+{"case": "R009C276", "answer": {"attackers": []}, "reason": "Pollinator would only run into the untapped 4/4; keep it for mana and fodder and cast Biotech."},
+{"case": "R009C277", "answer": {"land": "Stomping Ground", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Deploy fodder and hold Dirge, since an empty graveyard means it would return only one creature now."},
+{"case": "R009C278", "answer": {"attackers": []}, "reason": "Emeritus is an untapped 5/5 flyer that would block and kill Smaug, and nothing has been sacrificed for Pursuit."},
+{"case": "R009C279", "answer": {"attackers": [{"id": 59, "target": "opponent"}, {"id": 2, "target": "opponent"}]}, "reason": "Two Pursuit triggers with three or more sacrifices make both attackers huge against one blocker and 6 life, and Zealot can sacrifice Treasures for more."},
+{"case": "R009C280", "answer": {"attackers": []}, "reason": "A 1/1 mana Elf would just die to the untapped 4/4 blocker."},
+{"case": "R009C281", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: hasty flying Smaug attacks, with Treasure damage finishing Jace; keep Treasures for his trigger."},
+{"case": "R009C282", "answer": {"land": "Blood Crypt", "cast": []}, "reason": "Opponent has no creatures, so hold both removal spells, play the land and attack with Biotech."},
+{"case": "R009C283", "answer": {"cast": []}, "reason": "Even a bargained Torch deals only 3 to the 4/4, so save it and the Treasures for the Dragon."}
+]

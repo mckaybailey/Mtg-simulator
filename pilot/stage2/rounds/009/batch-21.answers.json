@@ -1,0 +1,6 @@
+[
+{"case": "R009C152", "answer": {"land": "Watery Grave", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "Untapped Watery Grave gives five mana for a prepared 5/5 flier with ward that Jund's cheap removal hardly touches."},
+{"case": "R009C153", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#105"}]}, "reason": "Uses all three mana: digs two deep, bins spare cards, stuns the Freebooter and leaves a body; Starting Town would enter tapped."},
+{"case": "R009C154", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#41"}, {"card": "Ashling, Rekindled", "timing": "before", "target": null}]}, "reason": "At 6 life the Specialist plus Sackville drain is lethal: copy Deceit with UUBB to bounce Specialist and then discard it, and add Ashling as a blocker, looting away the spare Watery Grave; stay home on defence."},
+{"case": "R009C155", "answer": {"land": null, "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "Best use of five mana: a 5/5 warded flier beside three Cadets, with a draw spell prepared for next turn; attack with the Cadets."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R009C475", "answer": {"attackers": [{"id": 96, "target": "opponent"}]}, "reason": "Bat is unblockable here and its lifelink makes 3 life gained, turning on Haliya's draw; Liliana stays home."},
+{"case": "R009C476", "answer": {"land": "Plains", "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Case then Confidant gives two life-gain events for Amalia before attacking into a fully tapped board, plus a Confidant surveil."},
+{"case": "R009C477", "answer": {"land": null, "cast": [{"card": "Aunt May", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "May then Confidant gains 3: three Amalia explores, Haliya's draw and Confidant's surveil, then attack with Amalia."},
+{"case": "R009C478", "answer": {"attackers": [{"id": 26, "target": "opponent"}, {"id": 8, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana; free damage and lifelink turns on Confidant's surveil."},
+{"case": "R009C479", "answer": {"attackers": [{"id": 112, "target": "opponent"}, {"id": 100, "target": "opponent"}, {"id": 101, "target": "opponent"}, {"id": 108, "target": "opponent"}]}, "reason": "9+1+1+1 = 12 is exactly lethal against an empty board with no open mana."},
+{"case": "R009C480", "answer": {"land": null, "cast": [{"card": "Aunt May", "timing": "before", "target": null}, {"card": "Starscape Cleric", "timing": "before", "target": null}]}, "reason": "May then Cleric gains 3: drains 2, grows Amalia three times and turns on Haliya's draw; then attack with Amalia and Haliya."},
+{"case": "R009C481", "answer": {"attackers": []}, "reason": "Aunt May has 0 power; attacking only risks her and removes a blocker."},
+{"case": "R009C482", "answer": {"land": null, "cast": [{"card": "Starscape Cleric", "timing": "before", "target": null}, {"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Two Clerics with Case and Liliana drain 4 per creature, 8 total, and the flying Cleric attack puts them to 1 with lethal next turn."},
+{"case": "R009C483", "answer": {"attackers": []}, "reason": "Confidant would trade with or be double-blocked by Gene Pollinators; keep the card engine, which already surveils this turn."},
+{"case": "R009C484", "answer": {"attackers": []}, "reason": "Liliana 1/1 would just run into the untapped 1/2 Pollinator; keep her for triggers and hexproof."}
+]

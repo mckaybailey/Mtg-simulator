@@ -1,0 +1,12 @@
+[
+{"case": "R009C014", "answer": {"land": null, "cast": [{"card": "Jace's Machinations", "timing": "before", "target": null}]}, "reason": "No land in hand and their board is empty: grow the Jace token to 9 and -3 to draw toward a land drop now, with more draws to follow."},
+{"case": "R009C015", "answer": {"land": "Island", "cast": []}, "reason": "Empty opposing board: play the land and pass with Get Lost up, or kicked Consult at their end step."},
+{"case": "R009C016", "answer": {"land": "Island", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#133"}]}, "reason": "Seam Rip the Zealot and keep three mana for Jace's Machinations on their turn, drawing then and again on mine."},
+{"case": "R009C017", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Their only creature is the grown Gene Pollinator: Theorist -2 bounces it, wiping its counters, and starts drawing cards on a clear board."},
+{"case": "R009C018", "answer": {"action": "pass"}, "reason": "They can pay for No More Lies and a mana creature is not worth Three Steps Ahead; save counters for real threats."},
+{"case": "R009C019", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Obsessive Pursuit is their best engine and Starcage cannot remove it; I hold two Countersculpts and it leaves a Jace token."},
+{"case": "R009C020", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only two mana so cannot pay {3}; a second Saga would speed up the Treasures and a 6/6 Dragon."},
+{"case": "R009C021", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Three-for-one sweep while they have two cards in hand, clearing the way for Theorist backed by cheap Countersculpts."},
+{"case": "R009C022", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#31"}]}, "reason": "Exile the 3/3 Freebooter with no death trigger, protect the Jace token, draw with its -3, and keep two mana for No More Lies or Consult."},
+{"case": "R009C023", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Their board is empty and they are on three lands: the ideal window for Theorist, +1 for a blocker and extra cards to find lands."}
+]

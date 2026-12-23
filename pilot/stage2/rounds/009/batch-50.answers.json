@@ -1,0 +1,12 @@
+[
+{"case": "R009C424", "answer": {"attackers": [{"id": 76, "target": "opponent"}, {"id": 87, "target": "opponent"}]}, "reason": "Opponent has no creatures and no untapped mana, so 3 damage is free; three lands plus a land drop still cast Pursuit."},
+{"case": "R009C425", "answer": {"blocks": []}, "reason": "Ingris has flying and none of my creatures can block it."},
+{"case": "R009C426", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Third turn, so Starting Town is untapped; with the Treasure I land two 3/2 bodies that outclass the 1/2 Lizards."},
+{"case": "R009C427", "answer": {"land": "Stomping Ground", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "At 20 life I can pay 2 for the untapped shock and use all four mana to rebuild an empty board with a body and a Clue engine."},
+{"case": "R009C428", "answer": {"blocks": [{"blocker": 2, "attacker": 88}]}, "reason": "Pollinator blocks the 1/2 Vinelasher safely, saving 1 damage and surviving; the opponent is tapped out."},
+{"case": "R009C429", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Opponent's board is empty, so 4 free damage; Freebooter can still be fed to Sackville after combat."},
+{"case": "R009C430", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Sackville eats Freebooter for a card and two Treasures, which pay for Zealot too and drain 1; stay home to block."},
+{"case": "R009C431", "answer": {"blocks": [{"blocker": 9, "attacker": 117}]}, "reason": "At 7 life I must limit damage; the block kills a Claw unless they spend mana or a card on it."},
+{"case": "R009C432", "answer": {"land": "Swamp", "cast": [{"card": "The Misty Mountains Cold", "timing": "after", "target": null}]}, "reason": "Attack into the empty board with Zealot, then use all three mana on the Saga to start making Treasures toward a Dragon."},
+{"case": "R009C433", "answer": {"attackers": []}, "reason": "Untapped Gev 3/2 would block and kill Biotech, which is my key engine and blocker."}
+]

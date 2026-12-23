@@ -1,0 +1,12 @@
+[
+{"case": "R009C142", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Rewrite Regrets", "timing": "before", "target": "Deceit"}]}, "reason": "Fourth land lets Regrets return Deceit as a 5/5 on an empty opposing board and adds a Jace, while the Theorist in play keeps drawing."},
+{"case": "R009C143", "answer": {"attackers": [{"id": 168, "target": "opponent"}, {"id": 175, "target": "opponent"}, {"id": 185, "target": "opponent"}]}, "reason": "Opponent has no creatures, so 9 free damage; Emeritus stays home as a flying blocker."},
+{"case": "R009C144", "answer": {"attackers": []}, "reason": "Biotech Specialist 1/3 blocks a 2/2 all day; at 9 life keep Cryomancer as a blocker."},
+{"case": "R009C145", "answer": {"attackers": [{"id": 19, "target": "opponent"}]}, "reason": "The only blocker is a 1/2 that would die to Cryomancer without killing it, and the opponent has no mana."},
+{"case": "R009C146", "answer": {"attackers": [{"id": 108, "target": "opponent"}, {"id": 79, "target": "opponent"}, {"id": 178, "target": "opponent"}]}, "reason": "Empty opposing board: 11 damage puts them to 3 before the Dragon arrives."},
+{"case": "R009C147", "answer": {"attackers": [{"id": 18, "target": "opponent"}]}, "reason": "Ajani's -3 after combat must kill Biotech and will kill Cryomancer too, so the attack is free."},
+{"case": "R009C148", "answer": {"land": "Blazemire Verge", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Regrets has no target and a second Spider-Man hits the legend rule; the Theorist gives cards each turn behind a 4/4."},
+{"case": "R009C149", "answer": {"attackers": []}, "reason": "At 7 life against two Biotechs and four attackers, tapping the Deceits hands them an easy lethal swing and 10 damage does not kill; hold as blockers and draw to Ajani."},
+{"case": "R009C150", "answer": {"attackers": [{"id": 56, "target": "opponent"}]}, "reason": "Only a 1/1 Elves can block; 4 damage or a dead mana creature with little risk on the swing back."},
+{"case": "R009C151", "answer": {"attackers": []}, "reason": "A 1/1 attacking into an untapped 1/3 just dies; keep it as a blocker and cast the second Cryomancer after combat."}
+]

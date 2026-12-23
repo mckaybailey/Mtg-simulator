@@ -1,0 +1,5 @@
+[
+{"case": "R009C049", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "Opponent is tapped out with no untapped creature, so 6 free damage in the air."},
+{"case": "R009C050", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Nova Hellkite", "timing": "before", "target": "#42"}]}, "reason": "Recast Nova from exile with five lands, keep the Treasure for Smaug's trigger, and swing for 9 (12 to 3); hold Burst Lightning to finish next turn."},
+{"case": "R009C051", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}, {"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Nova Hellkite", "timing": "before", "target": "#85"}]}, "reason": "Sarkhan makes a Treasure, Momo discounts a warped Nova, and Smaug plus Nova attack an empty board for 9 with one Treasure left; Nova can be recast later."}
+]
