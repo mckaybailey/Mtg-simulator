@@ -1,0 +1,12 @@
+[
+{"case": "R012C313", "answer": {"attackers": [{"id": 58, "target": "opponent"}, {"id": 32, "target": "opponent"}]}, "reason": "Only one potential blocker; pressure before Vraska comes down, and Freebooter is happy to die into a Treasure"},
+{"case": "R012C314", "answer": {"attackers": []}, "reason": "The untapped 4/4 Beast would just eat Pollinator; keep it as mana and a chump blocker"},
+{"case": "R012C315", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 87, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "Opponent has no untapped blockers or mana; 8 from the attack plus sacrifices to Zealot is lethal"},
+{"case": "R012C316", "answer": {"attackers": [{"id": 106, "target": "opponent"}]}, "reason": "Two Treasures (6) plus Torch bargaining Pollinator (2) leave 1: Freebooter connects for it or dies into another Treasure, with the engines kept safe"},
+{"case": "R012C317", "answer": {"attackers": [{"id": 124, "target": 5}]}, "reason": "No flying blockers, so Smaug kills The Theorist and stops the extra card every turn"},
+{"case": "R012C318", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech first, then spend the remaining mana cracking Clues for 2 damage each, digging for Sackville or Zealot to finish; no attack as my creatures are tapped"},
+{"case": "R012C319", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Opponent is at 1: sacrificing any Clue with Sackville out wins, by mana or through Zealot"},
+{"case": "R012C320", "answer": {"land": null, "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#53"}]}, "reason": "Sacrifice a Treasure to kill the only blocker, then attack with everything for 14 against 7 life"},
+{"case": "R012C321", "answer": {"attackers": [{"id": 124, "target": 7}]}, "reason": "Smaug in the air surely kills The Theorist; Freebooter stays home as a chump blocker"},
+{"case": "R012C322", "answer": {"blocks": [{"blocker": 2, "attacker": 107}, {"blocker": 9, "attacker": 110}]}, "reason": "Chump both to stay healthy through three Pursuit upkeeps; either Biotech plus one Clue is lethal next turn"}
+]

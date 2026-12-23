@@ -1,0 +1,12 @@
+[
+{"case": "R012C353", "answer": {"land": "Blood Crypt", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Untapped Crypt gives five mana for Dirge with both modes, returning Biotech plus Sackville while the opponent has only one Island up; no attack into Hearth Elemental."},
+{"case": "R012C354", "answer": {"land": null, "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#31"}]}, "reason": "Sacrifice a Clue to kill the only blocker, crack Clues with the remaining mana, then attack with Freebooter as a large lifelinker via Pursuit; a third Pursuit costs too much life."},
+{"case": "R012C355", "answer": {"cast": []}, "reason": "Torch cannot kill either 5/5, so keep it and the Treasures."},
+{"case": "R012C356", "answer": {"attackers": []}, "reason": "Even pumped by Pursuit, Pollinator would lose to the untapped 5/5 Crab; keep it for mana."},
+{"case": "R012C357", "answer": {"blocks": []}, "reason": "Blocking loses Biotech without killing anything; at 16 life take 6 and keep the engine for Sackville next turn."},
+{"case": "R012C358", "answer": {"blocks": [{"blocker": 77, "attacker": 18}]}, "reason": "Pollinator blocks the 1/2 safely and saves a life point, while blocking Miner would lose it."},
+{"case": "R012C359", "answer": {"blocks": [{"blocker": 84, "attacker": 43}, {"blocker": 133, "attacker": 43}]}, "reason": "Double-blocking kills Prowler even through its +2/+2 pump, and the Miner only deals 1."},
+{"case": "R012C360", "answer": {"attackers": []}, "reason": "The opponent's menace attackers threaten close to lethal next turn, so Biotech must stay back as a blocker and engine."},
+{"case": "R012C361", "answer": {"blocks": [{"blocker": 31, "attacker": 131}, {"blocker": 12, "attacker": 131}]}, "reason": "Menace needs two blockers; the double block kills one Saboteur, saves 4 life and costs at most one creature."},
+{"case": "R012C362", "answer": {"blocks": [{"blocker": 77, "attacker": 59}, {"blocker": 78, "attacker": 59}]}, "reason": "Both Pollinators together can block the menace Saboteur and kill it for at most one Pollinator, leaving mana for Smaug next turn."}
+]

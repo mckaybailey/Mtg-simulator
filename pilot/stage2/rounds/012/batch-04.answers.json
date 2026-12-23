@@ -1,0 +1,8 @@
+[
+{"case": "R012C025", "answer": {"land": "Deserted Beach", "cast": [{"card": "Captain Marvel, Earth's Protector", "timing": "before", "target": null}]}, "reason": "At 5 life a 5/4 lifelink flyer they can barely remove stops the attacks and starts gaining life next turn; no attack this turn."},
+{"case": "R012C026", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "A five-mana Dirge rebuilds their empty board; they cannot pay {3} now, so use No More Lies and keep the hard counter."},
+{"case": "R012C027", "answer": {"action": "pass"}, "reason": "Save the only counter for Sackville-Bagginses, Lively Dirge or another real threat; a 1/2 mana creature is harmless to my board."},
+{"case": "R012C028", "answer": {"land": "Island", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles their only creature, then The Theorist can +1 to 6 for a fresh Illusion, with three mana up for No More Lies or Machinations; no attack."},
+{"case": "R012C029", "answer": {"action": "pass"}, "reason": "Keep the two mana for a better two-drop, or for Consult at end step to find the fourth land for The Theorist."},
+{"case": "R012C030", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Behind on board with no sweeper: pay 2 life for an untapped Fountain; The Theorist affects the board, absorbs an attack and draws towards Starcage or Day of Judgment."}
+]

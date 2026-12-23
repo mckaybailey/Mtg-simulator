@@ -1,0 +1,12 @@
+[
+{"case": "R012C253", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 59, "target": "opponent"}]}, "reason": "Smaug's 10 flying damage plus his Treasure trigger is lethal at 5 life; opponent is tapped out with one ground blocker."},
+{"case": "R012C254", "answer": {"attackers": []}, "reason": "Untapped 4/4 Spider-Man simply blocks and kills the Elves; keep the mana creature."},
+{"case": "R012C255", "answer": {"land": "Blood Crypt", "cast": []}, "reason": "Hex cannot hit Cryomancer and Stir Up Trouble should be saved for a real threat such as a Spider-Man copy."},
+{"case": "R012C256", "answer": {"cast": [{"card": "Torch the Tower", "target": "#121"}]}, "reason": "Bargaining one Treasure exiles the 3/3 Spider-Man, and the Saga still reaches four Treasures next turn for the Dragon."},
+{"case": "R012C257", "answer": {"attackers": []}, "reason": "No lethal now; keep both engine pieces, as next turn's Treasures, Dragon and attack threaten lethal if they swing."},
+{"case": "R012C258", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Return Biotech from the graveyard: the Lander fixes the missing land drop and two Biotechs make every artifact worth 4 damage; second Dirge stays for later."},
+{"case": "R012C259", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: Sackville eats the Clue for a card and a Treasure, which pays for Zealot, giving two bodies to pressure Kaito."},
+{"case": "R012C260", "answer": {"blocks": []}, "reason": "Both attackers fly, so Freebooter cannot block them."},
+{"case": "R012C261", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Three untapped lands cast both exactly, so play the tapped land and save the 2 life from Tomb."},
+{"case": "R012C262", "answer": {"attackers": [{"id": 124, "target": 51}]}, "reason": "Smaug flies over Curiosity to kill Kaito while his Treasure trigger can kill Spyglass Siren; Pollinators stay home to block."}
+]

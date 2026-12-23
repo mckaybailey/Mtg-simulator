@@ -1,0 +1,12 @@
+[
+{"case": "R012C015", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "No land in hand and an empty opposing board: kicked Consult now to find a land drop plus a threat or answer."},
+{"case": "R012C016", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Two-mana hard counter with Jace in play, also grows the token; they could pay for No More Lies, and the mana is otherwise unused."},
+{"case": "R012C017", "answer": {"land": "Restless Anchorage", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Tapped land costs nothing while four lands cast Theorist into a weak board; +1 for a blocker, then Verge enables Marvel or Day next turn."},
+{"case": "R012C018", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#132"}]}, "reason": "One mana removes the only threat to both Jaces and leaves four mana for Three Steps Ahead or No More Lies."},
+{"case": "R012C019", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Pursuit adds damage and cards to Smaug at 9 life; I have spare counters, and the Jace token makes the next Countersculpts cost two."},
+{"case": "R012C020", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Two Biotech Specialists with artifacts to sacrifice are lethal at 5 life; sweep them and keep Sanctum plus Verge up for No More Lies."},
+{"case": "R012C021", "answer": {"attackers": [{"id": 109, "target": "opponent"}]}, "reason": "No flying blockers, so it is free damage and a Map token, with little risk on the way back."},
+{"case": "R012C022", "answer": {"land": "Plains", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles Sackville-Bagginses and both Maps, protecting Theorist before he makes an Illusion."},
+{"case": "R012C023", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only two mana and cannot pay; protects Theorist and still leaves one mana for Erode."},
+{"case": "R012C024", "answer": {"land": "Petrified Hamlet", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Theorist -2 bounces Smaug; Hamlet pays generic mana so two coloured lands stay up for an answer drawn on their turn."}
+]

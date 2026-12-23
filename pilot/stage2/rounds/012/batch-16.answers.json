@@ -1,0 +1,12 @@
+[
+{"case": "R012C102", "answer": {"cast": [{"card": "Jeskai Revelation", "target": "#119"}]}, "reason": "Mana untaps next turn anyway: bounce Biotech Specialist, burn The Sackville-Bagginses for 4, draw two, gain 4 and make two Monks."},
+{"case": "R012C103", "answer": {"land": null, "cast": [{"card": "Together as One", "timing": "before", "target": "#58"}]}, "reason": "Four-color Together as One kills Zealot, draws me 4 (may find a land to play) and gains 4; Revelation and Day of Judgment stay for later."},
+{"case": "R012C104", "answer": {"cast": []}, "reason": "Opponent has no creatures and I only have 2 mana, so Flashback would do nothing; save it for Defeat."},
+{"case": "R012C105", "answer": {"land": "Mistrise Village", "cast": []}, "reason": "With only Steam Vents and Village untapped I have no white or black mana and not three mana for Tablet, so just make the land drop."},
+{"case": "R012C106", "answer": {"action": "pass"}, "reason": "They have 3 mana to pay and Freebooter is a minor threat; keep No More Lies for something important."},
+{"case": "R012C107", "answer": {"attackers": []}, "reason": "Keep Great Hall untapped as a blocker and for Consult mana; the Monk would only be blocked and die."},
+{"case": "R012C108", "answer": {"land": "Cori Mountain Monastery", "cast": [{"card": "Inevitable Defeat", "timing": "before", "target": "#129"}]}, "reason": "Exile the Obsessive Pursuit engine before it makes another Clue and drain 3; Revelation next turn handles the creatures."},
+{"case": "R012C109", "answer": {"land": null, "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}, {"card": "Together as One", "timing": "before", "target": null}]}, "reason": "Betrayal exiles the lone Biotech Specialist and the graveyard, then four-color Together: I draw 4, 4 damage to the opponent's face, gain 4; attack with both prowess Monks."},
+{"case": "R012C110", "answer": {"land": null, "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "#44"}]}, "reason": "Day and Defeat lack colors; Revelation now bounces one Biotech, burns the other, makes blockers, gains 4 and draws two toward a land I can still play this turn."},
+{"case": "R012C111", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Mana is otherwise wasted and I have no land in hand; dig four deep for a land or Helix before sweeping next turn."}
+]

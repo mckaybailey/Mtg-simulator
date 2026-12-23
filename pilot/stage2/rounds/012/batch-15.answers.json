@@ -1,0 +1,5 @@
+[
+{"case": "R012C099", "answer": {"land": "Restless Reef", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Opponent's board is empty, so Jace lands safely, makes a blocker and draws every turn; the tapped Reef costs nothing this turn."},
+{"case": "R012C100", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Their only card is Stir Up Trouble, a sorcery, and a 4/4 deathtouch beats the lone 2/2 blocker; the attack also mills four for fuel."},
+{"case": "R012C101", "answer": {"blocks": []}, "reason": "Smaug has flying and neither Overlord nor Cryomancer has flying or reach, so no legal block exists."}
+]

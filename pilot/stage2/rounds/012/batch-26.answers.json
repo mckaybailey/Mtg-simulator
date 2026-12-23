@@ -1,0 +1,12 @@
+[
+{"case": "R012C173", "answer": {"attackers": []}, "reason": "A 1/2 cannot attack profitably into an untapped 8/8; keep Pollinator as fodder and chump blocker."},
+{"case": "R012C174", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville is the only body available to chump; Torch cannot kill an 8/8, and Marsh costs no life."},
+{"case": "R012C175", "answer": {"blocks": [{"blocker": 76, "attacker": 167}]}, "reason": "14 damage is lethal at 10 life; chump one Construct, stay at 3 and swing back with Smaug."},
+{"case": "R012C176", "answer": {"land": "Stomping Ground", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Lively Dirge", "timing": "after", "target": null}]}, "reason": "Untapped land gives 7 mana: Zealot as outlet, attack, then Dirge with both modes for a second Biotech plus Sackville to drain about 10."},
+{"case": "R012C177", "answer": {"cast": []}, "reason": "Even bargained, Torch cannot kill the 5/5 Construct; keep the Treasures and Torch and attack with the Dragons."},
+{"case": "R012C178", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 107, "target": "opponent"}, {"id": 84, "target": "opponent"}]}, "reason": "One blocker and no open mana: at least 3 damage gets through at 4 life, and cracking a Clue drains 3 more for lethal."},
+{"case": "R012C179", "answer": {"cast": []}, "reason": "Torch cannot kill an 8/8 Construct; hold it."},
+{"case": "R012C180", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 107, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "The opponent has no creatures; attack with everything and grow an attacker with Pursuit."},
+{"case": "R012C181", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Use the four lands for two 3/2s on an empty board, attack with Freebooter, and save the Treasure for a five-mana Dirge on Smaug next turn."},
+{"case": "R012C182", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Dirge's return mode brings back Biotech and Freebooter, Sackville sacrifices the Lander, and its Treasure pays for Pollinator: 6 drain and four chump blockers against three 8/8s."}
+]

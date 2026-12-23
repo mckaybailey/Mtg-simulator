@@ -1,0 +1,6 @@
+[
+{"case": "R012C143", "answer": {"blocks": [{"blocker": 94, "attacker": 49}]}, "reason": "The shrunken Cryomancer is worth little on board; chumping Smaug saves 4 life and puts it in the graveyard for Spider-Man to copy (or its draw-two)."},
+{"case": "R012C144", "answer": {"land": "Steam Vents", "cast": [{"card": "Ajani Unrelenting", "timing": "before", "target": null}]}, "reason": "Untapped Steam Vents gives six mana for Ajani; -3 kills all three opposing creatures and leaves a Cadet plus Ajani."},
+{"case": "R012C145", "answer": {"land": null, "cast": [{"card": "Rewrite Regrets", "timing": "before", "target": null}]}, "reason": "Regrets returns Ajani Unrelenting; +1 gives a third Cadet, haste and +1/+0, so attacking with everything deals 15 to an opponent at 13 with no untapped blockers or mana."},
+{"case": "R012C146", "answer": {"attackers": [{"id": 181, "target": "opponent"}, {"id": 186, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "The opponent has no creatures, so attacking with everything deals 9 and leaves them at 3 with little risk on the crack-back."}
+]

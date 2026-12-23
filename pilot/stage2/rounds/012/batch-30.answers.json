@@ -1,0 +1,12 @@
+[
+{"case": "R012C213", "answer": {"blocks": []}, "reason": "All attackers fly, so no legal blocks; 12 damage leaves me at 2."},
+{"case": "R012C214", "answer": {"blocks": []}, "reason": "Every attacker has flying and I have no flyers or reach."},
+{"case": "R012C215", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 79, "target": "opponent"}]}, "reason": "Opponent has no untapped blockers; Pursuit counters plus Zealot sacrifices give a huge lifelinking Smaug."},
+{"case": "R012C216", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Lethal: feed a Lander to Sackville (3), then sacrifice a Treasure or Clue (3) with Biotech out against 5 life."},
+{"case": "R012C217", "answer": {"attackers": [{"id": 56, "target": "opponent"}, {"id": 12, "target": "opponent"}]}, "reason": "Only Voice 1/3 can block and it kills nothing; after combat the second Sackville can eat the first for a card and leave a blocker."},
+{"case": "R012C218", "answer": {"attackers": []}, "reason": "Voice 1/3 blocks Sackville for free; better to keep blockers home against Voice and its Warriors."},
+{"case": "R012C219", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Use all three mana to develop the board; the Town enters tapped and Treasures are dead under Conqueror."},
+{"case": "R012C220", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Dirge returns hasty Smaug, crack a Clue with two mana for a Pursuit counter and attack, then add Freebooter as a chump blocker."},
+{"case": "R012C221", "answer": {"attackers": [{"id": 41, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Opponent has no untapped creatures and my ground creatures cannot block their flyers, so race with 4 free damage."},
+{"case": "R012C222", "answer": {"attackers": [{"id": 117, "target": "opponent"}, {"id": 106, "target": "opponent"}, {"id": 80, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "No untapped blockers: 7 damage puts them at 9 and sets up lethal next turn with Smaug's Treasure and Biotech."}
+]

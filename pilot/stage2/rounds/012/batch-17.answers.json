@@ -1,0 +1,7 @@
+[
+{"case": "R012C112", "answer": {"land": "Steam Vents", "cast": [{"card": "Consult the Star Charts", "timing": "during", "target": null}]}, "reason": "Attack the empty board with the 2/2 Monk, Consult mid-combat for a prowess point and dig for a finisher or an answer to the Dragon; Vents enters untapped."},
+{"case": "R012C113", "answer": {"action": "pass"}, "reason": "They have four untapped mana and can pay {3}; keep No More Lies for a real threat, sweeper handles the Pollinator."},
+{"case": "R012C114", "answer": {"cast": [{"card": "Jeskai Revelation", "target": "#117"}]}, "reason": "At 4 life the two Specialists are lethal: bounce #117, deal 4 to #116, gain 4, and untap with another Revelation."},
+{"case": "R012C115", "answer": {"cast": [{"card": "Jeskai Revelation", "target": "#104"}]}, "reason": "Mana is free at end step with two more Revelations in hand: bounce Freebooter (no Treasure), 4 damage to face, draw two and make Monks."},
+{"case": "R012C116", "answer": {"land": "Blood Crypt", "cast": [{"card": "Deadly Cover-Up", "timing": "before", "target": null}]}, "reason": "Untapped Crypt gives BB: sweep both creatures, collect evidence (keeping Inevitable Defeat) to strip Lively Dirge, and hold No More Lies with the remaining mana."}
+]

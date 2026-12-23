@@ -1,0 +1,8 @@
+[
+{"case": "R012C418", "answer": {"attackers": [{"id": 25, "target": "opponent"}, {"id": 27, "target": "opponent"}]}, "reason": "Miners cannot block, opponent is at 4 with no mana and must block both; trades favour recursive Miners and Corpses."},
+{"case": "R012C419", "answer": {"blocks": [{"blocker": 91, "attacker": 32}]}, "reason": "The 1/2 kills the 1/1 and survives; opponent has no mana for tricks, and it removes sacrifice fodder."},
+{"case": "R012C420", "answer": {"attackers": [{"id": 246, "target": "opponent"}]}, "reason": "7 power against 9 life with the opponent tapped out forces a chump or a double block that costs both creatures."},
+{"case": "R012C421", "answer": {"attackers": [{"id": 90, "target": "opponent"}, {"id": 101, "target": "opponent"}]}, "reason": "Only the Dragon can block: it must block the lethal Miner, so Vinelasher connects, and Miner can come back."},
+{"case": "R012C422", "answer": {"attackers": [{"id": 122, "target": "opponent"}]}, "reason": "Menace and the opponent has a single potential blocker, so the damage is free."},
+{"case": "R012C423", "answer": {"land": null, "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}, {"card": "Dissection Practice", "timing": "during", "target": "#119"}]}, "reason": "Race Smaug: attack with both Prowlers, add Miner to the clock, and use Practice in combat to beat a Specialist block and drain 1."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R012C263", "answer": {"attackers": []}, "reason": "Freebooter would run into an untapped 4/3 Enduring Curiosity; keep it as a chump-blocker and sacrifice fodder."},
+{"case": "R012C264", "answer": {"blocks": []}, "reason": "Both attackers fly and I have no flyer or reach, so no legal useful block; take 3."},
+{"case": "R012C265", "answer": {"attackers": []}, "reason": "A 1/2 Pollinator attacking into an untapped 3/2 Wasp just dies; keep it."},
+{"case": "R012C266", "answer": {"attackers": [{"id": 134, "target": 50}, {"id": 104, "target": 50}, {"id": 77, "target": 50}]}, "reason": "Two Pursuit triggers with X=2 or more and only one possible blocker: spreading counters kills Kaito whatever Curiosity blocks."},
+{"case": "R012C267", "answer": {"blocks": [{"blocker": 30, "attacker": 98}]}, "reason": "Freebooter trades with the 2/1 Drowner and leaves a Treasure behind."},
+{"case": "R012C268", "answer": {"attackers": [{"id": 56, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "Both opposing creatures are tapped, so 7 damage is unblocked plus 2 from Smaug's trigger; second Zealot can follow as a blocker."},
+{"case": "R012C269", "answer": {"attackers": [{"id": 79, "target": 52}, {"id": 76, "target": 52}]}, "reason": "Lands and Treasures pay for Biotech, so the mana creatures can chip Kaito; only one Siren can block and an Elves-Siren trade is fine."},
+{"case": "R012C270", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 59, "target": "opponent"}]}, "reason": "The only blocker is a 1/1 Beavers; Freebooter is happy to trade and Zealot pushes 3 damage."},
+{"case": "R012C271", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "after", "target": null}]}, "reason": "No land and no red source: Pursuit gives a Clue every turn to find lands and dodges creature removal; attack with Sackville first as their Beavers is tapped."},
+{"case": "R012C272", "answer": {"attackers": [{"id": 31, "target": "opponent"}]}, "reason": "Trading Freebooter with Siren gives a Treasure worth 2-3 damage with Biotech, and unblocked it is 1 damage on a 10-life opponent."}
+]

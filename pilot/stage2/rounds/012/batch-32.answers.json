@@ -1,0 +1,12 @@
+[
+{"case": "R012C233", "answer": {"blocks": [{"blocker": 49, "attacker": 133}]}, "reason": "Trade Smaug for the 6/3 Mauler and stay at 11; Dwalin's first strike would kill Smaug for nothing and no block leaves me at 5."},
+{"case": "R012C234", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#135"}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Torch plus ward {1} kills the double-striking Mauler, and Pollinator mana still allows Biotech for a blocker, a Lander and the drain engine; no attack."},
+{"case": "R012C235", "answer": {"attackers": []}, "reason": "At 5 life against 27 I need every blocker for the Mauler, Thorin and a possible hasty third attacker."},
+{"case": "R012C236", "answer": {"blocks": [{"blocker": 104, "attacker": 47}]}, "reason": "Chumping the non-trampling Company saves 2 damage (life 6) and turns Freebooter into a Treasure I need on three lands."},
+{"case": "R012C237", "answer": {"blocks": []}, "reason": "At 16 life I can take 4; Freebooter is worth more as fodder for next turn's Dirge and as a blocker that trades with the 5/1 Mauler."},
+{"case": "R012C238", "answer": {"attackers": []}, "reason": "1/3 Biotechs attack poorly into two untapped creatures and are my engines and blockers."},
+{"case": "R012C239", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Lethal: sac Freebooter to Zealot, use the Treasure for a both-modes Dirge (tutor Biotech, return Biotech and Freebooter), then sac Lander, Freebooter's Treasure and Pollinator for 9 in total."},
+{"case": "R012C240", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug hits freely in the air with a Pursuit counter; Freebooter stays home to avoid the lifelink block and to chump."},
+{"case": "R012C241", "answer": {"blocks": [{"blocker": 77, "attacker": 32}, {"blocker": 87, "attacker": 32}]}, "reason": "Double strike and trample threaten 16, so a double block absorbs the most damage and is the only chance to survive."},
+{"case": "R012C242", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Develop on their empty board: Sackville sacrifices a Pollinator to draw toward a land and make a Treasure, setting up a both-modes Dirge next turn."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R012C065", "answer": {"attackers": []}, "reason": "The 1/1 would just die to the untapped 2/2 Sackville-Bagginses; keep it as a chump blocker."},
+{"case": "R012C066", "answer": {"land": "Swamp", "cast": [{"card": "Doomsday Excruciator", "timing": "before", "target": null}]}, "reason": "Sixth black source hard-casts Excruciator onto a near-empty board: a 6/6 flying clock and the library exile; Duress follows next turn."},
+{"case": "R012C067", "answer": {"land": "Restless Reef", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}]}, "reason": "Only three mana this turn, so strip their last card and set up Spider-Man mana for next turn."},
+{"case": "R012C068", "answer": {"attackers": []}, "reason": "Three untapped blockers can gang-block and kill Spider-Man; hold the ground until the sixth land for Excruciator."},
+{"case": "R012C069", "answer": {"land": "Swamp", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}, {"card": "Ancestral Recall", "timing": "before", "target": "me"}]}, "reason": "A 5/5 flying ward blocker stops Smaug, and the prepared Recall digs three cards for Requiting Hex with the last mana."},
+{"case": "R012C070", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Deadly Cover-Up", "timing": "before", "target": null}]}, "reason": "At 1 life any Treasure sacrifice with Sackville-Bagginses out kills me, so it must be swept now."},
+{"case": "R012C071", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 162, "target": "opponent"}]}, "reason": "Their only creature is a 1/1 Elf; press damage while Spider-Man stays home to block, and an Illusion-for-Elves trade is fine."},
+{"case": "R012C072", "answer": {"attackers": [{"id": 83, "target": "opponent"}]}, "reason": "Reef is already animated, and only a 1/1 Elf can block the 4/4 deathtouch; take the damage and mill."},
+{"case": "R012C073", "answer": {"land": "Swamp", "cast": [{"card": "Emeritus of Ideation", "timing": "after", "target": null}]}, "reason": "Two Pursuits drain them to 5, so a warded 5/5 flier is lethal next turn; attack with Restless Reef first if it is animated."},
+{"case": "R012C074", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}, {"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Uses all four mana: strip a card, then draw three discarding Excruciator to set up Spider-Man next turn."}
+]

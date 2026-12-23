@@ -1,0 +1,5 @@
+[{"case": "R012C403", "answer": {"blocks": [{"blocker": 87, "attacker": 6}, {"blocker": 105, "attacker": 14}]}, "reason": "Trade Sackville (another in hand, Dirge can return it) for Gecko, and chump with Freebooter for a Treasure I need on two lands; take only 3."},
+{"case": "R012C404", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug is evasive with no flyers opposite and the opponent is hellbent; racing with growing Treasure damage beats holding it back as a blocker."},
+{"case": "R012C405", "answer": {"attackers": []}, "reason": "A 1/3 Biotech attacking into two untapped blockers gains nothing and risks my engine piece."},
+{"case": "R012C406", "answer": {"attackers": [{"id": 59, "target": "opponent"}]}, "reason": "With both Pursuit triggers on the stack, sacrifice both Clues, Freebooter and its Treasure to Zealot: it becomes an 11/10 lifelinker and Sackville drains 3, while their lone Swamp offers no instant."},
+{"case": "R012C407", "answer": {"blocks": [{"blocker": 44, "attacker": 82}]}, "reason": "Biotech walls Gecko and survives; keep Pollinator out of combat since Hired Claw can pump, and life is healthy at 17."}]

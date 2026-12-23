@@ -1,0 +1,8 @@
+[
+{"case": "R012C127", "answer": {"blocks": []}, "reason": "The Dragon has flying and none of my creatures has flying or reach, so no block is legal."},
+{"case": "R012C128", "answer": {"land": "Restless Cottage", "cast": [{"card": "Virtue of Persistence", "timing": "before", "target": "#84"}, {"card": "Deadly Cover-Up", "timing": "before", "target": null}]}, "reason": "Locthwain Scorn (adventure side) on Sackville-Bagginses takes me to 3 life, then Cover-Up with evidence clears the board and can exile Smaug; uses all 7 mana."},
+{"case": "R012C129", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Emeritus of Abundance", "timing": "before", "target": null}, {"card": "Mosswood Dreadknight", "timing": "before", "target": null}]}, "reason": "Develop two bodies and leave mana for the prepared Regrowth to return Deadly Cover-Up for the Dragon; Duress is dead against an empty hand."},
+{"case": "R012C130", "answer": {"attackers": [{"id": 41, "target": "opponent"}, {"id": 39, "target": "opponent"}]}, "reason": "Vigilant 3/4s attack freely and still defend; only a double block kills one and that costs them a Zealot, while the Scientists stay home."},
+{"case": "R012C131", "answer": {"land": null, "cast": [{"card": "Vraska, the Cutting Glare", "timing": "before", "target": null}]}, "reason": "Only one three-drop is affordable; a 4/4 deathtouch is the best blocker and threatens lethal next turn after their two Pursuits drain them to 4."},
+{"case": "R012C132", "answer": {"cast": []}, "reason": "Next turn Forest makes six lands and Vraska's trigger (or Dellian's -3) kills Biotech Specialist, so save Triumph and its extra cost for a real threat."}
+]

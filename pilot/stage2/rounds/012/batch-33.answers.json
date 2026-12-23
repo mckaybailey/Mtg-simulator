@@ -1,0 +1,12 @@
+[
+{"case": "R012C243", "answer": {"attackers": []}, "reason": "At 4 life facing a double-striking trampler, Sackville is needed as a blocker and would only run into Dáin's Company"},
+{"case": "R012C244", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug hits for 4 in the air with no flying blocker; Freebooter stays home as a chump-blocker"},
+{"case": "R012C245", "answer": {"cast": []}, "reason": "Torch cannot kill a 6/6 Excruciator; hold it for a better target"},
+{"case": "R012C246", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Uses all three mana; the Clue feeds Zealot, the Sackville drain and Pursuit counters, and Freebooter adds fodder"},
+{"case": "R012C247", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Pursuit makes a Clue and pumps the attack into an empty board; then the fresh Sackville replaces the shrunken one and turns fodder into a card and a Treasure"},
+{"case": "R012C248", "answer": {"attackers": [{"id": 10, "target": "opponent"}, {"id": 59, "target": "opponent"}, {"id": 31, "target": "opponent"}, {"id": 58, "target": "opponent"}]}, "reason": "10 power plus a Pursuit counter is lethal against 9 life and no blockers"},
+{"case": "R012C249", "answer": {"attackers": [{"id": 56, "target": "opponent"}]}, "reason": "Zealot grows with Pursuit and must be blocked, while sacrificing a Treasure deals the last 3; Biotech stays safe"},
+{"case": "R012C250", "answer": {"cast": []}, "reason": "Torch does not kill a 4/4 Spider-Man; hold it"},
+{"case": "R012C251", "answer": {"land": "Starting Town", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Develops the Saga and Pollinator, leaving a land plus the Treasure to crack the Clue"},
+{"case": "R012C252", "answer": {"attackers": [{"id": 105, "target": "opponent"}]}, "reason": "Pursuit makes Freebooter at least 2/2, so it deals damage or trades with Cryomancer and leaves a Treasure; Dirge can return blockers afterwards"}
+]

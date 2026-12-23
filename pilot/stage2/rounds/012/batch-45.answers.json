@@ -1,0 +1,12 @@
+[
+{"case": "R012C363", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "after", "target": null}, {"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Gollum on odd would drain me dead if I cast a one-drop now; attack with Smaug, shoot Gollum with the Treasure trigger, then deploy blockers after combat."},
+{"case": "R012C364", "answer": {"cast": []}, "reason": "With two lands and no land in hand, keep the Treasure so next turn is Biotech first, then Hex off the Treasure for a 3-point drain."},
+{"case": "R012C365", "answer": {"blocks": [{"blocker": 118, "attacker": 28}]}, "reason": "Biotech survives blocking the unequipped 2/2 and saves the most life without losing the engine."},
+{"case": "R012C366", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "No flyers to block; Zealot can sacrifice both Clues so the two Pursuits make Smaug a 10/9 lifelinker, which swings the race."},
+{"case": "R012C367", "answer": {"land": "Stomping Ground", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Play the land untapped (pay 2) to get a body on an empty board; it blocks an equipped Miner or feeds Stir Up Trouble next turn."},
+{"case": "R012C368", "answer": {"blocks": []}, "reason": "Deathtouch would kill a Pollinator I need for mana, a double block does not kill it, and 2 damage is affordable at 14 life."},
+{"case": "R012C369", "answer": {"blocks": [{"blocker": 106, "attacker": 164}, {"blocker": 107, "attacker": 167}]}, "reason": "Chump two Treefolk with Freebooters for Treasures, go to 5, and keep Smaug for a Misty Mountains Dragon and Pursuit lifelink turn; killing the Forest would only trigger landfall."},
+{"case": "R012C370", "answer": {"blocks": [{"blocker": 107, "attacker": 7}]}, "reason": "Freebooter chump saves 5 life and leaves a Treasure, giving four mana next turn without a land."},
+{"case": "R012C371", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Lethal: Smaug trigger 2 + 4 flying unblocked + two Treasures sacrificed for 3 each (cast Pursuit after combat) = 12; keep both engines safe at home."},
+{"case": "R012C372", "answer": {"land": "Stomping Ground", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Land tapped, second Saga off lands and keep the Treasures: next turn both Sagas can become 6/6 Dragons and Dirge for Biotech turns the tokens into damage; stay home to block."}
+]

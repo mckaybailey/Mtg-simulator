@@ -1,0 +1,12 @@
+[
+{"case": "R012C133", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "after", "target": null}, {"card": "Seasoned Cryomancer", "timing": "after", "target": null}]}, "reason": "Attack with everything first: 7 power into an empty board at 5 life; if they survive, rebuild after combat with all 7 mana."},
+{"case": "R012C134", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Theorist -2 bounces the lone blocker Biotech Specialist, then attack with Emeritus and Deceit to put them near dead."},
+{"case": "R012C135", "answer": {"land": "Steam Vents", "cast": [{"card": "Deceit", "timing": "before", "target": "#49"}]}, "reason": "Untapped Steam Vents allows UUBB Deceit: bounce Smaug and strip their best card, then attack with Overlord."},
+{"case": "R012C136", "answer": {"attackers": [{"id": 168, "target": "opponent"}, {"id": 175, "target": "opponent"}, {"id": 185, "target": "opponent"}, {"id": 195, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "18 damage against 13 life with no untapped blockers and no open mana is lethal."},
+{"case": "R012C137", "answer": {"blocks": [{"blocker": 94, "attacker": 43}]}, "reason": "Cryomancer blocks the 1/3 safely since the opponent has no mana; Smaug flies and cannot be blocked."},
+{"case": "R012C138", "answer": {"land": "Blood Crypt", "cast": [{"card": "Rewrite Regrets", "timing": "before", "target": null}]}, "reason": "Crypt must enter tapped at 1 life; Regrets returns Superior Spider-Man copying Ashling for a 4/4 blocker and a loot that bins Ajani for the second Regrets."},
+{"case": "R012C139", "answer": {"attackers": [{"id": 108, "target": "opponent"}, {"id": 192, "target": "opponent"}]}, "reason": "No blockers and no cards in hand: either attacker alone is lethal at 3 life."},
+{"case": "R012C140", "answer": {"attackers": [{"id": 131, "target": "opponent"}, {"id": 130, "target": "opponent"}]}, "reason": "All their creatures are tapped, so 8 free damage; two are stunned and 14 life survives Smaug's swing back."},
+{"case": "R012C141", "answer": {"attackers": []}, "reason": "One damage is not worth tapping Ashling, who is a key engine and a good blocker against the 1/1 and 2/2."},
+{"case": "R012C142", "answer": {"attackers": [{"id": 56, "target": "opponent"}, {"id": 183, "target": "opponent"}]}, "reason": "Their hand is known and holds no trick; only Elves can block, trading it for a token is fine, and Deceit stays home."}
+]

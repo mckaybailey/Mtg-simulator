@@ -1,0 +1,7 @@
+[
+{"case": "R012C157", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 93, "target": "opponent"}]}, "reason": "Slickshot's 2 flying damage is lethal and they have no flier or hand; Otter adds pressure."},
+{"case": "R012C158", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Flow State", "timing": "before", "target": null}, {"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Canal enters untapped, Flow State takes two cards with an instant and a sorcery in the graveyard, and both spells pump the Battlemages to 3/3 for an attack past a lone 1/1."},
+{"case": "R012C159", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "Opponent has no hand and only tiny Pollinators that cannot kill an attacker or punish us on the swing back."},
+{"case": "R012C160", "answer": {"attackers": [{"id": 9, "target": "opponent"}]}, "reason": "Free evasive damage; Freebooter cannot block a flier and Unsummon can pump or save Slickshot."},
+{"case": "R012C161", "answer": {"attackers": [{"id": 10, "target": "opponent"}, {"id": 8, "target": "opponent"}]}, "reason": "Opponent is tapped out with no untapped or flying blockers, so 6 damage is free."}
+]

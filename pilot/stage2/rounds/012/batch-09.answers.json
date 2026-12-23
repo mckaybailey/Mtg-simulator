@@ -1,0 +1,5 @@
+[
+{"case": "R012C062", "answer": {"blocks": [{"blocker": 160, "attacker": 11}]}, "reason": "7 damage is lethal at 6 life and Smaug flies; blocking The Sackville-Bagginses is the only block that leaves me alive (at 1), and it kills them."},
+{"case": "R012C063", "answer": {"land": null, "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": null}]}, "reason": "Thorin takes Collar and kills a Gene Pollinator with lifelink, draws off Kíli and turns on storied; spare Thorins can answer the coming Dragon."},
+{"case": "R012C064", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Chainsaw", "timing": "before", "target": "#124"}, {"card": "Dwalin, Weaponmaster", "timing": "before", "target": null}, {"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Chainsaw kills Smaug, Dwalin then hones both Equipment, free equips go to Thorin and a hasty Mauler, and I attack into a fully tapped board."}
+]

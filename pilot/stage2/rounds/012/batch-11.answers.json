@@ -1,0 +1,5 @@
+[
+{"case": "R012C075", "answer": {"attackers": [{"id": 120, "target": "opponent"}]}, "reason": "Opponent is tapped out, a gang block costs them creatures, a spare Spider-Man is in hand, and Emeritus stays home to block."},
+{"case": "R012C076", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "No land in hand: dig two cards for the fifth land for Deadly Cover-Up, stun their creatures with nonland discards and leave a blocker."},
+{"case": "R012C077", "answer": {"land": "Restless Reef", "cast": [{"card": "Uldaros Theorix", "timing": "before", "target": null}]}, "reason": "Uldaros gives a 5/5 flying blocker for Smaug plus free Spider-Man and Requiting Hex on the Bagginses, stabilizing and threatening lethal next turn."}
+]

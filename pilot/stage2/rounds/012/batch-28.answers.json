@@ -1,0 +1,12 @@
+[
+{"case": "R012C193", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Use all three mana to rebuild pressure on a 7-life opponent, keeping the second Zealot, Dirge and Smaug back against a sweeper."},
+{"case": "R012C194", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Smaug lacks a second red source; opponent is tapped out, so Dirge's return mode safely brings back Pollinator and Freebooter, setting up Smaug next turn."},
+{"case": "R012C195", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Opponent has one mana up, so Zealot resolves; attack with the Freebooters into the empty board."},
+{"case": "R012C196", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Tomb untapped is the only green source; Biotech resolves with the opponent nearly tapped out, and the other two mana crack the Lander for 2 damage and a land."},
+{"case": "R012C197", "answer": {"land": null, "cast": []}, "reason": "No targets for Hex or Torch; spend mana on Maps and the Clue to find threats and grow Pollinator."},
+{"case": "R012C198", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Opponent has only one mana up; Biotech resolves, then four mana cracks two Clues for 4 damage, two cards and Pursuit counters."},
+{"case": "R012C199", "answer": {"attackers": []}, "reason": "Untapped 5/7 Riddler eats any attacker; Sackville and Pollinator are worth more as engine pieces."},
+{"case": "R012C200", "answer": {"attackers": [{"id": 29, "target": "opponent"}, {"id": 2, "target": "opponent"}]}, "reason": "Opponent is tapped out with no untapped blockers, so the damage is free, and neither creature could block the flier anyway."},
+{"case": "R012C201", "answer": {"attackers": [{"id": 104, "target": "opponent"}]}, "reason": "Pursuit makes Freebooter at least 2/2, so a Scholar block is a trade that leaves me a Treasure; it cannot block their fliers anyway."},
+{"case": "R012C202", "answer": {"attackers": [{"id": 59, "target": "opponent"}, {"id": 32, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "Only one 2/2 blocker, their creatures fly so staying home blocks nothing, and Pursuit plus Zealot sacrifices punish any block."}
+]

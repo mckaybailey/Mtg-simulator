@@ -1,0 +1,12 @@
+[
+{"case": "R012C078", "answer": {"land": "Island", "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}, {"card": "Dream Beavers", "timing": "before", "target": null}, {"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: drain 2, use the fourth mana on the Map, attack with the flying Siren, then Kaito's 0 to draw; the flyers protect Kaito and set up Curiosity."},
+{"case": "R012C079", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 98, "target": "opponent"}]}, "reason": "Opponent has no creatures; Drowner has vigilance, so attacking costs nothing."},
+{"case": "R012C080", "answer": {"cast": []}, "reason": "Greedy Freebooter is not worth Bitter Triumph and its extra cost; save it for a real threat."},
+{"case": "R012C081", "answer": {"attackers": [{"id": 106, "target": "opponent"}, {"id": 79, "target": "opponent"}]}, "reason": "Empty opposing board: 7 damage leaves them at 2 and Curiosity draws two cards."},
+{"case": "R012C082", "answer": {"land": null, "cast": []}, "reason": "Attack with both flyers and hold Tidebinder for the first Biotech Specialist trigger, since the Clue sacrifices would otherwise burn me out next turn."},
+{"case": "R012C083", "answer": {"land": null, "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}]}, "reason": "Beavers off Shipwreck Marsh drains and sets up ninjutsu Kaito next turn, leaving Island and Sanctuary for a flash Drowner on their turn; Yuriko stays home."},
+{"case": "R012C084", "answer": {"land": "Hidden Lair", "cast": []}, "reason": "Spend the mana animating Restless Reef: Reef 4 plus flying Siren 1 is exactly lethal at 5 life with all their creatures tapped."},
+{"case": "R012C085", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "They are tapped out so it is a hard counter, it stops a card-and-Treasure engine, and I have a second Nay and mana for Drowner."},
+{"case": "R012C086", "answer": {"attackers": [{"id": 51, "target": "opponent"}, {"id": 60, "target": "opponent"}, {"id": 34, "target": "opponent"}]}, "reason": "No blockers and no open mana: 6 damage and three cards from Curiosity."},
+{"case": "R012C087", "answer": {"attackers": [{"id": 130, "target": "opponent"}]}, "reason": "They have no flyers, so Wasp deals 2 free damage and is a poor blocker anyway."}
+]

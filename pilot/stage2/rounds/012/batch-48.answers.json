@@ -1,0 +1,12 @@
+[
+{"case": "R012C393", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 84, "target": "opponent"}]}, "reason": "Smaug's 6 flying damage is lethal against 6 life with no flying blocker; Sackville adds pressure and Clue/Treasure drains back it up if Smaug is removed."},
+{"case": "R012C394", "answer": {"blocks": [{"blocker": 78, "attacker": 24}]}, "reason": "Pollinator blocks the 1/2 Sanctifier safely with the opponent tapped out and saves a life; the Bat flies."},
+{"case": "R012C395", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Start the Treasure engine with Biotech out and hold Torch with a Treasure to bargain for Haliya or Starscape Cleric."},
+{"case": "R012C396", "answer": {"blocks": [{"blocker": 9, "attacker": 111}, {"blocker": 43, "attacker": 159}]}, "reason": "Chump Amalia with the legendary Sackville since a second copy is in hand, and Biotech kills the Bat token for free."},
+{"case": "R012C397", "answer": {"attackers": []}, "reason": "One damage is not worth tapping the key engine and best blocker against three Lizards."},
+{"case": "R012C398", "answer": {"attackers": []}, "reason": "At 7 life facing three Vinelashers and burn, both Zealots are needed as blockers."},
+{"case": "R012C399", "answer": {"attackers": [{"id": 117, "target": "opponent"}]}, "reason": "Pursuit puts a counter on Biotech for the sacrificed Clue, making it 2/4, which beats a Gecko block with no trick available to them."},
+{"case": "R012C400", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Smaug's trigger can kill Master of Barbs, the only blocker, so both attackers connect while I am at a healthy 22 life."},
+{"case": "R012C401", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Lethal: untapped Tomb, Sackville sacrifices Pollinator (2), both Treasures crack the Clue (9), then Biotech attacks as a 5/7 with four Pursuit counters into a tapped board."},
+{"case": "R012C402", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Freebooter happily trades with the 2/1 Mentor and leaves a Treasure, otherwise it deals a free damage; the opponent is tapped out."}
+]

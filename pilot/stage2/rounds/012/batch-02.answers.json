@@ -1,0 +1,6 @@
+[
+{"case": "R012C011", "answer": {"land": null, "cast": [{"card": "Repurposing Bay", "timing": "before", "target": null}, {"card": "Candy Trail", "timing": "before", "target": null}]}, "reason": "Bay makes a third Construct; Net taps a blocker, then the last 2 mana has Bay sacrifice Net for The Fire Crystal (fourth Construct, haste): four 12/12s into two blockers is lethal, so attack with everything."},
+{"case": "R012C012", "answer": {"land": null, "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage clears both blockers and the Treasures, then its Synthesizer trigger makes a new Construct; Bay then sacrifices the other Bay for The Fire Crystal, giving two hasty 8/8s for lethal against 9 life."},
+{"case": "R012C013", "answer": {"attackers": [{"id": 187, "target": "opponent"}, {"id": 197, "target": "opponent"}]}, "reason": "The opponent has no creatures and no hand at 9 life; 24 damage is lethal."},
+{"case": "R012C014", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Braided Net", "timing": "before", "target": null}]}, "reason": "Fountain untapped; Net makes a Construct and taps a blocker, then Bay (2 mana) sacrifices Net for White Auracite to exile Smaug and make another Construct, keeping the second Synthesizer for next turn."}
+]
