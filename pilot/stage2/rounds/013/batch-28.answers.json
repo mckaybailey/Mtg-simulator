@@ -1,0 +1,12 @@
+[
+{"case": "R013C213", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug hits freely in the air; Zealot would be double-blocked and is better kept home as sacrifice outlet and blocker."},
+{"case": "R013C214", "answer": {"attackers": [{"id": 131, "target": "opponent"}]}, "reason": "Only blocker is Clarion Conqueror, and trading Zealot for it is great for me; otherwise 3 free damage. Biotech stays safe."},
+{"case": "R013C215", "answer": {"land": "Starting Town", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Opponent is fully tapped so I attack with everything; two Freebooters stay back as chump blockers, no life paid to Starting Town."},
+{"case": "R013C216", "answer": {"attackers": []}, "reason": "Biotech would just die to the untapped Clarion Conqueror; nothing sacrificed this turn for Pursuit counters."},
+{"case": "R013C217", "answer": {"blocks": [{"blocker": 2, "attacker": 182}, {"blocker": 5, "attacker": 183}, {"blocker": 42, "attacker": 185}, {"blocker": 44, "attacker": 186}, {"blocker": 1, "attacker": 188}]}, "reason": "Five single blocks leave me at 2 life, which is needed to survive my own Pursuit upkeep trigger."},
+{"case": "R013C218", "answer": {"cast": []}, "reason": "Torch cannot kill a 4/5 Hellkite, and I need all three Treasures for the Saga's Dragon next turn."},
+{"case": "R013C219", "answer": {"attackers": []}, "reason": "Sarkhan 3/3 and Momo can block; risking an engine piece for 1 damage is not worth it."},
+{"case": "R013C220", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Tomb tapped to save life; four-mana Dirge (return mode) brings back Sackville and Llanowar Elves, sacrificing a Clue to draw, make a Treasure and drain despite Conqueror."},
+{"case": "R013C221", "answer": {"blocks": [{"blocker": 119, "attacker": 45}, {"blocker": 118, "attacker": 45}]}, "reason": "Double-block kills Dáin's Company with no loss; first-striking Dwalin would kill a blocker, and 4 damage is affordable at 18."},
+{"case": "R013C222", "answer": {"attackers": [{"id": 31, "target": "opponent"}]}, "reason": "Board is empty so one Freebooter gets free damage; Pollinator plus the other Freebooter stay untapped to make mana for a two-drop after combat."}
+]

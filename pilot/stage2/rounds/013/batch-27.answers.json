@@ -1,0 +1,12 @@
+[
+{"case": "R013C203", "answer": {"cast": [{"card": "Torch the Tower", "target": "#108"}]}, "reason": "Their fliers threaten 11 against my 10 life; exiling Starfield Shepherd removes 3 power without needing the bargain."},
+{"case": "R013C204", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 107, "target": "opponent"}]}, "reason": "Only a 2/2 can block; Smaug hits hard with a Treasure ping and Freebooter is happy to die into a Treasure."},
+{"case": "R013C205", "answer": {"blocks": []}, "reason": "All attackers fly so I cannot block them; 9 damage leaves me at 1."},
+{"case": "R013C206", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "I face 8 flying power, so I dig: crack the Clue with the engines out for 3 damage and a card, keeping one mana for Torch, Hex or Stir Up."},
+{"case": "R013C207", "answer": {"attackers": [{"id": 118, "target": "opponent"}]}, "reason": "Opponent is at 2 and any Treasure sacrifice wins; attacking is safe with a large Biotech that cannot block their fliers anyway."},
+{"case": "R013C208", "answer": {"attackers": []}, "reason": "A 1/3 engine piece should not attack into an untapped 4/5 Hellkite."},
+{"case": "R013C209", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Hellkite is tapped and Smaug blocks it badly, so race in the air and set up a lethal lifelink swing with Clues and Pursuit."},
+{"case": "R013C210", "answer": {"blocks": [{"blocker": 124, "attacker": 36}]}, "reason": "Nine flying damage is lethal; only Smaug can block fliers, and blocking Sarkhan stops the most damage, with Dirge able to return Smaug."},
+{"case": "R013C211", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Spare legends turn the Clue and then the Treasure into two cards, a Treasure and 2 drain; keep the old one and attack the empty board with Pursuit counters."},
+{"case": "R013C212", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Start the Saga with three lands, then use its Treasure for a chump blocker that gives the Treasure back when it dies."}
+]

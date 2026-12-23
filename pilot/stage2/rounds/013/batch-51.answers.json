@@ -1,0 +1,3 @@
+[{"case": "R013C436", "answer": {"land": null, "cast": [{"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "Attack with Vinelasher and Flamecaller: each Ingris ping is 1+1 with Flamecaller, so 4 damage on attack is exactly lethal"},
+{"case": "R013C437", "answer": {"attackers": [{"id": 3, "target": "opponent"}]}, "reason": "Menace Warlock cannot be blocked by the lone Specialist and its damage turns on Mentor; Mentor would just die to a 1/3 blocker"},
+{"case": "R013C438", "answer": {"blocks": [{"blocker": 126, "attacker": 59}]}, "reason": "Ingris 2/5 kills the 3/2 Zealot and survives, with no other creature put at risk"}]

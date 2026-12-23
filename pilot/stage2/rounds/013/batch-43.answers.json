@@ -1,0 +1,12 @@
+[
+{"case": "R013C363", "answer": {"blocks": [{"blocker": 3, "attacker": 131}]}, "reason": "The trampling Hydra is lethal through any block; chump it as the largest threat."},
+{"case": "R013C364", "answer": {"attackers": [{"id": 77, "target": "opponent"}]}, "reason": "Three sacrifices make one Pollinator a 4/5 lifelinker for +4 life, while Biotech and the other Pollinator stay back to block."},
+{"case": "R013C365", "answer": {"attackers": []}, "reason": "At 4 life with no lethal and a deathtouch blocker opposite, Zealot is needed as a blocker."},
+{"case": "R013C366", "answer": {"attackers": []}, "reason": "Explorer and Harmonizer block everything profitably; keep the engine pieces home."},
+{"case": "R013C367", "answer": {"blocks": []}, "reason": "At 20 life, taking 4 is better than losing Sackville or Pollinator without killing a 2/4."},
+{"case": "R013C368", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug deals 4 in the air plus 1 from the trigger, and Zealot sacrificing Treasure and three Pollinators adds 8 with Biotech: lethal against 11; Biotech stays safe."},
+{"case": "R013C369", "answer": {"blocks": [{"blocker": 119, "attacker": 24}]}, "reason": "Three attackers against 2 life and one blocker is lethal anyway; block the biggest."},
+{"case": "R013C370", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Pollinator tapping Sackville gives five mana for both modes: tutor Biotech Specialist, return it with Umbral Collar Zealot to assemble the full combo."},
+{"case": "R013C371", "answer": {"blocks": []}, "reason": "The Bat flies and neither creature can block it."},
+{"case": "R013C372", "answer": {"attackers": []}, "reason": "Haliya, Confidant and Aunt May block 1-power attackers easily; keep Biotech for the combo and hold blockers."}
+]

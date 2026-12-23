@@ -1,0 +1,12 @@
+[
+{"case": "R013C140", "answer": {"attackers": [{"id": 1, "target": "opponent"}, {"id": 34, "target": "opponent"}, {"id": 190, "target": "opponent"}]}, "reason": "Opponent has no creatures and 5 life; 7 power attacking is lethal, even with some removal spread."},
+{"case": "R013C141", "answer": {"attackers": [{"id": 77, "target": "opponent"}, {"id": 132, "target": "opponent"}, {"id": 107, "target": "opponent"}]}, "reason": "Empty board: 11 damage puts them to 3, and the bounced creatures cannot punish us with haste."},
+{"case": "R013C142", "answer": {"blocks": []}, "reason": "Killing Freebooter gives a Treasure, which lets the Saga's last chapter reach four Treasures and make a 6/6 Dragon; take 1."},
+{"case": "R013C143", "answer": {"attackers": [{"id": 119, "target": "opponent"}]}, "reason": "Overlord attacks into a lone 2/2 for damage plus mill and a returned Deceit or Theorist; Illusion stays as a chump blocker."},
+{"case": "R013C144", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#49"}]}, "reason": "Smaug plus a Treasure is lethal next turn; discard Ajani and a spare Ashling to stun Smaug and Biotech while digging for land, keeping Theorist for next turn."},
+{"case": "R013C145", "answer": {"blocks": []}, "reason": "Smaug has flying, so neither creature can block it."},
+{"case": "R013C146", "answer": {"land": "Blood Crypt", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "A 5/5 flier walls Smaug, and its prepared spell digs for Hex with the spare mana; then attack with Cryomancers while most blockers are tapped."},
+{"case": "R013C147", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#124"}]}, "reason": "Stun Smaug and Bagginses, dig for land and bin Ajani for Rewrite Regrets next turn; attack with Spider-Man."},
+{"case": "R013C148", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#49"}, {"card": "Deceit", "timing": "before", "target": "#42"}]}, "reason": "Stun Smaug with Cryomancer (generic from Blood Crypt), then evoke Deceit with UU to bounce Biotech Specialist and cut the Clue pings."},
+{"case": "R013C149", "answer": {"land": "Watery Grave", "cast": [{"card": "Overlord of the Balemurk", "timing": "before", "target": null}, {"card": "Ashling, Rekindled", "timing": "before", "target": null}]}, "reason": "Seven mana casts a full 5/5 Overlord returning Ajani for next turn's wipe, plus Ashling to block and loot."}
+]

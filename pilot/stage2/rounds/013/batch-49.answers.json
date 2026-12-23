@@ -1,0 +1,11 @@
+[
+{"case": "R013C417", "answer": {"attackers": [{"id": 36, "target": "opponent"}]}, "reason": "Amalia 6/6 attacks safely into small blockers and an empty hand; the enablers and Confidant would only trade badly."},
+{"case": "R013C418", "answer": {"land": "Dalkovan Encampment", "cast": [{"card": "Starscape Cleric", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Encampment enters untapped for five mana: Cleric with offspring drains 10 for lethal; otherwise Cleric then Confidant drains 8 and the attack finishes."},
+{"case": "R013C419", "answer": {"attackers": [{"id": 103, "target": "opponent"}, {"id": 96, "target": "opponent"}]}, "reason": "The opponent has no fliers, so Moseo and the lifelinking Bat hit freely; May and the Pest stay home as blockers."},
+{"case": "R013C420", "answer": {"blocks": []}, "reason": "At 19 life I take 4, keep Moseo and the Pest, give no Treasure from Freebooter, and swing back into tapped attackers."},
+{"case": "R013C421", "answer": {"attackers": [{"id": 42, "target": "opponent"}]}, "reason": "The only untapped blocker is Biotech Specialist, which dies to Haliya; Liliana stays safe and two Confidants can follow as blockers."},
+{"case": "R013C422", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Confidant triggers three life gains, turning on Haliya's draw, the surveil and Moseo; the second legendary Haliya is held as backup."},
+{"case": "R013C423", "answer": {"blocks": [{"blocker": 240, "attacker": 84}]}, "reason": "The Spirit cannot block the flying Smaug, so blocking The Sackville-Bagginses is the only way to reduce damage."},
+{"case": "R013C424", "answer": {"attackers": [{"id": 10, "target": "opponent"}, {"id": 33, "target": "opponent"}, {"id": 24, "target": "opponent"}]}, "reason": "Only Gene Pollinator can block, I have spare copies of Confidant and Liliana, and at 26 life I should pressure before the Dragon arrives."},
+{"case": "R013C425", "answer": {"attackers": [{"id": 36, "target": "opponent"}]}, "reason": "The opponent is tapped out and all blockers together deal only 5, so the 7/7 Amalia attacks safely."}
+]

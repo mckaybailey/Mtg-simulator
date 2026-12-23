@@ -1,0 +1,12 @@
+[
+{"case": "R013C343", "answer": {"blocks": []}, "reason": "Both attackers have menace, so a lone Pollinator cannot block; 15 life absorbs 9."},
+{"case": "R013C344", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech alongside Sackville sets up the combo and the Lander gives fodder and ramp; hold Dirge for both modes."},
+{"case": "R013C345", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "No land drop, so Biotech's Lander fixes mana while the 1/3 body blocks and completes the combo with Sackville."},
+{"case": "R013C346", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Sac Freebooter to Sackville, then chain Treasures (3 damage each) through the second Sackville: about 9 damage, two cards and chump blockers."},
+{"case": "R013C347", "answer": {"blocks": []}, "reason": "Prowler's pump beats even a double block; at 11 life take the hit and keep the Pollinators as mana and fodder."},
+{"case": "R013C348", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 12, "target": "opponent"}]}, "reason": "Unblocked, or with Freebooter blocked, post-combat Biotech plus Clue and Treasure sacrifices is lethal; otherwise the blocker trades."},
+{"case": "R013C349", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#50"}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Plenty of mana: remove a menace Relic carrier while they are tapped out and deploy a body."},
+{"case": "R013C350", "answer": {"blocks": [{"blocker": 133, "attacker": 25}, {"blocker": 117, "attacker": 27}]}, "reason": "At 4 life block both; Zealot trades with a Miner and Dirge can return the creatures later."},
+{"case": "R013C351", "answer": {"blocks": [{"blocker": 133, "attacker": 246}]}, "reason": "Zealot's 3 power trades with the 7/3 token, another Zealot is in hand, and Sackville is kept."},
+{"case": "R013C352", "answer": {"blocks": [{"blocker": 192, "attacker": 101}]}, "reason": "The 6/6 Dragon kills the equipped Miner and survives; only 1 damage gets through."}
+]

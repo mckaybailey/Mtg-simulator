@@ -1,0 +1,8 @@
+[
+{"case": "R013C026", "answer": {"action": "pass"}, "reason": "A 1/1 is not worth one of two Countersculpts; save them for Smaug, Pursuit or Dirge and keep mana for Machinations."},
+{"case": "R013C027", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles Zealot and all three Maps, wiping their board while they are empty-handed; Theorist follows next turn on a clear board."},
+{"case": "R013C028", "answer": {"land": null, "cast": []}, "reason": "Hold five mana for Countersculpt plus Machinations on their turn (second Theorist activation), or a kicked Consult if nothing needs countering."},
+{"case": "R013C029", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are tapped out so No More Lies is a hard counter now, and Specialist would add a Lander and a steady damage source against my Jaces."},
+{"case": "R013C030", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have no mana to pay, I hold three copies, and it stops the card, Treasure and drain engine."},
+{"case": "R013C031", "answer": {"land": null, "cast": []}, "reason": "Attack with Illusions, +1 Theorist to 6, and hold mana for a counter or Machinations on their turn to fire the ultimate and win next turn."}
+]

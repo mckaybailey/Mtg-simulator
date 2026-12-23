@@ -1,0 +1,12 @@
+[
+{"case": "R013C283", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug flies over a board with no fliers for 4; Freebooter stays home to chump Vraska."},
+{"case": "R013C284", "answer": {"blocks": []}, "reason": "Killing a 1/1 Shaper just draws them a card; take 1 and keep both creatures to attack Dellian Fel next turn."},
+{"case": "R013C285", "answer": {"attackers": []}, "reason": "Biotech would die to Vraska or Emeritus, and it is the key combo piece alongside Sackville."},
+{"case": "R013C286", "answer": {"blocks": [{"blocker": 31, "attacker": 89}, {"blocker": 44, "attacker": 132}]}, "reason": "Freebooter chumps Vraska for a Treasure and Biotech safely walls a 2/2, setting up a big Clue drain next turn."},
+{"case": "R013C287", "answer": {"blocks": [{"blocker": 31, "attacker": 89}]}, "reason": "Freebooter chump saves 4 life and leaves a Treasure for Sackville drain; Pursuits keep costing life."},
+{"case": "R013C288", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "The opponent has no untapped creature, so 1 damage is free; the 0/2 stays home."},
+{"case": "R013C289", "answer": {"blocks": [{"blocker": 132, "attacker": 39}, {"blocker": 134, "attacker": 39}, {"blocker": 77, "attacker": 39}]}, "reason": "Triple block kills an Emeritus even through one removal spell, losing about one creature; 3 damage from the other is affordable."},
+{"case": "R013C290", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug in the air is lethal at 4 life; Pollinators stay back as chump blockers in case he is removed."},
+{"case": "R013C291", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug's attack trigger with a Treasure deals the last point, and he flies as well; the others stay safe."},
+{"case": "R013C292", "answer": {"attackers": [{"id": 84, "target": "opponent"}]}, "reason": "Opponent is at 1: attack with the 10/10 and sacrifice a Clue for the lethal drain if it is blocked."}
+]

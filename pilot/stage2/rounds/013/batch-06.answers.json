@@ -1,0 +1,5 @@
+[
+{"case": "R013C042", "answer": {"attackers": [{"id": 79, "target": "opponent"}]}, "reason": "No opposing fliers, so Sage hits freely for a 4-point lifelink swing while Riddler stays home as a blocker."},
+{"case": "R013C043", "answer": {"attackers": [{"id": 47, "target": "opponent"}, {"id": 161, "target": "opponent"}, {"id": 5, "target": "opponent"}]}, "reason": "Opponent has no fliers; 6 evasive damage takes them to 2 and gains 4, setting up lethal next turn with little counterattack to fear."},
+{"case": "R013C044", "answer": {"attackers": []}, "reason": "Untapped Smaug 4/3 flier would block and kill Sage, and I have no trick; 2 damage is not lethal, so keep Sage home."}
+]

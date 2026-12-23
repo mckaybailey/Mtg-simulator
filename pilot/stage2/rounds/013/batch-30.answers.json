@@ -1,0 +1,12 @@
+[
+{"case": "R013C233", "answer": {"cast": []}, "reason": "Torch cannot kill a 6/6 Excruciator; keep it and the Treasures."},
+{"case": "R013C234", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Pay with Treasures while Sackville is out to drain; Dirge with both modes returns Biotech and Zealot for lethal, and the Dragon attacks for lethal as well."},
+{"case": "R013C235", "answer": {"attackers": []}, "reason": "The untapped 4/4 eats any attacker; keep the engine and Pollinator as fodder for Sackville after combat."},
+{"case": "R013C236", "answer": {"cast": []}, "reason": "Torch cannot kill Emeritus (5/5, ward 2); Smaug plus Zealot threaten lethal next turn past one blocker."},
+{"case": "R013C237", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit makes a Clue to crack for a card and a counter on an attacking Freebooter; Torch does not kill the 4/4, so hold it."},
+{"case": "R013C238", "answer": {"attackers": [{"id": 104, "target": 4}]}, "reason": "Pursuit makes Freebooter 3/3; it kills Jace unless blocked, and leaves a Treasure if it dies."},
+{"case": "R013C239", "answer": {"blocks": []}, "reason": "Stuck on three lands, I need Elves' mana for a both-modes Dirge; 6 damage leaves me at 8."},
+{"case": "R013C240", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Empty opposing board: Sackville eats a token for a card, a Treasure and a drain, Zealot adds an outlet, then attack with Elves boosted by Pursuit."},
+{"case": "R013C241", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Umbral Collar Zealot", "timing": "after", "target": null}, {"card": "Gene Pollinator", "timing": "after", "target": null}]}, "reason": "Attack with Smaug and Freebooter first, keeping both Treasures for Smaug's trigger, then deploy with land mana."},
+{"case": "R013C242", "answer": {"blocks": [{"blocker": 59, "attacker": 120}, {"blocker": 31, "attacker": 120}]}, "reason": "Opponent is tapped out; Zealot plus Freebooter deal exactly 4 to kill Spider-Man, Freebooter leaves a Treasure and Sackville stays safe."}
+]

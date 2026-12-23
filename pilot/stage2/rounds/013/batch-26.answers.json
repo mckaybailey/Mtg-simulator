@@ -1,0 +1,12 @@
+[
+{"case": "R013C193", "answer": {"land": "Swamp", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out, so Pollinator resolves as a body for Pursuit; crack the Clue with the rest and hold removal, which has no targets."},
+{"case": "R013C194", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 106, "target": "opponent"}]}, "reason": "No blockers; face damage plus a Pursuit counter sets up lethal next turn with Biotech and the Clues."},
+{"case": "R013C195", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "after", "target": null}, {"card": "Gene Pollinator", "timing": "after", "target": null}]}, "reason": "Attack with Sackville and Zealot first to draw out their mana, then Dirge with both modes for Biotech and sacrifice the tokens to Zealot for lethal."},
+{"case": "R013C196", "answer": {"blocks": []}, "reason": "Both attackers fly and Gene Pollinator cannot block fliers."},
+{"case": "R013C197", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Sacrificing fodder to Zealot with the Pursuit trigger on the stack makes Smaug a huge lifelinker; holding back loses to their fliers."},
+{"case": "R013C198", "answer": {"blocks": []}, "reason": "All attackers fly, so neither of my creatures can block; I stay at a safe life total."},
+{"case": "R013C199", "answer": {"attackers": [{"id": 87, "target": "opponent"}]}, "reason": "Sacrificing one Clue to Zealot is lethal; Sackville attacks as a 6/6 with three Pursuit triggers while Zealot and Biotech stay safe."},
+{"case": "R013C200", "answer": {"cast": []}, "reason": "Torch cannot kill a 5/7 Riddler; save it for Momo, Scholar or Shepherd."},
+{"case": "R013C201", "answer": {"attackers": [{"id": 58, "target": "opponent"}, {"id": 11, "target": "opponent"}]}, "reason": "They have one blocker at 7 life; a trade with Shepherd is fine and the unblocked attacker brings them into drain range."},
+{"case": "R013C202", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 107, "target": "opponent"}, {"id": 80, "target": "opponent"}, {"id": 79, "target": "opponent"}]}, "reason": "The opponent has no untapped creatures and no mana, so attacking with everything is 7 free damage."}
+]

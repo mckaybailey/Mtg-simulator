@@ -1,0 +1,7 @@
+[
+{"case": "R013C119", "answer": {"land": null, "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "At 5 life, Biotech plus Sackville with three Clues next turn is lethal; the sweeper removes both damage sources."},
+{"case": "R013C120", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Stock Up", "timing": "before", "target": null}, {"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Two prowess triggers make three 3/3 Monks; attack with all, the lone Dragon blocks one and 6 damage beats 4 life. Do not sweep."},
+{"case": "R013C121", "answer": {"action": "pass"}, "reason": "They have three spare mana to pay for No More Lies, and a 1-drop mana creature is not worth it."},
+{"case": "R013C122", "answer": {"land": null, "cast": [{"card": "Together as One", "timing": "before", "target": "#116"}]}, "reason": "With all four colors (black from Great Hall) it kills Biotech Specialist, draws 4 and gains 4, refilling the hand and finding lands."},
+{"case": "R013C123", "answer": {"land": null, "cast": []}, "reason": "Opponent is empty-handed; hold mana for Jeskai Revelation or Inevitable Defeat on their turn, answering their topdeck or firing at end step."}
+]

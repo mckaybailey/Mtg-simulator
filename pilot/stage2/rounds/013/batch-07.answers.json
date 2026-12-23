@@ -1,0 +1,12 @@
+[
+{"case": "R013C045", "answer": {"land": null, "cast": [{"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}, {"card": "Magmatic Hellkite", "timing": "after", "target": "#88"}]}, "reason": "Sarkhan makes a second Treasure, so Smaug attacks for 4+2 and leaves them at 1, dead to their own Obsessive Pursuit upkeep; Hellkite afterwards as insurance"},
+{"case": "R013C046", "answer": {"attackers": []}, "reason": "Smaug and Pollinator can block, so Voice would risk dying for about 1 damage; keep it and set up hasty Smaug next turn"},
+{"case": "R013C047", "answer": {"blocks": [{"blocker": 97, "attacker": 12}]}, "reason": "Voice blocks the 2/2 and survives; blocking the Zealot would lose it"},
+{"case": "R013C048", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Hasty Smaug uses all four mana, attacks in the air with Clarion for 7 and starts building Treasures"},
+{"case": "R013C049", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 109, "target": "opponent"}]}, "reason": "No flying blockers and no cards in their hand; hit for 4 and cast Hellkite after combat as a blocker"},
+{"case": "R013C050", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Discounted hasty Smaug plus Nova and Momo in the air is lethal against 6 life with no flying blockers"},
+{"case": "R013C051", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Magmatic Hellkite", "timing": "before", "target": "#123"}]}, "reason": "Discounted Hellkite off lands keeps the Treasure for Smaug, pumps Momo, destroys a dual and leaves a 4/5 to block their Smaug; attack with Smaug and Momo for 7"},
+{"case": "R013C052", "answer": {"attackers": [{"id": 96, "target": "opponent"}, {"id": 125, "target": "opponent"}]}, "reason": "Their only untapped blocker is a damaged Zealot that dies to any block, they have no mana, and at 17 life I win the race"},
+{"case": "R013C053", "answer": {"attackers": [{"id": 108, "target": "opponent"}, {"id": 125, "target": "opponent"}]}, "reason": "7 unblockable air damage puts them at 3 with an empty hand, and their crackback is small against 13 life"},
+{"case": "R013C054", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Nova Hellkite", "timing": "before", "target": "#84"}]}, "reason": "Recast Nova from exile with five lands, keeping both Treasures: Smaug 4+2 plus hasty Nova 4 is lethal against 7"}
+]

@@ -1,0 +1,10 @@
+[
+{"case": "R013C101", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "A free sacrifice outlet with two Biotech Specialists and Sackville-Bagginses out deals about 14 damage this turn"},
+{"case": "R013C102", "answer": {"attackers": [{"id": 37, "target": "opponent"}]}, "reason": "Only 1/1s can block and a double block trades well for me; the opponent's hand is known and harmless"},
+{"case": "R013C103", "answer": {"attackers": [{"id": 21, "target": "opponent"}]}, "reason": "Opponent is tapped out with one 2/2 blocker, and the attack mills four and returns a creature or planeswalker"},
+{"case": "R013C104", "answer": {"attackers": [{"id": 123, "target": "opponent"}]}, "reason": "Pressure before the Dragon arrives, keeping Cryomancer home to block Gene Pollinator at 1 life"},
+{"case": "R013C105", "answer": {"attackers": [{"id": 5, "target": "opponent"}]}, "reason": "Deathtouch Reef attacks well and mills; Spider-Man stays back because a double Obsessive Pursuit swing could be lethal"},
+{"case": "R013C106", "answer": {"land": "Swamp", "cast": [{"card": "Uldaros Theorix", "timing": "before", "target": null}]}, "reason": "Untapped sixth land casts Uldaros, with free Spider-Man or Winternight Stories plus Bitter Triumph from the graveyard"},
+{"case": "R013C107", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#49"}, {"card": "Deceit", "timing": "before", "target": "#174"}]}, "reason": "Stun the tapped Smaug with Cryomancer, then evoke Deceit with UU to bounce the Dragon token, stopping both lethal fliers"},
+{"case": "R013C108", "answer": {"blocks": [{"blocker": 20, "attacker": 104}]}, "reason": "Must block at 2 life; Overlord beats the 4/4 and Uldaros is not exposed to a Torch"}
+]

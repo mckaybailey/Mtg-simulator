@@ -1,0 +1,12 @@
+[
+{"case": "R013C082", "answer": {"land": "Swamp", "cast": [{"card": "Shoot the Sheriff", "timing": "before", "target": "#85"}]}, "reason": "Clear the only blocker so Kaito connects and his 0 draws after combat; hold Wasp with two mana to protect Kaito on their turn."},
+{"case": "R013C083", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 126, "target": "opponent"}]}, "reason": "Siren is unblockable for them and a 3/4 hexproof Kaito survives any double block while they have no mana; fresh flyers stay home to guard him."},
+{"case": "R013C084", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 105, "target": "opponent"}, {"id": 98, "target": "opponent"}, {"id": 112, "target": "opponent"}]}, "reason": "Eight damage into an empty board against 7 life is lethal."},
+{"case": "R013C085", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Play the tapped land and pass with four mana for Curiosity at their end step, or Hex/Triumph if a real threat appears."},
+{"case": "R013C086", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "They have no creatures and no mana, so both flyers hit for free."},
+{"case": "R013C087", "answer": {"land": "Swamp", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "before", "target": null}, {"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Kaito -2 on the tapped Smaug locks down their only threat, Siren plus Map uses the other two mana, then attack with Curiosity."},
+{"case": "R013C088", "answer": {"attackers": [{"id": 27, "target": "opponent"}, {"id": 58, "target": "opponent"}]}, "reason": "Only a 1/1 can block; each creature that connects draws a card with Curiosity."},
+{"case": "R013C089", "answer": {"attackers": [{"id": 55, "target": "opponent"}, {"id": 19, "target": "opponent"}]}, "reason": "They have no flyers and their sacrifice drain is a fast clock, so race for 5 in the air; Wan Shi Tong has vigilance and still blocks."},
+{"case": "R013C090", "answer": {"attackers": []}, "reason": "Biotech Specialist 1/3 blocks and kills Yuriko, and with two mana Kaito's ninjutsu is not available."},
+{"case": "R013C091", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 4, "target": "opponent"}]}, "reason": "All their creatures are tapped and 1 + 4 damage is exactly lethal against 5 life."}
+]

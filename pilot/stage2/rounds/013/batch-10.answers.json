@@ -1,0 +1,6 @@
+[
+{"case": "R013C068", "answer": {"attackers": [{"id": 160, "target": "opponent"}, {"id": 83, "target": "opponent"}]}, "reason": "Opponent has no untapped blockers, and staying home does not stop Smaug's attack trigger from killing me at 1 life, so deal 8 now."},
+{"case": "R013C069", "answer": {"attackers": [{"id": 9, "target": "opponent"}]}, "reason": "Deathtouch lifelink Kíli survives a block by the 1/2 Pollinator and kills it, and otherwise drains for 1; Kíli could not block the coming flying Dragon anyway."},
+{"case": "R013C070", "answer": {"land": "Plains", "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": null}]}, "reason": "Thorin puts the spare Axe on Dáin's Company and kills the only blocker, so Kíli and Company both attack with lethal double strike and one removal spell is not enough."},
+{"case": "R013C071", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 42, "target": "opponent"}]}, "reason": "Opponent is tapped out with no untapped blockers: 8 free damage, while Dwalin and Mauler stay back as blockers."}
+]

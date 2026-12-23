@@ -1,0 +1,12 @@
+[
+{"case": "R013C426", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 126, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "Three Ingris pings each pump the team through Master: at least 7 damage and any block trades well for us."},
+{"case": "R013C427", "answer": {"attackers": [{"id": 47, "target": "opponent"}, {"id": 5, "target": "opponent"}]}, "reason": "Menace Master plus Gecko guarantee damage against two blockers, so Mentor triggers while staying safe at home."},
+{"case": "R013C428", "answer": {"attackers": []}, "reason": "Pursuit's upkeep drain puts them to 3 and next turn's land with three Vinelashers is lethal; do not lose any to blockers."},
+{"case": "R013C429", "answer": {"land": null, "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}]}, "reason": "No black mana, so Master is the only castable spell; it rebuilds the board."},
+{"case": "R013C430", "answer": {"attackers": [{"id": 52, "target": "opponent"}]}, "reason": "No flying blockers; the ping plus Master's pump makes 3 damage at little risk."},
+{"case": "R013C431", "answer": {"land": null, "cast": [{"card": "Gev, Scaled Scorch", "timing": "before", "target": null}]}, "reason": "Gev has the best body and sets up a double Gecko plus Ingris turn next turn."},
+{"case": "R013C432", "answer": {"land": "Starting Town", "cast": [{"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "Landfall ping, Claw ping, three Ingris pings and an unblocked attacker leave them at 1 or less, and Pursuit's upkeep drain finishes; attack with everything."},
+{"case": "R013C433", "answer": {"land": "Swamp", "cast": [{"card": "Thought-Stalker Warlock", "timing": "after", "target": "opponent"}, {"card": "Master of Barbs", "timing": "after", "target": null}]}, "reason": "Attack first so Warlock lets me choose the discard, then use all five mana."},
+{"case": "R013C434", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 104, "target": "opponent"}, {"id": 87, "target": "opponent"}]}, "reason": "Claw's ping plus at least one unblocked attacker puts them to 2 or less, with Pursuit draining another next upkeep."},
+{"case": "R013C435", "answer": {"attackers": [{"id": 30, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "No untapped blockers or mana: 8 damage with Flamecaller's bonus, and Mentor triggers."}
+]

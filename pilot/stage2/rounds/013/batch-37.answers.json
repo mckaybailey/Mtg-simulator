@@ -1,0 +1,12 @@
+[
+{"case": "R013C303", "answer": {"blocks": []}, "reason": "No legal block: Slickshot flies and Otter's power 2 beats all my 1-power creatures."},
+{"case": "R013C304", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out with no untapped blocker: hasty Smaug, Freebooter and Elves attack for 8."},
+{"case": "R013C305", "answer": {"cast": []}, "reason": "Keep the Treasure: next turn Dirge for Biotech plus Sackville makes each token sacrificed to Torch worth 3 damage."},
+{"case": "R013C306", "answer": {"land": "Stomping Ground", "cast": [{"card": "Smaug the Magnificent", "timing": "after", "target": null}]}, "reason": "No lethal at 1 life; Smaug stays home as the only flying blocker for the plotted Slickshot, no attacks, land enters tapped."},
+{"case": "R013C307", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug's trigger deals 2 and he hits for 4 in the air with no untapped flyer: lethal against 5 life."},
+{"case": "R013C308", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 86, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana; attack freely and get the Pursuit counter."},
+{"case": "R013C309", "answer": {"blocks": [{"blocker": 32, "attacker": 107}]}, "reason": "Chump with Freebooter: saves 4 life and turns into a scry and a Treasure."},
+{"case": "R013C310", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#31"}, {"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Uses all 7 mana: the Clue pays for killing their only creature while two engines land against an empty hand."},
+{"case": "R013C311", "answer": {"blocks": [{"blocker": 10, "attacker": 93}]}, "reason": "Slickshot flies and cannot be blocked; blocking Otter is the only damage I can stop."},
+{"case": "R013C312", "answer": {"land": "Stomping Ground", "cast": [{"card": "Smaug the Magnificent", "timing": "after", "target": null}, {"card": "Umbral Collar Zealot", "timing": "after", "target": null}]}, "reason": "Hold Smaug as a flying blocker with Zealot and Sackville on the ground (shock the land, Treasure for Zealot), then win next turn with Smaug and Treasures."}
+]

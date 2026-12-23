@@ -1,0 +1,7 @@
+[
+{"case": "R013C011", "answer": {"land": "Petrified Hamlet", "cast": [{"card": "Perilous Snare", "timing": "before", "target": "#2"}, {"card": "White Auracite", "timing": "before", "target": "#57"}]}, "reason": "Snare exiles the only untapped blocker, both artifacts add Constructs and grow the two attackers to 11/11, so attacking with both is lethal from 16"},
+{"case": "R013C012", "answer": {"land": "Plains", "cast": [{"card": "The Irencrag", "timing": "before", "target": null}, {"card": "Perilous Snare", "timing": "before", "target": "#134"}]}, "reason": "Remove a Zealot and add artifacts and mana, leaving enough to dig with Fomori Vault by discarding the spare Hamlet"},
+{"case": "R013C013", "answer": {"land": null, "cast": [{"card": "Perilous Snare", "timing": "before", "target": "#118"}, {"card": "Spring-Loaded Sawblades", "timing": "before", "target": null}]}, "reason": "Exile one of two blockers and attack with all three Constructs; the extra artifact keeps one unblocked Construct at 10 power, lethal even through Requiting Hex"},
+{"case": "R013C014", "answer": {"attackers": [{"id": 159, "target": "opponent"}]}, "reason": "The 5/5 survives even a double block with the opponent tapped out, while the other Construct and Braided Net (for Smaug) stay back on defence"},
+{"case": "R013C015", "answer": {"land": null, "cast": [{"card": "The Irencrag", "timing": "before", "target": null}]}, "reason": "No land in hand, so ramp with the two open mana to enable Net or Snare plus another play with Synthesizer next turn"}
+]

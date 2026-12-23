@@ -1,0 +1,10 @@
+[
+{"case": "R013C393", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 132, "target": "opponent"}, {"id": 85, "target": "opponent"}, {"id": 80, "target": "opponent"}]}, "reason": "No blockers: 7 combat damage, then Zealot sacrifices Freebooter and its Treasure for the last Sackville drain, exactly lethal."},
+{"case": "R013C394", "answer": {"blocks": [{"blocker": 9, "attacker": 134}, {"blocker": 30, "attacker": 104}]}, "reason": "Stop both 3-power attackers, trade Sackville for Gev and get a Treasure from Freebooter; go to 4 life."},
+{"case": "R013C395", "answer": {"blocks": [{"blocker": 58, "attacker": 117}]}, "reason": "Must block the 2-power Claw to survive at 1, and Zealot kills it."},
+{"case": "R013C396", "answer": {"blocks": [{"blocker": 133, "attacker": 11}]}, "reason": "Zealot kills Vinelasher and survives with the opponent tapped out; only 2 damage taken."},
+{"case": "R013C397", "answer": {"land": "Stomping Ground", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Sackville recycles the Treasure for a card, Zealot adds a blocker and outlet, and Dirge is saved for both modes next turn."},
+{"case": "R013C398", "answer": {"blocks": [{"blocker": 41, "attacker": 115}]}, "reason": "Blocking a 2-power Claw is the only way to survive the attack, and Biotech lives."},
+{"case": "R013C399", "answer": {"attackers": []}, "reason": "Two untapped blockers can double-block and kill Sackville; keep it as a blocker and drain engine."},
+{"case": "R013C400", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 58, "target": "opponent"}]}, "reason": "Smaug and Zealot with a Pursuit counter force bad blocks or lethal with a Pollinator sacrifice, while Biotech and Pollinator stay home."}
+]

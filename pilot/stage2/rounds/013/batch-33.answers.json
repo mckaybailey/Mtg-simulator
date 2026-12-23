@@ -1,0 +1,12 @@
+[
+{"case": "R013C263", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Five mana with the two Pollinators: both modes, tutor Biotech, return Biotech + Sackville, sacrifice Lander then the Treasure for exactly 6"},
+{"case": "R013C264", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Biotech then Sackville sacrificing the Lander drains 3; Treasure plus Pollinator mana pays for the second Sackville for about 11 damage and two cards"},
+{"case": "R013C265", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug's attack trigger with four Treasures deals 4, exactly lethal, plus 4 in the air"},
+{"case": "R013C266", "answer": {"attackers": []}, "reason": "Keep Freebooter to chump Deceit; its death Treasure sets up the Saga's Dragon next turn"},
+{"case": "R013C267", "answer": {"attackers": []}, "reason": "Biotech is a key engine and would die to an Overlord block with no sacrifices made for Pursuit"},
+{"case": "R013C268", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out, so land Biotech and Pollinator using all three mana, setting up Sackville next turn"},
+{"case": "R013C269", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Any token sacrifice drains 3 for lethal; Zealot is a free outlet, and attacking an empty board is lethal too"},
+{"case": "R013C270", "answer": {"land": null, "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Add mana and fodder, attack the empty board with Sackville, and hold Stir Up Trouble for a real target"},
+{"case": "R013C271", "answer": {"attackers": [{"id": 29, "target": "opponent"}, {"id": 42, "target": "opponent"}]}, "reason": "Opponent has no creatures and one open mana, so take 2 free damage with Zealot staying back"},
+{"case": "R013C272", "answer": {"land": "Stomping Ground", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Opponent has only red mana and cannot counter; both modes fetch Biotech and return it with Sackville, holding Torch"}
+]

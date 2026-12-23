@@ -1,0 +1,8 @@
+[
+{"case": "R013C134", "answer": {"attackers": [{"id": 134, "target": "opponent"}]}, "reason": "Shaper cannot block the flying Dragon; it either deals 1 damage or dies to a block and draws a card."},
+{"case": "R013C135", "answer": {"blocks": []}, "reason": "Killing Freebooter gives a Treasure that turns on the Saga's 6/6 Dragon next turn; taking 1 is cheaper."},
+{"case": "R013C136", "answer": {"blocks": [{"blocker": 132, "attacker": 58}]}, "reason": "Shaper trades with the better creature, the Zealot, and draws a card when it dies."},
+{"case": "R013C137", "answer": {"attackers": [{"id": 163, "target": "opponent"}, {"id": 76, "target": "opponent"}]}, "reason": "Opponent has no creatures and no hand, so swing for 7 and cast Vraska as a blocker afterwards."},
+{"case": "R013C138", "answer": {"attackers": []}, "reason": "At 4 life against a wide board with no lethal attack, keep every blocker home and use Vraska with six lands on Smaug."},
+{"case": "R013C139", "answer": {"land": "Forest", "cast": [{"card": "Environmental Scientist", "timing": "after", "target": null}]}, "reason": "Attack the empty board with Vraska, Dreadknight and an animated Cottage for 11, then Scientist with the last two mana; hold the second legendary Vraska."}
+]

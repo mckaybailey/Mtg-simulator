@@ -1,0 +1,12 @@
+[
+{"case": "R013C016", "answer": {"land": "Plains", "cast": [{"card": "Jace's Machinations", "timing": "before", "target": null}]}, "reason": "Opponent's board has no creatures and No More Lies is payable with nine lands, so make an 8-loyalty Jace now and draw this turn and next; Fountain next turn enables Captain Marvel."},
+{"case": "R013C017", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Six mana lets me sweep the Biotech Specialist engine and still hold No More Lies, clearing the way for Captain Marvel next turn."},
+{"case": "R013C018", "answer": {"attackers": []}, "reason": "The untapped 3/2 Zealot would eat the Illusion, which is needed as a chump blocker for The Theorist."},
+{"case": "R013C019", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Cast unkicked to dig five deep for an answer to Smaug or a land, keeping three mana for Get Lost, Erode or a counter."},
+{"case": "R013C020", "answer": {"action": "pass"}, "reason": "They have eight mana and will simply pay {3}; Seam Rip can exile Obsessive Pursuit on my turn."},
+{"case": "R013C021", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only two mana left so No More Lies is a hard counter now, and the Saga means Treasures plus a 6/6 flying Dragon."},
+{"case": "R013C022", "answer": {"land": null, "cast": [{"card": "Three Steps Ahead", "timing": "before", "target": null}]}, "reason": "Facing lethal with no land: use the draw-two mode now to find an untapped land plus Erode or Seam Rip."},
+{"case": "R013C023", "answer": {"attackers": [{"id": 34, "target": "opponent"}]}, "reason": "Opponent is tapped out with no flyers, so it is two free damage and a Map token."},
+{"case": "R013C024", "answer": {"land": "Island", "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Cast unkicked to dig for Starcage or Get Lost before the Dragon arrives, leaving three mana for that answer or Countersculpt."},
+{"case": "R013C025", "answer": {"action": "pass"}, "reason": "Gene Pollinator is minor and dies to Starcage; save Countersculpt for a real threat."}
+]

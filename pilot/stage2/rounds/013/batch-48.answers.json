@@ -1,0 +1,10 @@
+[
+{"case": "R013C409", "answer": {"attackers": [{"id": 22, "target": "opponent"}, {"id": 54, "target": "opponent"}]}, "reason": "17 trample power against 5 total blocker toughness is lethal on 8 life; the small creatures stay home."},
+{"case": "R013C410", "answer": {"attackers": [{"id": 3, "target": "opponent"}, {"id": 24, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "No untapped blockers: 7 damage leaves them at 1 and Obsessive Pursuit's upkeep trigger finishes them; Treefolk stay as blockers."},
+{"case": "R013C411", "answer": {"attackers": [{"id": 164, "target": "opponent"}, {"id": 169, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "No untapped blockers: 8 free damage and a land back, while the new reach Treefolk can still block Smaug."},
+{"case": "R013C412", "answer": {"land": null, "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#45"}]}, "reason": "No land in hand: Ascension ramps, triggers landfall and makes Nursery cheaper next turn."},
+{"case": "R013C413", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 26, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Trampling Chocobo plus Curator and Cultivator is lethal on 6 life through two small blockers."},
+{"case": "R013C414", "answer": {"attackers": [{"id": 55, "target": "opponent"}, {"id": 54, "target": "opponent"}, {"id": 7, "target": "opponent"}]}, "reason": "No untapped blockers and no open mana: lethal many times over."},
+{"case": "R013C415", "answer": {"land": null, "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#117"}]}, "reason": "Stuck on two lands with none in hand: Ascension finds a land, makes a body and enables four-drops next turn."},
+{"case": "R013C416", "answer": {"attackers": [{"id": 90, "target": "opponent"}, {"id": 82, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "Opponent has no hand or mana; big attackers force chumps or good trades, a dying Forest returns with landfall, and Elves plus Pit still cast Cultivator."}
+]

@@ -1,0 +1,12 @@
+[
+{"case":"R013C373","answer":{"attackers":[{"id":84,"target":"opponent"},{"id":77,"target":"opponent"}]},"reason":"Their only creature is tapped, so 3 damage is free; the second Sackville can be cast after combat."},
+{"case":"R013C374","answer":{"blocks":[{"blocker":11,"attacker":110},{"blocker":56,"attacker":110},{"blocker":2,"attacker":110},{"blocker":5,"attacker":110}]},"reason":"All four blockers deal exactly 7 and kill Amalia while the opponent has no mana for a trick."},
+{"case":"R013C375","answer":{"attackers":[]},"reason":"Zealot would trade badly into a lifelinking Confidant; keep the only blocker and sacrifice outlet while Pursuits come down."},
+{"case":"R013C376","answer":{"blocks":[{"blocker":31,"attacker":111}]},"reason":"Freebooter chumps Amalia, saves 4 life and becomes a Treasure for the Saga Dragons next turn."},
+{"case":"R013C377","answer":{"attackers":[]},"reason":"A 1/3 attack into Haliya and Aunt May does nothing and risks the key engine."},
+{"case":"R013C378","answer":{"attackers":[]},"reason":"At 1 life against 29, attacking achieves nothing; keep every blocker home."},
+{"case":"R013C379","answer":{"land":"Overgrown Tomb","cast":[{"card":"Torch the Tower","timing":"before","target":"#96"},{"card":"Biotech Specialist","timing":"before","target":null},{"card":"The Sackville-Bagginses","timing":"before","target":null}]},"reason":"Unbargained Torch on the Bat returns Sackville; then Biotech and Sackville sacrificing the Lander start the drain."},
+{"case":"R013C380","answer":{"land":"Starting Town","cast":[{"card":"Lively Dirge","timing":"before","target":null}]},"reason":"Dirge with both modes (lands plus Pollinators) tutors and returns Biotech, completing the combo with Sackville."},
+{"case":"R013C381","answer":{"attackers":[{"id":76,"target":"opponent"}]},"reason":"No legal blockers; sacrificing Clues to Zealot with two Pursuit triggers makes the Elves a huge lifelinker."},
+{"case":"R013C382","answer":{"attackers":[{"id":49,"target":"opponent"}]},"reason":"Two sacrifices give Smaug two permanent counters via Pursuit; a 6/5 flier faces only a Bat chump and wins the race."}
+]

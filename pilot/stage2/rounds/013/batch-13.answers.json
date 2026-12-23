@@ -1,0 +1,11 @@
+[
+{"case": "R013C092", "answer": {"blocks": [{"blocker": 59, "attacker": 134}]}, "reason": "Blocking the 7/6 keeps Kaito alive at 2 loyalty, and Curiosity returns as an enchantment that still draws."},
+{"case": "R013C093", "answer": {"land": null, "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}]}, "reason": "Attack with Beavers, which only tapped Smaug could block, ninjutsu Kaito, then -2 to stun Smaug; Beavers is recast later."},
+{"case": "R013C094", "answer": {"blocks": []}, "reason": "Kaito survives at 2 loyalty; keep the flyer for a big counterattack into their tapped creatures."},
+{"case": "R013C095", "answer": {"blocks": []}, "reason": "At 21 life, keep Beavers as the evasive attacker to ninjutsu Kaito next turn."},
+{"case": "R013C096", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Obsessive Pursuit is their best card-advantage engine, we cannot remove it later, and the mana is otherwise unused."},
+{"case": "R013C097", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}, {"card": "The Wondrous Wasp", "timing": "after", "target": "#49"}]}, "reason": "Betrayal removes a creature and the graveyard, then Wasp blanks Smaug's flying and Treasures; attack with Siren."},
+{"case": "R013C098", "answer": {"blocks": [{"blocker": 94, "attacker": 41}]}, "reason": "Kaito dies whichever attacker is blocked, so eat Biotech Specialist, their best attacker, for free."},
+{"case": "R013C099", "answer": {"blocks": [{"blocker": 32, "attacker": 124}]}, "reason": "Smaug lost flying to Tidebinder; blocking him trades and leaves us at 1, while any other block is lethal."},
+{"case": "R013C100", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Obsessive Pursuit is a prime Snare target: a recurring card engine we cannot remove once it resolves."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R013C313", "answer": {"attackers": [{"id": 78, "target": "opponent"}]}, "reason": "Pursuit makes it a 1/2 permanently; the only blocker is a 1/1 Otter and the opponent has no mana or hand"},
+{"case": "R013C314", "answer": {"blocks": []}, "reason": "At 20 life, 7 damage is affordable; Pollinators would die without killing anything and are needed as mana and artifacts"},
+{"case": "R013C315", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Biotech then Sackville sacrificing the Lander drains 3 and draws; the Treasure pays for Pollinator and drains 3 more"},
+{"case": "R013C316", "answer": {"attackers": [{"id": 106, "target": "opponent"}]}, "reason": "No untapped blockers, so Freebooter hits for free; Pollinator stays back for mana to crack both Clues"},
+{"case": "R013C317", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Pursuit's Clue feeds Sackville with Biotech out: 3 damage, a card and a Treasure worth 3 more"},
+{"case": "R013C318", "answer": {"blocks": [{"blocker": 106, "attacker": 30}]}, "reason": "Chump with Freebooter: saves 4 life and turns it into a Treasure plus scry"},
+{"case": "R013C319", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 105, "target": "opponent"}, {"id": 131, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "Empty board and no open mana: 6 free damage puts the opponent to 1 while I am at 20"},
+{"case": "R013C320", "answer": {"cast": []}, "reason": "Torch cannot kill a 5/5 Crab; keep it for a better target"},
+{"case": "R013C321", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "No flying blockers and no open mana: 4 free damage, and I can afford the swing back at 16 life"},
+{"case": "R013C322", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Uses all five mana while the opponent is tapped out: Saga builds towards the Dragon and Freebooters chump into Treasures"}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R013C072", "answer": {"attackers": [{"id": 45, "target": "opponent"}]}, "reason": "Only a 1/1 can block and Smaug flies over Spider-Man anyway; attack, then Day of Black Sun for X=4 kills Smaug while my 6-mana-value copy survives."},
+{"case": "R013C073", "answer": {"attackers": [{"id": 9, "target": "opponent"}]}, "reason": "Reef is already animated and cannot be reactivated to block next turn, so attack as a 4/4 deathtouch and mill four."},
+{"case": "R013C074", "answer": {"land": "Swamp", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "At 3 life I need to stun attackers, get a blocker and dig with 4 mana left for removal or Spider-Man; a lone Excruciator does not stop the attack."},
+{"case": "R013C075", "answer": {"land": null, "cast": []}, "reason": "Opponent is tapped out with no untapped creatures: keep the four other lands to animate Restless Reef and attack with everything for exactly 10, lethal."},
+{"case": "R013C076", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "A 5/5 flier with ward against an opponent at 1 life with no hand wins next turn, and mana remains for its prepared Ancestral Recall."},
+{"case": "R013C077", "answer": {"blocks": [{"blocker": 108, "attacker": 59}]}, "reason": "Smaug flies and cannot be blocked by Deceit, so block the only attacker I can."},
+{"case": "R013C078", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Uldaros Theorix", "timing": "before", "target": null}]}, "reason": "Six mana gives a 5/5 flier plus free copies of Seasoned Cryomancer and Winternight Stories (total mana value 6)."},
+{"case": "R013C079", "answer": {"land": "Undercity Sewers", "cast": []}, "reason": "Surveil toward Spider-Man; the opposing board is empty, so hold Cover-Up and keep Theorix Charm up for their next threat."},
+{"case": "R013C080", "answer": {"land": "Swamp", "cast": []}, "reason": "Opponent has no board or hand: use the mana to animate Restless Reef and attack with it and Spider-Man for 7, holding Charm and Cover-Up."},
+{"case": "R013C081", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}, {"card": "Deceit", "timing": "before", "target": "opponent"}]}, "reason": "Spider-Man copies Smaug from their graveyard for a 4/4 flying haste, so 5+6+4 in the air is exactly lethal; evoke Deceit with BB to strip their last card first."}
+]

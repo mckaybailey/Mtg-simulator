@@ -1,0 +1,2 @@
+[{"case": "R013C150", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 164, "target": "opponent"}, {"id": 167, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana: 9 free damage plus the Overlord trigger, with two fresh Cadets left home to guard the walkers."},
+{"case": "R013C151", "answer": {"blocks": [{"blocker": 76, "attacker": 11}]}, "reason": "Ashling survives blocking the 2/2 and prevents the most damage, without giving them a Treasure from Freebooter dying."}]

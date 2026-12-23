@@ -1,0 +1,10 @@
+[
+{"case": "R013C401", "answer": {"attackers": [{"id": 131, "target": "opponent"}, {"id": 164, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana; six free damage puts them at 4."},
+{"case": "R013C402", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 131, "target": "opponent"}, {"id": 122, "target": "opponent"}]}, "reason": "One blocker cannot block menace creatures, so 10 damage goes through; keep Vinelasher safe for landfall pings to finish."},
+{"case": "R013C403", "answer": {"blocks": []}, "reason": "At 18 life I can take 6; Smaug stays tapped and I have lethal next turn with pings plus a wide attack with both Prowlers."},
+{"case": "R013C404", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 57, "target": "opponent"}, {"id": 15, "target": "opponent"}, {"id": 168, "target": "opponent"}]}, "reason": "Lethal on 5 life even through one block and one removal spell."},
+{"case": "R013C405", "answer": {"attackers": [{"id": 57, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "Menace Saboteur cannot be blocked by a lone creature and deals exactly lethal 4; opponent has no mana."},
+{"case": "R013C406", "answer": {"land": "Swamp", "cast": [{"card": "Desolation Prowler", "timing": "after", "target": null}, {"card": "Nighthowl Pursuer", "timing": "after", "target": null}]}, "reason": "Develop both threats after combat, pinging twice with the land and leaving one black mana to return Miner if it dies."},
+{"case": "R013C407", "answer": {"attackers": [{"id": 26, "target": "opponent"}, {"id": 28, "target": "opponent"}]}, "reason": "Opponent has no creatures and Miners cannot block, so attack for 6."},
+{"case": "R013C408", "answer": {"attackers": [{"id": 46, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "Smaug is tapped and Biotech Specialist blocks badly into the pump and Dissection Practice; race while they are open."}
+]

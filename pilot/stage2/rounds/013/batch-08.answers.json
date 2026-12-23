@@ -1,0 +1,5 @@
+[
+{"case": "R013C055", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Voice stops removal on my turn, then Smaug and Nova attack in the air for lethal against 2 life with no flying blockers."},
+{"case": "R013C056", "answer": {"attackers": [{"id": 106, "target": "opponent"}]}, "reason": "Unblocked puts them at 1 and Obsessive Pursuit's upkeep trigger kills them; if Smaug blocks he dies and Hellkite survives. Clarion follows after combat; staying home loses to Smaug plus three attackers."},
+{"case": "R013C057", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 51, "target": "opponent"}]}, "reason": "8 flying damage plus Smaug's 1 Treasure damage is lethal against 7 life; no flying blockers and no open mana."}
+]

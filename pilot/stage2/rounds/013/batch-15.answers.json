@@ -1,0 +1,12 @@
+[
+{"case": "R013C109", "answer": {"action": "pass"}, "reason": "They have exactly 3 mana to pay for No More Lies, and a Monk token is not worth the card."},
+{"case": "R013C110", "answer": {"attackers": [{"id": 173, "target": "opponent"}, {"id": 174, "target": "opponent"}]}, "reason": "Only one 1/3 blocker and no open mana: at least 2 damage gets in and neither 2/2 Monk dies."},
+{"case": "R013C111", "answer": {"land": null, "cast": []}, "reason": "Their board is empty and I have no land; hold Inevitable Defeat at instant speed and save Betrayal for a creature."},
+{"case": "R013C112", "answer": {"action": "pass"}, "reason": "Keep the exact mana for an end-step Revelation, which with Flashback next turn threatens lethal from 9."},
+{"case": "R013C113", "answer": {"land": "Plains", "cast": []}, "reason": "Attack with both Monks into the empty board; untapped Plains leaves both No More Lies and Lightning Helix available on their turn."},
+{"case": "R013C114", "answer": {"land": null, "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Tablet may mill a playable land and enables Revelation next turn; hold Firebending Lesson for a better threat than Freebooter, whose death gives a Treasure."},
+{"case": "R013C115", "answer": {"blocks": [{"blocker": 164, "attacker": 124}]}, "reason": "Chump with one Monk to stay at 7, then Together as One kills Smaug next turn."},
+{"case": "R013C116", "answer": {"attackers": [{"id": 130, "target": "opponent"}, {"id": 187, "target": "opponent"}, {"id": 188, "target": "opponent"}]}, "reason": "They have no creatures and no hand, so 6 damage is free, and one untapped land could not cast anything I hold anyway."},
+{"case": "R013C117", "answer": {"cast": []}, "reason": "Flashback now would leave one mana, not enough to recast anything; save it for a big turn."},
+{"case": "R013C118", "answer": {"blocks": [{"blocker": 169, "attacker": 58}, {"blocker": 170, "attacker": 58}]}, "reason": "Double-block kills Zealot, their sacrifice outlet, while my removal is stuck without a black source."}
+]
