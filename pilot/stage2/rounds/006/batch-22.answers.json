@@ -1,0 +1,2 @@
+[{"case": "R006C141", "answer": {"attackers": [{"id": 157, "target": "opponent"}, {"id": 160, "target": "opponent"}, {"id": 163, "target": "opponent"}]}, "reason": "Opponent has no creatures, so 9 free damage leaves them at 5; Spider-Man stays home to guard Ajani."},
+{"case": "R006C142", "answer": {"blocks": [{"blocker": 76, "attacker": 10}]}, "reason": "Ashling blocks the 2/2 safely and saves 2 life; killing Freebooter would only hand them a Treasure and a scry."}]

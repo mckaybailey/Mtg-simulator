@@ -1,0 +1,12 @@
+[
+{"case": "R006C013", "answer": {"land": "Deserted Beach", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#128"}]}, "reason": "Seam Rip their card and counter engine, keeping three mana for Countersculpt or an end-step Machinations."},
+{"case": "R006C014", "answer": {"land": "Plains", "cast": []}, "reason": "Empty board: play the second white source and pass with No More Lies, Get Lost or end-step Consult available."},
+{"case": "R006C015", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Beholding The Theorist makes it two mana; it trades evenly and leaves a Jace token to surveil for the lands I lack."},
+{"case": "R006C016", "answer": {"action": "pass"}, "reason": "A one-mana creature is Starcage's job; save the counters for real threats."},
+{"case": "R006C017", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#392"}]}, "reason": "Exile Sackville-Bagginses for one mana and keep No More Lies up; Fountain can enter tapped, with Theorist or Day of Judgment next turn."},
+{"case": "R006C018", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They cannot pay three now, the mana is otherwise unused, and Specialist is a key damage engine; No More Lies gets worse later."},
+{"case": "R006C019", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "The second white source allows both Erode and Get Lost on their turn; Sanctum enters untapped next turn for Theorist."},
+{"case": "R006C020", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Untapped third land holds up Countersculpt, removal or an end-step Machinations; Specialist alone is a slow clock."},
+{"case": "R006C021", "answer": {"attackers": [{"id": 34, "target": "opponent"}]}, "reason": "They have no flyers and no untapped mana, so it is free damage and a Map token."},
+{"case": "R006C022", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Fountain can enter tapped to save life; hold three mana for a counter or an end-step Machinations."}
+]

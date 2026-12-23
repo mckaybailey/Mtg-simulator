@@ -1,0 +1,12 @@
+[
+{"case": "R006C441", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Curve out with the best two-drop onto an empty board; Hex waits for a target."},
+{"case": "R006C442", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "No land in hand: Pursuit uses all the mana and its Clues dig for lands; Freebooter stays home to block."},
+{"case": "R006C443", "answer": {"attackers": []}, "reason": "Biotech is the key engine and only blocker; attacking into Master and Claw gains nothing."},
+{"case": "R006C444", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech blocks well, makes a Lander and turns the Clues into damage; the third mana has no use."},
+{"case": "R006C445", "answer": {"attackers": []}, "reason": "Keep Biotech untapped as a 1/3 blocker against Gecko and hasty Lizards; one damage is not worth it."},
+{"case": "R006C446", "answer": {"attackers": []}, "reason": "Keep Freebooter back to chump or double-block the menace creature; one damage matters little."},
+{"case": "R006C447", "answer": {"land": "Starting Town", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#122"}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Starting Town still enters untapped this turn; kill the menace attacker and start the Clue engine with all three mana."},
+{"case": "R006C448", "answer": {"attackers": [{"id": 134, "target": "opponent"}]}, "reason": "Opponent is tapped out and a trade is fine with a second Zealot to follow; Freebooter stays as a blocker against Mentor."},
+{"case": "R006C449", "answer": {"attackers": [{"id": 77, "target": "opponent"}, {"id": 87, "target": "opponent"}]}, "reason": "The opponent has no creatures, so take three free damage; lands still cover both Torches."},
+{"case": "R006C450", "answer": {"land": "Blood Crypt", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Four mana deploys both the Clue engine and the sacrifice outlet onto an empty board."}
+]

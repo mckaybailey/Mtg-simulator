@@ -1,0 +1,6 @@
+[
+{"case": "R006C090", "answer": {"land": "Soulstone Sanctuary", "cast": []}, "reason": "With no basic or Island/Swamp my lands make only C, U and C, so nothing is castable; play the land and attack with Wasp in the air."},
+{"case": "R006C091", "answer": {"attackers": [{"id": 126, "target": "opponent"}, {"id": 109, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "Their only creature is tapped and they have no mana, so 6 free damage halves their life, and Wasp stays back to guard Kaito."},
+{"case": "R006C092", "answer": {"land": null, "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}]}, "reason": "Beavers drains, scries for a land and adds a flyer; keep two Islands open to flash in Wasp on their turn, and attack with Tidebinder into the empty board."},
+{"case": "R006C093", "answer": {"land": null, "cast": []}, "reason": "Everything castable is an instant or has flash and their board is empty; hold mana for Spell Snare, Drowner or Wasp on their turn or at end step."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R006C040", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}]}, "reason": "No further land in hand: Momo makes Hellkite or Smaug castable next turn off three lands (Cavern on Dragon)."},
+{"case": "R006C041", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Opponent has only a Swamp untapped; hasty Smaug hits for 4 and starts making Treasures towards Twinmaw."},
+{"case": "R006C042", "answer": {"cast": []}, "reason": "No creature to kill and no usable red mana for it; keep Burst Lightning for a real target."},
+{"case": "R006C043", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Nova Hellkite", "timing": "before", "target": "#119"}]}, "reason": "Momo makes Nova cost 4; opponent is tapped out, so attack with everything in the air for 10, leaving them at 5."},
+{"case": "R006C044", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}, {"card": "Burst Lightning", "timing": "before", "target": "#56"}]}, "reason": "Passage as Mountain untapped: discounted Clarion shuts off Zealot and Burst kills one, using all mana; attack with Momo."},
+{"case": "R006C045", "answer": {"land": null, "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Magmatic Hellkite", "timing": "before", "target": "#113"}]}, "reason": "Momo then Hellkite, still castable if Momo is killed in response; sturdy body and it takes an untapped dual."},
+{"case": "R006C046", "answer": {"attackers": [{"id": 84, "target": "opponent"}]}, "reason": "Opponent is tapped out with no fliers, so Momo's damage is free."},
+{"case": "R006C047", "answer": {"attackers": [{"id": 9, "target": "opponent"}]}, "reason": "No flying blockers and opponent is tapped out; free evasive damage."},
+{"case": "R006C048", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}]}, "reason": "Sarkhan beholds a Dragon for a Treasure, setting up Magmatic Hellkite on turn three."},
+{"case": "R006C049", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Second Voice is a solid blocker against Zealot; hold Sarkhan until a Dragon can be beheld for the Treasure."}
+]

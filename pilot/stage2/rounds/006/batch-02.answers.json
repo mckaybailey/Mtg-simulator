@@ -1,0 +1,4 @@
+[
+{"case": "R006C011", "answer": {"land": null, "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "No land in hand: Synthesizer first (blue from Castle Doom) scries 2 toward a land and makes every later Snare create a Construct."},
+{"case": "R006C012", "answer": {"land": "Island", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Synthesizer on three mana sets up Battlefront on four next turn to make Constructs; Hamlet is next turn's land."}
+]

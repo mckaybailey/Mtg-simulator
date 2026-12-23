@@ -1,0 +1,7 @@
+[
+{"case": "R006C489", "answer": {"attackers": []}, "reason": "Aunt May has 0 power; attacking only exposes a key enabler to a block."},
+{"case": "R006C490", "answer": {"land": "Starting Town", "cast": [{"card": "Deep-Cavern Bat", "timing": "before", "target": "opponent"}]}, "reason": "Starting Town is untapped now; Bat gains a life with Sanctifier and strips removal or their best spell before Cleric and Liliana come down next turn."},
+{"case": "R006C491", "answer": {"attackers": [{"id": 33, "target": "opponent"}]}, "reason": "Their only creature is tapped, so Liliana gets in a free point; the mana goes to Confidant after combat, not her ability."},
+{"case": "R006C492", "answer": {"land": "Plains", "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Case then warped Haliya (W) gives three life triggers, drawing a card at end step when we need lands, and Haliya can be recast later."},
+{"case": "R006C493", "answer": {"attackers": [{"id": 36, "target": "opponent"}]}, "reason": "Opponent is tapped out and even a double block deals only 2 to a 4/4 Amalia; Haliya and Sanctifier stay home as blockers."}
+]

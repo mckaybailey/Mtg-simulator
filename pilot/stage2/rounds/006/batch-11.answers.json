@@ -1,0 +1,12 @@
+[
+{"case": "R006C067", "answer": {"attackers": [{"id": 83, "target": "opponent"}]}, "reason": "The only possible blocker is a 1/2 Pollinator and a bargained Torch deals just 3, so the 4/4 Reef attacks safely and mills 4."},
+{"case": "R006C068", "answer": {"land": "Watery Grave", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Watery Grave untapped; Cryomancer digs for the fourth land and discards Excruciator for Spider-Man next turn."},
+{"case": "R006C069", "answer": {"cast": []}, "reason": "Killing Freebooter only gives them a Treasure and scry; save Hex for The Sackville-Bagginses or Zealot."},
+{"case": "R006C070", "answer": {"land": null, "cast": [{"card": "Theorix Charm", "timing": "before", "target": "me"}]}, "reason": "No land in hand: use the mill three, draw a card mode now to find a land drop and stock the graveyard for Spider-Man."},
+{"case": "R006C071", "answer": {"land": "Watery Grave", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Refill now with an untapped Watery Grave, then Day of Black Sun for X=2 next turn sweeps the whole board including Sackville-Bagginses."},
+{"case": "R006C072", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Copy Emeritus of Ideation from my graveyard: a prepared 4/4 flier with ward 2 on an empty board, with Ancestral Recall next turn."},
+{"case": "R006C073", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "The Theorist bounces their only creature with -2, clears the way for Cryomancer to attack, and draws a card each opposing turn."},
+{"case": "R006C074", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Digs for a land while discarding nonlands to stun Zealot and Sackville-Bagginses, and leaves a blocker."},
+{"case": "R006C075", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Stuck on three lands: Cryomancer digs two cards for a land, can stun Freebooter and adds a body."},
+{"case": "R006C076", "answer": {"land": "Swamp", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Their board has no creatures, so The Theorist lands safely, makes an Illusion to protect itself and draws every opposing turn."}
+]

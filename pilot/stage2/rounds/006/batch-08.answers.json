@@ -1,0 +1,7 @@
+[
+{"case": "R006C050", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Opponent has no fliers and no untapped mana, so Momo gets in a free point."},
+{"case": "R006C051", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Three lands plus the Treasure cast a hasty Smaug for 4 in the air now, and his upkeep Treasure pays for hard-cast Nova next turn; attack with Smaug."},
+{"case": "R006C052", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Untapped Cavern (Dragon) gives hasty Smaug into an empty board, and next turn's Treasure allows Nova from exile plus Burst; attack with Smaug."},
+{"case": "R006C053", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Voice of Victory", "timing": "after", "target": null}]}, "reason": "Vantage enters tapped as the fourth land, so Voice is the only castable spell; it develops the board and sets up a four-drop Dragon next turn."},
+{"case": "R006C054", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "Opponent has no fliers and no open mana, so 6 evasive damage is free and the ground crackback is small."}
+]

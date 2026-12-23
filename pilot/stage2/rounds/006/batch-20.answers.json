@@ -1,0 +1,6 @@
+[
+{"case": "R006C127", "answer": {"land": "Forest", "cast": [{"card": "Deadly Cover-Up", "timing": "after", "target": null}]}, "reason": "Untapped fifth land lets Cover-Up kill three creatures while my Shaper replaces itself; attack with Shaper first since it dies anyway."},
+{"case": "R006C128", "answer": {"land": "Wastewood Verge", "cast": [{"card": "Simulacrum Shaper", "timing": "before", "target": null}]}, "reason": "No more lands in hand, so Shaper ramps toward Vraska's trigger and Doom while leaving a blocker that replaces itself."},
+{"case": "R006C129", "answer": {"attackers": [{"id": 1, "target": "opponent"}]}, "reason": "Opponent is tapped out, any block trades well for me, and Dreadknight can come back as a card from the graveyard."},
+{"case": "R006C130", "answer": {"land": "Restless Cottage", "cast": []}, "reason": "Opponent's board is empty, so play the tapped land now, hold Triumph or Charm at instant speed to protect Ral, and cast Dellian next turn."}
+]

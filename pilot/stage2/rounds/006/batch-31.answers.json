@@ -1,0 +1,12 @@
+[
+{"case": "R006C221", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped as the third land and gives BB for Pursuit plus Freebooter, using all three mana."},
+{"case": "R006C222", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Either 1 damage or a block that turns Freebooter into a Treasure and scry; Zealot stays home as the blocker."},
+{"case": "R006C223", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Marsh is untapped now and adds black and green, Thornspire stays for an untapped fourth land; add a body and keep Zealot."},
+{"case": "R006C224", "answer": {"land": "Thornspire Verge", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sacrifice the Lander, which Conqueror has locked, to Sackville with Biotech out: 3 damage, a card and a Treasure."},
+{"case": "R006C225", "answer": {"blocks": []}, "reason": "Both attackers are flying this turn, so my ground creatures cannot block them."},
+{"case": "R006C226", "answer": {"blocks": []}, "reason": "Nova Hellkite flies and I have no flyers, so no block is possible."},
+{"case": "R006C227", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Untapped Tomb gives five mana for both Dirge modes: tutor Sackville, return it with Biotech, sacrifice the Lander for 3 damage and a card."},
+{"case": "R006C228", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Uses all three mana on two good blockers and a Lander against Voice, saving Stir Up and Torch for the Dragons."},
+{"case": "R006C229", "answer": {"land": "Stomping Ground", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "No black source yet, so Pollinator is the only castable spell and it enables Sackville and Stir Up next turn; Stomping Ground can enter tapped."},
+{"case": "R006C230", "answer": {"land": "Forest", "cast": [{"card": "Obsessive Pursuit", "timing": "after", "target": null}, {"card": "Gene Pollinator", "timing": "after", "target": null}]}, "reason": "Only one black source, so spend it on Pursuit for a steady stream of Clues and add Pollinator with green mana."}
+]

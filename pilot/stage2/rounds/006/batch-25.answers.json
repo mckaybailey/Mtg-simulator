@@ -1,0 +1,10 @@
+[
+{"case": "R006C163", "answer": {"land": "Steam Vents", "cast": []}, "reason": "Hold Spell Snare for their many two-drops and loot with Traumatic Critique at X=0 in their end step; Freebooter is not worth a card."},
+{"case": "R006C164", "answer": {"land": "Steam Vents", "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#12"}]}, "reason": "Kill The Sackville-Bagginses with red from Spirebluff Canal and keep UU (Island and Steam Vents) up for Get Out."},
+{"case": "R006C165", "answer": {"land": "Steam Vents", "cast": []}, "reason": "Empty opposing board: hold Prismari Charm to ping X/1s on their turn, or draw with Charm or Critique at their end step."},
+{"case": "R006C166", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#104"}]}, "reason": "Joke fills the yard, and Critique X=0 at their end step discarding a Hearth sets up one-mana Hearth plus Sunderflock next turn."},
+{"case": "R006C167", "answer": {"land": null, "cast": [{"card": "Flow State", "timing": "before", "target": null}, {"card": "Impractical Joke", "timing": "before", "target": "#86"}]}, "reason": "No land in hand: Flow State digs three and takes two; play any land it finds, then use that mana for Joke on The Sackville-Bagginses."},
+{"case": "R006C168", "answer": {"cast": [{"card": "Traumatic Critique", "target": "#2"}, {"card": "Traumatic Critique", "target": "#5"}]}, "reason": "Cast both at X=0 to dig four cards and fill the yard, so five lands can cast Hearth (2) plus Sunderflock (3) next turn."},
+{"case": "R006C169", "answer": {"land": "Spirebluff Canal", "cast": []}, "reason": "Canal enters untapped now; hold Spell Pierce or Critique X=0 at their end step, setting up UU Crab plus UU Sunderflock next turn."},
+{"case": "R006C170", "answer": {"land": "Island", "cast": [{"card": "Flow State", "timing": "before", "target": null}]}, "reason": "Instant and sorcery are in the yard, so Flow State takes two cards and cuts Crab to three mana for next turn; pay with Islands, keeping Verge."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R006C153", "answer": {"land": "Steam Vents", "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#59"}]}, "reason": "Kill the Zealot, their best attacker and sacrifice outlet, and keep UUU for Get Out plus Spell Pierce."},
+{"case": "R006C154", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Flow State", "timing": "before", "target": null}]}, "reason": "Instant and sorcery are already in the yard, so Flow State takes two cards and finds lands, leaving one blue for Spell Pierce."},
+{"case": "R006C155", "answer": {"land": "Island", "cast": []}, "reason": "Their board is empty; Island gives UU for Get Out, with Burst Lightning or Spell Pierce as alternatives on their turn."},
+{"case": "R006C156", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "No targets now; hold Prismari Charm and Burst Lightning for their turn, looting with Charm at end step if it is not needed."},
+{"case": "R006C157", "answer": {"land": null, "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "No land in hand and their board is empty: draw three, discarding only Sunderflock if wanted, to find the land drop."},
+{"case": "R006C158", "answer": {"cast": [{"card": "Traumatic Critique", "target": "opponent"}]}, "reason": "Use the otherwise wasted mana for X=1 to refill a thin hand and grow the graveyard for Crab."},
+{"case": "R006C159", "answer": {"action": "pass"}, "reason": "Gene Pollinator is a minor mana creature that Burst Lightning handles; save Get Out for a key spell."},
+{"case": "R006C160", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "One mana cleanly answers a key two-drop, denying the Lander and the drain engine."},
+{"case": "R006C161", "answer": {"land": "Multiversal Passage", "cast": []}, "reason": "Passage as Island enables Get Out or Prismari Charm on their turn; loot with Charm at end step if nothing needs countering."},
+{"case": "R006C162", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Obsessive Pursuit is a card-advantage and sacrifice engine that is hard to remove later; Snare trades up on tempo."}
+]

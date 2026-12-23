@@ -1,0 +1,12 @@
+[
+{"case": "R006C105", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They cannot pay 3 now, the mana is otherwise idle, and it stops both the body and the Lander."},
+{"case": "R006C106", "answer": {"land": null, "cast": [{"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "No land in hand and no white source; Stock Up digs five deep for the lands that enable Day of Judgment, and any untapped land found should be played."},
+{"case": "R006C107", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Uses idle Hall and Tablet mana for a card, leaving next turn's mana for Jeskai Revelation."},
+{"case": "R006C108", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Idle mana now; dig for a land or Tablet while next turn's four mana goes to Inevitable Defeat on Smaug."},
+{"case": "R006C109", "answer": {"land": "Island", "cast": [{"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "Their board is empty, so use all three mana to find lands and action."},
+{"case": "R006C110", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "No black source for Defeat or Betrayal, so Stock Up digs for one; Foundry can enter tapped and adds a second white source."},
+{"case": "R006C111", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}]}, "reason": "Biotech Specialist is their only creature, so Betrayal is clean removal now; Stock Up follows next turn."},
+{"case": "R006C112", "answer": {"cast": []}, "reason": "Only red mana is available, so nothing flashed back could be cast; save Flashback for Revelation or Defeat."},
+{"case": "R006C113", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are tapped out, the mana is otherwise unused, and No More Lies gets worse later."},
+{"case": "R006C114", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They cannot pay 3, and Zealot is the free sacrifice outlet that powers Obsessive Pursuit."}
+]

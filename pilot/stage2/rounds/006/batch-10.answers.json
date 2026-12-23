@@ -1,0 +1,4 @@
+[
+{"case": "R006C065", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}]}, "reason": "Cavern on Dwarf, Kíli now with the third mana equipping Boots for ward; Chainsaw or Dwalin next turn then draws a card and turns on storied. No attack into the untapped Specialist."},
+{"case": "R006C066", "answer": {"land": "Inspiring Vantage", "cast": []}, "reason": "Spend all 3 mana equipping the honed Leyline Axe to Dwalin and attack: 10 power double strike after the attack trigger is lethal against 15 life with no untapped blocker and no open mana."}
+]

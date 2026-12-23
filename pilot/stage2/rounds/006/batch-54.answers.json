@@ -1,0 +1,12 @@
+[
+{"case": "R006C451", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}]}, "reason": "Land pings, then all three mana go into Vinelasher with offspring; attack the empty board and hold Hex."},
+{"case": "R006C452", "answer": {"land": "Realm of Koh", "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Uses all three mana to add a body; Saboteur attacks past the lone blocker, and Triumph plus Prowler follow next turn."},
+{"case": "R006C453", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Menace makes Pursuer unblockable by a single creature and the opponent is tapped out."},
+{"case": "R006C454", "answer": {"land": "Realm of Koh", "cast": [{"card": "Gollum, Riddle Master", "timing": "before", "target": null}]}, "reason": "Gollum on even before their many two-drops gives immediate value; Realm enters untapped; attack with Miner."},
+{"case": "R006C455", "answer": {"land": null, "cast": [{"card": "Sunset Saboteur", "timing": "after", "target": null}]}, "reason": "Attack with both creatures while they have no untapped blocker, then add another warded menace threat."},
+{"case": "R006C456", "answer": {"attackers": [{"id": 48, "target": "opponent"}]}, "reason": "Saboteur turns on ferocious, so Pursuer attacks as a 3/3 menace that survives a double block, with Practice as backup."},
+{"case": "R006C457", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Lich's Relic", "timing": "before", "target": "#43"}]}, "reason": "Relic with {2} paid destroys Biotech Specialist, clearing the way for both Miners and leaving equipment."},
+{"case": "R006C458", "answer": {"attackers": [{"id": 103, "target": "opponent"}]}, "reason": "Miner cannot block anyway, Practice wins a combat, and a dead Miner can return without its counter."},
+{"case": "R006C459", "answer": {"land": "Swamp", "cast": [{"card": "Sunset Saboteur", "timing": "before", "target": null}]}, "reason": "Saboteur enables ferocious, so Pursuer attacks an empty board for 3."},
+{"case": "R006C460", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 103, "target": "opponent"}]}, "reason": "The opponent has no creatures and Miners cannot block, so attack for free damage."}
+]

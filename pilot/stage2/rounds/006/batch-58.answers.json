@@ -1,0 +1,12 @@
+[
+{"case": "R006C479", "answer": {"land": "Concealed Courtyard", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Amalia with Sanctifier out explores at once while the opponent is tapped out; Plains stays as a sure untapped third land."},
+{"case": "R006C480", "answer": {"attackers": []}, "reason": "A 2/2 Amalia attacks badly into 1/3 and 1/2 blockers that can double-block; keep the payoff and develop after combat."},
+{"case": "R006C481", "answer": {"blocks": []}, "reason": "Amalia has 2 damage marked and would die in any block; at 18 life take 5 and keep the payoff with Case out."},
+{"case": "R006C482", "answer": {"land": null, "cast": [{"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Only white mana and no land; Confidant triggers Sanctifier and surveils toward a land this turn."},
+{"case": "R006C483", "answer": {"land": "Godless Shrine", "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}, {"card": "Starscape Cleric", "timing": "before", "target": null}]}, "reason": "Shrine tapped; warp Haliya for W, then Cleric, then attack with Bat and Amalia: 3 life gained, 3 explores, 2 drains and a Haliya draw."},
+{"case": "R006C484", "answer": {"land": "Plains", "cast": [{"card": "Aunt May", "timing": "before", "target": null}, {"card": "Deep-Cavern Bat", "timing": "before", "target": null}]}, "reason": "Aunt May first, then Bat, gives three separate life gains and three Amalia explores, and takes their best card."},
+{"case": "R006C485", "answer": {"land": null, "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Case of the Uneaten Feast", "timing": "before", "target": null}]}, "reason": "Stuck on two lands: two Cases use all mana, dodge removal and make next turn's Amalia explore twice to find lands."},
+{"case": "R006C486", "answer": {"land": "Godless Shrine", "cast": [{"card": "Moseo, Vein's New Dean", "timing": "after", "target": null}]}, "reason": "Shrine untapped (pay 2); attack with Confidant for 2 lifelink, then Moseo adds two bodies and returns Confidant at end step if it traded."},
+{"case": "R006C487", "answer": {"attackers": [{"id": 126, "target": "opponent"}]}, "reason": "Cleric flies, cannot block anyway, and the opponent has no fliers and no mana."},
+{"case": "R006C488", "answer": {"attackers": [{"id": 42, "target": "opponent"}]}, "reason": "Haliya 3/3 survives even a double block by the 1/1 and 1/3, and their crack-back is weak."}
+]

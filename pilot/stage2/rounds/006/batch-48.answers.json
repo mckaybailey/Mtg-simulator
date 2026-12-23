@@ -1,0 +1,12 @@
+[
+{"case": "R006C391", "answer": {"attackers": []}, "reason": "Vinelasher 1/2 walls the Pollinator, and untapped it holds off Vinelasher in return."},
+{"case": "R006C392", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Sackville turns the Clue into a card, a Treasure and a drain, then Zealot adds a body and free outlet."},
+{"case": "R006C393", "answer": {"blocks": [{"blocker": 77, "attacker": 27}]}, "reason": "The 2/3 Pollinator kills Forsaken Miner and survives; Saboteur has menace and cannot be blocked alone."},
+{"case": "R006C394", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Four hasty flying damage with no flyer to block and the opponent tapped out; we win the race at 17 life."},
+{"case": "R006C395", "answer": {"land": null, "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "No land in hand and only R/G available: Elves is the only play and the mana is essential despite Gollum's trigger."},
+{"case": "R006C396", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "No red source for Biotech; a 2/2 body uses the mana and a second copy stays in hand for value."},
+{"case": "R006C397", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Stuck on two lands: Biotech gives a 1/3 blocker and a Lander that fetches the next land."},
+{"case": "R006C398", "answer": {"land": "Swamp", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Freebooter feeds Sackville for a card and two Treasures, leaving mana to crack a Clue with drains."},
+{"case": "R006C399", "answer": {"cast": [{"card": "Torch the Tower", "target": "#57"}]}, "reason": "Use the spare mana to remove the 4-power menace attacker; stuck on three lands, tempo and life matter more than the discarded card."},
+{"case": "R006C400", "answer": {"land": "Forest", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Forest enters untapped without life loss and gives exactly B + RG for both creatures."}
+]

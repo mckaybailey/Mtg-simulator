@@ -1,0 +1,5 @@
+[
+{"case": "R006C077", "answer": {"land": "Restless Reef", "cast": [{"card": "Deceit", "timing": "before", "target": "opponent"}]}, "reason": "Play the tapped land now and evoke Deceit for BB to take the best of two cards; next turn Shipwreck Marsh is untapped and Spider-Man copies Deceit with UUBB for both triggers."},
+{"case": "R006C078", "answer": {"land": "Swamp", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Nothing to copy yet, so dig three deep and discard one creature (Excruciator or Deceit if drawn, else the spare Spider-Man), leaving Swamp up for Requiting Hex rather than giving them a Treasure now."},
+{"case": "R006C079", "answer": {"land": "Watery Grave", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}, {"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Harmonize the graveyard Winternight Stories for just U by tapping Emeritus (power 5), discard Doomsday Excruciator, then cast Spider-Man with the other four mana as a copy of Excruciator this turn."}
+]

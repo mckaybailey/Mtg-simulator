@@ -1,0 +1,8 @@
+[
+{"case": "R006C504", "answer": {"attackers": [{"id": 14, "target": "opponent"}]}, "reason": "A 1/2 cannot die to the lone 1/2 blocker with the opponent tapped out, and Gecko and Master stay back as blockers."},
+{"case": "R006C505", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "Both blockers are tapped and the opponent has no mana: free damage that turns on Mentor's trigger."},
+{"case": "R006C506", "answer": {"attackers": [{"id": 44, "target": "opponent"}, {"id": 3, "target": "opponent"}]}, "reason": "Empty opposing board; Ingris pings and Master pumps make this a large free attack."},
+{"case": "R006C507", "answer": {"land": "Mountain", "cast": [{"card": "Fireglass Mentor", "timing": "after", "target": null}]}, "reason": "Land pings, and Mentor now develops the board and digs for the missing third land next turn, when Charm can clear Biotech Specialist."},
+{"case": "R006C508", "answer": {"attackers": []}, "reason": "Gev would be blocked by the Sackville-Bagginses and trade badly; keep the lord to power up Warlock and Flamecaller."},
+{"case": "R006C509", "answer": {"attackers": [{"id": 41, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "Claw's ping plus 3 and 4 power is exactly lethal unless Freebooter chump-blocks Claw, and menace Master cannot be blocked by one creature."}
+]

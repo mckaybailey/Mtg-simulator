@@ -1,0 +1,12 @@
+[
+{"case": "R006C261", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: return Biotech plus Zealot (mana value 4) for a Lander and free outlet, setting up a near-lethal Sackville turn."},
+{"case": "R006C262", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Town is untapped this turn; Biotech uses both mana and its Lander fixes a hand with no more lands."},
+{"case": "R006C263", "answer": {"land": "Starting Town", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Town enters tapped, so spend the two mana on a second Clue engine and set up a five-mana Dirge next turn."},
+{"case": "R006C264", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Opponent has no creatures and one open mana; hasty Smaug attacks with Zealot and gets counters from both Pursuits."},
+{"case": "R006C265", "answer": {"attackers": [{"id": 78, "target": "opponent"}, {"id": 76, "target": "opponent"}]}, "reason": "Opponent has no blockers and is tapped out, and I have only lands in hand, so take the free damage."},
+{"case": "R006C266", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Both modes: tutor Biotech into the graveyard and return it with Zealot, building the drain engine while Smaug is stunned."},
+{"case": "R006C267", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out so it resolves; it dodges creature removal and its Clues dig for the lands I need."},
+{"case": "R006C268", "answer": {"land": "Starting Town", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Uses all three mana on a removal-proof threat while they cannot Charm it, and Treasures ramp into Biotech plus Pursuit."},
+{"case": "R006C269", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 78, "target": "opponent"}]}, "reason": "Opponent has no creatures and cannot animate Reef, so two free damage."},
+{"case": "R006C270", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Attack with the Sackville in play, then cast the second to swap a Treasure for a card, a new Treasure and a drain, keeping the Dragon on track."}
+]

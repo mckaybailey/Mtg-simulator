@@ -1,0 +1,6 @@
+[
+{"case": "R006C023", "answer": {"land": null, "cast": []}, "reason": "No land to play and their board is empty of creatures; hold up Countersculpt, No More Lies or Get Lost instead of spending Starcage on two Maps."},
+{"case": "R006C024", "answer": {"action": "pass"}, "reason": "A 1/2 mana creature is not worth a hard counter; they still have two mana for a better target such as Obsessive Pursuit, and Starcage cleans up small creatures."},
+{"case": "R006C025", "answer": {"land": "Petrified Hamlet", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Their board is empty, so land The Theorist and +1 for a blocker; Hamlet is untapped without paying life and the other lands cover UU."},
+{"case": "R006C026", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Play the untapped land and pass with No More Lies up; otherwise use Machinations or Consult at their end step to draw and find the fourth land."}
+]

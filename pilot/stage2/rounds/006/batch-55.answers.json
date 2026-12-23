@@ -1,0 +1,7 @@
+[
+{"case": "R006C461", "answer": {"land": "Swamp", "cast": []}, "reason": "Swamp pings for 1; keep Practice for a better X/1 or combat and Relic for its 3-mana removal mode, with Saboteur next turn."},
+{"case": "R006C462", "answer": {"attackers": []}, "reason": "A 0/1 Vinelasher deals no damage and would only risk dying to the Freebooter; it is worth more as a landfall engine."},
+{"case": "R006C463", "answer": {"land": null, "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Opponent has no creatures: the hasty 3/2 token and the 4/2 Miner attack for 7."},
+{"case": "R006C464", "answer": {"attackers": [{"id": 103, "target": "opponent"}, {"id": 122, "target": "opponent"}]}, "reason": "The opponent has no blockers, so both attack for free damage; Miner cannot block anyway."},
+{"case": "R006C465", "answer": {"land": null, "cast": [{"card": "Desolation Prowler", "timing": "before", "target": null}]}, "reason": "Stuck on two lands, use all the mana on the best body; Prowler can block or grow past Biotech Specialist."}
+]

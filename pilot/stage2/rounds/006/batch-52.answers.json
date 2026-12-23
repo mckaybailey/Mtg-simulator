@@ -1,0 +1,12 @@
+[
+{"case": "R006C431", "answer": {"land": "Starting Town", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Town still enters untapped this turn; Saga off three lands keeps the Treasure, so the fourth Treasure and the 6/6 Dragon come at chapter III."},
+{"case": "R006C432", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Uses all three mana against a nearly empty board; the Treasures fuel a double two-drop next turn and Biotech pings."},
+{"case": "R006C433", "answer": {"attackers": [{"id": 41, "target": "opponent"}]}, "reason": "Liliana 1/1 cannot kill a 1/3 and there is little to defend against, so the point of damage is free."},
+{"case": "R006C434", "answer": {"attackers": []}, "reason": "Confidant would block and kill Pollinator, which I need for mana to cast a two-drop after combat."},
+{"case": "R006C435", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "Amalia is tapped and Sanctifier 1/2 cannot kill a 1/3; Biotech would not block Amalia anyway."},
+{"case": "R006C436", "answer": {"land": "Forest", "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Attack the empty board with Sackville and Elves first, then the second Sackville sacrifices Elves for a card and a Treasure; hold Torch with the third land."},
+{"case": "R006C437", "answer": {"attackers": [{"id": 58, "target": "opponent"}]}, "reason": "The only untapped blocker is Ingris 1/4, which cannot kill Zealot, and the opponent is tapped out; Sackville and Elves stay back to block."},
+{"case": "R006C438", "answer": {"attackers": []}, "reason": "Master of Barbs would block and kill Pollinator; keep it to make mana for Zealot after combat."},
+{"case": "R006C439", "answer": {"attackers": []}, "reason": "Two untapped 2/2 Geckos would eat Pollinator; keep it for mana and as a chump blocker."},
+{"case": "R006C440", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "No land in hand and an empty opposing board: the safest window for Pursuit, whose Clues dig for lands and feed Zealot and Torch next turn."}
+]

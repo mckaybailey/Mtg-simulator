@@ -1,0 +1,12 @@
+[
+{"case": "R006C080", "answer": {"land": null, "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "No land in hand: Siren adds a flyer and its Map can explore for the third land with the other mana; attack with Beavers."},
+{"case": "R006C081", "answer": {"attackers": [{"id": 103, "target": "opponent"}]}, "reason": "Opponent has no flyers or reach and is tapped out, so Beavers deals free damage."},
+{"case": "R006C082", "answer": {"land": "Swamp", "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}]}, "reason": "Beavers off one Swamp leaves Island and Swamp open for Drowner or Sheriff on their turn."},
+{"case": "R006C083", "answer": {"land": "Restless Reef", "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}]}, "reason": "Play the tapped land now, add a drain and scry, and use the last mana on the Map to look for a land; attack with the flyers."},
+{"case": "R006C084", "answer": {"land": null, "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}]}, "reason": "Stuck on two lands with one black source: Beavers' scry digs for the third land and starts the evasive clock."},
+{"case": "R006C085", "answer": {"land": "Gloomlake Verge", "cast": []}, "reason": "Verge plus Hidden Lair keeps two mana open for We Say Thee Nay! or Drowner on their turn."},
+{"case": "R006C086", "answer": {"cast": [{"card": "Floodpits Drowner", "target": null}]}, "reason": "The mana is otherwise wasted and their board is empty; an extra attacker makes next turn's Enduring Curiosity draw more."},
+{"case": "R006C087", "answer": {"land": null, "cast": []}, "reason": "Attack with both flyers and keep three mana for Drowner in their combat or Wan Shi Tong at end step."},
+{"case": "R006C088", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Play the tapped Reef now while holding Drowner or Sheriff; Shipwreck Marsh enters untapped next turn for four mana."},
+{"case": "R006C089", "answer": {"land": "Island", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "after", "target": null}]}, "reason": "Attack with vigilant Wan Shi Tong in the air, then hard-cast Kaito and use 0 to surveil 2 and draw, keeping the Bird as a blocker."}
+]

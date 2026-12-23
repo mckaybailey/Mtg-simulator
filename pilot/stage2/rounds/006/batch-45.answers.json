@@ -1,0 +1,12 @@
+[
+{"case": "R006C361", "answer": {"land": "Forest", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Forest is painless and pays for two fodder bodies that block and ramp next turn"},
+{"case": "R006C362", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Untapped Tomb gives black for a body now, setting up a five-mana Dirge with Biotech next turn"},
+{"case": "R006C363", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Biotech first so the Treasure spent for mana deals 2, and the two mana creatures enable full Dirge next turn"},
+{"case": "R006C364", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "No land and only black mana; Freebooter chump-blocks and leaves a Treasure for the missing mana"},
+{"case": "R006C365", "answer": {"blocks": [{"blocker": 44, "attacker": 115}]}, "reason": "Slickshot flies; Biotech blocks the 2/2 safely while the opponent is tapped out"},
+{"case": "R006C366", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "No red source, so Zealot is the best play: a solid body and a free outlet that digs for land"},
+{"case": "R006C367", "answer": {"attackers": []}, "reason": "Freebooter is worth more as a blocker that leaves a Treasure than as 1 damage"},
+{"case": "R006C368", "answer": {"land": "Swamp", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#92"}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Uses all four mana: Sackville turns a token into a card and Treasure, then Stir Up kills Otter while they are tapped out"},
+{"case": "R006C369", "answer": {"attackers": []}, "reason": "Keep Pollinator home as a blocker against two prowess creatures; 1 damage is not worth it"},
+{"case": "R006C370", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#9"}]}, "reason": "Kill Slickshot, their best threat, while they are tapped out; Verge gives painless red"}
+]
