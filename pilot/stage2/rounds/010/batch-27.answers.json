@@ -1,0 +1,12 @@
+[
+{"case": "R010C209", "answer": {"land": null, "cast": []}, "reason": "No land in hand and none of my three lands makes green, so nothing in hand is castable."},
+{"case": "R010C210", "answer": {"land": "Stomping Ground", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Land untapped plus Pollinator mana pays for both Dirge modes while they cannot counter: tutor Biotech Specialist, return it with Zealot, then sacrifice Maps, Clue and Lander for damage."},
+{"case": "R010C211", "answer": {"blocks": []}, "reason": "All attackers fly and I have no flyer or reach, so no block is legal."},
+{"case": "R010C212", "answer": {"land": "Stomping Ground", "cast": []}, "reason": "Play the land tapped to stay at 7 life, use Town and Pollinator mana to crack the Clue for 3 damage and a card, then attack with Sackville and Biotech into an empty untapped board."},
+{"case": "R010C213", "answer": {"land": "Stomping Ground", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Land tapped; Sackville sacrifices a Clue, then the Treasure and last land crack the other Clue for three sacrifices, so Freebooter attacks with lifelink; a second Pursuit would kill me."},
+{"case": "R010C214", "answer": {"attackers": []}, "reason": "Untapped Quantum Riddler 4/6 would eat an attacker for at most 1 damage; keep Biotech and Pollinator for the combo."},
+{"case": "R010C215", "answer": {"blocks": []}, "reason": "Starfield Shepherd flies and I have no flyer or reach, so no block is legal."},
+{"case": "R010C216", "answer": {"land": "Starting Town", "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#1"}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Sacrifice Freebooter to kill the only blocker and get a third Treasure, then attack with Smaug and Sackville: combat, Smaug's trigger, Pursuit counters and token drains are lethal from 11."},
+{"case": "R010C217", "answer": {"attackers": [{"id": 56, "target": "opponent"}]}, "reason": "Pursuit makes Zealot at least 6/5, which beats a Riddler block, and sacrificing the other two creatures first makes it 8/7 lifelink, lethal if unblocked."},
+{"case": "R010C218", "answer": {"blocks": []}, "reason": "Steamcore Scholar flies and I have no flyer or reach, so no block is legal."}
+]

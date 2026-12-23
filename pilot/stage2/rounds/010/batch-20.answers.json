@@ -1,0 +1,11 @@
+[
+{"case": "R010C150", "answer": {"attackers": [{"id": 1, "target": "opponent"}, {"id": 34, "target": "opponent"}, {"id": 190, "target": "opponent"}]}, "reason": "Opponent has no creatures to block or to punish the planeswalkers, so take the free 7 damage."},
+{"case": "R010C151", "answer": {"attackers": [{"id": 132, "target": "opponent"}]}, "reason": "Emeritus flies over the lone Biotech and can re-prepare from a nine-card graveyard; Ashling and Deceit stay home."},
+{"case": "R010C152", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Ashling, Rekindled", "timing": "before", "target": null}, {"card": "Deceit", "timing": "before", "target": "#92"}]}, "reason": "Ashling loots and ramps into Ajani's wipe next turn; evoking Deceit with UU bounces the Saga to delay the Dragon and stocks the graveyard for Spider-Man."},
+{"case": "R010C153", "answer": {"land": "Watery Grave", "cast": [{"card": "Rewrite Regrets", "timing": "before", "target": null}]}, "reason": "Regrets on the graveyard Cryomancer adds a body, a Jace and a loot that can bin Ajani or Deceit for the second Regrets."},
+{"case": "R010C154", "answer": {"attackers": []}, "reason": "Keep Spider-Man back to protect the one-loyalty Theorist from the small attackers; its cards are worth more than 4 damage."},
+{"case": "R010C155", "answer": {"land": "Blood Crypt", "cast": [{"card": "Deceit", "timing": "before", "target": "#10"}]}, "reason": "At 1 life Blood Crypt must enter tapped, so only evoke is castable; bouncing Sackville-Bagginses with UU stops the immediate Clue drain."},
+{"case": "R010C156", "answer": {"attackers": [{"id": 130, "target": "opponent"}]}, "reason": "The sacrifice drain will kill me soon, so race: 4 damage sets up lethal next turn while the other Spider-Man and Ashling can block."},
+{"case": "R010C157", "answer": {"attackers": [{"id": 173, "target": "opponent"}, {"id": 181, "target": "opponent"}, {"id": 186, "target": "opponent"}]}, "reason": "Only one 2/2 can block, and Emeritus stays untapped to guard me and Jace."},
+{"case": "R010C158", "answer": {"land": "Steam Vents", "cast": [{"card": "Ajani Unrelenting", "timing": "before", "target": null}]}, "reason": "Four lands (Vents untapped) plus Rimebound's two mana cast Ajani, whose -3 wipes all three creatures of an empty-handed opponent and leaves a Cadet."}
+]

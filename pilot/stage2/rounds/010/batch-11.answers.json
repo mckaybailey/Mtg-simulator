@@ -1,0 +1,12 @@
+[
+{"case": "R010C079", "answer": {"land": "Swamp", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Copy Smaug from the opponent's graveyard: a 4/4 flying haste clock that also exiles their Lively Dirge target; attack with it and hold Day of Black Sun"},
+{"case": "R010C080", "answer": {"attackers": [{"id": 7, "target": "opponent"}]}, "reason": "4/4 deathtouch Reef beats their only untapped blocker, and the mana is already spent"},
+{"case": "R010C081", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}, {"card": "Deadly Cover-Up", "timing": "before", "target": null}]}, "reason": "Use all six mana to strip a card and sweep four creatures, then cast Excruciator next turn on a clear board"},
+{"case": "R010C082", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#42"}]}, "reason": "Copy Deceit paying UU and BB: bounce Biotech Specialist, whose sacrifice pings would kill me, take their best card, and keep a 4/4 blocker for Zealot"},
+{"case": "R010C083", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Their board is weak and I have a 4/4, so land the card-advantage engine and +1 for a blocker; keep Day of Black Sun for a better sweep"},
+{"case": "R010C084", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#118"}]}, "reason": "Dig two cards, discard the dead Duress and another spare to stun Biotech Specialist and Freebooter, then attack with Spider-Man"},
+{"case": "R010C085", "answer": {"blocks": [{"blocker": 118, "attacker": 59}]}, "reason": "The 9/8 Zealot is lethal at 6 life; block it and take 1 from Gene Pollinator"},
+{"case": "R010C086", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "I am ahead on board, so The Theorist's extra card each turn finds lands for Uldaros while Spider-Man applies pressure"},
+{"case": "R010C087", "answer": {"cast": [{"card": "Theorix Charm", "target": "me"}]}, "reason": "The mana is otherwise wasted: mill three and draw to dig for Spider-Man with Excruciator in the graveyard, keeping the second Charm"},
+{"case": "R010C088", "answer": {"attackers": [{"id": 122, "target": "opponent"}]}, "reason": "5 in the air now sets up exact lethal next turn with Emeritus, Excruciator and Reef; Excruciator stays back as a blocker"}
+]

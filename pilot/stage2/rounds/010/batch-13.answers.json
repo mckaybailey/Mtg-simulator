@@ -1,0 +1,9 @@
+[
+{"case": "R010C099", "answer": {"land": null, "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}, {"card": "Enduring Curiosity", "timing": "before", "target": null}]}, "reason": "Opponent has one blocker and one Treasure; a second Curiosity doubles the draws when Beavers, Drowner and Curiosity attack, and finds lands."},
+{"case": "R010C100", "answer": {"attackers": [{"id": 52, "target": "opponent"}, {"id": 35, "target": "opponent"}]}, "reason": "Kaito is a hexproof 4/5 that small blockers cannot kill, and Siren is unblocked in the air; attacking costs no defence."},
+{"case": "R010C101", "answer": {"attackers": [{"id": 131, "target": "opponent"}]}, "reason": "No flying blockers and the opponent is tapped out, so Wasp deals 2 free damage."},
+{"case": "R010C102", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Siren now, holding four mana to flash Drowner and Wasp on their turn: stunning Smaug after he untaps keeps the counter on for Drowner's shuffle next turn."},
+{"case": "R010C103", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Floodpits Drowner", "timing": "before", "target": "#10"}, {"card": "Wan Shi Tong, Librarian", "timing": "after", "target": null}]}, "reason": "Drowner taps the only untapped blocker so Kaito and Yuriko connect for a Kaito draw; Wan Shi Tong for X=1 then punishes the Lander search and guards Kaito."},
+{"case": "R010C104", "answer": {"cast": [{"card": "Requiting Hex", "target": "#1"}]}, "reason": "Use the idle mana to kill a mana creature that could also attack Kaito, keeping next turn free for ninjutsu; no blight on Wasp."},
+{"case": "R010C105", "answer": {"attackers": [{"id": 33, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "Opponent is at 4 and tapped out: Wasp is unblockable for them and Tidebinder must be blocked or it is lethal, while 17 life makes the swing back safe."}
+]

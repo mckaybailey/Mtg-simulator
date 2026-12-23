@@ -1,0 +1,12 @@
+[
+{"case": "R010C050", "answer": {"attackers": [{"id": 7, "target": "opponent"}, {"id": 45, "target": "opponent"}]}, "reason": "Their only flier is tapped, so 6 evasive damage is free and wins the race."},
+{"case": "R010C051", "answer": {"land": null, "cast": [{"card": "Magmatic Hellkite", "timing": "after", "target": "#126"}, {"card": "Voice of Victory", "timing": "after", "target": null}]}, "reason": "Attack with Smaug holding both Treasures for 6 damage first, then add two blockers using one Treasure to survive and threaten lethal next turn."},
+{"case": "R010C052", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Magmatic Hellkite", "timing": "before", "target": "#40"}]}, "reason": "Best body on curve; destroying their only untapped land limits instant removal, then Clarion attacks and Burst stays up."},
+{"case": "R010C053", "answer": {"attackers": [{"id": 30, "target": "opponent"}, {"id": 50, "target": "opponent"}]}, "reason": "8 flying damage against 5 life with no flying blockers; lethal unless they have removal, and the crackback is negligible."},
+{"case": "R010C054", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "They are tapped out; the Dragons press for 8 or a fair trade, while Momo stays home rather than being eaten by Smaug."},
+{"case": "R010C055", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "No flying blockers and a weak crackback, so take 6 free damage."},
+{"case": "R010C056", "answer": {"land": "Maelstrom of the Spirit Dragon", "cast": [{"card": "Magmatic Hellkite", "timing": "before", "target": "#113"}]}, "reason": "A 4/5 flier on curve that also sets back their mana from four lands; Clarion follows next turn."},
+{"case": "R010C057", "answer": {"blocks": []}, "reason": "Smaug has flying and Voice of Victory cannot block it."},
+{"case": "R010C058", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 33, "target": "opponent"}]}, "reason": "No flying blockers and a healthy life total, so take 4 free damage before deploying another Dragon after combat."},
+{"case": "R010C059", "answer": {"attackers": [{"id": 36, "target": "opponent"}]}, "reason": "Sarkhan outclasses the lone 2/2 blocker, the crackback is small, and a second Sarkhan is in hand as backup."}
+]

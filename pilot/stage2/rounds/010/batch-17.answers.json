@@ -1,0 +1,9 @@
+[
+{"case": "R010C128", "answer": {"land": "Steam Vents", "cast": []}, "reason": "Vents untapped; hold Defeat for a real threat or kicked Consult at their end step to find lands; a lone Biotech is not worth a sweeper."},
+{"case": "R010C129", "answer": {"land": null, "cast": []}, "reason": "Hold Revelation for their end step (10 to 6, two Monks), then untap and Revelation again with prowess Monks for lethal."},
+{"case": "R010C130", "answer": {"land": "Mistrise Village", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Third Tablet develops mana while still leaving Inevitable Defeat available at instant speed; the lone 2/2 needs no answer yet."},
+{"case": "R010C131", "answer": {"blocks": []}, "reason": "At 21 life take 4 and keep both Monks, which add prowess damage to next turn's Revelation against an opponent at 7."},
+{"case": "R010C132", "answer": {"land": "Great Hall of the Biblioplex", "cast": []}, "reason": "Seven mana ready: hold Revelation for their turn to kill Biotech Specialist and bounce their best new play, then chain another."},
+{"case": "R010C133", "answer": {"cast": [{"card": "Inevitable Defeat", "target": "#131"}]}, "reason": "Mana is otherwise wasted; exile the Zealot, their best attacker and sac outlet, which cannot sacrifice itself in response."},
+{"case": "R010C134", "answer": {"land": "Blood Crypt", "cast": [{"card": "Inevitable Defeat", "timing": "before", "target": "#49"}]}, "reason": "Untapped Blood Crypt gives black to exile Smaug now and gain 3, leaving white-blue up for No More Lies."}
+]

@@ -1,0 +1,6 @@
+[
+{"case": "R010C075", "answer": {"attackers": []}, "reason": "At 7 life facing Smaug plus two ground creatures, tapping my only blocker makes the crack-back lethal, and 6 damage does not threaten 22 life."},
+{"case": "R010C076", "answer": {"land": "Plains", "cast": [{"card": "Lavaspur Boots", "timing": "before", "target": null}, {"card": "Skateboard", "timing": "before", "target": "#89"}]}, "reason": "Equip both to Dwalin and attack: about 10 power with double strike and trample is lethal through all three blockers; Boots first for ward, Skateboard taps Starting Town to limit Torch mana."},
+{"case": "R010C077", "answer": {"attackers": [{"id": 134, "target": "opponent"}]}, "reason": "Opponent is tapped out; a 5/3 deathtouch lifelinker gains 5 and at worst trades with both blockers while the Equipment stays."},
+{"case": "R010C078", "answer": {"attackers": []}, "reason": "Kíli is the card engine and would die to a double block for only 1 damage; keep Kíli home as a deathtouch blocker."}
+]

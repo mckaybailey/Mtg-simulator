@@ -1,0 +1,12 @@
+[
+{"case": "R010C329", "answer": {"attackers": [{"id": 124, "target": 10}]}, "reason": "Pursuit makes Smaug 8/7 with lifelink; I go to 13 and killing Ajani stops the hasty pumped swing that would kill me."},
+{"case": "R010C330", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Both modes: tutor a second Biotech Specialist, return it with Sackville; sacrificing the Lander to Sackville (5) and then the Treasure (5) deals 10, lethal from 9."},
+{"case": "R010C331", "answer": {"attackers": [{"id": 59, "target": "opponent"}, {"id": 12, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "One blocker against three attackers; with Pursuit on flying Smaug and Pollinator sacrificed to Zealot, any single block still leaves lethal on 8 life."},
+{"case": "R010C332", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Dirge's return mode (4 mana) brings back Smaug, who attacks at once with haste; Freebooter adds a chump blocker and fodder."},
+{"case": "R010C333", "answer": {"cast": []}, "reason": "Keep all three Treasures so the Saga makes the Dragon next turn, and hold Torch to bargain later for 3 damage on a real attacker."},
+{"case": "R010C334", "answer": {"attackers": [{"id": 84, "target": "opponent"}]}, "reason": "Two Pursuit triggers make Sackville 10/10; the opponent at 5 must chump with their only Cadet or die."},
+{"case": "R010C335", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug flies over for 4 plus 2 from Treasures; Freebooter and Pollinator stay home as chump blockers and fodder."},
+{"case": "R010C336", "answer": {"attackers": [{"id": 77, "target": "opponent"}, {"id": 134, "target": "opponent"}, {"id": 133, "target": "opponent"}]}, "reason": "The opponent has no creatures, so 7 free damage, with the 6/6 Dragon still back to block."},
+{"case": "R010C337", "answer": {"attackers": [{"id": 104, "target": "opponent"}]}, "reason": "Ashling has 2 damage marked, so a block trades her for Freebooter, which leaves a Treasure; otherwise 1 free damage."},
+{"case": "R010C338", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 32, "target": "opponent"}, {"id": 5, "target": "opponent"}]}, "reason": "The opponent is at 1: Smaug's trigger, his flying damage or any unblocked attacker is lethal."}
+]

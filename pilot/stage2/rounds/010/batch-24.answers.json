@@ -1,0 +1,8 @@
+[
+{"case": "R010C183", "answer": {"land": null, "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Hearth Elemental", "timing": "before", "target": null}]}, "reason": "Sleight off the Island digs for a land, then Hearth costs only R off the Canal and gives a 4/5 blocker"},
+{"case": "R010C184", "answer": {"attackers": [{"id": 29, "target": "opponent"}, {"id": 16, "target": "opponent"}]}, "reason": "Their only creature is tapped, so 9 free damage leaves them at 3, and Sunderflock for UU follows after combat"},
+{"case": "R010C185", "answer": {"land": "Island", "cast": [{"card": "Prismari Charm", "timing": "before", "target": null}, {"card": "Hearth Elemental", "timing": "before", "target": null}]}, "reason": "Charm in surveil-and-draw mode makes Hearth cost R, leaving a blue mana for a cantrip and keeping the Critiques for later"},
+{"case": "R010C186", "answer": {"cast": []}, "reason": "No creature to hit; keep Burst Lightning for a real target rather than 2 face damage"},
+{"case": "R010C187", "answer": {"land": null, "cast": [{"card": "Traumatic Critique", "timing": "before", "target": "opponent"}]}, "reason": "Stuck on two lands with none in hand: X=0 Critique now digs two cards for a land drop and fuels the Elementals"},
+{"case": "R010C188", "answer": {"land": "Island", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}, {"card": "Hearth Elemental", "timing": "before", "target": null}]}, "reason": "Stories draws three, discarding the spare Hearth, and makes the other Hearth cost two, using all five mana and setting up a cheap Harmonize"}
+]

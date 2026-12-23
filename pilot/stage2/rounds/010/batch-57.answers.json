@@ -1,0 +1,6 @@
+[
+{"case": "R010C488", "answer": {"attackers": []}, "reason": "Three untapped blockers trade evenly with Gev and Mentor; Mentor already triggers off Gev's ping, and next turn the whole team attacks with Ingris."},
+{"case": "R010C489", "answer": {"land": "Starting Town", "cast": [{"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "Play the tapped land now for a Vinelasher ping, keep Verge for next turn, and cast Ingris first so Vinelasher's attack into an empty board pings too."},
+{"case": "R010C490", "answer": {"land": null, "cast": [{"card": "Flamecache Gecko", "timing": "after", "target": null}, {"card": "Flamecache Gecko", "timing": "after", "target": null}, {"card": "Ingris Stingerquill", "timing": "after", "target": null}]}, "reason": "Attack so Hired Claw pings, then chain both Geckos (first paid with Island and Mountain) for mana and finish with Ingris using Blood Crypt."},
+{"case": "R010C491", "answer": {"attackers": [{"id": 41, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "Claw's ping puts them to 2 and pumps Master to 3 power; a lone Smaug cannot block a menace creature, so this is lethal."}
+]

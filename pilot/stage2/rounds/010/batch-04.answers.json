@@ -1,0 +1,12 @@
+[
+{"case": "R010C027", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Two mana is otherwise wasted; dig five cards deep for Theorist, removal or a counter."},
+{"case": "R010C028", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Opponent's board is only a Gene Pollinator, so Theorist sticks, draws toward missing lands and turns on cheap Countersculpts."},
+{"case": "R010C029", "answer": {"land": "Island", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Only a 1/3 opposes him; Theorist makes a blocker and draws cards, a second copy is in hand and Captain Marvel follows next turn."},
+{"case": "R010C030", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Pursuit is their card and pressure engine that Starcage does not stop; I have three Countersculpts and the Jace token makes the rest cheap."},
+{"case": "R010C031", "answer": {"land": null, "cast": []}, "reason": "Board is clear of creatures; hold both mana for Countersculpt (beholding Theorist) or No More Lies."},
+{"case": "R010C032", "answer": {"land": "Theorist's Sanctum", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#30"}]}, "reason": "Exile the only attacker to protect both Jaces without giving a Treasure, and keep No More Lies mana up."},
+{"case": "R010C033", "answer": {"action": "pass"}, "reason": "They can pay {3}; Get Lost and Starcage handle the Saga and its Treasures, so save No More Lies for a spell they cannot pay for."},
+{"case": "R010C034", "answer": {"action": "pass"}, "reason": "Torch spent on a two-loyalty token is a fine trade; keep No More Lies for real threats and the mana for Consult to find lands."},
+{"case": "R010C035", "answer": {"action": "pass"}, "reason": "A 1/1 is not worth a counter; Day of Judgment cleans it up and counters are for real threats."},
+{"case": "R010C036", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Hold Countersculpt plus Machinations at their end step; next turn with six lands Theorist bounces Smaug and Countersculpt stops the recast."}
+]

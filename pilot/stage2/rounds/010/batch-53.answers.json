@@ -1,0 +1,2 @@
+[{"case": "R010C459", "answer": {"attackers": [{"id": 21, "target": "opponent"}]}, "reason": "Explorer is a 6/8 trampler that outclasses both blockers; keeping the Forest creature home leaves mana for Demolition Field (landfall doubling) or Ascension and avoids a bad trade."},
+{"case": "R010C460", "answer": {"attackers": [{"id": 54, "target": "opponent"}]}, "reason": "A 256/256 trampler is lethal against 7 life with one 2/2 blocker and no untapped mana; nothing else needs to attack."}]

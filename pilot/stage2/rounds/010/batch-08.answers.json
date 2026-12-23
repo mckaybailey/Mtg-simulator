@@ -1,0 +1,7 @@
+[
+{"case": "R010C060", "answer": {"land": "Maelstrom of the Spirit Dragon", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Hasty Smaug grows Sarkhan and gives him flying; attack with Smaug, Clarion and Sarkhan for 11 in the air, leaving them at 1 with Treasures shut off."},
+{"case": "R010C061", "answer": {"attackers": [{"id": 45, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "No flying blockers and an empty opposing hand: 9 damage with the Treasure trigger, and their counterattack is negligible."},
+{"case": "R010C062", "answer": {"attackers": [{"id": 119, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "Opponent is tapped out with no fliers; 8 in the air puts them at 4, in Burst Lightning range next turn."},
+{"case": "R010C063", "answer": {"land": null, "cast": [{"card": "Magmatic Hellkite", "timing": "before", "target": "#8"}]}, "reason": "A 4/5 flier can block Smaug and survives his Treasure trigger, unlike Clarion; their basics are all in play, so the land is simply destroyed."},
+{"case": "R010C064", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 51, "target": "opponent"}]}, "reason": "Their only creature is tapped and cannot block fliers; 8 free damage, and warped Nova is exiled at end of turn anyway."}
+]

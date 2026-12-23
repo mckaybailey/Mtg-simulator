@@ -1,0 +1,12 @@
+[
+{"case": "R010C089", "answer": {"land": "Swamp", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}, {"card": "Requiting Hex", "timing": "after", "target": "#116"}]}, "reason": "Attack with both flyers into no untapped blockers, ninjutsu Kaito returning Spyglass Siren, then Hex their only creature so Kaito is safe and draws."},
+{"case": "R010C090", "answer": {"cast": [{"card": "Floodpits Drowner", "target": null}]}, "reason": "Their board is empty and the mana is otherwise wasted; Drowner adds a 2-power attacker for my turn while Sheriff stays for a Dragon."},
+{"case": "R010C091", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "One mana stops a payoff that would sacrifice Freebooter for a card and two Treasures."},
+{"case": "R010C092", "answer": {"land": "Gloomlake Verge", "cast": []}, "reason": "Attack with both flyers, then hold four mana for flash Drowner and Shoot the Sheriff on their turn."},
+{"case": "R010C093", "answer": {"attackers": [{"id": 51, "target": "opponent"}, {"id": 37, "target": "opponent"}]}, "reason": "Only a 1/1 can block; hexproof Kaito and the flyer deal damage and draw with Curiosity, which stays home to block."},
+{"case": "R010C094", "answer": {"attackers": [{"id": 132, "target": "opponent"}]}, "reason": "Either it connects and draws, or it trades with Zealot and returns as an enchantment; I am far ahead on life."},
+{"case": "R010C095", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Enduring Curiosity", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out with no untapped creatures, so Curiosity resolves safely and the Beavers attack draws a card right away."},
+{"case": "R010C096", "answer": {"action": "pass"}, "reason": "They have exactly two mana to pay and I lack 2 untapped power for teamwork; save Nay for a bigger spell."},
+{"case": "R010C097", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Clean one-mana answer that keeps their board empty and denies the Lander ramp and sacrifice damage."},
+{"case": "R010C098", "answer": {"attackers": []}, "reason": "Three untapped blockers with 5 total power could kill Kaito or cut his loyalty; keep him at 4 behind Curiosity."}
+]

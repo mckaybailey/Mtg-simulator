@@ -1,0 +1,12 @@
+[
+{"case": "R010C409", "answer": {"blocks": [{"blocker": 30, "attacker": 82}]}, "reason": "Chump the Chocobo with Freebooter: saves 4 life, leaves a Treasure and a Dirge target; Sackville stays safe."},
+{"case": "R010C410", "answer": {"attackers": []}, "reason": "Haliya 3/3 and Liliana can block well; keep both engine pieces home as blockers."},
+{"case": "R010C411", "answer": {"attackers": []}, "reason": "Sackville would only die to Haliya or bounce off Aunt May; keep the engine."},
+{"case": "R010C412", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Play the always-tapped land now and get a blocker on the empty board; both Pursuits can follow next turn."},
+{"case": "R010C413", "answer": {"attackers": []}, "reason": "Small attackers achieve nothing into Amalia and Sanctifier; hold three Treasures so the Sagas make a Dragon next turn."},
+{"case": "R010C414", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Pollinator makes the only red for one Biotech; use the other two lands to crack the Lander for a Mountain and 2 damage, setting up two more Biotechs."},
+{"case": "R010C415", "answer": {"land": "Stomping Ground", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Pursuit and its Clue can be tapped for Pollinator mana to cast Sackville, which then eats the Clue for a card, a Treasure and a drain."},
+{"case": "R010C416", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Sackville eats Freebooter for a card and two Treasures, then hasty Smaug attacks for 4 in the air plus 2 from Treasures, with the full drain engine online."},
+{"case": "R010C417", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "The opponent's board is empty: Smaug hits with Pursuit counters plus Treasure damage; the 0/1 Pollinator stays home."},
+{"case": "R010C418", "answer": {"attackers": []}, "reason": "The 1-power attackers gain nothing into two blockers; keep Pollinators untapped for mana to cast spells after combat."}
+]

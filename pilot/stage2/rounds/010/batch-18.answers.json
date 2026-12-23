@@ -1,0 +1,12 @@
+[
+{"case": "R010C135", "answer": {"attackers": [{"id": 13, "target": "opponent"}]}, "reason": "Vraska beats any block the small creatures can make; Scientist stays home as a blocker."},
+{"case": "R010C136", "answer": {"attackers": [{"id": 135, "target": "opponent"}, {"id": 133, "target": "opponent"}]}, "reason": "Opponent has no creatures, so this is 4 free damage; Vraska stays back untapped as a blocker."},
+{"case": "R010C137", "answer": {"land": null, "cast": [{"card": "Garruk, Veiled Butcher", "timing": "before", "target": "#124"}]}, "reason": "Garruk +2 shrinks Smaug by 4 power, which avoids the lethal flying attack that Vraska could not block."},
+{"case": "R010C138", "answer": {"land": "Swamp", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}]}, "reason": "Betrayal exiles the only blocker and the graveyard, leaving mana to animate Restless Cottage and attack for 4."},
+{"case": "R010C139", "answer": {"land": null, "cast": [{"card": "Professor Dellian Fel", "timing": "before", "target": null}]}, "reason": "Dellian on a near-empty board can draw now, digging for the sixth land that turns on three Vraskas; no attack."},
+{"case": "R010C140", "answer": {"attackers": []}, "reason": "Keep both blockers home to protect Dellian at 2 loyalty from four small attackers; I need her cards to find lands."},
+{"case": "R010C141", "answer": {"attackers": [{"id": 152, "target": "opponent"}, {"id": 17, "target": "opponent"}]}, "reason": "Opponent has no creatures and no hand: 6 free damage while the new Beast guards the planeswalkers."},
+{"case": "R010C142", "answer": {"land": "Wastewood Verge", "cast": []}, "reason": "Without a Swamp or Forest the Verge makes only green, so none of the black spells can be cast; just play the land."},
+{"case": "R010C143", "answer": {"attackers": []}, "reason": "The untapped 6/6 Dragon would block and kill Emeritus; keep it safe to guard the planeswalkers."},
+{"case": "R010C144", "answer": {"attackers": [{"id": 92, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "Only a 1/2 Pollinator can block, both creatures have already given value, and the counterattack is tiny."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R010C349", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Saga ramps into both-mode Dirge or double Torch next turn; hold Torch with the fourth mana for a hasty Slickshot."},
+{"case": "R010C350", "answer": {"land": "Blood Crypt", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "At 1 life facing a plotted Slickshot, Smaug (red from Pollinator, Town for colourless, Crypt tapped) stays home as the only flying blocker."},
+{"case": "R010C351", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "No untapped blockers; 5 damage puts them to 7, which Smaug, a Treasure and Biotech finish next turn."},
+{"case": "R010C352", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Dirge's return mode brings back Smaug (mana value 4) to attack at once for 4 in the air against an empty hand."},
+{"case": "R010C353", "answer": {"blocks": [{"blocker": 44, "attacker": 115}]}, "reason": "Biotech survives a 2/2 and saves life against a fast clock; the flying Slickshot cannot be blocked."},
+{"case": "R010C354", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "The spare Sackville sacrifices the tapped Elves for a card and a Treasure, whose red mana casts Biotech and leaves a Lander to fix the land shortage."},
+{"case": "R010C355", "answer": {"attackers": []}, "reason": "One damage is not worth losing a chump-blocker and sacrifice fodder against three prowess creatures."},
+{"case": "R010C356", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Untapped Crypt allows Biotech now: a blocker, an engine and a Lander; hold Hex for the plotted Slickshot."},
+{"case": "R010C357", "answer": {"blocks": []}, "reason": "Slickshot flies, so the Pollinators cannot block it, and 20 life absorbs 4."},
+{"case": "R010C358", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug hits freely in the air for 4 and sets up lethal next turn; Sackville would only run into the 4/5."}
+]

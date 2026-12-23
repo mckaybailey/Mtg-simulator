@@ -1,0 +1,12 @@
+[
+{"case": "R010C379", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}, {"card": "Umbral Collar Zealot", "timing": "after", "target": null}]}, "reason": "Attack with Freebooter into the tapped board, then Sackville eats it for a card and two Treasures, one of which helps pay for Zealot."},
+{"case": "R010C380", "answer": {"attackers": [{"id": 87, "target": "opponent"}]}, "reason": "A trade with Saboteur is good for us with a second Sackville in hand and Dirge to follow; Sackville cannot block the menace creature alone anyway."},
+{"case": "R010C381", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Biotech then Sackville sacrificing the Lander drains 3, draws a card, makes a Treasure and leaves two blockers; no attack."},
+{"case": "R010C382", "answer": {"blocks": []}, "reason": "Both attackers have menace, so a single creature cannot block either."},
+{"case": "R010C383", "answer": {"attackers": [{"id": 107, "target": "opponent"}]}, "reason": "Pursuit puts two permanent counters on Freebooter, and if it dies it leaves a Treasure."},
+{"case": "R010C384", "answer": {"blocks": [{"blocker": 117, "attacker": 164}, {"blocker": 77, "attacker": 28}]}, "reason": "The attack is lethal; Biotech kills the token and survives, Pollinator holds off the Miner, leaving us at 6 with cheap removal for the rest."},
+{"case": "R010C385", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Pursuit makes Freebooter 2/2; a Saboteur block trades with it and leaves us a Treasure."},
+{"case": "R010C386", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "after", "target": null}]}, "reason": "Attack with Freebooter while their only creature is tapped, add Biotech, and keep red open for instant-speed Torch on their best threat."},
+{"case": "R010C387", "answer": {"blocks": [{"blocker": 76, "attacker": 43}]}, "reason": "Saboteur has menace; blocking Prowler trades or costs them 2 life and avoids falling to 2-4 life."},
+{"case": "R010C388", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Uses all three mana, adds blockers and fodder, and the Lander fixes the missing land drop next turn."}
+]

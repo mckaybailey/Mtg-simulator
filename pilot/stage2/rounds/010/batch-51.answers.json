@@ -1,0 +1,5 @@
+[
+{"case": "R010C446", "answer": {"land": "Swamp", "cast": [{"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Second Miner is a 4/2 haste with two Corpses; both attack for 8 into an empty board at 7 life, with Sheriff mana held up."},
+{"case": "R010C447", "answer": {"attackers": [{"id": 25, "target": "opponent"}, {"id": 170, "target": "opponent"}, {"id": 27, "target": "opponent"}]}, "reason": "Their only creature is tapped and they have no mana, so 9 free damage puts them to 3."},
+{"case": "R010C448", "answer": {"attackers": [{"id": 209, "target": "opponent"}]}, "reason": "Unblocked it takes them to 3; a Zealot block just trades a token for a key engine, and Corpses after combat replaces it while the Relic stays."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R010C229", "answer": {"blocks": []}, "reason": "Both attackers fly and Sackville cannot block fliers; life total is healthy."},
+{"case": "R010C230", "answer": {"blocks": []}, "reason": "Clarion Conqueror flies, so neither of my creatures can block it."},
+{"case": "R010C231", "answer": {"attackers": [{"id": 56, "target": "opponent"}, {"id": 59, "target": "opponent"}]}, "reason": "Only Conqueror can block, and trading a Zealot for it is great for me; the opponent is tapped out."},
+{"case": "R010C232", "answer": {"blocks": []}, "reason": "Both attackers fly, so Zealot cannot block; 12 life absorbs 6."},
+{"case": "R010C233", "answer": {"attackers": []}, "reason": "Untapped 4/5 Hellkite would eat Smaug, and at 9 life I need Smaug and Sackville home as blockers."},
+{"case": "R010C234", "answer": {"land": null, "cast": []}, "reason": "No targets for the removal, so hold it for the Dragons; crack the Clue before combat for a card, drain and Pursuit counter, then attack the empty board."},
+{"case": "R010C235", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Saga's Treasure plus the fourth land pays for Zealot, using all mana while keeping Stir Up and Torch for the returning Hellkite; attack with the first Zealot."},
+{"case": "R010C236", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Conqueror shuts off Clues, so spend mana developing the engine and fodder; attack with Zealot while the opponent has no untapped blocker."},
+{"case": "R010C237", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "No red mana is left for the Saga; Pursuit plus Freebooter uses all three mana and builds Clue and Treasure fodder for Biotech."},
+{"case": "R010C238", "answer": {"attackers": [{"id": 87, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "All their creatures are tapped: 6 free damage, and Smaug's trigger for 3 kills Clarion Conqueror or their Smaug, breaking up their lethal swing."}
+]

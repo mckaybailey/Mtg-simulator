@@ -1,0 +1,7 @@
+[
+{"case": "R010C145", "answer": {"land": "Forest", "cast": [{"card": "Ral Zarek, Guest Lecturer", "timing": "before", "target": null}]}, "reason": "Ral -2 returns Simulacrum Shaper for a land and a body, leaving exactly four other lands to animate Cottage and attack the empty board with Scientist; Duress has no target and Hex waits."},
+{"case": "R010C146", "answer": {"attackers": [{"id": 133, "target": "opponent"}]}, "reason": "Shaper trades with Zealot or a small creature and draws a card when it dies, which I want with no land in hand; at 18 life the counterattack is harmless."},
+{"case": "R010C147", "answer": {"land": "Forest", "cast": [{"card": "Professor Dellian Fel", "timing": "before", "target": "#124"}]}, "reason": "Smaug kills me next turn, and Dellian's -3 is the only way to destroy him this turn."},
+{"case": "R010C148", "answer": {"attackers": [{"id": 33, "target": "opponent"}, {"id": 1, "target": "opponent"}]}, "reason": "All their creatures are tapped, so 7 free damage puts them at 8 and threatens lethal next turn; Dreadknight at home cannot block the flying Smaug anyway."},
+{"case": "R010C149", "answer": {"land": null, "cast": [{"card": "Mosswood Dreadknight", "timing": "before", "target": null}]}, "reason": "Resilient threat that protects both walkers on an empty board, leaving two mana for Bitter Triumph or Witherbloom Charm on their turn."}
+]

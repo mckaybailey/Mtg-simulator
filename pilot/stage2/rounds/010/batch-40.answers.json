@@ -1,0 +1,12 @@
+[
+{"case": "R010C339", "answer": {"attackers": []}, "reason": "Each token sacrificed deals 5 with two Biotechs and Sackville; crack Clue, cast Pursuit and crack again after combat for 10, so do not risk the pieces."},
+{"case": "R010C340", "answer": {"attackers": [{"id": 124, "target": 6}]}, "reason": "Smaug in the air surely kills Jace, and his 3-damage Treasure trigger can go to the face or a creature; Elves stay home for mana."},
+{"case": "R010C341", "answer": {"attackers": []}, "reason": "A 1/3 attacking into an untapped 4/4 just loses an engine piece."},
+{"case": "R010C342", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "after", "target": null}, {"card": "Umbral Collar Zealot", "timing": "after", "target": null}]}, "reason": "Attack with Smaug: 4 in the air plus 2 from two Treasures is exactly lethal, so keep the Treasures and cast spells only if the game goes on."},
+{"case": "R010C343", "answer": {"land": "Stomping Ground", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#94"}]}, "reason": "Untapped land, Dirge with both modes (tutor Biotech, return it with Sackville), then each token sacrificed deals 5: Sackville trigger, Treasure and Stir Up or a Clue make 15, lethal from 12."},
+{"case": "R010C344", "answer": {"attackers": []}, "reason": "Cracking both Clues with Biotech out deals the last 4; attacking into Overlord only risks Biotech."},
+{"case": "R010C345", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "after", "target": null}, {"card": "Obsessive Pursuit", "timing": "after", "target": null}]}, "reason": "Attack the empty board, then add a second Biotech with a Lander for the missing land and a Clue, making each sacrifice worth 4."},
+{"case": "R010C346", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: deploy the sacrifice outlet and the Clue engine, with two mana left to crack the Clue."},
+{"case": "R010C347", "answer": {"attackers": [{"id": 124, "target": 12}]}, "reason": "No flying blockers, and Ajani at 2 loyalty is the most dangerous permanent, so Smaug kills it."},
+{"case": "R010C348", "answer": {"attackers": []}, "reason": "Pollinator is needed for black mana to cast Pursuit after combat, and Freebooter is worth more as a chump-blocker than 1 damage."}
+]

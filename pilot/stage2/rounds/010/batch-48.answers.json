@@ -1,0 +1,12 @@
+[
+{"case": "R010C419", "answer": {"attackers": []}, "reason": "One damage is not worth tapping the engine and only blocker that holds off the lifelinking Confidant."},
+{"case": "R010C420", "answer": {"attackers": []}, "reason": "At 10 life facing Amalia, Biotech is needed as a blocker and combo piece; Aunt May blocks it all day."},
+{"case": "R010C421", "answer": {"attackers": []}, "reason": "Haliya 3/3 blocks and kills either attacker with nothing sacrificed yet; keep Sackville and Elves as engine and mana."},
+{"case": "R010C422", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Five mana with an untapped painless land: Dirge with both modes fetches and returns Biotech, completing the combo with Sackville and Zealot."},
+{"case": "R010C423", "answer": {"blocks": [{"blocker": 119, "attacker": 5}]}, "reason": "Biotech survives Gecko's 2 damage and saves 2 life; Master has menace and cannot be blocked alone."},
+{"case": "R010C424", "answer": {"blocks": [{"blocker": 77, "attacker": 45}, {"blocker": 117, "attacker": 45}]}, "reason": "The double block kills the menace Master, and the opponent has no mana for a trick; at worst I lose Pollinator."},
+{"case": "R010C425", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Use all four mana to stock Clues, then next turn Dirge with both modes returns Biotech plus Zealot for a big burst."},
+{"case": "R010C426", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Land tapped to save life, Zealot as blocker and outlet, spare mana for a Clue; Dirge with both modes sets up a lethal turn next."},
+{"case": "R010C427", "answer": {"attackers": []}, "reason": "Four untapped Lizards would eat Freebooter for no damage; keep it as a chump blocker and fodder."},
+{"case": "R010C428", "answer": {"cast": []}, "reason": "Even a bargained Torch deals only 3 to the 1/4 Ingris, so hold it for a target it kills."}
+]

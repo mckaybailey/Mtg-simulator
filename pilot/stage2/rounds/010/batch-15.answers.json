@@ -1,0 +1,2 @@
+[{"case": "R010C116", "answer": {"land": "Swamp", "cast": [{"card": "Deadly Cover-Up", "timing": "after", "target": null}]}, "reason": "Four-for-one wrath before their sacrifice engine gets going; Cryomancer can attack first since it dies anyway, and Deceit follows next turn."},
+{"case": "R010C117", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Obsessive Pursuit is their best grinding engine, we have no other answer to an enchantment, and Snare trades up on mana."}]

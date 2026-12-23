@@ -1,0 +1,9 @@
+[
+{"case": "R010C471", "answer": {"attackers": [{"id": 41, "target": "opponent"}]}, "reason": "Haliya beats the lone 1/3 blocker, and plenty of untapped creatures stay home to block."},
+{"case": "R010C472", "answer": {"land": null, "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Recast Haliya from exile: drains 2 now with Cleric, a solid blocker, and doubles every trigger from next turn's Moseo; attack with Cleric."},
+{"case": "R010C473", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Moseo, Vein's New Dean", "timing": "before", "target": null}, {"card": "Lunar Convocation", "timing": "before", "target": null}]}, "reason": "Passage untapped paying 2 life allows both spells, and life lost plus gained makes the Bat; two explores grow Amalia before combat."},
+{"case": "R010C474", "answer": {"land": "Plains", "cast": [{"card": "Aunt May", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "May then Confidant uses all mana and gains 3 life, so both Confidant surveils can draw any card up to mana value 3."},
+{"case": "R010C475", "answer": {"land": "Godless Shrine", "cast": [{"card": "Liliana the Faultless", "timing": "before", "target": null}, {"card": "Starscape Cleric", "timing": "before", "target": null}]}, "reason": "Liliana first so Cleric's entry triggers two Sisters for 2 drains, then attack with the lifelink Bat for another drain."},
+{"case": "R010C476", "answer": {"attackers": [{"id": 10, "target": "opponent"}]}, "reason": "Confidant's lifelink brings life gained to 5 and solves the Case; a trade with Llanowar Elves is fine with two more Confidants in hand."},
+{"case": "R010C477", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 24, "target": "opponent"}]}, "reason": "The opponent has no untapped creatures or mana, so 7 damage is free and Haliya stays back as a blocker."}
+]

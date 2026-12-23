@@ -1,0 +1,12 @@
+[
+{"case": "R010C449", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 115, "target": "opponent"}]}, "reason": "Chocobo has trample and 13 power against 4 life and 4 total blocking toughness; the Forest adds pressure and returns if it dies."},
+{"case": "R010C450", "answer": {"blocks": [{"blocker": 21, "attacker": 106}]}, "reason": "Explorer safely eats the 2/2; the small creatures are worth more than 1 life."},
+{"case": "R010C451", "answer": {"land": "Forest", "cast": [{"card": "Icetill Explorer", "timing": "before", "target": null}]}, "reason": "Forest enables Explorer while the opponent is tapped out, then Fabled Passage can be replayed from the graveyard to grow Chocobo before attacking."},
+{"case": "R010C452", "answer": {"attackers": [{"id": 53, "target": "opponent"}, {"id": 24, "target": "opponent"}, {"id": 25, "target": "opponent"}]}, "reason": "Lethal through any blocks: a double-blocked Hydra tramples for 10 and the other two add 5, and the opponent has no mana."},
+{"case": "R010C453", "answer": {"attackers": [{"id": 21, "target": "opponent"}, {"id": 50, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "The trampling 9/11 hits hard and earthbent Forests come back with landfall if they die; Elves stay home as they would only die to blocks."},
+{"case": "R010C454", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "An 8/9 Chocobo attacks safely and forces a chump or 8 damage; Explorer, the engine, stays back."},
+{"case": "R010C455", "answer": {"attackers": [{"id": 60, "target": "opponent"}]}, "reason": "Opponent is tapped out and even a double block deals only 2 to the 2/3 deathtouch, so the attack is free."},
+{"case": "R010C456", "answer": {"attackers": [{"id": 99, "target": "opponent"}]}, "reason": "The only blocker is a 2/2 that would lose to a 2/4; a second Explorer and Cultivator stay back on defence."},
+{"case": "R010C457", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 3, "target": "opponent"}]}, "reason": "The opponent has no untapped blockers, so take 8 free damage with Curator and Cultivator home to block."},
+{"case": "R010C458", "answer": {"land": "Forest", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": null}, {"card": "Carnivorous Cultivator", "timing": "after", "target": null}]}, "reason": "All opposing creatures are tapped: Ascension gives a hasty 2/2 land to attack beside Curator and ramps, then Cultivator comes down as a blocker."}
+]

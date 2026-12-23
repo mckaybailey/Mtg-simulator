@@ -1,0 +1,6 @@
+[
+{"case": "R010C169", "answer": {"cast": []}, "reason": "Bouncing a one-mana Freebooter gains little; keep Unsummon for a Dragon token/Smaug or as a Slickshot trigger."},
+{"case": "R010C170", "answer": {"attackers": [{"id": 95, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 85, "target": "opponent"}, {"id": 83, "target": "opponent"}]}, "reason": "Two Slickshots deal 6 in the air against 5 life with the opponent tapped out and no fliers: lethal."},
+{"case": "R010C171", "answer": {"cast": []}, "reason": "2 damage does not kill the 2/4 Specialist; hold Burst Lightning for a small creature or a kicked cast next turn."},
+{"case": "R010C172", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}, {"card": "Wild Ride", "timing": "before", "target": "#94"}]}, "reason": "Opponent is tapped out: Slickshot plus Wild Ride on Otter attacks for 8 evasive damage, setting up lethal next turn."}
+]

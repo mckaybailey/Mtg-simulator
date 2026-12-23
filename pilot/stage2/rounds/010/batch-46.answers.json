@@ -1,0 +1,12 @@
+[
+{"case":"R010C399","answer":{"blocks":[{"blocker":107,"attacker":58}]},"reason":"Freebooter chumps the deathtouch Cultivator, leaves a Treasure and denies the land return; I go to 8 with both engines intact for a big drain turn."},
+{"case":"R010C400","answer":{"attackers":[]},"reason":"Icetill Explorer blocks and beats any attacker; I need the bodies as blockers and mana for Dirge."},
+{"case":"R010C401","answer":{"land":"Blooming Marsh","cast":[]},"reason":"Keep all six mana to crack three Clues before combat (6 damage, three cards), then attack with Biotech at +3/+3 and lifelink."},
+{"case":"R010C402","answer":{"attackers":[{"id":3,"target":"opponent"}]},"reason":"The opponent has no untapped blocker, so Pollinator gets in free damage; Freebooter stays home as the ideal chump-blocker."},
+{"case":"R010C403","answer":{"land":"Overgrown Tomb","cast":[{"card":"Lively Dirge","timing":"before","target":null}]},"reason":"Shock in Tomb and cast Dirge with both modes: tutor Zealot, return it with Freebooter, sacrifice the tokens and attack a tapped-out board with a huge Pursuit lifelinker."},
+{"case":"R010C404","answer":{"attackers":[]},"reason":"Explorer and Elves can block my 1-power creatures; at 8 life I need them as mana and chump-blockers."},
+{"case":"R010C405","answer":{"cast":[{"card":"Torch the Tower","target":"#134"}]},"reason":"Use idle mana now: bargain the Treasure to exile Cultivator, cut their clock and scry before my draw."},
+{"case":"R010C406","answer":{"blocks":[{"blocker":116,"attacker":7}]},"reason":"15 damage is lethal; blocking the non-trampling Chocobo stops 5 and leaves me at 3, the most of any block."},
+{"case":"R010C407","answer":{"land":"Mountain","cast":[{"card":"Umbral Collar Zealot","timing":"before","target":null},{"card":"The Sackville-Bagginses","timing":"before","target":null},{"card":"Stir Up Trouble","timing":"before","target":"#6"}]},"reason":"Sackville turns Zealot into a card and a Treasure, the Treasure pays for Stir Up on Chocobo and drains 3, and one mana is left for a drawn blocker; stay home."},
+{"case":"R010C408","answer":{"blocks":[]},"reason":"At 20 life, take 2 rather than lose an engine piece to deathtouch; their graveyard has no land to return and I have Torches."}
+]
