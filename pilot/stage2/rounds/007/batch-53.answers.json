@@ -1,0 +1,7 @@
+[
+{"case": "R007C445", "answer": {"attackers": []}, "reason": "Nothing sacrificed for Pursuit and two untapped 1/2 blockers; keep Freebooter home as blocker and fodder."},
+{"case": "R007C446", "answer": {"land": "Starting Town", "cast": []}, "reason": "Starting Town enters tapped and Stomping Ground makes no black, so nothing is castable; fix mana for next turn."},
+{"case": "R007C447", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 12, "target": "opponent"}]}, "reason": "Opponent is tapped out with one 1/2 blocker; Sackville wins any block and Freebooter just becomes a Treasure."},
+{"case": "R007C448", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "New Sackville sacrifices Freebooter for a card and two Treasures, which pay for Pursuit after Zealot and drain 2; no attack into the 3/2s."},
+{"case": "R007C449", "answer": {"blocks": [{"blocker": 107, "attacker": 41}]}, "reason": "Seven damage is lethal and Master of Barbs has menace, so chump Hired Claw, stay at 3 and get a Treasure."}
+]

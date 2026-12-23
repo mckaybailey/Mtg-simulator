@@ -1,0 +1,7 @@
+[
+{"case": "R007C129", "answer": {"land": "Steam Vents", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}, {"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "Tablet off three lands, then Island plus Tablet's RR pays for Stock Up; the opponent's board is empty, and this sets up Revelation."},
+{"case": "R007C130", "answer": {"land": "Blood Crypt", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Tablet on turn three against an empty board ramps to Defeat, or to Stock Up with mana to spare, next turn."},
+{"case": "R007C131", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "#49"}]}, "reason": "Seven mana for Revelation while they are tapped out: ideally 4 damage kills Smaug and the bounce hits Llanowar Elves; Great Hall enters untapped without costing life."},
+{"case": "R007C132", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Inevitable Defeat", "timing": "before", "target": "#127"}]}, "reason": "Exile Obsessive Pursuit, their card engine, before it makes more Clues; Great Hall supplies the black mana and they have no creatures to answer."},
+{"case": "R007C133", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "The mana is otherwise wasted; dig three deep for Tablet or removal, keeping next turn's four mana for Defeat."}
+]

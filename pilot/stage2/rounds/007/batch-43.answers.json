@@ -1,0 +1,12 @@
+[
+{"case": "R007C345", "answer": {"land": "Blood Crypt", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Play the land tapped and deploy both one-drops as fodder for Zealot and ramp for later draws."},
+{"case": "R007C346", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug hits freely for 5 with the Treasure; Elves stay back so their mana lets me cast Pursuit, Stir Up Trouble and Pollinator after combat."},
+{"case": "R007C347", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug flies over Vraska for 4 with no untapped enemy mana; Freebooter stays home as a chump-blocker."},
+{"case": "R007C348", "answer": {"blocks": []}, "reason": "At 18 life, take 3 rather than risk either combo piece against a Dreadknight that comes back anyway."},
+{"case": "R007C349", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot threatens Ral next turn and one mana stays up for Requiting Hex; Dirge waits for more lands."},
+{"case": "R007C350", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Use all three mana to put two bodies on board that threaten Jace and set up Dirge with both modes next turn."},
+{"case": "R007C351", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech joins Sackville while the opponent is tapped out, setting up a big Zealot sacrifice turn next."},
+{"case": "R007C352", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Stuck on three lands, Pursuit gives Clues so next turn Sackville can draw, make a Treasure and power out Zealot too."},
+{"case": "R007C353", "answer": {"attackers": [{"id": 59, "target": "opponent"}]}, "reason": "Pursuit makes Zealot at least 5/4, which trades with Spider-Man if blocked, and sacrificing Pollinator makes it 6/5 and wins the combat."},
+{"case": "R007C354", "answer": {"land": "Stomping Ground", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Untapped land, Dirge with both modes (tutor Biotech, return Biotech and Gene Pollinator), then Freebooter off the Treasure for 2 damage."}
+]

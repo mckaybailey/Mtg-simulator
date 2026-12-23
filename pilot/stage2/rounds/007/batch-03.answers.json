@@ -1,0 +1,12 @@
+[
+{"case": "R007C015", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Spend the two idle mana at end step to dig three deep for an answer before untapping with a full grip."},
+{"case": "R007C016", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Obsessive Pursuit is their best engine, my sweepers and Starcage cannot touch it, and the counter also leaves a Jace token."},
+{"case": "R007C017", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "No land in hand and their board is empty: Consult now to find the fourth land, playing it if found, and keep Seam Rip for a real target."},
+{"case": "R007C018", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Stuck on two lands with Starcage and Theorist in hand; dig for the third land now while their board is empty, and play it if found."},
+{"case": "R007C019", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Uses all three mana, takes the Jace token to nine loyalty for several cards, and their board has no creatures to attack it."},
+{"case": "R007C020", "answer": {"action": "pass"}, "reason": "Starcage next turn exiles Zealot, Bagginses and Pollinator together; save the counters and use the mana on Consult at end step to find a land."},
+{"case": "R007C021", "answer": {"land": null, "cast": []}, "reason": "Their board has no creatures; hold up No More Lies or Three Steps Ahead, and use Machinations or draw-two at their end step if nothing needs countering."},
+{"case": "R007C022", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Starcage for a lone Gene Pollinator is poor value; keep counter mana up and sweep once more cheap permanents are out."},
+{"case": "R007C023", "answer": {"land": "Petrified Hamlet", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage cleanly exiles the 3/3 Bagginses and the Map while they are tapped out, clearing the way for Theorist next turn."},
+{"case": "R007C024", "answer": {"land": null, "cast": []}, "reason": "No land to play and no creature to remove; hold No More Lies and Erode mana for their turn."}
+]

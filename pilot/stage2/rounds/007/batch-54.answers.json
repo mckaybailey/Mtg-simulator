@@ -1,0 +1,12 @@
+[
+{"case": "R007C450", "answer": {"attackers": [{"id": 92, "target": "opponent"}]}, "reason": "Pollinator's 1 power cannot kill a 1/2, so the attack is nearly free damage; Miner comes down after combat."},
+{"case": "R007C451", "answer": {"attackers": [{"id": 18, "target": "opponent"}, {"id": 26, "target": "opponent"}]}, "reason": "Opponent has no creatures and no untapped mana, so both attack freely."},
+{"case": "R007C452", "answer": {"attackers": [{"id": 131, "target": "opponent"}]}, "reason": "Menace makes Saboteur unblockable by one creature; the Skeleton would run into the grown 2/4 Specialist, which Triumph can kill later."},
+{"case": "R007C453", "answer": {"land": null, "cast": [{"card": "Desolation Prowler", "timing": "after", "target": null}, {"card": "Iridescent Vinelasher", "timing": "after", "target": null}]}, "reason": "No land to play; use all three mana on two bodies, after combat since neither has haste."},
+{"case": "R007C454", "answer": {"attackers": [{"id": 93, "target": "opponent"}, {"id": 131, "target": "opponent"}]}, "reason": "Their only creature is tapped, so 5 damage is unblocked and growing Freebooter to 2/2 matters little."},
+{"case": "R007C455", "answer": {"land": null, "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Smaug is tapped, so a hasty 3/2 Skeleton joins Gollum and Pursuer for 7 unblocked damage."},
+{"case": "R007C456", "answer": {"attackers": [{"id": 102, "target": "opponent"}, {"id": 132, "target": "opponent"}, {"id": 106, "target": "opponent"}]}, "reason": "No blockers or mana: 9 damage plus Dissection Practice's drain and pump is lethal from 10."},
+{"case": "R007C457", "answer": {"land": "Realm of Koh", "cast": [{"card": "Sunset Saboteur", "timing": "after", "target": null}]}, "reason": "Realm enters untapped and pings; add Saboteur and keep one mana for Dissection Practice in combat or on their turn."},
+{"case": "R007C458", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 103, "target": "opponent"}]}, "reason": "Empty opposing board and Miners cannot block anyway, so attack with both."},
+{"case": "R007C459", "answer": {"land": "Swamp", "cast": [{"card": "Iridescent Vinelasher", "timing": "before", "target": null}, {"card": "Gollum, Riddle Master", "timing": "before", "target": null}, {"card": "Forsaken Miner", "timing": "before", "target": null}]}, "reason": "Vinelasher first so the Swamp pings, then use the remaining mana on Gollum and Miner for three bodies."}
+]

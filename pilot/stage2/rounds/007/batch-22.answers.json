@@ -1,0 +1,6 @@
+[
+{"case": "R007C156", "answer": {"land": "Swamp", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Cryomancer digs two cards deep and can bin Ajani for Rewrite Regrets; Swamp turns on Blazemire Verge later and gives black for Triumph."},
+{"case": "R007C157", "answer": {"attackers": [{"id": 130, "target": "opponent"}]}, "reason": "Opponent is tapped out and their only blocker is a 3/2 that cannot profitably block or race a 4/4."},
+{"case": "R007C158", "answer": {"land": "Blood Crypt", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#116"}]}, "reason": "Discard nonland cards to tap and stun the only blocker, then attack with everything (Ajani +1) for lethal against 5 life."},
+{"case": "R007C159", "answer": {"land": "Steam Vents", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Pay U to flip Ashling, use her two mana plus an untapped Steam Vents for a turn-three Theorist while their creatures are tapped; Ashling stays home to block."}
+]

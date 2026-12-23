@@ -1,0 +1,6 @@
+[
+{"case": "R007C011", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "The Irencrag", "timing": "before", "target": null}, {"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Irencrag taps for mana at once, so Synthesizer comes down the same turn and next turn's Battlefront makes Constructs."},
+{"case": "R007C012", "answer": {"land": "Fomori Vault", "cast": [{"card": "The Mind Stone", "timing": "before", "target": null}, {"card": "Cryogen Relic", "timing": "before", "target": null}]}, "reason": "Their board is empty, so ramp and draw now, keep Snare and Auracite for real targets, and keep spare Hamlets as Vault fodder."},
+{"case": "R007C013", "answer": {"land": "Castle Doom", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}, {"card": "Cryogen Relic", "timing": "before", "target": null}]}, "reason": "Starcage sweeps Pollinator, Specialist and Lander and triggers Synthesizer; Relic cast afterwards survives, draws and grows the Construct."},
+{"case": "R007C014", "answer": {"cast": []}, "reason": "There is no tapped creature to hit, so hold Sawblades as removal and untap into Synthesizer."}
+]

@@ -1,0 +1,9 @@
+[
+{"case": "R007C490", "answer": {"blocks": []}, "reason": "Liliana is a key life-gain enabler; trading her for a Freebooter that leaves a Treasure is bad, and 2 damage is cheap."},
+{"case": "R007C491", "answer": {"land": "Dalkovan Encampment", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}]}, "reason": "Two Sisters make Amalia explore twice on entry, and the tapped land costs nothing this turn."},
+{"case": "R007C492", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Recast Haliya from exile off the three untapped lands with Passage tapped, setting up draws from next turn's creatures."},
+{"case": "R007C493", "answer": {"land": null, "cast": [{"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Liliana's trigger gains 1, so Confidant surveils at end step and can put a much-needed land into hand; attack while their only creature is tapped."},
+{"case": "R007C494", "answer": {"attackers": []}, "reason": "Biotech Specialist blocks Sanctifier for free, so keep the enabler home as a blocker."},
+{"case": "R007C495", "answer": {"attackers": []}, "reason": "Two Pollinators can block and trade with Confidant or Liliana, and those engine pieces are worth more than a little damage."},
+{"case": "R007C496", "answer": {"land": null, "cast": [{"card": "Aunt May", "timing": "before", "target": null}, {"card": "Lunar Convocation", "timing": "before", "target": null}]}, "reason": "May gains life and grows Amalia; paying 1 life to Starting Town turns on Convocation's drain and Bat, whose entry gives two more explores. Attack with Amalia."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R007C405", "answer": {"attackers": []}, "reason": "Chocobo blocks a 1-power attacker for free; Biotech is worth more untapped as a blocker and engine."},
+{"case": "R007C406", "answer": {"attackers": []}, "reason": "Two sacrifices next turn deal 8 to an opponent at 7; keep both Biotechs home to absorb the trampling Hydra."},
+{"case": "R007C407", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Saga's Treasure feeds Sackville (3 damage, a card, a new Treasure), which then casts Freebooter for 3 more damage."},
+{"case": "R007C408", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#97"}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Uses all five mana: Saga makes fodder, Stir Up kills the only untapped blocker and landfall engine, then Zealot attacks freely."},
+{"case": "R007C409", "answer": {"attackers": [{"id": 117, "target": "opponent"}]}, "reason": "A 3/5 attacks safely into a lone 2/4 blocker, and the opponent has no instants; pressure adds to the Clue burn."},
+{"case": "R007C410", "answer": {"land": "Mountain", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Spends all three mana on engine and fixing; Mountain enters untapped with no life loss and adds red."},
+{"case": "R007C411", "answer": {"attackers": []}, "reason": "Freebooter is better kept as a chump blocker that leaves a Treasure than sent for 1 damage into two blockers."},
+{"case": "R007C412", "answer": {"attackers": []}, "reason": "Pollinator would die to the deathtouch Cultivator for no gain; keep it for mana."},
+{"case": "R007C413", "answer": {"attackers": []}, "reason": "Two big blockers face Zealot, and tapping my only blocker risks dying to a fetch land doubling Harmonizer twice."},
+{"case": "R007C414", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Saga Treasure plus a second Sackville sacrificing Freebooter gives three Treasures and a card, so Saga makes the 6/6 Dragon next turn."}
+]

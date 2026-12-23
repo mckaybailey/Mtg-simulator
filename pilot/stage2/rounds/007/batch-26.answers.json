@@ -1,0 +1,12 @@
+[
+{"case": "R007C183", "answer": {"action": "pass"}, "reason": "A 1/1 Freebooter is not worth Get Out; save it for a key creature or enchantment."},
+{"case": "R007C184", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Biotech Specialist is a prime Snare target, giving a Lander plus repeated damage, and it costs one mana."},
+{"case": "R007C185", "answer": {"land": "Island", "cast": [{"card": "Opt", "timing": "before", "target": null}, {"card": "Opt", "timing": "before", "target": null}]}, "reason": "Two Opts dig and fill the yard so Crab costs three next turn, while two lands keep Get Out up."},
+{"case": "R007C186", "answer": {"action": "counter", "with": "Spell Pierce"}, "reason": "They have one untapped mana and cannot pay two; Pursuit is their engine, and Get Out stays for a creature."},
+{"case": "R007C187", "answer": {"land": "Steam Vents", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Their board is empty, so refuel and fill the yard to make Hearth and then Sunderflock cheap next turn."},
+{"case": "R007C188", "answer": {"land": "Steam Vents", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Empty opposing board; draw three and discard spells such as the second Stories to grow the yard for Crab."},
+{"case": "R007C189", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Zealot is a 3/2 sacrifice outlet that powers their deck; a one-mana trade on curve is ideal."},
+{"case": "R007C190", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Obsessive Pursuit is their best card-advantage engine and hard to remove once it lands."},
+{"case": "R007C191", "answer": {"land": "Island", "cast": [{"card": "Traumatic Critique", "timing": "before", "target": "#12"}]}, "reason": "Critique for X=2 kills The Sackville-Bagginses while they are tapped out, draws two and discards a spare land."},
+{"case": "R007C192", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Snare cleanly answers Biotech Specialist before it makes a Lander, and Burst Lightning would not kill a 1/3."}
+]

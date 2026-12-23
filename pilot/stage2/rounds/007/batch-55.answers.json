@@ -1,0 +1,11 @@
+[
+{"case": "R007C460", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Desolation Prowler", "timing": "after", "target": null}]}, "reason": "Rebuild the board with Prowler; Sheriff has no legal target now, and Sanctuary comes down while the spare mana is not needed."},
+{"case": "R007C461", "answer": {"attackers": [{"id": 91, "target": "opponent"}]}, "reason": "Opponent is tapped out and a 1/1 blocker cannot kill the 1/2 Vinelasher, so the attack is free."},
+{"case": "R007C462", "answer": {"cast": []}, "reason": "Killing Freebooter only gives them a Treasure and scry; keep Practice for a real target such as Llanowar Elves or a combat."},
+{"case": "R007C463", "answer": {"land": "Swamp", "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Second Corpses adds a hasty 4/2 and +1 power to every Skeleton, so I attack with 16 power into three blockers while they are tapped out."},
+{"case": "R007C464", "answer": {"land": null, "cast": [{"card": "Desolation Prowler", "timing": "after", "target": null}]}, "reason": "Attack with Saboteur into an empty board and use both mana on the best body; no removal targets exist."},
+{"case": "R007C465", "answer": {"land": "Swamp", "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "On curve: a hasty 3/2 token and a 3/2 Miner attack past the single 1/3 blocker."},
+{"case": "R007C466", "answer": {"cast": [{"card": "Bitter Triumph", "target": "#84"}]}, "reason": "Use idle mana now (paying 3 life) to remove the better blocker, leaving all mana next turn for Corpses and a two-token attack."},
+{"case": "R007C467", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 172, "target": "opponent"}]}, "reason": "No blockers on their side, so attack with everything for 7 and race the Saga."},
+{"case": "R007C468", "answer": {"land": "Soulstone Sanctuary", "cast": [{"card": "Lich's Relic", "timing": "before", "target": "#87"}]}, "reason": "Spend all three mana: Relic with {2} paid kills the only blocker, Miner attacks freely, and the equipment stays."}
+]

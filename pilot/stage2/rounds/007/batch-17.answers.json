@@ -1,0 +1,12 @@
+[
+{"case": "R007C119", "answer": {"land": "Island", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}]}, "reason": "Second Tablet sets up Revelation next turn while Fountain and Island keep No More Lies up."},
+{"case": "R007C120", "answer": {"land": "Cori Mountain Monastery", "cast": [{"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "Stock Up off Tablet mana and Verge leaves four lands for both No More Lies and Sear on their turn."},
+{"case": "R007C121", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "North Wind Avatar", "timing": "before", "target": null}]}, "reason": "Exactly castable with Tablet's red: a 5/5 flying body plus a sideboard sweeper before the Sagas make a Dragon, with Revelation next turn."},
+{"case": "R007C122", "answer": {"land": "Blood Crypt", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}, {"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "Tablet off three lands, then its RR plus a blue land casts Stock Up; Revelation is ready next turn."},
+{"case": "R007C123", "answer": {"cast": []}, "reason": "No mana would be left to cast the flashed-back card, so Flashback would be wasted."},
+{"case": "R007C124", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "#116"}]}, "reason": "Nine mana casts Revelation (burn Biotech Specialist, bounce a land or the Elves) while they are tapped out and still holds up No More Lies."},
+{"case": "R007C125", "answer": {"land": "Godless Shrine", "cast": []}, "reason": "Their board is empty; play Shrine untapped for seven mana and hold Revelation for their turn or end step."},
+{"case": "R007C126", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "The mana is otherwise wasted, and I need a fourth land or cheap removal to go with Tablet and Revelation."},
+{"case": "R007C127", "answer": {"land": "Mistrise Village", "cast": [{"card": "Deadly Cover-Up", "timing": "before", "target": null}]}, "reason": "Sweep three creatures while they have two cards in hand; Mistrise gives the second blue for Avatar next turn."},
+{"case": "R007C128", "answer": {"land": "Mistrise Village", "cast": [{"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "Cover-Up lacks a second black source; Stock Up off Tablet mana digs for it and leaves three lands for a cheap answer."}
+]

@@ -1,0 +1,7 @@
+[
+{"case": "R007C097", "answer": {"attackers": [{"id": 103, "target": "opponent"}, {"id": 130, "target": "opponent"}]}, "reason": "Opponent has no untapped creature or mana, so both flyers hit for free."},
+{"case": "R007C098", "answer": {"cast": [{"card": "Floodpits Drowner", "target": null}]}, "reason": "Their board is empty: Drowner at end step attacks unblocked next turn and enables ninjutsu Kaito on three lands."},
+{"case": "R007C099", "answer": {"land": "Watery Grave", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}, {"card": "Spyglass Siren", "timing": "after", "target": null}]}, "reason": "Attack with Siren, ninjutsu Kaito for three, draw with his 0 after combat, then recast Siren with the fourth mana for another Map and a blocker."},
+{"case": "R007C100", "answer": {"attackers": [{"id": 94, "target": "opponent"}]}, "reason": "Flying and vigilance make the attack free with no flying blockers, and it enables ninjutsu Kaito or a Kaito draw after combat."},
+{"case": "R007C101", "answer": {"attackers": [{"id": 130, "target": "opponent"}]}, "reason": "No flying blockers, so Wasp connects and opens turn-3 ninjutsu Kaito."}
+]

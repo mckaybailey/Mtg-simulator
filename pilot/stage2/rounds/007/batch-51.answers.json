@@ -1,0 +1,12 @@
+[
+{"case": "R007C425", "answer": {"land": "Blood Crypt", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Untapped Blood Crypt gives five mana: Dirge with both modes fetches and returns Smaug (MV 4), who attacks with haste into an empty board."},
+{"case": "R007C426", "answer": {"attackers": [{"id": 30, "target": "opponent"}, {"id": 59, "target": "opponent"}]}, "reason": "The opponent has no possible blockers, so take four free damage."},
+{"case": "R007C427", "answer": {"blocks": [{"blocker": 104, "attacker": 42}]}, "reason": "Chump with Freebooter: saves 3 life and leaves a Treasure worth 2 damage with Biotech, which stays alive."},
+{"case": "R007C428", "answer": {"land": "Stomping Ground", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Smaug hits for four in the air at once with the opponent tapped out; use spare mana to crack the Clue and hold Hex for Amalia or another key two-drop."},
+{"case": "R007C429", "answer": {"land": "Stomping Ground", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Pay for both Dirge modes with lands and Elves to fetch and return Smaug; attack with the Treasures kept, pinging Confidant and building towards the Saga's Dragon."},
+{"case": "R007C430", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Deploy Biotech and a Lander on an empty board; Stir Up Trouble has no target yet."},
+{"case": "R007C431", "answer": {"blocks": [{"blocker": 106, "attacker": 36}]}, "reason": "Chump the 4/4 Amalia with Freebooter for a Treasure and a scry, keeping Biotech alive."},
+{"case": "R007C432", "answer": {"attackers": [{"id": 76, "target": "opponent"}, {"id": 84, "target": "opponent"}]}, "reason": "The opponent has no creatures and no untapped mana, and three lands still pay for the hand after combat."},
+{"case": "R007C433", "answer": {"attackers": []}, "reason": "Biotech is the engine and best blocker; attacking for 1 into two untapped blockers is not worth it."},
+{"case": "R007C434", "answer": {"attackers": []}, "reason": "Keep both creatures back so they can double-block the menacing Master of Barbs; one damage is not worth opening the defence."}
+]

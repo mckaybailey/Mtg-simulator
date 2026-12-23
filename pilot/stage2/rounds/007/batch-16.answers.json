@@ -1,0 +1,9 @@
+[
+{"case": "R007C112", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": "#124"}, {"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Jace -2 bounces Smaug, then harmonize the graveyard Winternight Stories for U by tapping Spider-Man; no attack, one mana left for a drawn Hex."},
+{"case": "R007C113", "answer": {"land": null, "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "A 5/5 flier with ward against an empty hand, blocks a Dragon, and gives a prepared Ancestral Recall next turn."},
+{"case": "R007C114", "answer": {"land": "Restless Reef", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#49"}]}, "reason": "Copy Deceit from my graveyard paying UUBB: bounce Smaug first, then discard the best card (Smaug), leaving a 4/4 body."},
+{"case": "R007C115", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Opponent is tapped out with one 2/2 blocker; a 4/4 deathtouch attack is safe and mills me four for fuel."},
+{"case": "R007C116", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Overlord of the Balemurk", "timing": "before", "target": null}]}, "reason": "Passage untapped (pay 2), impending Overlord mills four and returns Uldaros or Deceit, with one mana held for Requiting Hex on their turn."},
+{"case": "R007C117", "answer": {"land": "Swamp", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}]}, "reason": "Strip the best noncreature card from a five-card hand, keep Hex mana up; attack with Cryomancer into no untapped blockers."},
+{"case": "R007C118", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Marsh enters untapped for free; hold Theorix Charm to counter, kill a two-toughness creature or cycle at end step, with Jace next turn."}
+]

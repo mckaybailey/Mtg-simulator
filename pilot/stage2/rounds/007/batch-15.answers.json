@@ -1,0 +1,12 @@
+[
+{"case": "R007C102", "answer": {"land": "Undercity Sewers", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Their board is a lone 1/3, so Jace lands safely behind the 4/4 and draws every turn; Cryomancer plus Snare follow next turn."},
+{"case": "R007C103", "answer": {"action": "counter", "with": "Theorix Charm"}, "reason": "Either stops Pursuit or drains two of their three mana, cutting Smaug's damage at 8 life; Charm cannot kill Smaug and Cover-Up comes next turn."},
+{"case": "R007C104", "answer": {"land": null, "cast": []}, "reason": "No land, only one blue source so Cryomancer is uncastable, and there is no creature to remove; hold Triumph and Hex."},
+{"case": "R007C105", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Marsh enters untapped for free and Cryomancer on curve digs two deep and stocks the graveyard for Spider-Man."},
+{"case": "R007C106", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "One mana for their value two-drop; denies the Freebooter sacrifice that would give a card and two Treasures."},
+{"case": "R007C107", "answer": {"cast": []}, "reason": "Not worth Triumph plus a card or 3 life on a 1/1 that leaves a Treasure; save it for Smaug or an engine."},
+{"case": "R007C108", "answer": {"land": null, "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Stuck on three lands with none in hand: draw three to find a land to play this turn, then attack with Cryomancer into the empty board."},
+{"case": "R007C109", "answer": {"land": null, "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Need a fourth land for Spider-Man copying Deceit or Uldaros; discarding one spare creature makes it a clean draw three."},
+{"case": "R007C110", "answer": {"land": "Undercity Sewers", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#124"}]}, "reason": "Sewers turns on Gloomlake's black; Spider-Man copies Deceit with UUBB, bounces Smaug and then discards him, leaving a 4/4."},
+{"case": "R007C111", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Clean one-mana trade that stops the Freebooter sacrifice value and still leaves mana for Hex."}
+]

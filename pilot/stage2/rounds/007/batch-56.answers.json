@@ -1,0 +1,12 @@
+[
+{"case": "R007C469", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "7/8 Chocobo faces one 1/3 blocker and a tapped-out opponent; it deals 7 or eats a chump."},
+{"case": "R007C470", "answer": {"land": "Ba Sing Se", "cast": [{"card": "Keen-Eyed Curator", "timing": "before", "target": null}]}, "reason": "Ba Sing Se enters untapped and grows Chocobo; Curator is the best body, and Forest is kept for Harmonizer next turn."},
+{"case": "R007C471", "answer": {"attackers": [{"id": 60, "target": "opponent"}]}, "reason": "Deathtouch makes blocking bad for them, and a connection returns Fabled Passage to hand."},
+{"case": "R007C472", "answer": {"blocks": []}, "reason": "At 20 life take 3; Hydra and Elves are worth far more next turn than a trade with Zealot."},
+{"case": "R007C473", "answer": {"attackers": [{"id": 53, "target": "opponent"}]}, "reason": "No untapped blockers, so Hydra hits for 4; Elves stays home to help cast Curator after combat."},
+{"case": "R007C474", "answer": {"land": "Elven Passage", "cast": [{"card": "Icetill Explorer", "timing": "before", "target": null}, {"card": "Earthbender Ascension", "timing": "before", "target": "#50"}]}, "reason": "Explorer first (not using Forest #50 for mana), replay Elven Passage from the graveyard twice for untapped Forests and Ascension counters, then second Ascension and swing with a huge trampling Forest into no blockers."},
+{"case": "R007C475", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Only a 1/1 Freebooter can block and the opponent is tapped out; Explorer stays back as a blocker."},
+{"case": "R007C476", "answer": {"land": "Forest", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#40"}]}, "reason": "Ascension ramps to four Forests, so Sapling Nursery costs four and is castable next turn."},
+{"case": "R007C477", "answer": {"land": "Fabled Passage", "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#47"}]}, "reason": "Cast Ascension first, then Passage and its fetch: three landfalls make Chocobo 3/4 and put three quest counters on Ascension, with the fetched land untapped."},
+{"case": "R007C478", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 79, "target": "opponent"}, {"id": 78, "target": "opponent"}]}, "reason": "All their creatures and lands are tapped and we have no use for the Elves' mana, so 5 free damage."}
+]

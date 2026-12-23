@@ -1,0 +1,9 @@
+[
+{"case": "R007C025", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Free use of two open mana to dig three deep for a sweeper, removal or land before untapping."},
+{"case": "R007C026", "answer": {"action": "pass"}, "reason": "A 1/1 that replaces itself is not worth a hard counter; keep mana for a real threat or an end-step Consult."},
+{"case": "R007C027", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Opponent is tapped out and the mana is otherwise wasted; the 8-loyalty Jace token draws now and again next turn."},
+{"case": "R007C028", "answer": {"land": "Petrified Hamlet", "cast": []}, "reason": "Board is clear under Starcage; hold up No More Lies or Countersculpt and Consult at their end step if nothing needs countering."},
+{"case": "R007C029", "answer": {"land": "Island", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles Freebooter without a Treasure and the Clue, and blanks the attack triggers; Get Lost stays for Pursuit."},
+{"case": "R007C030", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Zealot turns three Clues into free sacrifices for a huge lifelinking Pursuit attack; they cannot pay 3 and it is exiled from Lively Dirge."},
+{"case": "R007C031", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "The Saga gives Treasures and a 6/6 flyer; Theorist in hand makes this a two-mana hard counter that leaves a Jace token."}
+]

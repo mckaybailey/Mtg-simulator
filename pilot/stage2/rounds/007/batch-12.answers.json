@@ -1,0 +1,5 @@
+[
+{"case": "R007C084", "answer": {"attackers": []}, "reason": "At 9 life with only two mana up, Emeritus must stay as my sole blocker against Zealot, Bagginses and a possible Lively Dirge for Smaug; the game is won by Excruciator, not by 5 damage now."},
+{"case": "R007C085", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Copy Deceit paying UUBB: bounce a Treasure so the Saga's last chapter makes no Dragon, and strip the best card from their hand; Uldaros follows next turn."},
+{"case": "R007C086", "answer": {"land": "Watery Grave", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Watery Grave untapped gives UUBB for Spider-Man copying Deceit: bounce Biotech Specialist, take the best of their cards and get a 4/4 body."}
+]

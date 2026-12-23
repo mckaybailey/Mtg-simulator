@@ -1,0 +1,12 @@
+[
+{"case": "R007C415", "answer": {"blocks": [{"blocker": 104, "attacker": 7}]}, "reason": "Chump the non-trampling Chocobo: saves 4 life and leaves a Treasure and a scry when I have no land in hand."},
+{"case": "R007C416", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Both modes while they are tapped out: fetch and return a second Biotech with a Lander, setting up a Lander-fuelled Stir Up Trouble plus Zealot next turn; stay home to block."},
+{"case": "R007C417", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Either 1 damage or Freebooter dies into a Treasure and a scry, which I am happy with."},
+{"case": "R007C418", "answer": {"land": "Thornspire Verge", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville turns the Pollinator into a card and a Treasure; next turn a five-mana Dirge returns Zealot plus a tutored Biotech for the combo. Hold Torch."},
+{"case": "R007C419", "answer": {"land": "Starting Town", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Town is untapped on my third turn; Sackville sacrifices Freebooter for a card and two Treasures, then Zealot attacks into a fully tapped board."},
+{"case": "R007C420", "answer": {"land": "Stomping Ground", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Shock in for five mana: the Saga's Treasure feeds Sackville for 3 damage, a card and a new Treasure; keep the second legend for later."},
+{"case": "R007C421", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech is a solid blocker, an engine and a Lander; Blood Crypt can enter tapped and gives black for two two-drops next turn."},
+{"case": "R007C422", "answer": {"attackers": []}, "reason": "Three untapped blockers can gang up on Zealot, and I need it home at 12 life to block against a 6/6 Amalia."},
+{"case": "R007C423", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Aunt May has 0 power, so the attack is free, and Freebooter dying would only give me a Treasure."},
+{"case": "R007C424", "answer": {"attackers": []}, "reason": "Pollinator would die to a Confidant block and I need it for mana to cast a two-drop after combat."}
+]

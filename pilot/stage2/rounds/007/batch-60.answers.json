@@ -1,0 +1,12 @@
+[
+{"case": "R007C497", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Flamecache Gecko", "timing": "after", "target": null}, {"card": "Thought-Stalker Warlock", "timing": "after", "target": "opponent"}]}, "reason": "Attack with Ingris for damage first, then Gecko refunds BR and pays for Warlock with a chosen discard, plus the Mentor trigger."},
+{"case": "R007C498", "answer": {"attackers": [{"id": 88, "target": "opponent"}, {"id": 122, "target": "opponent"}]}, "reason": "Blockers are tiny; a double block on Master trades two for one and Vinelasher beats either blocker."},
+{"case": "R007C499", "answer": {"land": "Blood Crypt", "cast": [{"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "Untapped Crypt allows Ingris precombat, so all three attackers ping past a single blocker."},
+{"case": "R007C500", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Gecko triggers Hired Claw's ping and trades evenly with Zealot at worst; keep Gev and Vinelasher safe."},
+{"case": "R007C501", "answer": {"land": "Starting Town", "cast": [{"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "Town is untapped on our third turn; Ingris on curve survives Torch the Tower, and Burst is held."},
+{"case": "R007C502", "answer": {"attackers": [{"id": 11, "target": "opponent"}]}, "reason": "The only blocker is a 1/2 and the opponent is tapped out, so the attack is free."},
+{"case": "R007C503", "answer": {"land": null, "cast": [{"card": "Hired Claw", "timing": "before", "target": null}, {"card": "Burst Lightning", "timing": "before", "target": "opponent"}]}, "reason": "Lethal: Gev ping 1, Burst 2 and two Claw pings leave them at 5, and with four Master pumps any one unblocked attacker of three kills; attack with everything."},
+{"case": "R007C504", "answer": {"land": "Swamp", "cast": [{"card": "Flamecache Gecko", "timing": "after", "target": null}, {"card": "Stinging Vitriol", "timing": "after", "target": "opponent"}]}, "reason": "Attack with Gecko at no risk; if it connects, the second Gecko's BR pays for Vitriol, otherwise we still add to the board."},
+{"case": "R007C505", "answer": {"attackers": [{"id": 120, "target": "opponent"}, {"id": 87, "target": "opponent"}]}, "reason": "A lone Freebooter cannot block the menace Master and loses to Vinelasher; the opponent is tapped out."},
+{"case": "R007C506", "answer": {"attackers": [{"id": 12, "target": "opponent"}]}, "reason": "The 1/3 blocker cannot kill a 1/2 and the opponent is tapped out, so it is a free attack."}
+]

@@ -1,0 +1,5 @@
+[
+{"case": "R007C180", "answer": {"attackers": [{"id": 95, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 85, "target": "opponent"}, {"id": 83, "target": "opponent"}]}, "reason": "10 power against one 1/1 blocker takes them to 4-6 life, and at 18 life the crack-back is no threat."},
+{"case": "R007C181", "answer": {"cast": [{"card": "Burst Lightning", "target": "opponent"}]}, "reason": "Uses idle mana for 2 damage, and a fourth instant/sorcery in the graveyard makes Eddymurk Crab castable off three lands next turn; 2 damage would not kill the 1/3."},
+{"case": "R007C182", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}, {"card": "Opt", "timing": "before", "target": null}]}, "reason": "Canal enters untapped now; Otter plus Opt uses all mana, triggers prowess and sets up a hasty Slickshot plus Wild Ride next turn."}
+]

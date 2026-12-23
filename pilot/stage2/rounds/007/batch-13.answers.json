@@ -1,0 +1,12 @@
+[
+{"case": "R007C087", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "They are tapped out so it is a hard counter, my lands cannot make black for Triumph so the mana is otherwise wasted, and it denies ramp and fodder."},
+{"case": "R007C088", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 110, "target": "opponent"}]}, "reason": "No untapped blockers and both fly; the only creature to race is a 1/1."},
+{"case": "R007C089", "answer": {"land": "Island", "cast": []}, "reason": "Attack with Beavers and hold Drowner or Triumph for the opponent's turn; Island now and Sanctuary next sets up Curiosity."},
+{"case": "R007C090", "answer": {"land": null, "cast": [{"card": "Dream Beavers", "timing": "after", "target": null}]}, "reason": "Attack with Siren, add a flyer that drains and scries for a land, and keep two mana for We Say Thee Nay!."},
+{"case": "R007C091", "answer": {"land": null, "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Empty opposing board: Siren enables ninjutsu Kaito next turn and the Map helps find a land."},
+{"case": "R007C092", "answer": {"land": null, "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "No land in hand: Siren off the Marsh, then Sanctuary's mana cracks the Map to explore for a land; attack with Yuriko."},
+{"case": "R007C093", "answer": {"land": null, "cast": []}, "reason": "Attack with Kaito and Siren, use Kaito's 0 after combat, and hold Drowner or Tidebinder for the opponent's turn to protect Kaito."},
+{"case": "R007C094", "answer": {"land": null, "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "before", "target": null}]}, "reason": "Their board is only a tapped Elves, I hold a spare Kaito, and surveil 2 digs for the land I am missing."},
+{"case": "R007C095", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 98, "target": "opponent"}]}, "reason": "No blockers, Drowner has vigilance, and Curiosity can be flashed in before damage to draw two."},
+{"case": "R007C096", "answer": {"cast": [{"card": "Floodpits Drowner", "target": null}]}, "reason": "Uses otherwise wasted mana to add an attacker into an empty board, leaving five mana next turn for Siren plus Curiosity."}
+]

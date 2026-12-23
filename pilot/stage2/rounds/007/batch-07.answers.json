@@ -1,0 +1,12 @@
+[
+{"case": "R007C043", "answer": {"attackers": [{"id": 42, "target": "opponent"}]}, "reason": "Hasty flier with no flying blockers; 4 free damage and the crackback is only a 1/3."},
+{"case": "R007C044", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Magmatic Hellkite", "timing": "before", "target": "#50"}]}, "reason": "Opponent is short on lands; Hellkite sets them back further and adds a 4/5 flier; attack with Clarion Conqueror."},
+{"case": "R007C045", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 30, "target": "opponent"}, {"id": 50, "target": "opponent"}]}, "reason": "10 unblockable-in-practice flying damage puts them to 5; they are tapped out with only a 1/3."},
+{"case": "R007C046", "answer": {"attackers": [{"id": 84, "target": "opponent"}]}, "reason": "Free 2 flying damage; opponent is tapped out with no fliers and Momo would not block well."},
+{"case": "R007C047", "answer": {"attackers": []}, "reason": "Untapped 3/2 Zealot would block and kill Voice for only about 2 damage; keep both Voices as blockers."},
+{"case": "R007C048", "answer": {"attackers": [{"id": 8, "target": "opponent"}]}, "reason": "Opponent is tapped out with no fliers, so Momo's evasive damage is free."},
+{"case": "R007C049", "answer": {"attackers": [{"id": 36, "target": "opponent"}]}, "reason": "Only a 1/2 can block a 3/3; keep the pressure on, with a second Sarkhan in hand as backup."},
+{"case": "R007C050", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}, {"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Passage untapped; Sarkhan beholds a Dragon, and the Treasure plus two lands casts Clarion: two 3/3 bodies and their sacrifice engine is off, Smaug next turn."},
+{"case": "R007C051", "answer": {"cast": []}, "reason": "2 damage does not kill the 1/3 Specialist; save Burst for a better target."},
+{"case": "R007C052", "answer": {"attackers": [{"id": 45, "target": "opponent"}]}, "reason": "Hasty flier, no flying blockers and opponent tapped out: free 4 damage."}
+]

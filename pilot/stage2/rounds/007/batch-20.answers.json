@@ -1,0 +1,4 @@
+[
+{"case": "R007C144", "answer": {"attackers": []}, "reason": "A 2/2 attacking into two untapped blockers with Torch the Tower known gains nothing; keep Scientist home as a blocker."},
+{"case": "R007C145", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Simulacrum Shaper", "timing": "before", "target": null}]}, "reason": "Tomb plus Shaper reaches seven lands for next turn's Emeritus with Regrowth or Virtue on Smaug, and Shaper replaces itself when it blocks or dies to Cover-Up."}
+]

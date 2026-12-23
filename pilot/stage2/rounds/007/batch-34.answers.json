@@ -1,0 +1,12 @@
+[
+{"case": "R007C255", "answer": {"cast": []}, "reason": "Unbargained Torch deals only 2 and cannot kill Smaug; hold it to bargain with a token or Pollinator next turn."},
+{"case": "R007C256", "answer": {"blocks": []}, "reason": "Both attackers fly, so Sackville cannot block them."},
+{"case": "R007C257", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Opponent has no creatures and no untapped mana, so 4 damage is free and sets up burn lethal."},
+{"case": "R007C258", "answer": {"attackers": []}, "reason": "An untapped 3/3 Clarion Conqueror would eat any attacker for almost no damage; keep the Biotechs."},
+{"case": "R007C259", "answer": {"attackers": []}, "reason": "Dwalin with first and double strike kills Biotech for free; keep the engine alive."},
+{"case": "R007C260", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#122"}]}, "reason": "Saga starts the Treasures and the fourth land pays for Stir, killing the potential lifelinker before the Blade goes on; no attack."},
+{"case": "R007C261", "answer": {"land": "Stomping Ground", "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#60"}]}, "reason": "The Axe-wielding Mauler hits for 6 or more a turn and re-equips cheaply; Pollinator supplies the only black mana and is then the sacrifice."},
+{"case": "R007C262", "answer": {"attackers": [{"id": 31, "target": "opponent"}, {"id": 30, "target": "opponent"}]}, "reason": "Only one blocker and no opposing mana; a blocked Freebooter just becomes a Treasure I want, while Sackville and Pollinator stay home."},
+{"case": "R007C263", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "No land in hand: Biotech is a 1/3 blocker against X/1s and its Lander fixes the missing land drop."},
+{"case": "R007C264", "answer": {"attackers": []}, "reason": "Two untapped dwarves can trade with or double-block Zealot; keep it as blocker and sacrifice outlet until Dirge."}
+]

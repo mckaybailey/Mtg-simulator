@@ -1,0 +1,9 @@
+[
+{"case": "R007C067", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Kili 3/2 with ward {1} beats the only blocker, a 1/1, and one open mana cannot pay for removal plus ward."},
+{"case": "R007C068", "answer": {"land": "Plains", "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": null}]}, "reason": "Plains enters untapped for Thorin: attach Leyline Axe to Dwalin (#34), kill Gene Pollinator (#77), then attack with Dwalin as an 11-power double striker for 22, lethal."},
+{"case": "R007C069", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Dwalin attacks as 5/2 double strike and trample, killing small blockers before they deal damage; holding back does not protect him from Torch."},
+{"case": "R007C070", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}, {"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Blade off Vantage first so The Lonely Mountain enters untapped, Mauler off Cavern, then equip Blade for {1}: a 4/3 that their monocolored removal cannot target."},
+{"case": "R007C071", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}, {"card": "Basilisk Collar", "timing": "before", "target": null}]}, "reason": "Untapped Foundry allows Kili then Collar for a card, and Collar lets The Lonely Mountain enter untapped next turn for Thorin with deathtouch."},
+{"case": "R007C072", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Kili 3/3 with double strike and trample beats the lone 2/2 blocker or deals 6, and Dwalin stays back to block."},
+{"case": "R007C073", "answer": {"attackers": [{"id": 8, "target": "opponent"}]}, "reason": "Opponent has no mana and the only untapped blocker is a 1/3 that cannot kill Kili, so the attack is free."}
+]

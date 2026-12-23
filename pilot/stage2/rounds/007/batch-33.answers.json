@@ -1,0 +1,12 @@
+[
+{"case": "R007C245", "answer": {"attackers": [{"id": 56, "target": "opponent"}]}, "reason": "Opponent is tapped out; trading Zealot for Clarion Conqueror is great for us, otherwise 3 free damage."},
+{"case": "R007C246", "answer": {"attackers": []}, "reason": "A 0/2 Biotech deals no damage and would only risk dying to Conqueror."},
+{"case": "R007C247", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Dirge for an engine plus Pollinator uses the existing Clues as fodder; Freebooter follows with any leftover or Treasure mana."},
+{"case": "R007C248", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Untapped Verge allows a two-drop; Zealot is the better body now, and Sackville waits for fodder."},
+{"case": "R007C249", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Biotech, attack with the old Sackville into no untapped blockers, then the new Sackville sacrifices the Lander for 3 damage, a card and a Treasure."},
+{"case": "R007C250", "answer": {"land": "Forest", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit, then crack the Clue with the other two mana for a drain, a card and a counter; attack the empty board and keep the removal."},
+{"case": "R007C251", "answer": {"blocks": []}, "reason": "Momo flies and neither creature can block it."},
+{"case": "R007C252", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Uses all three mana: Pursuit starts the Clue flow and Pollinator ramps past having no further land in hand."},
+{"case": "R007C253", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot off the two lands stops Voice's attacks while the Treasure is kept as fodder for Stir Up or Torch against the returning Hellkite."},
+{"case": "R007C254", "answer": {"attackers": [{"id": 58, "target": "opponent"}]}, "reason": "Opponent is tapped out; either 3 damage or a welcome trade with Clarion Conqueror, which shuts off our deck."}
+]
