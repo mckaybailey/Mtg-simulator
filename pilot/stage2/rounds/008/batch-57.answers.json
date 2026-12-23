@@ -1,0 +1,7 @@
+[
+{"case": "R008C486", "answer": {"land": "Starting Town", "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Town is untapped this turn only; warp Haliya for W, then Confidant gains 4 life in total: Haliya draws, Confidant surveils, and Haliya returns later"},
+{"case": "R008C487", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 108, "target": "opponent"}]}, "reason": "Opponent has no creatures, so both attack for free damage and Amalia stays back as a blocker"},
+{"case": "R008C488", "answer": {"land": null, "cast": [{"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "No land in hand: Confidant uses both Plains, gains 1 off Case and surveils toward a land"},
+{"case": "R008C489", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 99, "target": "opponent"}]}, "reason": "Their only creature is tapped, so 5 unblocked damage with little crack-back risk"},
+{"case": "R008C490", "answer": {"land": null, "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Starscape Cleric", "timing": "before", "target": null}]}, "reason": "Case then Cleric uses all three mana, drains with Cleric and Convocation, and sets up cheap warped Haliyas next turn"}
+]

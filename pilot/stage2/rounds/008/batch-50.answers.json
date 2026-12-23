@@ -1,0 +1,12 @@
+[
+{"case": "R008C430", "answer": {"blocks": [{"blocker": 4, "attacker": 122}, {"blocker": 32, "attacker": 122}]}, "reason": "Opponent is tapped out; the double block kills Master of Barbs, and Freebooter's Treasure still allows two Zealots next turn."},
+{"case": "R008C431", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Play the Crypt tapped to save life; Biotech is the best blocker and its Lander ramps towards the five-mana Dirge."},
+{"case": "R008C432", "answer": {"blocks": [{"blocker": 56, "attacker": 82}, {"blocker": 30, "attacker": 82}]}, "reason": "Opponent has no mana; the double block kills Gecko and costs at most one creature, possibly only Freebooter."},
+{"case": "R008C433", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville sacrificing a Clue draws towards a land, makes a Treasure, drains 1 and adds a body."},
+{"case": "R008C434", "answer": {"land": "Starting Town", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Town is untapped on my third turn; Freebooter is a good chump blocker and ideal Sackville fodder next turn."},
+{"case": "R008C435", "answer": {"attackers": []}, "reason": "One damage is not worth it; Freebooter and Zealot together can double-block the menace Master of Barbs."},
+{"case": "R008C436", "answer": {"land": null, "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#57"}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Two lands plus Pollinator pay for both: sacrifice a Clue to kill Gev (paying ward) and add Zealot as a body and outlet."},
+{"case": "R008C437", "answer": {"blocks": [{"blocker": 29, "attacker": 87}]}, "reason": "Chump Vinelasher to save 2 life; the Treasure gives five mana next turn for the Saga plus Pursuit."},
+{"case": "R008C438", "answer": {"attackers": []}, "reason": "Biotech is the key engine and my only blocker against two small Lizards; 1 damage is not worth tapping it."},
+{"case": "R008C439", "answer": {"attackers": []}, "reason": "Freebooter cannot attack well into two untapped 3/2s; keep it as a chump blocker and sacrifice fodder."}
+]

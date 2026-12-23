@@ -1,0 +1,12 @@
+[
+{"case": "R008C443", "answer": {"attackers": [{"id": 26, "target": "opponent"}, {"id": 56, "target": "opponent"}]}, "reason": "Miner cannot block and is recurrable; attacking with both makes a double block on the menace Saboteur costly, and Prowler/Vinelasher follow as defenders."},
+{"case": "R008C444", "answer": {"land": "Swamp", "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Their only creature is tapped, so Corpses gives a hasty 3/2 token and a 3/2 Miner for 6 unblocked damage; attack with both."},
+{"case": "R008C445", "answer": {"attackers": [{"id": 106, "target": "opponent"}, {"id": 123, "target": "opponent"}, {"id": 158, "target": "opponent"}]}, "reason": "Smaug is tapped and they have no blockers or mana, so everything attacks for 7 free damage."},
+{"case": "R008C446", "answer": {"attackers": [{"id": 17, "target": "opponent"}]}, "reason": "They are tapped out; if Sackville-Bagginses block, Dissection Practice wins the combat, and Saboteur still comes down afterwards."},
+{"case": "R008C447", "answer": {"land": "Swamp", "cast": [{"card": "Sunset Saboteur", "timing": "after", "target": null}]}, "reason": "Empty board: equip Relic to a Miner, swing with both Miners for 6, then add Saboteur and keep Triumph for a real threat."},
+{"case": "R008C448", "answer": {"attackers": [{"id": 26, "target": "opponent"}]}, "reason": "A 4/3 attacks safely into a lone 1/3 with the opponent tapped out, and Miner cannot block anyway."},
+{"case": "R008C449", "answer": {"land": null, "cast": [{"card": "Desolation Prowler", "timing": "after", "target": null}]}, "reason": "A lone blocker cannot block menace, so Saboteur and Pursuer hit for 7; Prowler then sets up 11 power against 10 life next turn."},
+{"case": "R008C450", "answer": {"attackers": []}, "reason": "Greedy Freebooter would happily trade with the 2/1 token for a Treasure and scry; wait to attack alongside Prowler."},
+{"case": "R008C451", "answer": {"land": "Swamp", "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Vinelasher pings to 11, then Corpses gives a hasty token and pumps Miner for 11 power attacking into two small blockers with them tapped out."},
+{"case": "R008C452", "answer": {"cast": [{"card": "Dissection Practice", "target": "#32"}]}, "reason": "Uses the spare mana to kill Freebooter and drain 1, so Lich's Relic can clear Sackville-Bagginses next turn against an empty hand."}
+]

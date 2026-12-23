@@ -1,0 +1,8 @@
+[
+{"case": "R008C453", "answer": {"land": "Swamp", "cast": []}, "reason": "Freebooter is not worth removal; attack with menace Pursuer and hold Sheriff plus Practice for Specialist or Zealot on their turn."},
+{"case": "R008C454", "answer": {"attackers": [{"id": 100, "target": "opponent"}, {"id": 131, "target": "opponent"}, {"id": 174, "target": "opponent"}, {"id": 185, "target": "opponent"}]}, "reason": "16 power into 11 life with the opponent tapped out forces three chump or trade blocks, and Corpses can be rebought if a card dies."},
+{"case": "R008C455", "answer": {"attackers": [{"id": 25, "target": "opponent"}, {"id": 170, "target": "opponent"}]}, "reason": "Opponent is tapped out and the lone 1/3 blocker dies to any 3-power attacker without killing it."},
+{"case": "R008C456", "answer": {"attackers": [{"id": 164, "target": "opponent"}]}, "reason": "Opponent is tapped out with only a 1/1 to chump; the 5/3 attacks freely."},
+{"case": "R008C457", "answer": {"cast": [{"card": "Shoot the Sheriff", "target": "#43"}]}, "reason": "Use otherwise wasted mana to kill the key engine and best blocker before my attack; Freebooter is an illegal target."},
+{"case": "R008C458", "answer": {"land": null, "cast": [{"card": "Desolation Prowler", "timing": "after", "target": null}]}, "reason": "No land to play, so spend both mana on the best body; attack with the first Prowler, using the pump if it is blocked or for damage."}
+]

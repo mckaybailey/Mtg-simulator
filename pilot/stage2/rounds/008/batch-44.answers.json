@@ -1,0 +1,12 @@
+[
+{"case": "R008C370", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Opponent's board is empty, so land the Clue engine now; it feeds Sackville and Zealot next turn with four lands."},
+{"case": "R008C371", "answer": {"blocks": [{"blocker": 56, "attacker": 116}]}, "reason": "Trade Zealot for a prowess threat at worst, and keep Pollinator out of a losing block as it fixes my mana."},
+{"case": "R008C372", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Stomping Ground untapped, Biotech blocks Battlemage, and one black mana stays up for Requiting Hex on the plotted Slickshot."},
+{"case": "R008C373", "answer": {"attackers": []}, "reason": "An untapped 4/5 Hearth Elemental would eat Biotech, which is my engine, and Pollinator deals no damage."},
+{"case": "R008C374", "answer": {"attackers": [{"id": 59, "target": "opponent"}]}, "reason": "Opponent has no creatures and is tapped out, so Zealot gets in for 3 free damage; the 0/1 Pollinator adds nothing."},
+{"case": "R008C375", "answer": {"blocks": []}, "reason": "Slickshot Show-Off flies and I have no flyers or reach, so no block is legal."},
+{"case": "R008C376", "answer": {"blocks": []}, "reason": "Both Slickshots fly, so Pollinator cannot block them."},
+{"case": "R008C377", "answer": {"blocks": [{"blocker": 30, "attacker": 115}]}, "reason": "Freebooter can't block the flyers or the bigger Otter; chumping Battlemage saves 2 life and leaves a Treasure."},
+{"case": "R008C378", "answer": {"land": "Stomping Ground", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: Stomping Ground untapped, Dirge with both modes (tutor Biotech, return Biotech plus Freebooter), then Elves off the Treasure for a 2-damage ping."},
+{"case": "R008C379", "answer": {"land": "Stomping Ground", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out with an empty board, so Smaug resolves off the Treasure and untapped Stomping Ground and attacks for 4 in the air."}
+]

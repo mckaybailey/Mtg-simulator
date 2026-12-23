@@ -1,0 +1,12 @@
+[
+{"case": "R008C340", "answer": {"land": "Stomping Ground", "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#41"}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Trade a spare Clue and one mana for their only threat, add a body for Pursuit, and use the remaining mana to crack Clues."},
+{"case": "R008C341", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Uses all four mana, the Lander fixes the missed land drop, and Biotech plus a free outlet starts the engine with good blockers."},
+{"case": "R008C342", "answer": {"attackers": []}, "reason": "Untapped Vraska 4/4 deathtouch would simply eat the Zealot."},
+{"case": "R008C343", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "after", "target": null}]}, "reason": "No targets for removal, so attack with Biotech into the empty board and add the free outlet before Smaug next turn."},
+{"case": "R008C344", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot gives a body and outlet while the other four mana cracks both Clues; Hex cannot hit Vraska, so hold it."},
+{"case": "R008C345", "answer": {"blocks": []}, "reason": "A double block loses both Zealots at best for a land and is wrecked by a removal spell; at 16 life take 4 and swing back into an empty board."},
+{"case": "R008C346", "answer": {"attackers": []}, "reason": "Two untapped 2/2s block well, and Sackville and Pollinator are worth more as engine pieces than a poor trade."},
+{"case": "R008C347", "answer": {"land": null, "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#59"}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Torch exiles Shaper so they draw no card and clears the way for Sackville to attack with Pursuit counters after cracking the Clue; Pollinator adds fodder."},
+{"case": "R008C348", "answer": {"attackers": [{"id": 31, "target": "opponent"}]}, "reason": "Freebooter is happy to be blocked for a Treasure and scry, while Zealot would trade badly with a Shaper that draws a card."},
+{"case": "R008C349", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out with no untapped blockers, so hasty Smaug plus Biotech and Sackville attack for 7 and threaten lethal next turn."}
+]

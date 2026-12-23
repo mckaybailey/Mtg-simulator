@@ -1,0 +1,5 @@
+[
+{"case": "R008C440", "answer": {"cast": [{"card": "Torch the Tower", "target": "#14"}]}, "reason": "Use idle mana to kill the bigger Vinelasher now without bargaining, and hold the second Torch for Gev, Master of Barbs or Hired Claw."},
+{"case": "R008C441", "answer": {"attackers": [{"id": 58, "target": "opponent"}]}, "reason": "Pursuit makes Zealot 4/3 into a tapped-out opponent, so any block favours us; Pollinator stays home as mana and a blocker."},
+{"case": "R008C442", "answer": {"land": "Blood Crypt", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Crypt tapped (no life to spare); four-mana Dirge (return mode only) brings back Biotech and Sackville, sacrificing the Lander for 3 damage, a card and a Treasure; then Treasure pays for Pollinator, draining 3 more and giving a third blocker against Claw plus menace Master. No attack."}
+]

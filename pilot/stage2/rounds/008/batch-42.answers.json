@@ -1,0 +1,12 @@
+[
+{"case": "R008C350", "answer": {"attackers": []}, "reason": "Ashling and the Illusion can double-block and kill Sackville before it reaches Jace; keep the engine and build with the Saga."},
+{"case": "R008C351", "answer": {"blocks": []}, "reason": "A double block deals only 3 to a 4/4 and would lose an engine piece; at 20 life, take 4."},
+{"case": "R008C352", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Freebooter is happy to die into a Treasure; Sackville should not risk trading with Cryomancer."},
+{"case": "R008C353", "answer": {"cast": []}, "reason": "Bargaining a Treasure now would cost the Saga's Dragon in two turns; hold Torch until there is spare fodder."},
+{"case": "R008C354", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 5, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "Opponent has no creatures and is tapped out: 6 damage takes them to 1."},
+{"case": "R008C355", "answer": {"attackers": []}, "reason": "Not lethal into an untapped 5/5; two Clues next turn deal 10, so keep the engines and blockers safe."},
+{"case": "R008C356", "answer": {"land": "Starting Town", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Hasty Smaug hits face for 4 while Freebooter attacks and finishes Jace on an empty board."},
+{"case": "R008C357", "answer": {"cast": []}, "reason": "Torch now costs the Treasure; next turn I can pay with a land and bargain a Clue for a Biotech ping."},
+{"case": "R008C358", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 41, "target": "opponent"}]}, "reason": "Opponent has no creatures, so both attack for free damage."},
+{"case": "R008C359", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pay with the two Towns, sacrifice the new Clue to Zealot (12 life), then attack with everything: 10 power plus two Pursuit triggers of +2 is lethal with no blockers."}
+]
