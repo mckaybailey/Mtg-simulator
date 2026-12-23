@@ -1,12 +1,126 @@
 [
-{"case": "R007C146", "answer": {"attackers": []}, "reason": "Ashling would run into an untapped 2/2 for one damage; she is needed to block for the 1-loyalty Theorist."},
-{"case": "R007C147", "answer": {"land": null, "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "Opponent is empty-handed: land the 5/5 warded flier and keep a blue mana for its prepared draw spell; hold Triumph."},
-{"case": "R007C148", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "A 4/4 survives even a double block by the 1/3 and 2/2, and the opponent is tapped out, so attacking is safe pressure."},
-{"case": "R007C149", "answer": {"land": "Starting Town", "cast": [{"card": "Rewrite Regrets", "timing": "before", "target": "Ajani Unrelenting"}]}, "reason": "Regrets returns Ajani, whose -3 wipes their whole board and leaves a Cadet; the tapped land costs nothing this turn."},
-{"case": "R007C150", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#49"}]}, "reason": "Copy my Deceit with UUBB paid: bounce Smaug, then take the best card from their hand, and attack with the first Spider-Man."},
-{"case": "R007C151", "answer": {"cast": []}, "reason": "Freebooter replaces itself with a Treasure; save Hex for Zealot, Sackville-Bagginses or Biotech Specialist."},
-{"case": "R007C152", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Superior Spider-Man", "timing": "after", "target": null}]}, "reason": "Attack first, then add a 4/4 copying a creature in their graveyard; Regrets has no target yet and Verge enters untapped without life loss."},
-{"case": "R007C153", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Dig for a land, bin Emeritus for Regrets next turn, and stun both blockers so Spider-Man attacks freely."},
-{"case": "R007C154", "answer": {"land": "Watery Grave", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#41"}]}, "reason": "Untapped Watery Grave gives UUBB: Spider-Man copies Deceit, bounces Biotech Specialist and strips their best card."},
-{"case": "R007C155", "answer": {"land": null, "cast": [{"card": "Overlord of the Balemurk", "timing": "before", "target": null}]}, "reason": "No red source and no land; impending Overlord for two mills four and returns a creature or walker."}
+ {
+  "case": "R007C146",
+  "answer": {
+   "attackers": []
+  },
+  "reason": "Ashling would run into an untapped 2/2 for one damage; she is needed to block for the 1-loyalty Theorist."
+ },
+ {
+  "case": "R007C147",
+  "answer": {
+   "land": null,
+   "cast": [
+    {
+     "card": "Emeritus of Ideation",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Opponent is empty-handed: land the 5/5 warded flier and keep a blue mana for its prepared draw spell; hold Triumph."
+ },
+ {
+  "case": "R007C148",
+  "answer": {
+   "attackers": [
+    {
+     "id": 32,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "A 4/4 survives even a double block by the 1/3 and 2/2, and the opponent is tapped out, so attacking is safe pressure."
+ },
+ {
+  "case": "R007C149",
+  "answer": {
+   "land": "Starting Town",
+   "cast": [
+    {
+     "card": "Rewrite Regrets",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Return Ajani Unrelenting from the graveyard and -3 to wipe their board of small creatures; the spare land enters tapped at no cost."
+ },
+ {
+  "case": "R007C150",
+  "answer": {
+   "land": null,
+   "cast": [
+    {
+     "card": "Superior Spider-Man",
+     "timing": "before",
+     "target": "#49"
+    }
+   ]
+  },
+  "reason": "Copy my Deceit with UUBB paid: bounce Smaug, then take the best card from their hand, and attack with the first Spider-Man."
+ },
+ {
+  "case": "R007C151",
+  "answer": {
+   "cast": []
+  },
+  "reason": "Freebooter replaces itself with a Treasure; save Hex for Zealot, Sackville-Bagginses or Biotech Specialist."
+ },
+ {
+  "case": "R007C152",
+  "answer": {
+   "land": "Blazemire Verge",
+   "cast": [
+    {
+     "card": "Superior Spider-Man",
+     "timing": "after",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Attack first, then add a 4/4 copying a creature in their graveyard; Regrets has no target yet and Verge enters untapped without life loss."
+ },
+ {
+  "case": "R007C153",
+  "answer": {
+   "land": null,
+   "cast": [
+    {
+     "card": "Seasoned Cryomancer",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Dig for a land, bin Emeritus for Regrets next turn, and stun both blockers so Spider-Man attacks freely."
+ },
+ {
+  "case": "R007C154",
+  "answer": {
+   "land": "Watery Grave",
+   "cast": [
+    {
+     "card": "Superior Spider-Man",
+     "timing": "before",
+     "target": "#41"
+    }
+   ]
+  },
+  "reason": "Untapped Watery Grave gives UUBB: Spider-Man copies Deceit, bounces Biotech Specialist and strips their best card."
+ },
+ {
+  "case": "R007C155",
+  "answer": {
+   "land": null,
+   "cast": [
+    {
+     "card": "Overlord of the Balemurk",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "No red source and no land; impending Overlord for two mills four and returns a creature or walker."
+ }
 ]

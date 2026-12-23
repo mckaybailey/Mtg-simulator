@@ -1,0 +1,12 @@
+[
+{"case": "R007C146", "answer": {"attackers": []}, "reason": "Ashling must stay back to protect the 1-loyalty Theorist; a 1-power attack into a 2/2 gains nothing."},
+{"case": "R007C147", "answer": {"land": null, "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "A 5/5 flying ward body that enters prepared, against an empty-handed opponent; keep Bitter Triumph for the next threat."},
+{"case": "R007C148", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Even a double block deals only 3 to the 4/4 Deceit and the opponent has no mana, so the attack is safe."},
+{"case": "R007C149", "answer": {"land": "Starting Town", "cast": [{"card": "Rewrite Regrets", "timing": "before", "target": null}]}, "reason": "Return Ajani Unrelenting from the graveyard and -3 to wipe their board of small creatures; the spare land enters tapped at no cost."},
+{"case": "R007C150", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#49"}]}, "reason": "Copy Deceit with UUBB spent: bounce Smaug, then take it or the best card from their hand, and attack with the first Spider-Man."},
+{"case": "R007C151", "answer": {"cast": []}, "reason": "Killing Greedy Freebooter only gives them a Treasure and a scry; save Hex for Sackville-Bagginses, Zealot or Specialist."},
+{"case": "R007C152", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Regrets has no target; Spider-Man copying Greedy Freebooter is a nonlegendary 4/4, so both Spider-Men stay."},
+{"case": "R007C153", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#132"}]}, "reason": "Dig for a land, discard Emeritus as the Regrets target for next turn, stun Zealot and Specialist, then attack with Spider-Man."},
+{"case": "R007C154", "answer": {"land": "Watery Grave", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": "#41"}]}, "reason": "Untapped Watery Grave gives UUBB: copy Deceit, bounce Biotech Specialist and strip the best card from their hand."},
+{"case": "R007C155", "answer": {"land": null, "cast": [{"card": "Overlord of the Balemurk", "timing": "before", "target": null}]}, "reason": "With no red source or land, impending Overlord is the only play; it mills four and returns a creature or planeswalker."}
+]

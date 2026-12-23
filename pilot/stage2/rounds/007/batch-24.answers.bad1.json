@@ -1,0 +1,143 @@
+[
+ {
+  "case": "R007C170",
+  "answer": {
+   "land": null,
+   "cast": [
+    {
+     "card": "Opt",
+     "timing": "before",
+     "target": null
+    },
+    {
+     "card": "Elusive Otter",
+     "timing": "before",
+     "target": null
+    },
+    {
+     "card": "Opt",
+     "timing": "after",
+     "target": null
+    }
+   ]
+  },
+  "reason": "No land in hand: dig with both Opts and deploy Otter as a threat, holding Outburst"
+ },
+ {
+  "case": "R007C172",
+  "answer": {
+   "attackers": [
+    {
+     "id": 116,
+     "target": "opponent"
+    },
+    {
+     "id": 114,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "Opponent is tapped out; trading a one-drop for Zealot is fine with Crab and Hearth as the second wave, otherwise 4 damage"
+ },
+ {
+  "case": "R007C173",
+  "answer": {
+   "land": null,
+   "cast": [
+    {
+     "card": "Sleight of Hand",
+     "timing": "before",
+     "target": null
+    },
+    {
+     "card": "Pompous Battlemage",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Sleight off Great Hall to find a land, Battlemage off Verge to rebuild the board"
+ },
+ {
+  "case": "R007C174",
+  "answer": {
+   "land": null,
+   "cast": [
+    {
+     "card": "Sleight of Hand",
+     "timing": "before",
+     "target": null
+    },
+    {
+     "card": "Pompous Battlemage",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Only Canal makes blue: Sleight digs for the third land and turns on Flow State, Verge's red casts Battlemage"
+ },
+ {
+  "case": "R007C175",
+  "answer": {
+   "land": "Spirebluff Canal",
+   "cast": [
+    {
+     "card": "Hearth Elemental",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Hearth costs only two; play the tapped land now, keep Unsummon mana up to protect it and save hasty Slickshot for a burst turn"
+ },
+ {
+  "case": "R007C176",
+  "answer": {
+   "land": null,
+   "cast": [
+    {
+     "card": "Flow State",
+     "timing": "before",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Graveyard has an instant and a sorcery, so Flow State takes two cards and finds the missing land"
+ },
+ {
+  "case": "R007C177",
+  "answer": {
+   "attackers": [
+    {
+     "id": 83,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "Opponent has no fliers and no mana, so the flying attack is free damage"
+ },
+ {
+  "case": "R007C178",
+  "answer": {
+   "cast": []
+  },
+  "reason": "Bouncing a one-mana Elves wastes a card; Burst Lightning off Great Hall can kill it next turn and Unsummon can protect Slickshot"
+ },
+ {
+  "case": "R007C179",
+  "answer": {
+   "attackers": [
+    {
+     "id": 7,
+     "target": "opponent"
+    },
+    {
+     "id": 10,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "Opponent has no flying blockers and no mana, so both fliers attack freely"
+ }
+]
