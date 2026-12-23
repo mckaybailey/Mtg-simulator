@@ -1,0 +1,12 @@
+[
+{"case": "R008C182", "answer": {"action": "counter", "with": "Get Out"}, "reason": "Pursuit is their best engine; Get Out also fills the yard for Hearth and leaves two mana for a Critique loot"},
+{"case": "R008C183", "answer": {"action": "counter", "with": "Spell Pierce"}, "reason": "They are tapped out, so Pierce is a hard counter on a five-mana Dirge that would return two creatures"},
+{"case": "R008C184", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Untapped Passage as Island casts Stories; discard the spare Sunderflock to net cards and find cheap spells"},
+{"case": "R008C185", "answer": {"action": "pass"}, "reason": "Get Out is worth more than a one-mana 1/2; burn can handle it"},
+{"case": "R008C186", "answer": {"cast": [{"card": "Prismari Charm", "target": null}]}, "reason": "Use idle mana to surveil 2 and draw, filling the yard for Crab and Hearth"},
+{"case": "R008C187", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Sleight digs for an Elemental while two Islands keep Get Out or Spell Snare up"},
+{"case": "R008C188", "answer": {"cast": [{"card": "Prismari Charm", "target": null}]}, "reason": "No land in hand; surveil 2 and draw with the leftover mana to find the fourth land and fill the yard"},
+{"case": "R008C189", "answer": {"attackers": [{"id": 107, "target": "opponent"}]}, "reason": "Smaug is tapped, they have no mana and only a 2/2 can block; second Hearth and Sunderflock follow after combat"},
+{"case": "R008C190", "answer": {"land": "Island", "cast": []}, "reason": "Untapped Island keeps Spell Pierce up for Pursuit, Dirge or the Saga; Hearth comes next turn"},
+{"case": "R008C191", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Their board is empty, so pay 2 life for an untapped Passage and refill to find lands and Elementals"}
+]

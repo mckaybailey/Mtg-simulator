@@ -1,0 +1,12 @@
+[
+{"case": "R008C240", "answer": {"blocks": []}, "reason": "All three attackers fly, so Biotech cannot block; we go to 5."},
+{"case": "R008C241", "answer": {"blocks": []}, "reason": "Momo has flying, so the Zealots cannot legally block it."},
+{"case": "R008C242", "answer": {"attackers": []}, "reason": "No Treasures yet and an untapped 4/5 flyer would eat Smaug; hold it back and build Treasures."},
+{"case": "R008C243", "answer": {"attackers": [{"id": 5, "target": "opponent"}, {"id": 10, "target": "opponent"}]}, "reason": "Opponent has no creatures and no untapped mana, so 3 free damage; Torch mana stays up."},
+{"case": "R008C244", "answer": {"land": "Swamp", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Only two mana available, so develop Pollinator and set up a two-mode Dirge next turn."},
+{"case": "R008C245", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Untapped Verge gives the second red for a hasty 4/3 flyer while the opponent is tapped out with no flyers; attack with Smaug."},
+{"case": "R008C246", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Uses all five mana; the Saga works through Clarion Conqueror, and Dirge for Smaug follows with Treasures out."},
+{"case": "R008C247", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Pollinator makes the black mana, then is fed to Sackville for a card and a Treasure; Town fixes black and Stir is saved for a Hellkite."},
+{"case": "R008C248", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Feed Freebooter to Sackville for a card and two Treasures, digging for Torch or a land, and add Zealot for the combo once Conqueror is gone."},
+{"case": "R008C249", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}, {"card": "Umbral Collar Zealot", "timing": "after", "target": null}]}, "reason": "Attack with Freebooter and Biotech into an empty defence, then feed Freebooter to Sackville and have Zealot turn the two Treasures into 6 damage."}
+]

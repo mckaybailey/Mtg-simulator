@@ -1,0 +1,10 @@
+[
+{"case": "R008C192", "answer": {"cast": []}, "reason": "Two damage does not kill the 1/3 Specialist; keep Burst Lightning for a creature it can kill."},
+{"case": "R008C193", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Obsessive Pursuit is their best engine and hard to remove later; a second Snare remains in hand."},
+{"case": "R008C194", "answer": {"land": null, "cast": [{"card": "Traumatic Critique", "timing": "before", "target": "opponent"}]}, "reason": "No land in hand: Critique at X=0 digs two cards for a land and fills the yard so Crab and Hearth are cheap next turn."},
+{"case": "R008C195", "answer": {"land": "Stormcarved Coast", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Their board is empty, so use all three mana to refill, find lands and stock the graveyard."},
+{"case": "R008C196", "answer": {"land": null, "cast": [{"card": "Prismari Charm", "timing": "before", "target": null}]}, "reason": "Stuck on two lands with none in hand: Charm's surveil 2 and draw digs three deep for a land drop and fuels the yard."},
+{"case": "R008C197", "answer": {"land": null, "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Impractical Joke", "timing": "before", "target": "#117"}]}, "reason": "Sleight digs for the needed land; if it finds an untapped red source, play it and Joke the Biotech Specialist."},
+{"case": "R008C198", "answer": {"land": "Steam Vents", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Untapped Vents gives four mana for both draw spells, putting four spells in the yard for cheap Elementals next turn."},
+{"case": "R008C199", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Fully paid Lively Dirge tutors and returns two creatures; one mana to stop their whole turn is the best use of Snare."}
+]

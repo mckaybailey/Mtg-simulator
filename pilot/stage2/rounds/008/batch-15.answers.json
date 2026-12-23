@@ -1,0 +1,7 @@
+[
+{"case": "R008C104", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Marsh enters untapped; hold Wasp or Sheriff for the opponent's turn, flashing Wasp in to set up ninjutsu Kaito next turn."},
+{"case": "R008C105", "answer": {"land": "Watery Grave", "cast": []}, "reason": "Attack with Beavers and hold three mana for Tidebinder or Drowner plus Spell Snare on the opponent's turn."},
+{"case": "R008C106", "answer": {"land": null, "cast": []}, "reason": "No land to play; hold both mana to flash in Wasp on the opponent's turn, tapping Smaug and blanking its abilities before it attacks."},
+{"case": "R008C107", "answer": {"land": null, "cast": []}, "reason": "Opponent is at 6 with no untapped blocker or mana: Kaito, Siren and Yuriko attack for lethal, with mana kept for Soulstone Sanctuary."},
+{"case": "R008C108", "answer": {"attackers": [{"id": 33, "target": "opponent"}, {"id": 29, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "The opponent has no creatures, so attack with everything for 7, leaving them at 5 while we are safe at 16."}
+]

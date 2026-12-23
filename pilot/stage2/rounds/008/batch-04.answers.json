@@ -1,0 +1,12 @@
+[
+{"case": "R008C027", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "The Saga is a real threat (Treasures plus a 6/6 flier); countering uses all my mana, leaves a Jace token and saves removal for creatures."},
+{"case": "R008C028", "answer": {"land": "Deserted Beach", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles their whole board; the untapped Beach leaves two mana for Consult at their end step."},
+{"case": "R008C029", "answer": {"land": "Plains", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "At 9 life Starcage sweeps all three creatures; Theorist follows next turn onto a clear board."},
+{"case": "R008C030", "answer": {"land": "Plains", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles the 5/5 Sackville-Bagginses (mana value 2), the only threat, while they are tapped out and I am at 7 life."},
+{"case": "R008C031", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Beholding Theorist makes it two mana, my mana is otherwise idle, they could pay for No More Lies, and the Jace token can surveil towards land."},
+{"case": "R008C032", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "The mana is otherwise wasted; dig three cards deep for a sweeper before my turn."},
+{"case": "R008C033", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "They are tapped out on two lands with one small creature; Theorist lands safely and can bounce it with -2."},
+{"case": "R008C034", "answer": {"land": "Meticulous Archive", "cast": []}, "reason": "Their board is empty and Theorist is ahead; play the tapped land for surveil and hold No More Lies, Get Lost and Machinations for their turn."},
+{"case": "R008C035", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "They spent the whole turn on a full Dirge that would reanimate two creatures; countering is a big tempo and card swing."},
+{"case": "R008C036", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Uses all three mana: the Jace token draws a card now and another on my turn, helping find the fourth land for Theorist."}
+]

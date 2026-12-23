@@ -1,0 +1,2 @@
+[{"case": "R008C092", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Spider-Man copying Seasoned Cryomancer gives a 4/4 and digs two cards on an empty board, and can bin Deceit for the second Spider-Man; hold Requiting Hex for the mana value 0 Dragon token."},
+{"case": "R008C093", "answer": {"attackers": [{"id": 95, "target": "opponent"}]}, "reason": "Specialist is tapped, the opponent has no mana, and the only possible blocker is a 1/1 that cannot kill Cryomancer; the swing back is tiny."}]

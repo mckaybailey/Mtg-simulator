@@ -1,0 +1,12 @@
+[
+{"case": "R008C094", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}]}, "reason": "Attack with both flyers into no flying blockers and a tapped-out opponent, ninjutsu Kaito returning Dream Beavers, then 0 after combat to draw."},
+{"case": "R008C095", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Play the tapped land, attack with Beavers and hold Tidebinder or Triumph for the opponent's turn (Saga chapter, Sackville trigger or a real threat)."},
+{"case": "R008C096", "answer": {"land": "Soulstone Sanctuary", "cast": []}, "reason": "Attack with Beavers; untapped Sanctuary plus Island holds up flash Drowner on their turn without paying life, and colours are already covered."},
+{"case": "R008C097", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Marsh enters untapped; hold Spell Snare plus Drowner (or Triumph) for the opponent's turn against a deck full of two-drops."},
+{"case": "R008C098", "answer": {"blocks": []}, "reason": "Kaito survives at 2 loyalty; blocking would lose the Siren, my evasive attacker, just to save 1 loyalty."},
+{"case": "R008C099", "answer": {"attackers": [{"id": 27, "target": "opponent"}]}, "reason": "No flying blockers and the opponent is tapped out, so it is free damage while mana stays up for Drowner or Triumph."},
+{"case": "R008C100", "answer": {"land": null, "cast": []}, "reason": "No land and an empty threatless board: hold two mana for Nay, or flash in Wasp or Drowner on the opponent's turn."},
+{"case": "R008C101", "answer": {"attackers": [{"id": 50, "target": "opponent"}, {"id": 36, "target": "opponent"}]}, "reason": "Opponent is tapped out with one 2/2 that blocks Kaito badly; press damage at 9 life with flash creatures held for their turn."},
+{"case": "R008C102", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}]}, "reason": "Biotech Specialist is their only creature, so Betrayal exiles it and the Lively Dirge targets, leaving mana for We Say Thee Nay!."},
+{"case": "R008C103", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Enduring Curiosity", "timing": "before", "target": null}, {"card": "Spyglass Siren", "timing": "after", "target": null}]}, "reason": "Empty opposing board: Curiosity first, attack with Kaito and Drowner to draw two, then Siren and Kaito's 0 for another card."}
+]

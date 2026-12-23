@@ -1,0 +1,12 @@
+[
+{"case": "R008C220", "answer": {"land": null, "cast": []}, "reason": "No land in hand and no green source, so nothing is castable"},
+{"case": "R008C221", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: use all three mana to resolve a mana source and a clock/outlet"},
+{"case": "R008C222", "answer": {"attackers": []}, "reason": "Untapped Quantum Riddler 4/6 would eat Sackville, a key engine; keep it and build toward the Dragon"},
+{"case": "R008C223", "answer": {"attackers": []}, "reason": "Even with a Pursuit counter Freebooter is only 3/3 into a 5/7 blocker; keep the fodder"},
+{"case": "R008C224", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Uses all mana; Zealot can sacrifice Clue and fodder to grow an attacker with no untapped blockers; attack with Zealot and Freebooter"},
+{"case": "R008C225", "answer": {"attackers": []}, "reason": "1-power attackers into an untapped 5/7 Riddler gain nothing"},
+{"case": "R008C226", "answer": {"land": "Blood Crypt", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Dirge with both modes: tutor The Sackville-Bagginses, return it with Biotech Specialist, sacrifice Freebooter, then spend Treasures on Zealot for big drain while opponent is tapped out"},
+{"case": "R008C227", "answer": {"blocks": []}, "reason": "All attackers fly, so Biotech Specialist cannot block them"},
+{"case": "R008C228", "answer": {"attackers": [{"id": 87, "target": "opponent"}, {"id": 116, "target": "opponent"}]}, "reason": "Only blocker is a 2/2 Pixie; Pursuit grows Sackville, and Zealot can sacrifice both Clues for 6 damage and lifelink"},
+{"case": "R008C229", "answer": {"attackers": []}, "reason": "Untapped 3/3 Scholar blocks well; keep Pollinator and Freebooter as mana and fodder"}
+]

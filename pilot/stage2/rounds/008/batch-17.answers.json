@@ -1,0 +1,4 @@
+[
+{"case": "R008C119", "answer": {"land": "Undercity Sewers", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Surveil with the tapped land, then loot two with Cryomancer on the four untapped lands; Cover-Up is poor against two tiny creatures."},
+{"case": "R008C120", "answer": {"land": "Watery Grave", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Their board is only a Freebooter, so refuel and stock the graveyard for Spider-Man next turn; save Betrayal for a better creature."}
+]

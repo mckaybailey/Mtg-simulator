@@ -1,0 +1,6 @@
+[
+{"case": "R008C049", "answer": {"land": "Plains", "cast": [{"card": "Daydream", "timing": "after", "target": "#104"}, {"card": "Sage of the Skies", "timing": "after", "target": null}]}, "reason": "Attack with Scholar in the air first, then Daydream it for two cards and a counter, which also enables the Sage copy."},
+{"case": "R008C050", "answer": {"attackers": [{"id": 115, "target": "opponent"}, {"id": 99, "target": "opponent"}]}, "reason": "Opponent has no fliers, no open mana and a negligible counterattack, so 7 evasive damage is free."},
+{"case": "R008C051", "answer": {"land": "Plains", "cast": [{"card": "Daydream", "timing": "after", "target": "#31"}, {"card": "Sage of the Skies", "timing": "after", "target": null}]}, "reason": "Attack with Shepherd, then Daydream it to fetch Momo and enable two lifelink Sages; sets up Momo, a second Sage pair and Pixie next turn."},
+{"case": "R008C052", "answer": {"land": "Plains", "cast": [{"card": "Springleaf Drum", "timing": "before", "target": null}, {"card": "Sage of the Skies", "timing": "before", "target": null}]}, "reason": "Three lands plus Drum tapping Pixie pay for the second Drum and then a copied Sage: two 2/3 lifelink fliers."}
+]

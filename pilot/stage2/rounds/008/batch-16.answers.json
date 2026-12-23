@@ -1,0 +1,12 @@
+[
+{"case": "R008C109", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Deadly Cover-Up", "timing": "before", "target": null}]}, "reason": "Smaug kills me next turn; pay 2 life for an untapped Passage (Swamp) as the fifth mana and wrath, the only answer in hand."},
+{"case": "R008C110", "answer": {"land": null, "cast": []}, "reason": "No land to play and no opposing creature to kill; hold Bitter Triumph and Hex with mana up for their turn."},
+{"case": "R008C111", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Copy Uldaros, then cast the free Bitter Triumph copy (discarding Deceit, not paying life) on Biotech Specialist #41, whose sacrifice damage would kill me; stay home to block."},
+{"case": "R008C112", "answer": {"attackers": [{"id": 110, "target": "opponent"}]}, "reason": "Only a 1/1 Freebooter can block, the crack-back is tiny, and a dead Cryomancer is still useful in the graveyard."},
+{"case": "R008C113", "answer": {"cast": []}, "reason": "Freebooter replaces itself with a Treasure; save Hex for Specialist, Zealot or Sackville-Bagginses."},
+{"case": "R008C114", "answer": {"cast": []}, "reason": "Killing Freebooter gives them a Treasure and a scry; keep Hex for a real engine creature."},
+{"case": "R008C115", "answer": {"attackers": []}, "reason": "Smaug returns with haste next turn; keep the 4/4 home to protect Jace and my 10 life from the ground creatures."},
+{"case": "R008C116", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "At 20 life, dig for Spider-Man to copy the Deceit in the graveyard and stock it further; Mercy can wait a turn. No attack into the 1/3."},
+{"case": "R008C117", "answer": {"land": "Swamp", "cast": [{"card": "Deceit", "timing": "before", "target": "#118"}, {"card": "Seasoned Cryomancer", "timing": "before", "target": "#87"}]}, "reason": "Evoke Deceit with UU to bounce Biotech Specialist, then Cryomancer (Swamp plus UU) digs and stuns Sackville-Bagginses, using all five mana to survive the drain."},
+{"case": "R008C118", "answer": {"cast": [{"card": "Theorix Charm", "target": null}]}, "reason": "Their board is empty and I hold a second Charm plus removal; use the spare mana to mill three and draw."}
+]

@@ -1,0 +1,2 @@
+[{"case": "R008C037", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Only a 1/1 Freebooter faces me, so Day of Judgment is wasted; hold up Countersculpt, Three Steps Ahead or an end-step Jace's Machinations."},
+{"case": "R008C038", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Their board is one tapped 2/2, so land Theorist now for the card engine, with a second copy in hand as backup and a Jace for cheap Countersculpts."}]

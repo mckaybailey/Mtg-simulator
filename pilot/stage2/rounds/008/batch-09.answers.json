@@ -1,0 +1,5 @@
+[
+{"case": "R008C063", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Magmatic Hellkite", "timing": "before", "target": "#37"}]}, "reason": "At 9 life facing Zealot plus Biotech with three Treasures next turn, I need a sturdy untapped blocker; Hellkite 4/5 also takes a dual, while a tapped Smaug would leave me dead."},
+{"case": "R008C064", "answer": {"attackers": [{"id": 33, "target": "opponent"}]}, "reason": "Clarion hits freely in the air; Sarkhan has no flying this turn and would be double-blocked, so he stays home."},
+{"case": "R008C065", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 125, "target": "opponent"}]}, "reason": "No opposing fliers, the warped Nova is exiled at end of turn anyway, and 18 life makes the race safe: 7 free damage."}
+]

@@ -1,0 +1,8 @@
+[
+{"case": "R008C076", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Skateboard", "timing": "before", "target": "#124"}]}, "reason": "Skateboard taps Smaug, the only blocker, so Thorin attacks for 8 against 7 life with the opponent tapped out."},
+{"case": "R008C077", "answer": {"attackers": [{"id": 133, "target": "opponent"}]}, "reason": "A 9/4 double-striking trampler with hexproof from monocolored and ward deals about 14-18 through two tiny blockers."},
+{"case": "R008C078", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": "#84"}]}, "reason": "Thorin draws off Kíli, takes Blade, Chainsaw and Boots himself, kills The Sackville-Bagginses and attacks as a hasty 7/6 trampler."},
+{"case": "R008C079", "answer": {"land": null, "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}, {"card": "Lavaspur Boots", "timing": "before", "target": null}]}, "reason": "Kíli then Boots draws a card towards a land, turns on storied, and Boots equips Mauler for 0 to attack as a 5/3 while the opponent is tapped out."},
+{"case": "R008C080", "answer": {"attackers": [{"id": 34, "target": "opponent"}]}, "reason": "The attack trigger hones both Equipment, making Dwalin an 11-power double-striking trampler: 22 minus a 2-toughness blocker is exactly lethal."},
+{"case": "R008C081", "answer": {"land": null, "cast": []}, "reason": "Keep the mana to equip the honed Leyline Axe to Dwalin for 3; trample and double strike are lethal through Freebooter at 4 life."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R008C017", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "With three Clues out and more coming, Biotech Specialist is a large source of burn; countering uses my idle mana and leaves a Jace token."},
+{"case": "R008C018", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only one mana so it is a hard counter, and Obsessive Pursuit is their best value engine; Get Lost stays for a creature."},
+{"case": "R008C019", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Fountain untapped (pay 2 life) holds up Countersculpt, beholding The Theorist in hand; Archive can enter tapped next turn while I still cast Theorist."},
+{"case": "R008C020", "answer": {"land": "Meticulous Archive", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles Freebooter without giving a Treasure, plus the Map, protects Jace and uses my mana; Day of Judgment remains for the next wave."},
+{"case": "R008C021", "answer": {"land": "Deserted Beach", "cast": [{"card": "Consult the Star Charts", "timing": "after", "target": null}]}, "reason": "Their board has no creatures, so spend the two available mana digging four cards deep and set up Theorist next turn; Seam Rip waits for a real target."},
+{"case": "R008C022", "answer": {"land": "Deserted Beach", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Sweep three creatures while they are tapped out, then hold counters for the rebuild."},
+{"case": "R008C023", "answer": {"land": "Petrified Hamlet", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Their board has no creatures and they are tapped out, so it is the ideal time to land Theorist and make an Illusion blocker."},
+{"case": "R008C024", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are tapped out so it is a sure counter, stopping four Treasures and a 6/6 Dragon; Day of Judgment handles the Pollinator."},
+{"case": "R008C025", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Stuck on two lands with one coloured source, so dig for a land now and play it if found."},
+{"case": "R008C026", "answer": {"land": "Theorist's Sanctum", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Sanctum enters untapped by beholding Theorist in hand, allowing a turn-four Theorist onto an empty board."}
+]
