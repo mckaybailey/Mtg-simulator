@@ -1,0 +1,12 @@
+[
+{"case": "R011C384", "answer": {"attackers": [{"id": 117, "target": "opponent"}]}, "reason": "Cracking three Clues with the Pursuit trigger on the stack deals 6 and makes Biotech a 6/8 lifelinker; unblocked it is lethal, and it survives the likely blocks."},
+{"case": "R011C385", "answer": {"blocks": [{"blocker": 105, "attacker": 53}, {"blocker": 124, "attacker": 53}]}, "reason": "Both blockers on the trampling Hydra absorb the most damage (6), the smallest total I can take."},
+{"case": "R011C386", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "No untapped blockers; keeping Pollinator home gives mana with the Treasure to crack a Clue, reaching three sacrifices for a big lifelinking Smaug."},
+{"case": "R011C387", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "The Treasure already sacrificed makes Smaug 5/4 through Pursuit, so he beats the lone reach Treefolk or deals 5 in the air."},
+{"case": "R011C388", "answer": {"blocks": [{"blocker": 131, "attacker": 49}, {"blocker": 84, "attacker": 50}]}, "reason": "Zealot kills one Forest and Sackville trades with the other (spare in hand), leaving me at 5 instead of 1."},
+{"case": "R011C389", "answer": {"blocks": [{"blocker": 32, "attacker": 82}]}, "reason": "Chocobo has no trample; Freebooter chumps 8 damage and leaves a Treasure and a scry."},
+{"case": "R011C390", "answer": {"blocks": []}, "reason": "At 16 life, 2 damage is cheaper than losing Biotech or Pollinator to deathtouch without killing the attacker."},
+{"case": "R011C391", "answer": {"attackers": []}, "reason": "The untapped 2/4 Explorer blocks Sackville profitably; keep the drain engine while the Saga builds towards a Dragon."},
+{"case": "R011C392", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Dirge with both modes (Pollinator for the fifth mana) fetches and returns Sackville, which draws a card and makes a Treasure for Freebooter: two blockers; no attack."},
+{"case": "R011C393", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Dirge with both modes tutors Sackville and returns it with Biotech; sacrificing the Lander and then the Treasure for Freebooter drains 6 and leaves three blockers with the combo online."}
+]

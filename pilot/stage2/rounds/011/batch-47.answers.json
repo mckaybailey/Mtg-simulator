@@ -1,0 +1,12 @@
+[
+{"case": "R011C394", "answer": {"attackers": []}, "reason": "At 2 life Biotech must stay home as a blocker and engine; Icetill Explorer would block anyway."},
+{"case": "R011C395", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 5, "target": "opponent"}]}, "reason": "Only a 1/1 Elves can block and it loses to either attacker; free damage while Cultivator is tapped, and lands still cast both Torches."},
+{"case": "R011C396", "answer": {"blocks": []}, "reason": "Explorer is 6/8 with trample; blocks lose engine pieces for little and even Torch would not kill it; at 20 life take 6."},
+{"case": "R011C397", "answer": {"attackers": []}, "reason": "Untapped Harmonizer 4/4 eats either attacker; keep the engine creatures home as blockers and sacrifice outlets."},
+{"case": "R011C398", "answer": {"attackers": []}, "reason": "One damage is not worth tapping Biotech or feeding a lifelink block; hold blockers until the Saga makes a Dragon."},
+{"case": "R011C399", "answer": {"blocks": []}, "reason": "At 20 life take 6 and keep both engines and Pollinator for the drain combo next turn."},
+{"case": "R011C400", "answer": {"blocks": [{"blocker": 117, "attacker": 35}]}, "reason": "Unblocked damage leaves 1 life against Starscape Cleric drain; chump Amalia to stay at 9 and rebuild with Dirge."},
+{"case": "R011C401", "answer": {"blocks": [{"blocker": 118, "attacker": 7}]}, "reason": "Biotech 1/3 kills Confidant 2/1 and survives; Amalia only deals 3."},
+{"case": "R011C402", "answer": {"attackers": []}, "reason": "Several untapped blockers stop a 1/1; keep Freebooter as sacrifice fodder and chump blocker."},
+{"case": "R011C403", "answer": {"blocks": []}, "reason": "Starscape Cleric has flying and none of my creatures can block it; I go to 1 life."}
+]

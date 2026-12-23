@@ -1,0 +1,11 @@
+[
+{"case": "R011C159", "answer": {"land": null, "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Impractical Joke", "timing": "before", "target": "#49"}]}, "reason": "Joke kills Smaug, and both spells pump Slickshot to 8 flying damage into a tapped-out board; attack."},
+{"case": "R011C160", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "7 damage puts them at 6 with lethal next turn; the 1/2 stays home so Smaug plus Sackville-Bagginses cannot kill me from 8."},
+{"case": "R011C161", "answer": {"blocks": []}, "reason": "At 20 life I take 3 rather than trade two prowess creatures for one Zealot."},
+{"case": "R011C162", "answer": {"attackers": [{"id": 31, "target": "opponent"}, {"id": 8, "target": "opponent"}]}, "reason": "They have no untapped blockers or mana, so 5 damage is free and the crackback is minimal."},
+{"case": "R011C163", "answer": {"land": null, "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}, {"card": "Vibrant Outburst", "timing": "before", "target": "#59"}]}, "reason": "Kill their only real creature while they have no hand, pump the team and attack; Opt and Wild Ride are kept for next turn's big hit."},
+{"case": "R011C164", "answer": {"land": "Mountain", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}]}, "reason": "Mountain gives the red for a hasty flier; attack, keeping blue mana for Unsummon to save it from removal."},
+{"case": "R011C165", "answer": {"land": null, "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}, {"card": "Opt", "timing": "before", "target": null}]}, "reason": "The opponent is tapped out; two Slickshots pumped by Opt hit for 6 in the air while Opt digs for a land."},
+{"case": "R011C166", "answer": {"land": null, "cast": []}, "reason": "No red source for creatures and Burst cannot kill the 2/4 Specialist; hold Burst Lightning at instant speed for a small creature on their turn."},
+{"case": "R011C167", "answer": {"attackers": [{"id": 94, "target": "opponent"}, {"id": 82, "target": "opponent"}]}, "reason": "Specialist can block neither the 5-power Otter nor the flier, so 8 damage is unblockable with the opponent tapped out."}
+]

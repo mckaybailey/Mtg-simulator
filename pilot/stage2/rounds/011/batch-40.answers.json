@@ -1,0 +1,12 @@
+[
+{"case":"R011C324","answer":{"land":"Mountain","cast":[{"card":"Lively Dirge","timing":"before","target":null},{"card":"Obsessive Pursuit","timing":"after","target":null}]},"reason":"Dirge with both modes (four lands plus Pollinator): tutor Biotech, return Biotech and Zealot to assemble the full combo; Pursuit with Pollinator/Treasure mana if affordable."},
+{"case":"R011C325","answer":{"attackers":[{"id":124,"target":"opponent"}]},"reason":"Smaug flies over Vraska for 4; ground creatures would only die to a deathtouch blocker and are needed on defence."},
+{"case":"R011C326","answer":{"attackers":[{"id":186,"target":8}]},"reason":"Dragon kills Ral before his ultimate and can kill Fel next turn before she reaches a second -3; Zealot would just die to blockers."},
+{"case":"R011C327","answer":{"blocks":[]},"reason":"At 20 life, 4 damage is fine; Pollinator is needed for mana and would die for nothing."},
+{"case":"R011C328","answer":{"attackers":[{"id":84,"target":"opponent"},{"id":80,"target":"opponent"}]},"reason":"No blockers; 3 damage plus a Pursuit counter puts the opponent to 1, in range of one token sacrifice."},
+{"case":"R011C329","answer":{"land":"Blooming Marsh","cast":[{"card":"The Misty Mountains Cold","timing":"before","target":null}]},"reason":"A second Saga gives four Treasures and a 6/6 Dragon next turn; keep the Treasures and play the tapped land now."},
+{"case":"R011C330","answer":{"blocks":[]},"reason":"Shaper replaces itself when it dies, so trading Zealot is poor; at 19 life keep the fodder and outlet."},
+{"case":"R011C331","answer":{"attackers":[{"id":79,"target":11},{"id":78,"target":11},{"id":76,"target":"opponent"}]},"reason":"No lethal this turn, so two Pollinators kill Fel, stopping her life gain and removal, while Elves hit face with the Pursuit trigger."},
+{"case":"R011C332","answer":{"land":null,"cast":[{"card":"Umbral Collar Zealot","timing":"before","target":null},{"card":"Biotech Specialist","timing":"before","target":null}]},"reason":"Lethal: with two Biotechs, Sackville and Zealot, sacrificing Lander and Treasure deals 10, and the opponent has no untapped blockers against a full attack."},
+{"case":"R011C333","answer":{"land":null,"cast":[{"card":"Lively Dirge","timing":"before","target":null},{"card":"Gene Pollinator","timing":"after","target":null}]},"reason":"Four-mana Dirge returns Sackville plus Freebooter; sacrificing Freebooter draws a card and makes two Treasures, one of which casts Pollinator."}
+]

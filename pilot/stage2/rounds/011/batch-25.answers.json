@@ -1,0 +1,8 @@
+[
+{"case": "R011C178", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "Freebooter is a poor Joke target; keep Joke for Biotech Specialist or Zealot and hold up Spell Snare for their many two-drops."},
+{"case": "R011C179", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#119"}]}, "reason": "Kill Biotech Specialist, their only blocker and the drain engine with four artifacts to sacrifice, then attack with both Hearth Elementals for 8."},
+{"case": "R011C180", "answer": {"land": "Island", "cast": [{"card": "Eddymurk Crab", "timing": "before", "target": null}, {"card": "Traumatic Critique", "timing": "before", "target": "opponent"}]}, "reason": "Five mana gives a 3-mana Crab to start the clock before the Dragon arrives, plus Critique at X=0 to loot; keep Burst Lightning."},
+{"case": "R011C181", "answer": {"land": "Steam Vents", "cast": [{"card": "Hearth Elemental", "timing": "before", "target": null}, {"card": "Eddymurk Crab", "timing": "before", "target": "#105"}]}, "reason": "Eight spells in the yard make Hearth cost R and Crab UU: pay 2 life for untapped Vents, deploy both, and Sunderflock costs UU next turn."},
+{"case": "R011C182", "answer": {"land": "Steam Vents", "cast": [{"card": "Sunderflock", "timing": "before", "target": null}]}, "reason": "With Crab out Sunderflock costs UU and bounces both Pollinators; untapped Vents leaves one mana for Spell Pierce, and Crab attacks."},
+{"case": "R011C183", "answer": {"action": "pass"}, "reason": "They have three untapped lands and can easily pay 2; keep Pierce for a spell they tap out for, and Charm can bounce the Dragon token."}
+]

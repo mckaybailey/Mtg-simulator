@@ -1,0 +1,12 @@
+[
+{"case": "R011C168", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#118"}]}, "reason": "One mana available: kill Biotech Specialist, grow the yard, attack with Hearth; next turn Sunderflock plus Crab costs exactly six"},
+{"case": "R011C169", "answer": {"land": null, "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#49"}]}, "reason": "Joke kills Smaug cleanly, Crab attacks into a tapped board, and UU stays up for Get Out"},
+{"case": "R011C170", "answer": {"land": null, "cast": [{"card": "Sunderflock", "timing": "before", "target": null}, {"card": "Traumatic Critique", "timing": "before", "target": "opponent"}]}, "reason": "Sunderflock for UU bounces Smaug; Critique at X=0 digs for the missing land; attack with Crab"},
+{"case": "R011C171", "answer": {"cast": [{"card": "Burst Lightning", "target": "opponent"}]}, "reason": "Uses idle mana and puts a third spell in the yard, so Crab costs exactly four next turn onto an empty board"},
+{"case": "R011C172", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#119"}, {"card": "Eddymurk Crab", "timing": "after", "target": null}]}, "reason": "Joke kills the only blocker and drops Crab to four mana, using all five; attack with Hearth"},
+{"case": "R011C173", "answer": {"action": "counter", "with": "Get Out"}, "reason": "The Saga gives a stream of Treasures and a 6/6 flier; it is a key spell and Snare cannot hit it"},
+{"case": "R011C174", "answer": {"land": "Steam Vents", "cast": [{"card": "Eddymurk Crab", "timing": "before", "target": null}]}, "reason": "Crab costs only UU, leaving three mana for Get Out (counter or protection) and Burst Lightning"},
+{"case": "R011C175", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "One-mana clean answer to a second Specialist; keeps Get Out for a bigger spell"},
+{"case": "R011C176", "answer": {"land": null, "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Stuck on two lands: dig four cards deep for a land (play it if found) and make Crab cheaper"},
+{"case": "R011C177", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Opt", "timing": "before", "target": null}, {"card": "Traumatic Critique", "timing": "before", "target": "opponent"}]}, "reason": "Dig three cards with Opt and Critique at X=0 for a one-mana Hearth or two-mana Crab to stabilise and enable Sunderflock"}
+]

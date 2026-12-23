@@ -1,0 +1,12 @@
+[
+{"case": "R011C254", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "No untapped blockers, so Smaug hits freely; Freebooter stays home as a chump blocker that leaves a Treasure."},
+{"case": "R011C255", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Pursuit grows Freebooter; it trades with Mauler and leaves a Treasure or connects, while Biotech and Pollinator stay as blockers."},
+{"case": "R011C256", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 11, "target": "opponent"}, {"id": 30, "target": "opponent"}]}, "reason": "Lethal: Smaug 4 in the air + 1 trigger + at least 1 from the unblocked ground attacker + 1 Sackville drain from the Treasure = 7."},
+{"case": "R011C257", "answer": {"blocks": [{"blocker": 59, "attacker": 134}]}, "reason": "Zealot's 3 power kills the 5/3 Mauler carrying all their equipment; a second blocker adds nothing and risks deathtouch."},
+{"case": "R011C258", "answer": {"attackers": [{"id": 104, "target": "opponent"}]}, "reason": "If Kíli blocks, Freebooter's Treasure makes the Dragon a turn earlier; otherwise it is free damage, and the Pollinators stay for mana and blocks."},
+{"case": "R011C259", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "They have no flyers and are tapped out; Smaug hits for a free 4 while my life total is healthy."},
+{"case": "R011C260", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Return Biotech and Sackville (total 4), sacrifice Clues and Treasure for 3 each, then attack with a Pursuit-boosted Freebooter; keep the other 2 mana for Theorix Charm or a Clue."},
+{"case": "R011C261", "answer": {"attackers": [{"id": 1, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "No blockers or open mana: at least 2 damage puts them at 6 or less, and six Treasures drain the rest through Sackville."},
+{"case": "R011C262", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Add a clock and attack with Sackville into the empty board; hold the redundant legend, Stir, and Hex with mana up for an animated Restless Reef."},
+{"case": "R011C263", "answer": {"attackers": []}, "reason": "The untapped 4/4 eats any attacker and there is no lethal; keep the engine and blockers while they topdeck."}
+]

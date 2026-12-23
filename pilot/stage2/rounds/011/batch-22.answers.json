@@ -1,0 +1,12 @@
+[
+{"case": "R011C149", "answer": {"attackers": [{"id": 39, "target": "opponent"}, {"id": 10, "target": "opponent"}, {"id": 18, "target": "opponent"}]}, "reason": "Opponent is tapped out with only a 1/2 able to block; swing with everything for up to 11."},
+{"case": "R011C150", "answer": {"land": "Steam Vents", "cast": [{"card": "Flow State", "timing": "before", "target": null}, {"card": "Pompous Battlemage", "timing": "after", "target": null}]}, "reason": "Untapped Vents gives four mana; Flow State takes two cards and two more cheap spells make exactly 11 lethal, so Battlemage waits until after combat."},
+{"case": "R011C151", "answer": {"attackers": [{"id": 17, "target": "opponent"}, {"id": 10, "target": "opponent"}]}, "reason": "Opponent has no untapped creature and no mana; free damage."},
+{"case": "R011C152", "answer": {"attackers": [{"id": 116, "target": "opponent"}]}, "reason": "A 4/4 faces only 1/1 blockers, and Secret Identity mana is open to protect it."},
+{"case": "R011C153", "answer": {"land": null, "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}]}, "reason": "Attack an empty board with Hearth and hasty Slickshot, holding Unsummon to save a creature or bounce the Dragon token."},
+{"case": "R011C154", "answer": {"land": "Steam Vents", "cast": [{"card": "Pompous Battlemage", "timing": "before", "target": null}, {"card": "Improvised Act", "timing": "before", "target": null}, {"card": "Burst Lightning", "timing": "during", "target": "opponent"}]}, "reason": "Untapped Vents; Act discards the spare Slickshot, and any one-mana spell drawn plus Burst makes exactly 9 lethal against no blockers."},
+{"case": "R011C155", "answer": {"attackers": [{"id": 38, "target": "opponent"}, {"id": 40, "target": "opponent"}]}, "reason": "No untapped blockers and no opposing mana; 9 free damage."},
+{"case": "R011C156", "answer": {"cast": []}, "reason": "Nothing to protect against; keep Secret Identity for my own turn or real removal."},
+{"case": "R011C157", "answer": {"cast": []}, "reason": "No threat to answer now; save Secret Identity for a prowess turn or removal."},
+{"case": "R011C158", "answer": {"attackers": [{"id": 16, "target": "opponent"}]}, "reason": "Only a 1/2 can block the 5/5, the opponent is tapped out and the crackback is small."}
+]

@@ -1,0 +1,6 @@
+[
+{"case": "R011C145", "answer": {"attackers": [{"id": 129, "target": "opponent"}]}, "reason": "Opponent is tapped out and even a double block by two 1/3s cannot kill a 4/4, so the attack is free."},
+{"case": "R011C146", "answer": {"land": "Starting Town", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Opponent has only a tapped 1/1, so Theorist lands safely, makes a blocker and draws every turn; the land enters tapped anyway. Intend to attack with Cryomancer."},
+{"case": "R011C147", "answer": {"blocks": [{"blocker": 164, "attacker": 124}, {"blocker": 167, "attacker": 124}]}, "reason": "Two Cadets deal exactly 4 to kill Smaug and save Ajani with the opponent tapped out, without risking Overlord."},
+{"case": "R011C148", "answer": {"attackers": []}, "reason": "One damage is not worth exposing Ashling, our mana engine and blocker, to a double block by the 2/2 and 1/1."}
+]

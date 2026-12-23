@@ -1,0 +1,12 @@
+[
+{"case": "R011C184", "answer": {"attackers": []}, "reason": "An untapped 8/8 would eat Sackville; keep the engine and the three Treasures for the Dragon from the Saga's last chapter next turn."},
+{"case": "R011C185", "answer": {"cast": []}, "reason": "Torch cannot kill an 8/8 Construct; keep it and the Clue."},
+{"case": "R011C186", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit first, crack the Clue with the other two mana, then attack with a bigger Freebooter; Torches have no good target yet."},
+{"case": "R011C187", "answer": {"blocks": []}, "reason": "At 19 life I can take 7; both combo engines are on board and worth more than a chump."},
+{"case": "R011C188", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Pursuit makes Freebooter 2/2 after the Clue sacrifice; it trades with a Robot and leaves a Treasure, or deals damage."},
+{"case": "R011C189", "answer": {"land": null, "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#183"}]}, "reason": "Bargain Torch with a Clue for 3 (Biotech 2 + Sackville 1), then crack the other Clue for 3 more: lethal from 4 life."},
+{"case": "R011C190", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#204"}]}, "reason": "Chapter III plus the new Saga makes four Treasures and a 6/6 Dragon now; pay with lands, then sacrifice the Clue to kill the Construct and keep Treasures for a second Dragon."},
+{"case": "R011C191", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Play the land that enters tapped anyway, add a threat to an empty board and crack the Clue with spare mana; removal has no targets."},
+{"case": "R011C192", "answer": {"cast": [{"card": "Torch the Tower", "target": "#197"}, {"card": "Torch the Tower", "target": "#198"}]}, "reason": "Unbargained Torches kill both 2/2 Gnomes with mana that would be wasted, clearing all blockers for a near-lethal Pursuit attack."},
+{"case": "R011C193", "answer": {"attackers": [{"id": 29, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "Freebooters either deal damage or die into Treasures that speed up the Saga's Dragon after combat; Pollinator stays home to chump."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R011C414", "answer": {"attackers": []}, "reason": "At 8 life facing Ingris pings and four attackers, Pollinator is needed as a blocker; 1 damage is not worth it."},
+{"case": "R011C415", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 132, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "Opponent has no creatures and is mana screwed; swing for 6 and press the advantage."},
+{"case": "R011C416", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Outlet first, keeping the Treasure and Clues; next turn Biotech plus five artifact sacrifices and a Pursuit-pumped Zealot attack threatens lethal."},
+{"case": "R011C417", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Both modes: tutor Biotech Specialist into the graveyard and return it with Gene Pollinator, joining Zealot as the outlet."},
+{"case": "R011C418", "answer": {"blocks": [{"blocker": 43, "attacker": 116}]}, "reason": "Biotech blocks a 1/2 safely and survives; blocking Gev would lose the engine without killing it."},
+{"case": "R011C419", "answer": {"land": null, "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Stuck on two lands: Elves fixes the mana and a second Freebooter adds a chump-blocker and future Treasure."},
+{"case": "R011C420", "answer": {"blocks": [{"blocker": 3, "attacker": 81}]}, "reason": "10 damage against 7 life: only blocking the 4-power Gecko keeps me alive, at 1."},
+{"case": "R011C421", "answer": {"attackers": []}, "reason": "At 5 life I need both blockers; no lethal this turn, and Clues, Treasure and the Saga's last chapter can drain from home."},
+{"case": "R011C422", "answer": {"land": "Blood Crypt", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Crypt untapped for six mana: Dirge returns Biotech and Zealot, then Sackville sacrifices the Lander for 3 damage, a card and a Treasure."},
+{"case": "R011C423", "answer": {"blocks": [{"blocker": 105, "attacker": 47}, {"blocker": 119, "attacker": 47}]}, "reason": "Double-block the menace attacker to kill it; Biotech survives 2 damage and Freebooter dying leaves a Treasure."}
+]

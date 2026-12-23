@@ -1,0 +1,12 @@
+[
+{"case": "R011C224", "answer": {"attackers": [{"id": 131, "target": "opponent"}, {"id": 107, "target": "opponent"}, {"id": 80, "target": "opponent"}, {"id": 87, "target": "opponent"}]}, "reason": "Opponent has no creatures, one land and no open mana, so swing with everything for 7."},
+{"case": "R011C225", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Freebooter gladly dies into a Treasure if Scholar blocks; Biotech is too valuable to expose."},
+{"case": "R011C226", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#31"}, {"card": "Torch the Tower", "timing": "before", "target": "#2"}]}, "reason": "Sacrificing the Lander and the Treasure to the removal kills both fliers and deals 8 with two Biotechs; then attack with the Biotechs."},
+{"case": "R011C227", "answer": {"attackers": []}, "reason": "Nothing sacrificed yet, so Biotech gets no counters and would just die to three untapped blockers; keep the engine."},
+{"case": "R011C228", "answer": {"attackers": []}, "reason": "Riddler 5/7 would block and kill Smaug, and at 5 life I need Smaug home to block fliers."},
+{"case": "R011C229", "answer": {"blocks": []}, "reason": "Both attackers fly, so Pollinator cannot block them, and 14 life absorbs 6 damage."},
+{"case": "R011C230", "answer": {"attackers": []}, "reason": "At 5 life facing Voice tokens and hasty dragons, Smaug and Pollinator are needed as blockers; the attack is far from lethal."},
+{"case": "R011C231", "answer": {"land": "Starting Town", "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Attack first, then the second Sackville replaces the first and stocks the graveyard for a five-mana Dirge with Biotech next turn; the tapped land costs nothing now."},
+{"case": "R011C232", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Deploy fodder and hold Dirge until five mana gives both modes; Conqueror blanks the Lander for now."},
+{"case": "R011C233", "answer": {"blocks": [{"blocker": 124, "attacker": 44}]}, "reason": "Trade Smaug for Smaug; I cannot race two dragons and the trade cuts their clock in half."}
+]

@@ -1,0 +1,10 @@
+[
+{"case": "R011C464", "answer": {"attackers": [{"id": 37, "target": "opponent"}]}, "reason": "Amalia attacks nearly free: if a double block kills her, Moseo returns her at end step (2 life gained); Haliya stays safe at home."},
+{"case": "R011C465", "answer": {"attackers": []}, "reason": "Biotech Specialist and Gene Pollinator block x/1s profitably; life was already gained this turn, so keep the engine pieces."},
+{"case": "R011C466", "answer": {"land": null, "cast": [{"card": "Liliana the Faultless", "timing": "before", "target": null}]}, "reason": "Liliana, then the other three lands for Great Arashin City's Spirit: gains 1 life, leaves two blockers and takes me out of Smaug's exact 7 damage."},
+{"case": "R011C467", "answer": {"attackers": [{"id": 20, "target": "opponent"}, {"id": 24, "target": "opponent"}]}, "reason": "Bat is unblockable here and lifelink triggers the Cleric drain; Sanctifier survives a block by the only untapped creature, a 1/2."},
+{"case": "R011C468", "answer": {"attackers": []}, "reason": "Four untapped blockers would eat my small Sisters for no gain; keep them for life-gain triggers."},
+{"case": "R011C469", "answer": {"land": "Starting Town", "cast": [{"card": "Hinterland Sanctifier", "timing": "before", "target": null}]}, "reason": "Starting Town enters tapped, so only white mana is available: Sanctifier gains 1 via Case, turns on Confidant and sets up Haliya or Amalia next turn."},
+{"case": "R011C470", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 159, "target": "opponent"}]}, "reason": "Amalia 7/7 survives even a triple block and the Bat is evasive; the Sisters and Haliya stay back as engine and blockers."},
+{"case": "R011C471", "answer": {"land": null, "cast": [{"card": "Starscape Cleric", "timing": "before", "target": null}, {"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Cleric off Shrine and Passage, then warp Haliya for W from Plains: 5 life gained, 5 drained, Case solved, Haliya draws and Convocation drains; keep the original Haliya."}
+]

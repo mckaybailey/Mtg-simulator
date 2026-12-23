@@ -1,0 +1,12 @@
+[
+{"case": "R011C234", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville eats Pollinator with Biotech out for 2 damage, a card and a Treasure worth 3 more; then attack with Zealot and Biotech into a fully tapped board."},
+{"case": "R011C235", "answer": {"attackers": [{"id": 10, "target": "opponent"}, {"id": 5, "target": "opponent"}]}, "reason": "The opponent has no creatures, and our ground creatures cannot block their flyers anyway, so take the free damage."},
+{"case": "R011C236", "answer": {"blocks": []}, "reason": "Both attackers fly and Pollinator cannot block them; 17 life is healthy."},
+{"case": "R011C237", "answer": {"blocks": []}, "reason": "Both attackers fly, so no legal block; take 4."},
+{"case": "R011C238", "answer": {"attackers": [{"id": 56, "target": "opponent"}]}, "reason": "Zealot kills Voice of Victory if it blocks and survives; the second Zealot stays home as a blocker."},
+{"case": "R011C239", "answer": {"attackers": [{"id": 58, "target": "opponent"}, {"id": 5, "target": "opponent"}]}, "reason": "Their only creature is tapped, so the attack is free, and Conqueror switches off Pollinator's mana anyway."},
+{"case": "R011C240", "answer": {"blocks": []}, "reason": "Both Dragons fly, so Sackville cannot block; keep it for the drain."},
+{"case": "R011C241", "answer": {"blocks": []}, "reason": "Both Dragons fly, so Biotech cannot block; take 8 and stay at 4."},
+{"case": "R011C242", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Biotech first so the Treasure spent on the Saga drains 3 and the Saga replaces it; attack with Sackville into the tapped board and race."},
+{"case": "R011C243", "answer": {"blocks": [{"blocker": 9, "attacker": 117}, {"blocker": 56, "attacker": 117}]}, "reason": "Double strike and trample means 12 damage at 10 life; only blocking with both absorbs 4 and leaves us alive at 2."}
+]

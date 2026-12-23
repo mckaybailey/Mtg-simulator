@@ -1,0 +1,12 @@
+[
+{"case": "R011C274", "answer": {"blocks": [{"blocker": 104, "attacker": 51}]}, "reason": "Chump Kaito with Freebooter: saves 4 life, denies a Curiosity draw and leaves a Treasure towards the Saga's Dragon."},
+{"case": "R011C275", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "after", "target": null}]}, "reason": "Opponent's board is empty and I need gas: crack Clues and add the second Pursuit; Stir Up Trouble has no target."},
+{"case": "R011C276", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out; Zealot is a free outlet that drains with Sackville, surveils for land and can trade with Curiosity."},
+{"case": "R011C277", "answer": {"attackers": [{"id": 79, "target": "opponent"}]}, "reason": "Two Pursuits with two or more sacrifices make Pollinator at least 4/5, and the opponent is tapped out with only a 3/3 to block."},
+{"case": "R011C278", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out so the Saga resolves; its Treasures fix my land shortage and power Smaug next turn."},
+{"case": "R011C279", "answer": {"attackers": []}, "reason": "One damage is not worth tapping my only blocker, which stops Yuriko connecting and enabling a Kaito ninjutsu."},
+{"case": "R011C280", "answer": {"attackers": [{"id": 124, "target": 50}]}, "reason": "At 5 life I cannot race; Smaug kills Kaito in the air and his trigger can kill Drowner or Siren."},
+{"case": "R011C281", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: a second Pursuit plus Zealot sacrifices of Clue, Freebooters and Treasures makes a huge lifelink attacker; intend to attack."},
+{"case": "R011C282", "answer": {"land": "Blood Crypt", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "after", "target": null}]}, "reason": "Crypt untapped gives seven mana: Dirge with both modes (tutor and return Smaug), attack into tapped creatures, then a second Zealot."},
+{"case": "R011C283", "answer": {"blocks": [{"blocker": 104, "attacker": 52}]}, "reason": "Freebooter chump-blocks Kaito, saving 4 life and leaving a Treasure and scry; keep the mana creatures."}
+]

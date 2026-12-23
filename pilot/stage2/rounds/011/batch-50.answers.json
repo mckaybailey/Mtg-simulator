@@ -1,0 +1,5 @@
+[
+{"case": "R011C424", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Two Pursuits, then sacrifice both Clues, Freebooter and its Treasure to Zealot before combat and attack with a huge lifelink Zealot while they have only one black mana up."},
+{"case": "R011C425", "answer": {"attackers": []}, "reason": "Sackville 2/2 cannot profitably attack into an untapped 1/4 Ingris; keep the engine piece home."},
+{"case": "R011C426", "answer": {"blocks": [{"blocker": 124, "attacker": 41}]}, "reason": "Master of Barbs has menace so Smaug alone can only legally block Hired Claw; kill it and minimise damage."}
+]
