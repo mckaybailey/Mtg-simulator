@@ -126,6 +126,16 @@ class AnswerPayloadTest(unittest.TestCase):
             with self.assertRaises(pilot.PayloadError, msg=(meta, ans)):
                 ap(meta, ans)
 
+    def test_unnamed_targets(self):
+        text = "hand (2): Elusive Otter, Wild Ride\n    #79 Gene Pollinator 1/2"
+        def target(t):
+            ans = {"cast": [{"card": "Wild Ride", "timing": "before", "target": t}]}
+            return pilot.unnamed_targets(ans, text)["cast"][0]["target"]
+        self.assertIsNone(target("Elusive Otter"))  # no id to give: Forge chooses
+        self.assertEqual(target("Gene Pollinator"), "Gene Pollinator")  # has an id: still rejected
+        self.assertEqual(target("the bear"), "the bear")  # not in the case
+        self.assertEqual(target("#79"), "#79")
+
     def test_answer_file(self):
         batch = {"batch": "batch-01", "cases": [
             {"case": "R001C001", "game": "a|b|0", "key": "n3", "hash": "h1", "kind": "attack", "seat": 0, "deck": "A",

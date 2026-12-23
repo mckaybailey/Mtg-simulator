@@ -5,3 +5,5 @@
 2026-12-23T06:44:06Z next round written
 2026-12-23T06:48:12Z round 007 collected
 2026-12-23T06:49:12Z round 007 collected
+2026-12-23T06:49:46Z round 007 batches 21, 24 asked again (target by name without an id); from here the collector reads such a target as null
+2026-12-23T06:49:46Z round 007 collected

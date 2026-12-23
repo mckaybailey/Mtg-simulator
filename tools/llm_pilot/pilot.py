@@ -576,6 +576,38 @@ def cmd_collect(args):
         print("next: `pilot.py round %s`" % run)
 
 
+def unnamed_targets(ans, case_text):
+    """The answer with a target given by name set to null when that card has no id in the case.
+
+    Cards in hand and in graveyards are listed without ids, so a plan such as "cast Elusive Otter,
+    then Wild Ride on it" cannot name its target; null leaves the target to Forge, which the
+    format allows. A name that does have an id is left alone, and rejected as before.
+    """
+    if not isinstance(ans, dict) or not isinstance(ans.get("cast"), list):
+        return ans
+    casts = []
+    for c in ans["cast"]:
+        t = c.get("target") if isinstance(c, dict) else None
+        if isinstance(t, str):
+            try:
+                _target(t)
+            except PayloadError:
+                name = t.strip()
+                if name and name in case_text and not re.search(r"#\d+ " + re.escape(name), case_text):
+                    c = dict(c, target=None)
+        casts.append(c)
+    return dict(ans, cast=casts)
+
+
+def case_texts(batch):
+    """The text of each case of a batch, by case name ({} when the batch file is gone)."""
+    path = Path(batch.get("file") or "")
+    if not path.is_file():
+        return {}
+    parts = re.split(r"^=== CASE (\S+) ===$", path.read_text(encoding="utf-8"), flags=re.M)
+    return dict(zip(parts[1::2], parts[2::2]))
+
+
 def parse_answer_file(path, batch, model):
     text = Path(path).read_text(encoding="utf-8").strip()
     m = re.search(r"\[.*\]", text, re.S)
@@ -585,13 +617,13 @@ def parse_answer_file(path, batch, model):
     by_case = {}
     for a in answers:
         by_case[str(a.get("case"))] = a
-    rows = []
+    rows, texts = [], case_texts(batch)
     for meta in batch["cases"]:
         a = by_case.get(meta["case"])
         if a is None:
             raise ValueError("no answer for %s" % meta["case"])
         try:
-            payload = answer_payload(meta, a.get("answer"))
+            payload = answer_payload(meta, unnamed_targets(a.get("answer"), texts.get(meta["case"], "")))
         except PayloadError as exc:
             raise PayloadError("%s: %s" % (meta["case"], exc))
         rows.append({"game": meta["game"], "key": meta["key"], "hash": meta["hash"], "kind": meta["kind"],
