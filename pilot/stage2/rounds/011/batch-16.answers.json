@@ -1,0 +1,12 @@
+[
+{"case": "R011C107", "answer": {"blocks": [{"blocker": 127, "attacker": 41}]}, "reason": "Only one attacker can be blocked; blocking and killing Biotech Specialist removes the drain source if anything goes right."},
+{"case": "R011C108", "answer": {"land": "Plains", "cast": [{"card": "North Wind Avatar", "timing": "before", "target": null}]}, "reason": "A 5/5 flying body plus a sideboard card while the opponent is low on resources; both Revelations follow from next turn."},
+{"case": "R011C109", "answer": {"land": null, "cast": []}, "reason": "Opponent has no creatures; hold No More Lies, Defeat and an end-step Revelation at instant speed rather than tapping out."},
+{"case": "R011C110", "answer": {"land": "Mistrise Village", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Sweep the Sackville-Bagginses and Freebooter before Pursuit grows them, keeping four lands for a kicked Consult at their end step."},
+{"case": "R011C111", "answer": {"land": "Blood Crypt", "cast": [{"card": "Inevitable Defeat", "timing": "before", "target": "#55"}]}, "reason": "At 1 life any sacrifice ping kills me; Defeat gains 3 and exiles the Obsessive Pursuit engine, with Great Hall paying only colorless."},
+{"case": "R011C112", "answer": {"land": "Island", "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "#41"}]}, "reason": "Biotech Specialist plus four sacrificable artifacts is lethal; remove it now, gain 4, draw two and make blockers."},
+{"case": "R011C113", "answer": {"land": "Shattered Sanctum", "cast": [{"card": "Deadly Cover-Up", "timing": "before", "target": null}]}, "reason": "Three-for-one sweep while the opponent is tapped out, keeping Defeat and Revelation for the follow-up."},
+{"case": "R011C114", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Use the otherwise wasted mana to dig five cards for a white land that enables Day of Judgment next turn."},
+{"case": "R011C115", "answer": {"cast": [{"card": "Inevitable Defeat", "target": "#92"}]}, "reason": "Mana is otherwise wasted; exiling the Saga stops the Treasures and the 6/6 Dragon and drains 3."},
+{"case": "R011C116", "answer": {"land": "Cori Mountain Monastery", "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "#49"}]}, "reason": "Seven mana with the untapped Monastery: Revelation handles both Smaug and the Elves, draws two, gains 4 and keeps Defeat in hand."}
+]

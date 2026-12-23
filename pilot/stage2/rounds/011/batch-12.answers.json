@@ -1,0 +1,12 @@
+[
+{"case": "R011C082", "answer": {"attackers": [{"id": 37, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "No untapped blockers; both flyers connect and enable ninjutsu Kaito."},
+{"case": "R011C083", "answer": {"attackers": [{"id": 29, "target": "opponent"}, {"id": 19, "target": "opponent"}]}, "reason": "Opponent has no flyers and is tapped out; Wan Shi Tong has vigilance and still defends."},
+{"case": "R011C084", "answer": {"land": "Watery Grave", "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Siren plus Map adds pressure, the Grave can enter tapped, and two Swamps still hold up Shoot the Sheriff; attack with everything into the empty board."},
+{"case": "R011C085", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "No untapped blockers and opponent is tapped out; free evasive damage with Drowner and Sheriff mana still up."},
+{"case": "R011C086", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 102, "target": "opponent"}]}, "reason": "No flying blockers and opponent is tapped out; at 22 life I win the race in the air."},
+{"case": "R011C087", "answer": {"action": "pass"}, "reason": "They have two untapped lands to pay for Nay, and a 1/1 Freebooter is not worth a counter."},
+{"case": "R011C088", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 98, "target": "opponent"}, {"id": 135, "target": "opponent"}]}, "reason": "Only one 1/1 blocker; each connecting creature draws a card with Curiosity, and Drowner has vigilance."},
+{"case": "R011C089", "answer": {"land": null, "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Siren gives a second Map; Kaito -2 on the lone blocker plus two explores before an all-out attack can reach exactly 10, and otherwise draws many cards."},
+{"case": "R011C090", "answer": {"attackers": [{"id": 29, "target": "opponent"}]}, "reason": "Opponent has no flying blocker and is tapped out; free damage."},
+{"case": "R011C091", "answer": {"attackers": [{"id": 127, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "Every opposing creature is tapped, so the damage is free, and Wan Shi Tong stays back as a blocker for Kaito."}
+]

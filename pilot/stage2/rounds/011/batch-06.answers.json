@@ -1,0 +1,6 @@
+[
+{"case": "R011C038", "answer": {"land": "Plains", "cast": [{"card": "Starfield Shepherd", "timing": "before", "target": null}, {"card": "Starfield Shepherd", "timing": "before", "target": null}]}, "reason": "Warp two Shepherds (W, then 1W) so Momo is 3/3; attacking with Momo, Riddler and Scholar is exactly 10 in the air, lethal with the opponent tapped out."},
+{"case": "R011C039", "answer": {"blocks": []}, "reason": "At 18 life, keep both lifelink fliers for Practiced Offense next turn instead of trading one for Zealot or giving them a Freebooter Treasure."},
+{"case": "R011C040", "answer": {"attackers": [{"id": 41, "target": "opponent"}, {"id": 31, "target": "opponent"}, {"id": 30, "target": "opponent"}]}, "reason": "No flying blockers and the opponent is tapped out: 12 or more in the air is lethal with double strike or leaves them at 2, and Scholar has vigilance."},
+{"case": "R011C041", "answer": {"attackers": [{"id": 123, "target": "opponent"}, {"id": 105, "target": "opponent"}, {"id": 169, "target": "opponent"}, {"id": 79, "target": "opponent"}]}, "reason": "The opponent has no fliers and no mana; 8 unblockable damage plus 4 life wins the race, and their counterattack is weak."}
+]

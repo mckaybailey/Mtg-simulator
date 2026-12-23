@@ -1,0 +1,5 @@
+[
+{"case": "R011C092", "answer": {"land": null, "cast": []}, "reason": "Hold all three mana for Tishana's Tidebinder on Smaug's trigger in the opponent's turn: it shuts off flying and the Treasure damage and leaves a blocker, otherwise Smaug kills me."},
+{"case": "R011C093", "answer": {"land": null, "cast": []}, "reason": "No land drop and no black source (Lair has no basic, Verge no Island/Swamp), so Kaito, Hex and Triumph are uncastable; attack with Wasp and hold We Say Thee Nay!."},
+{"case": "R011C094", "answer": {"land": null, "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Siren gives a flyer for ninjutsu Kaito next turn and a Map to find land; hold two mana for flash Wasp or Drowner, or Spell Snare, on their turn."}
+]

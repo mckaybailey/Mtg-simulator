@@ -1,0 +1,10 @@
+[
+{"case": "R011C057", "answer": {"land": null, "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": "#131"}]}, "reason": "Thorin attaches Boots to himself (4/4 haste, ward, trample) and kills the Zealot, their sacrifice outlet and best blocker, then attacks."},
+{"case": "R011C058", "answer": {"attackers": [{"id": 133, "target": "opponent"}, {"id": 108, "target": "opponent"}]}, "reason": "Smaug is the only blocker and dies in either block; unblocked, 11 damage leaves them at 5 while I am at a safe 18."},
+{"case": "R011C059", "answer": {"attackers": [{"id": 10, "target": "opponent"}, {"id": 47, "target": "opponent"}]}, "reason": "Double-striking trampling Kili plus a lifelinking Company against a lone 1/1 with no open mana is about 10 damage at almost no risk."},
+{"case": "R011C060", "answer": {"attackers": [{"id": 122, "target": "opponent"}, {"id": 120, "target": "opponent"}]}, "reason": "The lifelinking Companies attack safely; the 5/1 Mauler would just trade with Greedy Freebooter, and it is worth more next turn with Blade and Dwalin."},
+{"case": "R011C061", "answer": {"attackers": []}, "reason": "They can chump with fodder, and with Mauler tapped, Pursuit counters plus Sackville drains can kill me from 10; the 6/3 must stay as a blocker."},
+{"case": "R011C062", "answer": {"land": null, "cast": [{"card": "Dwarven Mauler", "timing": "before", "target": null}]}, "reason": "Mauler draws off Kili, takes Boots for 0 and Blade for free to attack as a hasty 5/3, and leaves 2 mana (or Dwalin if I draw a land)."},
+{"case": "R011C063", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Dwalin hones to 8 power with double strike and trample; even a double block absorbs only 4 toughness, so it is lethal from 10."},
+{"case": "R011C064", "answer": {"land": "Cavern of Souls", "cast": [{"card": "Chainsaw", "timing": "before", "target": "#49"}, {"card": "Dáin's Company", "timing": "after", "target": null}]}, "reason": "Chainsaw kills Smaug and draws off Kili; the free equip of the second Axe makes Kili hit for 10 with no blockers, and 2 mana stays up for a drawn Boots (lethal) or else Company."}
+]

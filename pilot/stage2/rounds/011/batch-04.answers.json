@@ -1,0 +1,6 @@
+[
+{"case": "R011C024", "answer": {"action": "pass"}, "reason": "They can pay {3} with two Towns and a Treasure, and Starcage cleans up Sackville-Bagginses next turn; save No More Lies for a real follow-up such as Smaug."},
+{"case": "R011C025", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "No land in hand: Consult (Hamlet + Sanctum) digs for a land drop while Plains + Anchorage keep No More Lies up; Theorist +1 on an empty board."},
+{"case": "R011C026", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "No land in hand and only a Gene Pollinator facing me; dig four cards for the fifth land now, with Starcage next turn."},
+{"case": "R011C027", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Jace's Machinations", "timing": "before", "target": null}]}, "reason": "Fountain untapped, make an 8-loyalty Jace token and -3 to draw, leaving UU for a two-mana Countersculpt beholding Jace; the Freebooters are not worth a sweeper yet."}
+]

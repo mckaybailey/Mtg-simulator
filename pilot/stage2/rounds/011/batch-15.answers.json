@@ -1,0 +1,2 @@
+[{"case": "R011C105", "answer": {"land": null, "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "No land in hand: draw three, discard Deceit alone, and set up Spider-Man copying Deceit next turn."},
+ {"case": "R011C106", "answer": {"attackers": [{"id": 120, "target": "opponent"}]}, "reason": "At 4 life facing Bagginses drain I must race; a second Spider-Man after combat replaces the tapped one as an untapped blocker."}]

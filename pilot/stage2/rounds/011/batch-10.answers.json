@@ -1,0 +1,12 @@
+[
+{"case": "R011C065", "answer": {"land": "Swamp", "cast": [{"card": "Doomsday Excruciator", "timing": "before", "target": null}]}, "reason": "Six black sources: hard-cast Excruciator; a 6/6 flier plus Reef mill and Emeritus ends the game in two turns against a weak board."},
+{"case": "R011C066", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Copy Seasoned Cryomancer: a 4/4 body that digs two cards for the missing land and stuns attackers with the discards."},
+{"case": "R011C067", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Deceit", "timing": "before", "target": "#49"}]}, "reason": "Deceit with UU and BB bounces Smaug and then discards it, leaving a 5/5 on my side."},
+{"case": "R011C068", "answer": {"land": "Swamp", "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}, {"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}]}, "reason": "Uses all five mana: refill and set up Excruciator for next turn, then exile a creature and the Dirge targets in their graveyard."},
+{"case": "R011C069", "answer": {"land": null, "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}]}, "reason": "No land and only two mana: Duress taking Torch the Tower is the only useful play."},
+{"case": "R011C070", "answer": {"attackers": [{"id": 45, "target": "opponent"}]}, "reason": "Only a 1/1 Freebooter can block and the return attack is negligible, so press with the 4/4."},
+{"case": "R011C071", "answer": {"blocks": [{"blocker": 118, "attacker": 49}]}, "reason": "Unblocked Smaug is lethal; the flying Spider-Man can block and kill it, leaving me at 1 from the other attacker."},
+{"case": "R011C072", "answer": {"attackers": []}, "reason": "Keep Spider-Man home to protect The Theorist at 1 loyalty; its extra card each turn is worth more than 4 damage at 18 life."},
+{"case": "R011C073", "answer": {"land": "Restless Reef", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}, {"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Copy The Sackville-Bagginses, sacrifice the Illusion for a card and a Treasure, which pays for Winternight discarding the spare Spider-Man; Deceit attacks."},
+{"case": "R011C074", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "Opponent is tapped out with no hand and only a 1/1 to block; Cryomancer stays back as a blocker."}
+]

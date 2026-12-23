@@ -1,0 +1,7 @@
+[
+{"case": "R011C052", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Momo discounts hasty Smaug; Smaug 4 + Clarion 3 + Momo 2 in the air is 9, lethal against 8 life with their creatures tapped and Treasures shut off."},
+{"case": "R011C053", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Hasty Smaug plus three mobilizing Voices attack for 13 across 10 bodies into 5 blockers, leaving them near dead with no hand."},
+{"case": "R011C054", "answer": {"blocks": [{"blocker": 103, "attacker": 57}]}, "reason": "Blocking Zealot kills it or forces sacrifices, and keeps me alive at 2 even if they sacrifice all three Treasures with Biotech."},
+{"case": "R011C055", "answer": {"attackers": [{"id": 33, "target": "opponent"}]}, "reason": "Clarion hits freely in the air; Sarkhan would be ganged up on by ground blockers and is better kept home for the coming Dragons."},
+{"case": "R011C056", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}, {"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Passage untapped as Mountain uses all 4 mana; Clarion attacks to put them at 5, then Nova next turn with Clarion or a flying Sarkhan is lethal under Voice's protection."}
+]

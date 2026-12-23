@@ -1,0 +1,12 @@
+[
+{"case": "R011C014", "answer": {"land": null, "cast": []}, "reason": "Opponent has no creatures; hold No More Lies/Erode on their turn and cast Machinations at their end step, using the Jace token to draw toward land."},
+{"case": "R011C015", "answer": {"cast": [{"card": "Get Lost", "target": "#44"}]}, "reason": "Kill Biotech Specialist before Lander and Map sacrifices burn me, then untap for a kicked Consult."},
+{"case": "R011C016", "answer": {"land": "Meticulous Archive", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Theorist -2 bounces Smaug (#124), the only real clock, and forces a full turn to recast it; the tapped land costs nothing and surveils."},
+{"case": "R011C017", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Mana is otherwise wasted; make an 8-loyalty Jace and use -3 now and again next turn to find lands."},
+{"case": "R011C018", "answer": {"land": "Island", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "The opposing board has no creatures, so this is the window to land Theorist, +1 for a blocker and start drawing."},
+{"case": "R011C019", "answer": {"land": "Island", "cast": []}, "reason": "Hold Countersculpt mana; save Seam Rip for Obsessive Pursuit or a better two-drop, and Day of Judgment for a real board or the Dragon."},
+{"case": "R011C020", "answer": {"land": null, "cast": []}, "reason": "Stuck on three lands: keep Three Steps Ahead or No More Lies up, and at end step draw with Machinations or Three Steps if nothing needs countering."},
+{"case": "R011C021", "answer": {"land": "Theorist's Sanctum", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Sweep both creatures for a two-for-one while Sanctum enters tapped at no cost, clearing the way for Machinations and Jace."},
+{"case": "R011C022", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "With a Jace token both Countersculpts cost UU; hold them on their turn and cast Machinations at end step with spare mana."},
+{"case": "R011C023", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "No opposing creatures: land Theorist, +1 for a blocker, keep -2 for the Dragon token, with three Countersculpts to protect him from next turn."}
+]

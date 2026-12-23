@@ -1,0 +1,5 @@
+[
+{"case": "R011C011", "answer": {"land": null, "cast": [{"card": "White Auracite", "timing": "before", "target": "#2"}]}, "reason": "Auracite exiles the only blocker and grows the Constructs, so attacking with both is lethal against 9 life."},
+{"case": "R011C012", "answer": {"blocks": [{"blocker": 159, "attacker": 124}]}, "reason": "The 3/3 Construct token trades with Smaug, their best threat, and the opponent has no untapped mana for a trick."},
+{"case": "R011C013", "answer": {"land": null, "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}]}, "reason": "Deploy Synthesizer before the other 3-drops so Snare and Net make Constructs, and scry 2 towards a missing land."}
+]

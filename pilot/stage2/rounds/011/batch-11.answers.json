@@ -1,0 +1,9 @@
+[
+{"case": "R011C075", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Deceit", "timing": "before", "target": "#49"}]}, "reason": "Hard-cast Deceit with UUBB: bounce Smaug to an empty hand and discard it, leaving a 5/5 to block the Zealot."},
+{"case": "R011C076", "answer": {"attackers": []}, "reason": "Keep Spider-Man home to protect The Theorist at 1 loyalty from Llanowar Elves; 4 damage matters less than the card flow."},
+{"case": "R011C077", "answer": {"blocks": [{"blocker": 95, "attacker": 57}]}, "reason": "The Theorist cannot be saved from two Freebooters, so trade Cryomancer for the Zealot and prevent 3 damage."},
+{"case": "R011C078", "answer": {"land": "Watery Grave", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "With Watery Grave untapped (pay 2), a 5/5 ward flier plus blue mana left for its prepared draw-three on myself; it also blocks a reanimated Smaug."},
+{"case": "R011C079", "answer": {"land": "Swamp", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Dig for Spider-Man to copy a graveyard Excruciator and stun Biotech; save Emeritus for six mana so its draw-three is immediate."},
+{"case": "R011C080", "answer": {"land": "Swamp", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}, {"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Five mana covers Duress plus Winternight to find action; hold Deadly Cover-Up for the Dragon the Saga makes next turn. Attack the empty board."},
+{"case": "R011C081", "answer": {"land": "Swamp", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Copy Deceit paying UUBB: bounce Biotech Specialist, take the best card, keep a 4/4; Excruciator can be hard-cast next turn."}
+]

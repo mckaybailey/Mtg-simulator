@@ -1,0 +1,12 @@
+[
+{"case": "R011C042", "answer": {"attackers": [{"id": 42, "target": "opponent"}]}, "reason": "No flying blockers and no open mana: Smaug hits for 4 plus 2 from Treasures; at 5 life facing Biotech drains I must race."},
+{"case": "R011C043", "answer": {"attackers": [{"id": 110, "target": "opponent"}]}, "reason": "Opponent has no fliers; Clarion deals free damage while Hellkite stays home as a blocker."},
+{"case": "R011C044", "answer": {"blocks": []}, "reason": "At 20 life I keep Clarion, which locks their Treasures and Zealots and wins the air race with Hellkite next turn, rather than trade it."},
+{"case": "R011C045", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Magmatic Hellkite", "timing": "before", "target": "#114"}]}, "reason": "Hellkite before combat makes Sarkhan a 5/5 flier, so Sarkhan and Hellkite threaten exactly 9 in the air with only Smaug able to block; hits Blood Crypt."},
+{"case": "R011C046", "answer": {"attackers": [{"id": 20, "target": "opponent"}]}, "reason": "Only a 1/1 can block, they cannot cast spells on my turn, and Hellkite stays back to defend."},
+{"case": "R011C047", "answer": {"attackers": []}, "reason": "Zealot would block and kill a Voice for little damage; I need the Voices as blockers while I find an answer to Smaug."},
+{"case": "R011C048", "answer": {"attackers": [{"id": 7, "target": "opponent"}, {"id": 51, "target": "opponent"}]}, "reason": "Exactly 6 flying damage with all their creatures and lands tapped: lethal."},
+{"case": "R011C049", "answer": {"attackers": [{"id": 38, "target": "opponent"}, {"id": 33, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "All three fly, they have no flying blockers or mana: 11 damage leaves them at 1, and their crack-back is small."},
+{"case": "R011C050", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Clarion off three lands shuts off Clue, Treasure and Biotech fuel; keep my Treasure for Smaug's trigger, attack with Smaug and set up lethal next turn."},
+{"case": "R011C051", "answer": {"attackers": []}, "reason": "Smaug or the Bagginses would block well and Voice would likely die; keep it as a blocker and spell shield for next turn's Dragon attack."}
+]
