@@ -1,0 +1,12 @@
+[
+{"case": "R019C105", "answer": {"attackers": [{"id": 32, "target": 162}, {"id": 11, "target": 162}]}, "reason": "One Illusion can block only one attacker, so sending both guarantees the Jace token dies before Machinations can grow it."},
+{"case": "R019C106", "answer": {"attackers": [{"id": 4, "target": 84}]}, "reason": "Pressure The Theorist at 2 loyalty: it dies or the Illusion must chump."},
+{"case": "R019C107", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sacrifice the Clue to the enter trigger for a card, a Treasure and a drain; hold Hex, which has no target."},
+{"case": "R019C108", "answer": {"attackers": [{"id": 3, "target": "opponent"}, {"id": 10, "target": "opponent"}]}, "reason": "Exactly 3 damage is lethal against an opponent at 3 with no creatures; Anchorage cannot animate and still be untapped to block."},
+{"case": "R019C109", "answer": {"blocks": [{"blocker": 49, "attacker": 102}]}, "reason": "Only Smaug can block flyers; blocking Scholar trades with it and leaves me alive at 2."},
+{"case": "R019C110", "answer": {"blocks": []}, "reason": "All attackers fly and I have no flying creature, so no block is legal."},
+{"case": "R019C111", "answer": {"blocks": []}, "reason": "All attackers fly and none of my untapped creatures can block them."},
+{"case": "R019C112", "answer": {"land": "Starting Town", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "No lethal at 32 life; Smaug is my only possible flying blocker, so cast him and keep him home, paying without Starting Town's life ability."},
+{"case": "R019C113", "answer": {"blocks": [{"blocker": 131, "attacker": 37}]}, "reason": "At 1 life, block the only attacker Zealot can block; it trades with Sarkhan."},
+{"case": "R019C114", "answer": {"blocks": []}, "reason": "Both attackers fly, so Freebooter cannot block; 5 damage leaves me at 8."}
+]

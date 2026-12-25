@@ -1,0 +1,7 @@
+[
+{"case": "R019C036", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 120, "target": "opponent"}]}, "reason": "Thorin's 10 trample power is lethal through the lone 1/1 blocker at 3 life; Company adds damage and we are at 30 life."},
+{"case": "R019C037", "answer": {"attackers": [{"id": 85, "target": "opponent"}, {"id": 117, "target": "opponent"}, {"id": 135, "target": "opponent"}]}, "reason": "Kili's 6 power with double strike and trample is lethal even if all three creatures block him; the others add damage and the opponent has no hand."},
+{"case": "R019C038", "answer": {"attackers": [{"id": 116, "target": "opponent"}]}, "reason": "8/8 trample, deathtouch, lifelink into one untapped blocker and no open mana: at least 7 damage and 8 life gained."},
+{"case": "R019C039", "answer": {"blocks": [{"blocker": 59, "attacker": 124}]}, "reason": "The deathtouch Mauler with Basilisk Collar trades a one-drop for an 8/7 Smaug; keep Kili out of combat."},
+{"case": "R019C040", "answer": {"land": "Plains", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}, {"card": "Dáin's Company", "timing": "after", "target": null}]}, "reason": "Blade draws off Kili and equips for free, then attack with everything for lethal against 3 life and two blockers; Company follows only if the game goes on."}
+]

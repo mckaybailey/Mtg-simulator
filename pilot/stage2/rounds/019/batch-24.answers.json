@@ -1,0 +1,12 @@
+[
+{"case": "R019C165", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 58, "target": "opponent"}]}, "reason": "No untapped blockers: Smaug 6 + Zealot 2 + Pursuit counter + 1 Treasure ping is 10 against 8 life, lethal."},
+{"case": "R019C166", "answer": {"blocks": []}, "reason": "Slickshot flies so neither creature can block it; the Treasure with Biotech and Sackville finishes the opponent at 1 life anyway."},
+{"case": "R019C167", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "Opponent has no untapped creatures, mana or hand, and my ground creatures cannot block the flying Slickshots, so 2 damage is free."},
+{"case": "R019C168", "answer": {"cast": []}, "reason": "Torch paid with the only Treasure cannot be bargained and 2 damage kills neither creature; keep the Treasure and Torch."},
+{"case": "R019C169", "answer": {"land": null, "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#90"}]}, "reason": "Opponent is tapped out, so pay the extra {4} to kill the only threat safely and keep Sackville in hand."},
+{"case": "R019C170", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Their creatures are tapped, so Smaug hits freely for 4; Biotech stays home with Zealot as a ground blocker and engine."},
+{"case": "R019C171", "answer": {"cast": []}, "reason": "Even bargained, Torch deals only 3 to a 5/5; save it and the tokens for Sackville and Biotech."},
+{"case": "R019C172", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Opponent has no hand: Dirge with both modes (tutor Sackville, return it with Biotech), sacrifice the Lander for 3 and a Treasure, use the Treasure for 3 more and Pollinator as a third blocker."},
+{"case": "R019C173", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Dirge with both modes (tutor a second Biotech, return it with Sackville): Lander then Treasure sacrificed for 5 each is lethal on 7, with 2 mana spare for Spell Pierce or Zealot; attack with Biotech if needed."},
+{"case": "R019C174", "answer": {"attackers": [{"id": 78, "target": "opponent"}, {"id": 80, "target": "opponent"}, {"id": 76, "target": "opponent"}]}, "reason": "Opponent's board is empty and a flashed Crab enters tapped, so 3 damage is free at 19 life."}
+]

@@ -1,0 +1,2 @@
+[{"case": "R019C220", "answer": {"attackers": [{"id": 46, "target": "opponent"}, {"id": 47, "target": "opponent"}, {"id": 40, "target": "opponent"}]}, "reason": "Claw's ping makes it 6 life and gives the team +2/+0; two menace 4/1s plus a 3/2 are lethal through any blocks by two creatures."},
+{"case": "R019C221", "answer": {"blocks": [{"blocker": 117, "attacker": 49}, {"blocker": 133, "attacker": 58}]}, "reason": "Must stop both Smaug and Zealot to survive the sacrifice pings; Claw chumps Smaug while Gev trades with Zealot."}]

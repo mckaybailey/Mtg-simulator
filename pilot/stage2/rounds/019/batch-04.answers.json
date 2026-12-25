@@ -1,0 +1,7 @@
+[
+{"case": "R019C026", "answer": {"attackers": [{"id": 39, "target": "opponent"}, {"id": 25, "target": "opponent"}, {"id": 26, "target": "opponent"}]}, "reason": "Opponent is at 2 with no fliers and no hand; three fliers are lethal even through one removal."},
+{"case": "R019C027", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 105, "target": "opponent"}, {"id": 172, "target": "opponent"}]}, "reason": "8 flying damage against 7 life with no blockers and an empty hand is lethal."},
+{"case": "R019C028", "answer": {"attackers": [{"id": 4, "target": "opponent"}]}, "reason": "5 flying lifelink damage against 4 life, and their only flier Smaug is tapped: lethal."},
+{"case": "R019C029", "answer": {"blocks": [{"blocker": 30, "attacker": 124}, {"blocker": 168, "attacker": 124}, {"blocker": 2, "attacker": 124}]}, "reason": "Triple block deals exactly 6 to kill the 7/6 Smaug, gains 4 from lifelink, and takes only 1 from Freebooter."},
+{"case": "R019C030", "answer": {"attackers": [{"id": 5, "target": "opponent"}, {"id": 47, "target": "opponent"}, {"id": 2, "target": "opponent"}]}, "reason": "No flying blockers and opponent is tapped out: 6 free damage and 5 life, with little crack-back."}
+]

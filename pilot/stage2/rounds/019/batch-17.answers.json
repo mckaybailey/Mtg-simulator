@@ -1,0 +1,12 @@
+[
+{"case": "R019C095", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Keep mana to crack the Clue first: Smaug off the top is exactly lethal (4 flying plus 1 Treasure); otherwise Freebooter as a chump-blocker"},
+{"case": "R019C096", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Freebooter is the only blocker available; Torch does nothing against 12/12s, so hold it"},
+{"case": "R019C097", "answer": {"cast": []}, "reason": "Keep the Treasure: with Biotech out, drawing Dirge (for Sackville plus Freebooter) is lethal from 9 and Sackville is close, both needing that fodder"},
+{"case": "R019C098", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 105, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "Opponent has no creatures to block or strike back, so take the free 3 damage"},
+{"case": "R019C099", "answer": {"blocks": [{"blocker": 116, "attacker": 159}]}, "reason": "16 unblocked damage kills us at 15, so Biotech must chump one Construct"},
+{"case": "R019C100", "answer": {"attackers": [{"id": 30, "target": 175}, {"id": 3, "target": 175}]}, "reason": "No blockers; taking Jace to 2 loyalty denies the -3 card draw, worth more than 2 damage at 16 life"},
+{"case": "R019C101", "answer": {"attackers": [{"id": 133, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "We are the beatdown; Smaug flies over and Zealot at worst trades with Illusion chump-blockers"},
+{"case": "R019C102", "answer": {"attackers": [{"id": 31, "target": "opponent"}, {"id": 59, "target": "opponent"}]}, "reason": "Opponent is at 2 with no creatures; attack with everything so one answer or an animated Anchorage is less likely to stop lethal"},
+{"case": "R019C103", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "after", "target": null}]}, "reason": "Attack with Zealot past the tapped Illusion, then Biotech for a Lander to fix the land shortage without overextending into a sweeper"},
+{"case": "R019C104", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out at 1 life; land a sweeper-resilient threat that must be answered and keep the removal for blockers"}
+]

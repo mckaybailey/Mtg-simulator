@@ -1,0 +1,8 @@
+[
+{"case": "R019C058", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#116"}, {"card": "Superior Spider-Man", "timing": "before", "target": "#84"}]}, "reason": "Discard Uldaros and the spare Jace to tap both Specialists, Spider-Man copies Deceit to bounce Sackville, then attack with everything for lethal past at most one blocker"},
+{"case": "R019C059", "answer": {"attackers": [{"id": 48, "target": "opponent"}]}, "reason": "Smaug is tapped and only a 1/1 can block; get damage in before a post-combat Deadly Cover-Up destroys everything anyway"},
+{"case": "R019C060", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Deceit", "timing": "before", "target": "#134"}]}, "reason": "Six mana hardcasts Deceit with both triggers: bounce Zealot to an empty hand, then discard it, and add a 5/5"},
+{"case": "R019C061", "answer": {"attackers": []}, "reason": "Four untapped blockers could gang-block and kill Spider-Man; keep him as a blocker and let the flying Emeritus finish from next turn"},
+{"case": "R019C062", "answer": {"land": "Swamp", "cast": [{"card": "Deceit", "timing": "before", "target": "#78"}]}, "reason": "Hardcast Deceit bounces the only blocker and strips the best card in hand, so Spider-Man and the Illusion hit for 5 and set up lethal next turn"},
+{"case": "R019C063", "answer": {"attackers": [{"id": 14, "target": "opponent"}, {"id": 12, "target": "opponent"}]}, "reason": "Each Deceit must be blocked or it is lethal, which eats their board, while Spider-Man stays home to protect my 6 life from the crack-back"}
+]

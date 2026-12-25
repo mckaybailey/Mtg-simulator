@@ -1,0 +1,5 @@
+[
+{"case": "R019C205", "answer": {"attackers": [{"id": 135, "target": "opponent"}, {"id": 100, "target": "opponent"}, {"id": 101, "target": "opponent"}]}, "reason": "8 power into 7 life forces chump blocks from their mana creatures and Specialist, and at 17 life the swing back is harmless."},
+{"case": "R019C206", "answer": {"attackers": [{"id": 22, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "Zealot is the only blocker and trades badly with either attacker; Demolition Field can double the trampling Hydra mid-combat, and the Treefolk stay home to defend."},
+{"case": "R019C207", "answer": {"blocks": [{"blocker": 25, "attacker": 118}]}, "reason": "Curator kills Biotech Specialist, their main source of reach damage, and survives the 1 damage."}
+]

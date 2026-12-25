@@ -1,0 +1,2 @@
+[{"case": "R019C089", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 18, "target": "opponent"}]}, "reason": "Hearth at 7 power must be chumped or gang-blocked at a loss, Otter can only be blocked by Zealot or Sackville, and Battlemage stays home as a blocker."},
+{"case": "R019C090", "answer": {"attackers": [{"id": 83, "target": "opponent"}, {"id": 116, "target": "opponent"}]}, "reason": "Flying Slickshot has no flying blocker and one more instant off Great Hall makes it 10 damage against 9 life, with Secret Identity able to answer removal."}]

@@ -1,0 +1,6 @@
+[
+{"case": "R019C054", "answer": {"land": null, "cast": [{"card": "Enduring Curiosity", "timing": "before", "target": null}]}, "reason": "All their creatures are tapped: Curiosity first makes Kaito's free hit draw a card, then Kaito's 0 after combat draws another, and the 4/3 can block for him."},
+{"case": "R019C055", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "Opponent is at 5 with no untapped creatures; 3+3 is lethal."},
+{"case": "R019C056", "answer": {"cast": [{"card": "Bitter Triumph", "target": "#49"}]}, "reason": "Kill Smaug, their main threat, now while they are tapped out, discarding the spare Enduring Curiosity; this keeps next turn's mana free."},
+{"case": "R019C057", "answer": {"attackers": [{"id": 59, "target": "opponent"}]}, "reason": "Smaug with three Treasures is lethal next turn and Curiosity cannot block a flyer; connecting draws two cards to find an answer castable with the two open mana."}
+]

@@ -1,0 +1,6 @@
+[
+{"case": "R019C091", "answer": {"land": "Stormcarved Coast", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Opt", "timing": "before", "target": "me"}]}, "reason": "Crab attacks an empty board for 5 of their 6 life; dig for any burn or Charm to finish now, with mana left for it or for Pierce and Snare."},
+{"case": "R019C092", "answer": {"land": null, "cast": []}, "reason": "Sunderflock is uncastable and they have no creatures; hold Snare and an instant-speed Burst Lightning for their next threat."},
+{"case": "R019C093", "answer": {"land": "Island", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Attack with Sunderflock and Crab: 5 in the air is lethal and they have no flying blocker; Sleight digs for backup while Spell Pierce stays up."},
+{"case": "R019C094", "answer": {"attackers": [{"id": 15, "target": "opponent"}, {"id": 30, "target": "opponent"}]}, "reason": "Both their creatures are tapped and they are at 5, so 9 damage is lethal with Get Out as backup."}
+]

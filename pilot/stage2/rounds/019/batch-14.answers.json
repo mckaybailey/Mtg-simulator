@@ -1,0 +1,5 @@
+[
+{"case": "R019C086", "answer": {"attackers": [{"id": 34, "target": "opponent"}]}, "reason": "Deceit outclasses both possible blockers, while the small creatures stay home to protect 5 life and The Theorist."},
+{"case": "R019C087", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Regrets has no target yet; The Theorist starts drawing cards behind Overlord, which can attack to mill and return a threat."},
+{"case": "R019C088", "answer": {"attackers": [{"id": 196, "target": "opponent"}, {"id": 201, "target": "opponent"}]}, "reason": "The opponent has no creatures and no hand, so 6 free damage puts them to 1 while Emeritus stays back to block and Triumph is up."}
+]

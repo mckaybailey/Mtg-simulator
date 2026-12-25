@@ -1,0 +1,5 @@
+[
+{"case": "R019C074", "answer": {"land": "Great Hall of the Biblioplex", "cast": []}, "reason": "At 3 life, Stock Up would tap the animated Hall and cost 1 life, leaving two blockers against four attackers; play the land, hold everything and keep all three blockers home (no attack)."},
+{"case": "R019C075", "answer": {"land": "Mistrise Village", "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "opponent"}]}, "reason": "Pay with the Tablet and non-creature lands: 4 to face (8 to 4), bounce Greedy Freebooter, then attack with both 3/4 Halls and the 2/2 Monk into an empty board for lethal."},
+{"case": "R019C076", "answer": {"blocks": [{"blocker": 176, "attacker": 2}, {"blocker": 177, "attacker": 2}]}, "reason": "A double block kills the Pollinator mana source for at most one Monk token, with Sear available for prowess."}
+]

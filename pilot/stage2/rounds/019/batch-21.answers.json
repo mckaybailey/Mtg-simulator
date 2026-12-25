@@ -1,0 +1,12 @@
+[
+{"case": "R019C135", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Six lands pay for both creatures plus a Lander crack for 2 damage, keeping the Treasure so an attacking Smaug can shoot the Siren."},
+{"case": "R019C136", "answer": {"blocks": []}, "reason": "A double block does not kill the 5/5; at 13 life I can take 5 and keep both bodies for the bigger attack next turn."},
+{"case": "R019C137", "answer": {"blocks": [{"blocker": 11, "attacker": 110}]}, "reason": "Theorix flies and cannot be blocked; trading with Cryomancer removes an attacker and leaves me at 3."},
+{"case": "R019C138", "answer": {"attackers": []}, "reason": "One damage is not worth tapping blockers at 9 life against Spider-Man and Cryomancer."},
+{"case": "R019C139", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Misty Mountains Cold", "timing": "after", "target": null}]}, "reason": "Torch kills neither big creature; the Saga adds a Treasure and still leaves mana to crack the Clue and cast what it draws."},
+{"case": "R019C140", "answer": {"attackers": []}, "reason": "A 1/3 attacking into an untapped 5/5 Overlord would only lose a key engine piece."},
+{"case": "R019C141", "answer": {"cast": []}, "reason": "Even bargained, Torch deals only 3 to the 4/4 Reef, so I keep it and the artifact tokens."},
+{"case": "R019C142", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Sackville turns the Treasure into a card, a drain and a new Treasure; Pursuit grows the attacking Zealot and survives sweepers, with the second Zealot held back."},
+{"case": "R019C143", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug flies over the Monks with a Pursuit counter while the opponent is tapped out; Sackville stays home as engine and blocker."},
+{"case": "R019C144", "answer": {"attackers": [{"id": 132, "target": "opponent"}]}, "reason": "The opponent is at 2 life with one Monk to block, so the attack forces a chump block or an answer or wins."}
+]

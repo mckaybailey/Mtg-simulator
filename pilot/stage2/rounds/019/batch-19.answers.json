@@ -1,0 +1,12 @@
+[
+{"case": "R019C115", "answer": {"attackers": [{"id": 78, "target": "opponent"}, {"id": 116, "target": "opponent"}]}, "reason": "All opposing creatures are tapped so the damage is free, and my ground creatures cannot block the flying Hellkites anyway."},
+{"case": "R019C116", "answer": {"blocks": []}, "reason": "Both attackers fly and Gene Pollinator cannot block flyers."},
+{"case": "R019C117", "answer": {"blocks": []}, "reason": "All four attackers fly and none of my creatures can block them."},
+{"case": "R019C118", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Five mana with both modes: tutor a piece and return Sackville plus Zealot (sacrifice the tapped Elves for a card and a Treasure), setting up lethal next turn with a third Biotech; no attack."},
+{"case": "R019C119", "answer": {"attackers": []}, "reason": "At 2 life facing a double-striking trampler, every body is needed at home and 2 damage does not matter."},
+{"case": "R019C120", "answer": {"attackers": []}, "reason": "At 2 life against 37, Sackville must stay back to chump-block."},
+{"case": "R019C121", "answer": {"blocks": []}, "reason": "Blocks cannot kill the double striker; going to 6 keeps three Biotechs, so Lander plus Pursuit's Clue deal 12 and an attack finishes next turn."},
+{"case": "R019C122", "answer": {"attackers": [{"id": 59, "target": "opponent"}]}, "reason": "Kili is tapped and Pursuit makes Zealot at least 7/6, or 8/7 lifelink by sacrificing the Saga in response, which beats any block by the two 2/1s."},
+{"case": "R019C123", "answer": {"attackers": []}, "reason": "Smaug is not lethal now; untapped he deters Thorin's attack, and next turn four Clues, a Treasure and two Pursuits make him lethal from 14."},
+{"case": "R019C124", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "The opponent has no creatures, so this is free damage while they are on course to deck first."}
+]

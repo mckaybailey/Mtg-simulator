@@ -1,0 +1,11 @@
+[
+{"case": "R019C017", "answer": {"land": null, "cast": []}, "reason": "Hold five mana: Countersculpt their topdeck, or flash in Captain Marvel at their end step if nothing needs countering."},
+{"case": "R019C018", "answer": {"land": "Restless Anchorage", "cast": [{"card": "Get Lost", "timing": "before", "target": "#41"}]}, "reason": "Kill Biotech Specialist while they cannot activate the Lander in response, and keep No More Lies mana up."},
+{"case": "R019C019", "answer": {"land": "Island", "cast": []}, "reason": "Flash Captain Marvel in on their turn as a blocker or at end step; save Seam Rip for Obsessive Pursuit, Zealot or Specialist."},
+{"case": "R019C020", "answer": {"action": "pass"}, "reason": "They have nine mana to pay {3}, and a 1/1 Freebooter is irrelevant against this board."},
+{"case": "R019C021", "answer": {"attackers": [{"id": 176, "target": "opponent"}, {"id": 191, "target": "opponent"}]}, "reason": "They have no untapped blockers, so this is two free damage, and Starcage after combat would exile the Illusions anyway."},
+{"case": "R019C022", "answer": {"action": "pass"}, "reason": "They can easily pay {3} with eight mana, and Freebooter is not worth a counter."},
+{"case": "R019C023", "answer": {"cast": [{"card": "Captain Marvel, Earth's Protector", "target": null}]}, "reason": "The opponent has no hand or board; flash in a lifelink flyer now, then untap and attack with Countersculpt backup."},
+{"case": "R019C024", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Lethal: Theorist -2 bounces Biotech Specialist, animate Restless Anchorage and attack with it and both Illusions for exactly 4; the other three mana holds up a counter."},
+{"case": "R019C025", "answer": {"cast": [{"card": "Captain Marvel, Earth's Protector", "target": null}]}, "reason": "Flash in Captain Marvel at end step, then untap with seven lands to attack for five lifelink with Countersculpt protection."}
+]

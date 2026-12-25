@@ -1,0 +1,7 @@
+[
+{"case": "R019C200", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 131, "target": "opponent"}, {"id": 122, "target": "opponent"}, {"id": 91, "target": "opponent"}]}, "reason": "Opponent is at 2 with three blockers and no mana; three menace attackers plus Vinelasher cannot all be blocked, so this is lethal."},
+{"case": "R019C201", "answer": {"land": "Swamp", "cast": [{"card": "Dissection Practice", "timing": "during", "target": "opponent"}, {"card": "Forsaken Miner", "timing": "after", "target": null}]}, "reason": "Attack with both Saboteurs and the Spirit: two blockers stop only one Saboteur, so 5 damage plus Practice's drain and +1/+1 on an unblocked attacker after blocks is exactly 7."},
+{"case": "R019C202", "answer": {"attackers": [{"id": 100, "target": "opponent"}, {"id": 123, "target": "opponent"}, {"id": 165, "target": "opponent"}]}, "reason": "Their only creature is tapped and they have no mana, so attack with everything for 7 free damage."},
+{"case": "R019C203", "answer": {"cast": [{"card": "Dissection Practice", "target": "#134"}, {"card": "Dissection Practice", "target": "#134"}]}, "reason": "Two Practices kill Zealot and drain 2; Smaug stays tapped, so one untapped blocker cannot block my menace attackers and 9 damage is lethal next turn against 7 life."},
+{"case": "R019C204", "answer": {"attackers": [{"id": 56, "target": "opponent"}]}, "reason": "Saboteur either hits for 6, leaving them in Vinelasher ping range, or trades with two blockers; keep the Vinelashers home as reach."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R019C007", "answer": {"action": "pass"}, "reason": "They can easily pay {3}; keep five mana to flash in Captain Marvel at end step and swing for lethal at 4 life."},
+{"case": "R019C008", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Five-mana Dirge fetches and reanimates Smaug or two creatures; hard counter it with a second Countersculpt in reserve."},
+{"case": "R019C009", "answer": {"blocks": [{"blocker": 35, "attacker": 124}]}, "reason": "Trade Captain Marvel for Smaug, gain 5, and Day of Judgment cleans up the rest."},
+{"case": "R019C010", "answer": {"action": "pass"}, "reason": "A 1/1 is a poor target and they can pay {3}; save the only counter for a better spell."},
+{"case": "R019C011", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "At 5 life a resolved Specialist plus three Treasures, Maps and Landers kills us this turn; must try to counter."},
+{"case": "R019C012", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}, {"card": "Seam Rip", "timing": "before", "target": "#182"}]}, "reason": "Sweep three creatures, exile a Treasure so the Saga never reaches four, +1 Jace afterwards, and hold two-mana Countersculpt with the untapped Fountain."},
+{"case": "R019C013", "answer": {"land": null, "cast": []}, "reason": "Opponent is topdecking on an empty board: hold up a counter, and cast kicked Consult at their end step if nothing matters."},
+{"case": "R019C014", "answer": {"attackers": [{"id": 168, "target": "opponent"}, {"id": 176, "target": "opponent"}]}, "reason": "Opponent has no creatures, so two free damage; Day of Judgment and Seam Rip cover the backswing."},
+{"case": "R019C015", "answer": {"action": "pass"}, "reason": "They can pay {3}, and Starcage or Seam Rip handles a Pollinator; save the counters for real threats."},
+{"case": "R019C016", "answer": {"blocks": [{"blocker": 173, "attacker": 132}]}, "reason": "Blocking Zealot prevents 3 damage and trades a token for a real card, leaving us at 6."}
+]

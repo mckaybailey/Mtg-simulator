@@ -1,0 +1,12 @@
+[
+{"case": "R019C185", "answer": {"blocks": [{"blocker": 9, "attacker": 82}, {"blocker": 44, "attacker": 96}, {"blocker": 41, "attacker": 127}]}, "reason": "Sackville chumps the huge Chocobo; both Biotechs safely block 2-power attackers, leaving me at 7 with two engines against a tapped-out board"},
+{"case": "R019C186", "answer": {"blocks": [{"blocker": 11, "attacker": 88}, {"blocker": 180, "attacker": 81}]}, "reason": "Must chump the 32-power Harmonizer and stop Chocobo's 3 to survive at 1; the Dragon lives and swings back into an all-tapped board"},
+{"case": "R019C187", "answer": {"cast": []}, "reason": "Earthbent lands just return and Cultivator would cost a Treasure; save Torch for Hydra, Chocobo or a mana Elf"},
+{"case": "R019C188", "answer": {"attackers": []}, "reason": "One damage against 33 life is not worth risking the Biotech engine and a needed blocker"},
+{"case": "R019C189", "answer": {"cast": [{"card": "Torch the Tower", "target": "#8"}]}, "reason": "Mana is free now and killing the lifelinker stops exactly lethal damage on the swing back after Pursuit drops me to 3"},
+{"case": "R019C190", "answer": {"attackers": []}, "reason": "Opponent is at 41 with a 6/6 Amalia and other blockers; keep the engines home"},
+{"case": "R019C191", "answer": {"blocks": []}, "reason": "Moseo flies and I have no flying or reach creature; take 2"},
+{"case": "R019C192", "answer": {"attackers": []}, "reason": "Small creatures attack poorly into five untapped blockers; at 8 life I need the engine and chump blockers"},
+{"case": "R019C193", "answer": {"blocks": [{"blocker": 105, "attacker": 36}]}, "reason": "Freebooter chumps the 9/9 without trample and leaves a Treasure for Biotech"},
+{"case": "R019C194", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Their only flyer is tapped, so Smaug deals 5 and sets up lethal next turn while the ground creatures stay home to block"}
+]

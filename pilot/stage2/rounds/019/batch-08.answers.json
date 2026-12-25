@@ -1,0 +1,12 @@
+[
+{"case": "R019C044", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 126, "target": "opponent"}, {"id": 102, "target": "opponent"}, {"id": 112, "target": "opponent"}]}, "reason": "7 power against 6 life with one non-flying blocker: Zealot must block Kaito or they die, and the flyers deal 4 and draw 3."},
+{"case": "R019C045", "answer": {"blocks": [{"blocker": 29, "attacker": 124}]}, "reason": "Flying Beavers chump Smaug so Kaito survives at 3 loyalty and can stun Smaug next turn."},
+{"case": "R019C046", "answer": {"cast": [{"card": "The Wondrous Wasp", "target": null}]}, "reason": "Flash in an evasive attacker at end step with spare mana; the opponent has no creatures or hand."},
+{"case": "R019C047", "answer": {"attackers": [{"id": 79, "target": "opponent"}, {"id": 110, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "Opponent is at 1 life with no untapped creatures or mana: lethal."},
+{"case": "R019C048", "answer": {"attackers": [{"id": 57, "target": "opponent"}, {"id": 36, "target": "opponent"}, {"id": 29, "target": "opponent"}, {"id": 32, "target": "opponent"}]}, "reason": "9 power against 5 life with only Smaug able to block: at least 5 gets through, lethal."},
+{"case": "R019C049", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Only Llanowar Elves can block; Kaito deals 3 or kills it, and he is no blocker on their turn anyway."},
+{"case": "R019C050", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Hold Tidebinder with 4 mana for the Biotech Specialist sacrifice trigger, which would otherwise kill me from 4 life."},
+{"case": "R019C051", "answer": {"blocks": [{"blocker": 107, "attacker": 49}]}, "reason": "Tidebinder trades with Smaug, their best threat; 2 damage from Sackville-Bagginses is fine at 14 life."},
+{"case": "R019C052", "answer": {"land": null, "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}, {"card": "Dream Beavers", "timing": "after", "target": null}]}, "reason": "No untapped blockers: Kaito +1 and attack for 4 plus two Beavers drains is exactly 6; one Beavers plus an animated Sanctuary attack is also lethal."},
+{"case": "R019C053", "answer": {"land": null, "cast": []}, "reason": "Opponent is at 2 with no creatures or hand: attack with Siren and Sanctuary for lethal, holding the removal."}
+]

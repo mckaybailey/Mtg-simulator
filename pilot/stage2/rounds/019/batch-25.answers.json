@@ -1,0 +1,12 @@
+[
+{"case": "R019C175", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 41, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "Opponent has no untapped blocker and no mana; 7 free damage puts them to 6 while the crack-back is not lethal"},
+{"case": "R019C176", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Uses all five lands, with Starting Town as the only green source; keep the Treasure towards the Saga's Dragon and hold the second Biotech against Sunderflock"},
+{"case": "R019C177", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 30, "target": "opponent"}]}, "reason": "Opponent is at 1 with no untapped flyer, so Smaug is lethal and Freebooter adds a second threat"},
+{"case": "R019C178", "answer": {"blocks": [{"blocker": 104, "attacker": 46}]}, "reason": "Freebooter chump saves 2-4 life and leaves a Treasure for Smaug and the Saga"},
+{"case": "R019C179", "answer": {"attackers": []}, "reason": "At 4 life Sackville is needed as a blocker and would attack into untapped blockers for little"},
+{"case": "R019C180", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Sackville sacrifices and replaces a Treasure for a drain and a card, Pollinator adds a second blocker, and Smaug attacks with the Treasure still there"},
+{"case": "R019C181", "answer": {"blocks": [{"blocker": 44, "attacker": 122}, {"blocker": 58, "attacker": 122}]}, "reason": "Double-blocking the menace Pursuer kills it with no loss, and 13 life can absorb the Prowler"},
+{"case": "R019C182", "answer": {"blocks": [{"blocker": 226, "attacker": 101}]}, "reason": "One blocker cannot stop three attackers at 1 life; block the biggest one"},
+{"case": "R019C183", "answer": {"blocks": [{"blocker": 1, "attacker": 127}]}, "reason": "Mana is plentiful, so chump the 4/4 with Llanowar Elves, take 2 and stay at a safer 7 life"},
+{"case": "R019C184", "answer": {"blocks": [{"blocker": 49, "attacker": 100}, {"blocker": 44, "attacker": 177}, {"blocker": 3, "attacker": 180}]}, "reason": "Block the three 3-power attackers to minimise damage; the Explorers still deal 4, and no better block exists"}
+]

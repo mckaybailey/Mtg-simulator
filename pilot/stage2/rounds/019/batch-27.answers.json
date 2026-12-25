@@ -1,0 +1,7 @@
+[
+{"case": "R019C195", "answer": {"attackers": [{"id": 107, "target": "opponent"}]}, "reason": "Pursuit makes Freebooter 2/2; it trades with either blocker and leaves a Treasure, while the Biotech engine stays safe at home."},
+{"case": "R019C196", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Sacrifice the new Clue to Zealot (opponent to 3), then attack with Zealot and Biotech; two Pursuit triggers make both lethal against one blocker, with Torch mana held."},
+{"case": "R019C197", "answer": {"blocks": [{"blocker": 30, "attacker": 121}, {"blocker": 57, "attacker": 121}]}, "reason": "Menace needs both blockers; killing Master of Barbs costs at most one creature, while Warlock's 3 damage could kill both."},
+{"case": "R019C198", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 86, "target": "opponent"}]}, "reason": "At 1 life Claw or Ingris kills me next attack, so pressure them into blocks that lose those creatures, keeping Pollinator home to double-block with a post-combat Zealot."},
+{"case": "R019C199", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug's trigger for 2, 4 in the air and Treasure sacrifices with Biotech exceed 7; Biotech stays home safe as the drain engine."}
+]

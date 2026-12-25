@@ -1,0 +1,7 @@
+[
+{"case": "R019C031", "answer": {"land": null, "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Momo plus two Clarions swing for exactly 7 in the air with no flying blocker; Voice already stops responses and a second Voice is free redundancy."},
+{"case": "R019C032", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 105, "target": "opponent"}, {"id": 125, "target": "opponent"}]}, "reason": "Opponent is at 2 with no mana and one possible flying blocker, so three fliers are lethal."},
+{"case": "R019C033", "answer": {"land": null, "cast": [{"card": "Nova Hellkite", "timing": "before", "target": "#133"}]}, "reason": "Opponent is at 1 with no untapped flier and cannot cast spells through Voice; hasty Nova adds a second lethal flying attacker beside Magmatic Hellkite."},
+{"case": "R019C034", "answer": {"land": null, "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}, {"card": "Magmatic Hellkite", "timing": "before", "target": "#37"}]}, "reason": "Momo's discount and Sarkhan's Treasure (beholding Hellkite) pay for all three, giving a blocker per attacker, cutting their mana and setting up a lethal swing next turn."},
+{"case": "R019C035", "answer": {"attackers": [{"id": 103, "target": "opponent"}, {"id": 119, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "Three 4-power fliers against one blocker deal exactly 8, which is lethal."}
+]

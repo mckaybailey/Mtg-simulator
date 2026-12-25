@@ -1,0 +1,2 @@
+[{"case": "R019C218", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 184, "target": "opponent"}, {"id": 10, "target": "opponent"}]}, "reason": "Moseo is unblockable for them, Pest gains life, and a Confidant that dies comes back with Moseo's Infusion; the Sisters and Haliya stay home as blockers."},
+{"case": "R019C219", "answer": {"attackers": [{"id": 113, "target": "opponent"}]}, "reason": "Amalia 8/8 dominates two 1/3 blockers: either 8 damage or a dead Specialist, with little crack-back risk; Sanctifier stays home as an enabler."}]

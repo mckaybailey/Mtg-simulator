@@ -1,0 +1,12 @@
+[
+{"case": "R019C145", "answer": {"attackers": [{"id": 177, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "Opponent has no creatures and 6 life; Smaug's trigger deals 4 and 11 flying damage follows, so either attacker nearly wins alone."},
+{"case": "R019C146", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#54"}, {"card": "Torch the Tower", "timing": "before", "target": "#54"}]}, "reason": "Opponent cannot cast No More Lies now, so the Saga resolves and makes a Dragon next turn; two Torches (one bargained with the Clue or Pursuit) kill their only clock while I am at 5 life."},
+{"case": "R019C147", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "No flying blockers: 6 damage now leaves them at 7 and sets up lethal next turn, while Zealot, Pollinator and Torch hold off the counterattack."},
+{"case": "R019C148", "answer": {"blocks": [{"blocker": 57, "attacker": 92}]}, "reason": "Trade Zealot for a Scientist, keep Sackville for the drain, and stay at a healthy 9 life while Smaug races in the air."},
+{"case": "R019C149", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "At 1 life Pursuit would kill me and Dirge is not affordable with a mode; Zealot (colorless from Town plus Swamp) is the only blocker available."},
+{"case": "R019C150", "answer": {"attackers": []}, "reason": "Biotech is the engine piece and would just die to the untapped 3/4 Emeritus for no gain."},
+{"case": "R019C151", "answer": {"attackers": []}, "reason": "A 1/1 cannot attack profitably into three untapped blockers and is needed as a chump blocker at 5 life."},
+{"case": "R019C152", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug's attack trigger deals 3 with three Treasures, exactly lethal, and the opponent has no untapped mana."},
+{"case": "R019C153", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug hits for 4 in the air unblocked; the ground creatures would only run into Deceit and are needed as blockers."},
+{"case": "R019C154", "answer": {"attackers": []}, "reason": "Cryomancer can block and trade, the one-loyalty Jace token is barely worth anything, and Sackville is needed as engine and blocker at 8 life."}
+]
