@@ -1,0 +1,3 @@
+[{"case": "R021C033", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Attack with the flying 6/6 Excruciator for exactly lethal (opponent at 6, no flying blocker, no hand); do not draw with only 2 cards in library."},
+{"case": "R021C034", "answer": {"cast": [{"card": "Requiting Hex", "target": "#9"}]}, "reason": "Spare mana now removes one of two blockers, so Emeritus and Spider-Man attack next turn into only Smaug for lethal."},
+{"case": "R021C035", "answer": {"attackers": [{"id": 121, "target": "opponent"}, {"id": 109, "target": "opponent"}]}, "reason": "Opponent is at 2 with one blocker and no hand, so two attackers means one connects for lethal."}]

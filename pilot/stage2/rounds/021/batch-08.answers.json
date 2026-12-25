@@ -1,0 +1,9 @@
+[
+{"case": "R021C036", "answer": {"attackers": [{"id": 31, "target": "opponent"}, {"id": 30, "target": "opponent"}, {"id": 28, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "Opponent is at 3 with one ground blocker and no hand; the flyers alone are lethal, so attack with everything."},
+{"case": "R021C037", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 102, "target": "opponent"}]}, "reason": "Flyers cannot be blocked; going to 4 makes Kaito or Beavers off the top lethal, while two small blockers do not stabilise the board."},
+{"case": "R021C038", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "At 3 life a second, active Biotech Specialist plus two Treasures is lethal, so tax or counter it now."},
+{"case": "R021C039", "answer": {"blocks": [{"blocker": 132, "attacker": 1}]}, "reason": "Kaito at 1 loyalty cannot be saved from two attackers; eat the mana Elf for free and keep the 4/3 body, with life at 18."},
+{"case": "R021C040", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Enduring Curiosity", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out, so Curiosity resolves safely; attack with Wasp in the air to draw at once and keep a 4/3 blocker."},
+{"case": "R021C041", "answer": {"blocks": []}, "reason": "A block only loses the Siren for 1-2 life; keep the flyer and Map for the swing back with Kaito into tapped attackers."},
+{"case": "R021C042", "answer": {"land": "Island", "cast": [{"card": "The Wondrous Wasp", "timing": "before", "target": "#49"}, {"card": "Dream Beavers", "timing": "before", "target": null}]}, "reason": "Wasp strips Smaug of flying and Treasures before their upkeep, Beavers adds a flyer, and two mana stays up for Drowner on their combat; attack with Siren."}
+]

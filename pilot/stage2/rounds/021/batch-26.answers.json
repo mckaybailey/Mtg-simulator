@@ -1,0 +1,4 @@
+[
+{"case": "R021C164", "answer": {"attackers": []}, "reason": "Biotech Specialist and Sackville-Bagginses block both 2-power attackers well, I have no trick or castable Ingris (only one usable red), and at 7 life I need the blockers."},
+{"case": "R021C165", "answer": {"blocks": [{"blocker": 52, "attacker": 132}]}, "reason": "At 5 life the 8/7 Zealot is lethal unblocked, so Ingris must chump it; Specialist deals 0 and I have a second Ingris in hand."}
+]

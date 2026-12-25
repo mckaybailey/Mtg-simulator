@@ -1,0 +1,8 @@
+[
+{"case": "R021C049", "answer": {"land": "Godless Shrine", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}, {"card": "Stock Up", "timing": "before", "target": null}, {"card": "Day of Judgment", "timing": "after", "target": null}]}, "reason": "Tablet nets mana and Stock Up digs while prowess makes the Monks 3/3; attack with all three into one blocker, then sweep Smaug and Sackville-Bagginses after combat."},
+{"case": "R021C050", "answer": {"cast": [{"card": "Jeskai Revelation", "target": "opponent"}]}, "reason": "Bounce one of their lands and burn face to 4; next turn three Monks plus a Stock Up prowess trigger are lethal on an empty board."},
+{"case": "R021C051", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Opponent is tapped out, so No More Lies cleanly exiles their best threat, and I hold a second copy."},
+{"case": "R021C052", "answer": {"attackers": []}, "reason": "At 2 life I need both Great Halls as untapped blockers against the Zealot; 4 damage does not kill from 11."},
+{"case": "R021C053", "answer": {"land": "Shattered Sanctum", "cast": [{"card": "Inevitable Defeat", "timing": "before", "target": "#59"}, {"card": "Together as One", "timing": "before", "target": "opponent"}]}, "reason": "Defeat on Zealot (3) plus four-color Together as One to face (4, I draw 4) puts them at 2, and their two Obsessive Pursuit upkeep triggers finish them."},
+{"case": "R021C054", "answer": {"land": "Steam Vents", "cast": []}, "reason": "Their board and hand are empty, so there is nothing to remove; play a land and hold No More Lies, Defeats and Lessons at instant speed."}
+]

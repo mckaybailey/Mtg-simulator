@@ -1,0 +1,12 @@
+[
+{"case": "R021C113", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Pursuit makes a Clue to feed Sackville for a card, a Treasure and a drain; hold Torch and Hex, neither of which kills Emeritus."},
+{"case": "R021C114", "answer": {"blocks": [{"blocker": 43, "attacker": 132}]}, "reason": "The healthy 1/3 Biotech blocks the 2/2 and survives; the opponent has no hand for a trick."},
+{"case": "R021C115", "answer": {"blocks": [{"blocker": 31, "attacker": 91}]}, "reason": "Freebooter chumps the biggest attacker, saving 4 life and leaving a Treasure for Smaug and the Saga."},
+{"case": "R021C116", "answer": {"attackers": []}, "reason": "At 2 life with no lethal, both creatures must stay home as blockers."},
+{"case": "R021C117", "answer": {"attackers": []}, "reason": "1/1s attack into untapped Vraska and Emeritus for nothing; keep them as chump-blockers and fodder."},
+{"case": "R021C118", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Opponent is at 4: with Sackville and both Biotechs out, sacrificing a Lander to Zealot deals 5, and two Landers are lethal even through one removal spell."},
+{"case": "R021C119", "answer": {"blocks": [{"blocker": 107, "attacker": 44}]}, "reason": "Chump with one Freebooter to save 5 life and gain a Treasure and scry, keeping enough attackers to finish Jace."},
+{"case": "R021C120", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Smaug has flying and haste: 4 damage is exactly lethal with no flying blocker and an empty opposing hand. Attack with Smaug and Zealot."},
+{"case": "R021C121", "answer": {"blocks": [{"blocker": 76, "attacker": 16}]}, "reason": "The attack is exactly lethal; chump the 5/5 Crab with Elves, the least useful body, and go to 5 life."},
+{"case": "R021C122", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Two Biotechs, using the Saga's Treasure for mana, give blockers now and make every token worth 5 next turn for a lethal burst; do not attack."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R021C123", "answer": {"cast": [{"card": "Torch the Tower", "target": "#40"}]}, "reason": "Bargain a Clue: kills Battlemage and drains 1 (opponent to 4); next turn four Clues and 8 mana drain the last 4."},
+{"case": "R021C124", "answer": {"blocks": [{"blocker": 5, "attacker": 91}, {"blocker": 2, "attacker": 106}]}, "reason": "Must chump the Crab and one Elemental; take 5 and stay at 2 life."},
+{"case": "R021C125", "answer": {"blocks": []}, "reason": "Both Slickshots fly, so Sackville cannot block them."},
+{"case": "R021C126", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Tomb enters tapped at 1 life; the Saga is the only route to a board, and Torch cannot kill the 5/5 Crab so hold it."},
+{"case": "R021C127", "answer": {"blocks": [{"blocker": 116, "attacker": 30}]}, "reason": "Sunderflock flies and cannot be blocked; stop the Elemental, the only damage that can be stopped."},
+{"case": "R021C128", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Three sacrifices make Smaug a 7/6 flying lifelinker with Pursuit; it beats the damaged Sunderflock or puts the tapped-out opponent to 1."},
+{"case": "R021C129", "answer": {"cast": []}, "reason": "Torch deals at most 3 and cannot kill a 5/5 Sunderflock; keep it and the Treasures."},
+{"case": "R021C130", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 41, "target": "opponent"}]}, "reason": "Opponent has no untapped blocker or mana; 3 free damage puts them to 3, within reach of sacrifice drains."},
+{"case": "R021C131", "answer": {"blocks": [{"blocker": 84, "attacker": 16}]}, "reason": "Sunderflock flies, so the Crab is the only attacker Sackville can block."},
+{"case": "R021C132", "answer": {"blocks": [{"blocker": 87, "attacker": 58}, {"blocker": 116, "attacker": 58}]}, "reason": "Menace needs two blockers; double-blocking one Saboteur kills it and leaves me at 2 instead of dead."}
+]

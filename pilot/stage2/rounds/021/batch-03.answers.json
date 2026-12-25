@@ -1,0 +1,9 @@
+[
+{"case": "R021C016", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#175"}, {"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Rip a Treasure to delay the Saga's Dragon, kick Consult to find a land and answers, and attack with the indestructible Captain Marvel."},
+{"case": "R021C017", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 185, "target": "opponent"}]}, "reason": "The opponent's board is empty; 6 damage sets up lethal next turn, with No More Lies mana still up."},
+{"case": "R021C018", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Dirge with up to five mana can return Smaug or two creatures; I hold three Countersculpts and it also grows the Jace token."},
+{"case": "R021C019", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Mana is otherwise wasted; an 8-loyalty Jace token draws a card now and another on my turn."},
+{"case": "R021C020", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Smaug is their only threat or blocker and they are empty-handed; countering it leaves my 9 power lethal next turn."},
+{"case": "R021C021", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Uses all three mana: an extra Theorist activation now plus an 8-loyalty Jace token that draws now and again next turn."},
+{"case": "R021C022", "answer": {"attackers": [{"id": 35, "target": "opponent"}]}, "reason": "They have no flying blockers; a 10-point life swing outraces their small ground creatures while I keep counter mana up."}
+]

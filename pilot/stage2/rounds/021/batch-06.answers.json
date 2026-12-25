@@ -1,0 +1,9 @@
+[
+{"case": "R021C026", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "Thorin 6/4 trample beats any block by the 1/3s and otherwise puts them to 4; Kili stays home as engine and blocker."},
+{"case": "R021C027", "answer": {"attackers": [{"id": 123, "target": "opponent"}]}, "reason": "Double strike and trample is lethal at 2 life even if all three creatures block (total toughness 5)."},
+{"case": "R021C028", "answer": {"attackers": [{"id": 45, "target": "opponent"}, {"id": 32, "target": "opponent"}, {"id": 173, "target": "opponent"}]}, "reason": "Three attackers against two blockers with the opponent at 2: any unblocked one is lethal."},
+{"case": "R021C029", "answer": {"blocks": [{"blocker": 122, "attacker": 42}, {"blocker": 176, "attacker": 42}]}, "reason": "Double block kills a Specialist, gains 2 from lifelink and loses nothing; Mauler stays safe for the lethal swing next turn."},
+{"case": "R021C030", "answer": {"land": null, "cast": [{"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "Company draws off Kili and digs for Skateboard, leaving 1 mana plus the free equip to move a Blade to Mauler; then attack with Kili, Mauler and Dwalin for lethal past one blocker."},
+{"case": "R021C031", "answer": {"attackers": [{"id": 116, "target": "opponent"}]}, "reason": "10/10 trample, deathtouch, lifelink with hexproof from monocolored: gains 10 and wipes out blockers or wins outright."},
+{"case": "R021C032", "answer": {"attackers": []}, "reason": "Attacking for 1 to 2 into a 6/6 Dragon and Sackville-Bagginses only risks Kili or Mauler; keep the engine and build the board."}
+]

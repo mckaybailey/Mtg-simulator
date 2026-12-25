@@ -1,0 +1,12 @@
+[
+{"case": "R021C073", "answer": {"blocks": [{"blocker": 12, "attacker": 168}]}, "reason": "Lethal is coming regardless; chump one Construct to absorb the most damage."},
+{"case": "R021C074", "answer": {"blocks": [{"blocker": 56, "attacker": 162}, {"blocker": 57, "attacker": 171}]}, "reason": "Must chump as many 15/15s as possible; not blocking changes nothing for the better."},
+{"case": "R021C075", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 105, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "One blocker only; attacking with everything sets up lethal with Smaug and Treasures next turn, and at 19 life the swing back is survivable."},
+{"case": "R021C076", "answer": {"cast": []}, "reason": "Torch cannot kill the 5/5 or the 8/8; keep it and the Treasures for my own turn."},
+{"case": "R021C077", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Resilient noncreature threat with enough mana left to pay for No More Lies; Torch has no target. Attack with Pollinator."},
+{"case": "R021C078", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#196"}]}, "reason": "Dirge with both modes (tutor Sackville, return it with Biotech), then Torch bargained with a token kills Jace and drains; Freebooter attacks face."},
+{"case": "R021C079", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Opponent is at 6 with no blockers; hasty Smaug plus both Zealots is lethal through one answer, with mana spare for No More Lies. Attack with everything."},
+{"case": "R021C080", "answer": {"attackers": []}, "reason": "The Robot would just block and kill Pollinator, and at 8 life I need it as a chump blocker against Marvel, Robot and Anchorage."},
+{"case": "R021C081", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Opponent is at 1: Sackville plus sacrificing the Treasure is lethal; cast it off lands and keep three lands to pay for No More Lies."},
+{"case": "R021C082", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 32, "target": 170}]}, "reason": "No blockers: Smaug takes them to 4, lethal next turn with his Treasure, while Freebooter removes Jace and denies card selection."}
+]

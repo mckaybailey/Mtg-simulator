@@ -1,0 +1,5 @@
+[
+{"case": "R021C065", "answer": {"attackers": []}, "reason": "Three untapped blockers stop three 1/1s and I have no trick; keep blockers while Obsessive Pursuit drains the opponent from 2."},
+{"case": "R021C066", "answer": {"attackers": []}, "reason": "Three untapped blockers make the attack futile; the opponent at 1 life dies to their own Obsessive Pursuit upkeep trigger, so don't provoke sacrifices."},
+{"case": "R021C067", "answer": {"attackers": [{"id": 40, "target": "opponent"}, {"id": 9, "target": "opponent"}]}, "reason": "Secret Identity (Reveal) on Battlemage before blocks gives 5 flying plus Slickshot's 5 flying = 10, lethal against 8 life with no flying blockers."}
+]

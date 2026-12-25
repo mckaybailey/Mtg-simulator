@@ -1,0 +1,8 @@
+[
+{"case": "R021C143", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Dirge with both modes fetches and returns The Sackville-Bagginses; with Biotech, sacrificing 3 Clues and 3 Treasures deals 18, lethal against 16"},
+{"case": "R021C144", "answer": {"cast": [{"card": "Torch the Tower", "target": "#126"}]}, "reason": "At 1 life any lifegain with a Starscape Cleric kills me; use the open mana now to remove the 2/1 Cleric and untap with full mana"},
+{"case": "R021C145", "answer": {"land": "Mountain", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: second Pursuit adds a Clue and doubles counters, new Sackville sacrifices a token for 3 drain, a card and a Treasure, then attack with the big Pollinator for lifelink"},
+{"case": "R021C146", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Deploy both blockers/engines and still have mana to crack the Lander for 4 damage with two Biotechs; no attack"},
+{"case": "R021C147", "answer": {"blocks": [{"blocker": 59, "attacker": 111}]}, "reason": "Chump Amalia with the spare Zealot, keeping Biotech, Sackville, one Zealot and Smaug for lethal next turn"},
+{"case": "R021C148", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Freebooter wants to die: a block gives a Treasure and scry while I am stuck on two lands, no block is a free damage"}
+]

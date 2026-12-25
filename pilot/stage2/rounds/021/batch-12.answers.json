@@ -1,0 +1,6 @@
+[
+{"case": "R021C061", "answer": {"land": "Steam Vents", "cast": [{"card": "Rewrite Regrets", "timing": "before", "target": null}, {"card": "Ashling, Rekindled", "timing": "after", "target": null}]}, "reason": "Regrets returns Overlord of the Balemurk (5/5, mill four, take back The Theorist to bounce Smaug or Spider-Man with the other four mana); Ashling only if that mana is otherwise unused."},
+{"case": "R021C062", "answer": {"attackers": [{"id": 17, "target": "opponent"}, {"id": 54, "target": "opponent"}, {"id": 176, "target": "opponent"}]}, "reason": "One non-flying blocker: 5 in the air plus 1 from the Smaug trigger plus at least 3 on the ground is lethal against 7 life."},
+{"case": "R021C063", "answer": {"attackers": [{"id": 196, "target": "opponent"}, {"id": 201, "target": "opponent"}, {"id": 57, "target": "opponent"}, {"id": 210, "target": "opponent"}]}, "reason": "Opponent is at 1 life with no creatures and no hand; attack with everything for lethal."},
+{"case": "R021C064", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Copy Seasoned Cryomancer, discard Emeritus or another nonland to tap Greedy Freebooter, the only blocker, then attack with Overlord, Deceit and Ashling for 11 against 10 life."}
+]

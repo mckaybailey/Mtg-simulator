@@ -1,0 +1,7 @@
+[
+{"case": "R021C001", "answer": {"land": null, "cast": [{"card": "Repurposing Bay", "timing": "before", "target": null}]}, "reason": "Bay triggers Synthesizer for a huge Construct and leaves 6 mana for Bay activations; Fire Crystal is uncastable with only one red source."},
+{"case": "R021C002", "answer": {"attackers": [{"id": 172, "target": "opponent"}, {"id": 174, "target": "opponent"}, {"id": 176, "target": "opponent"}, {"id": 181, "target": "opponent"}, {"id": 188, "target": "opponent"}, {"id": 190, "target": "opponent"}]}, "reason": "Six 15/15s against one blocker and 8 life is lethal, with two Constructs left home as blockers."},
+{"case": "R021C003", "answer": {"attackers": [{"id": 158, "target": "opponent"}, {"id": 166, "target": "opponent"}]}, "reason": "Opponent is at 2 life with no blockers; attacking with both plays around one removal spell, and three Constructs stay back."},
+{"case": "R021C004", "answer": {"attackers": [{"id": 86, "target": "opponent"}, {"id": 165, "target": "opponent"}, {"id": 172, "target": "opponent"}]}, "reason": "Their only creature is tapped, so 29 unblocked damage is lethal against 18 life."},
+{"case": "R021C005", "answer": {"land": null, "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}, {"card": "The Mind Stone", "timing": "before", "target": null}]}, "reason": "Synthesizer makes a Construct, and Mind Stone's mana leaves 2 for Bay to turn a 3-drop into The Fire Crystal for hasty Constructs; Net a blocker and attack for lethal."}
+]

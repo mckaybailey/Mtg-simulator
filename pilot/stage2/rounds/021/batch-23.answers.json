@@ -1,0 +1,7 @@
+[
+{"case": "R021C149", "answer": {"blocks": [{"blocker": 18, "attacker": 85}]}, "reason": "Smaug flies and Miner cannot block; chump Sackville-Bagginses with the 0/1 to stay at 4 life rather than 2 against token drains."},
+{"case": "R021C150", "answer": {"land": null, "cast": [{"card": "Dissection Practice", "timing": "during", "target": "#56"}, {"card": "Desolation Prowler", "timing": "after", "target": null}]}, "reason": "Attack with everything into two blockers: an unblocked pumped Prowler is lethal, otherwise Practice drains, pumps the unblocked attacker and shrinks a blocker; then add a Prowler."},
+{"case": "R021C151", "answer": {"cast": []}, "reason": "Hold Practice: next turn three Prowlers attack into two untapped blockers, and one unblocked pumped Prowler (4) plus Practice's +1 and drain 1 is exactly 6."},
+{"case": "R021C152", "answer": {"attackers": [{"id": 100, "target": "opponent"}, {"id": 123, "target": "opponent"}, {"id": 165, "target": "opponent"}, {"id": 130, "target": "opponent"}]}, "reason": "Four attackers of 3+ power (Pursuer is ferocious with menace) against three blockers at 3 life: one gets through for lethal."},
+{"case": "R021C153", "answer": {"blocks": []}, "reason": "Smaug has flying, so none of my creatures can block it."}
+]

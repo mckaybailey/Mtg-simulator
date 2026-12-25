@@ -1,0 +1,12 @@
+[
+{"case": "R021C103", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out; I need chump blockers at 3 life, the Saga adds a Treasure, and the leftover mana can crack the Clue."},
+{"case": "R021C104", "answer": {"attackers": []}, "reason": "Zealot would run into an untapped 4/4 and I need it as a blocker at 5 life."},
+{"case": "R021C105", "answer": {"blocks": [{"blocker": 42, "attacker": 170}, {"blocker": 2, "attacker": 88}]}, "reason": "Go to 5 life, kill the Illusion and keep both Biotechs for a lethal Dirge plus Sackville turn."},
+{"case": "R021C106", "answer": {"cast": []}, "reason": "Even a bargained Torch deals only 3 to the 4-toughness Reef, so keep the card and the tokens."},
+{"case": "R021C107", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Opponent just used a sweeper; with Zealot out first, Biotech turns Lander, Clue and Treasure into 6 instant-speed damage even in response to removal."},
+{"case": "R021C108", "answer": {"blocks": [{"blocker": 12, "attacker": 187}, {"blocker": 56, "attacker": 188}]}, "reason": "At 1 life both Monks must be blocked, and my blockers beat 1/1s."},
+{"case": "R021C109", "answer": {"cast": []}, "reason": "Torch now would cost my Treasure; the Monks shrink to 1/1 and I want the mana for Zealots or a full Dirge on my turn."},
+{"case": "R021C110", "answer": {"attackers": []}, "reason": "A 1/2 Pollinator attacking into an untapped 2/4 achieves nothing, and I need it for mana."},
+{"case": "R021C111", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "The Saga's Treasure sacrificed to Zealot deals 5 with two Biotechs and Sackville, which is lethal; the 4 spare mana pays for No More Lies."},
+{"case": "R021C112", "answer": {"blocks": [{"blocker": 124, "attacker": 39}]}, "reason": "I must block one to survive; Smaug kills Emeritus, and blocking the trampler would be lethal if Smaug were removed."}
+]

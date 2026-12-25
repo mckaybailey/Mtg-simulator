@@ -1,0 +1,12 @@
+[
+{"case": "R021C006", "answer": {"action": "pass"}, "reason": "Freebooter alone adds little; hold No More Lies for Umbral Collar Zealot, which would sacrifice both Clues for lethal."},
+{"case": "R021C007", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "The board is under control with Captain Marvel out, so land the draw engine, make an Illusion and attack with Marvel."},
+{"case": "R021C008", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Uses all three mana for an 8-loyalty Jace that can draw now and again next turn; Consult is better kicked with 8 lands."},
+{"case": "R021C009", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Mana is otherwise unused: kicked Consult takes two of six cards, then Day of Judgment handles Smaug on my turn."},
+{"case": "R021C010", "answer": {"action": "pass"}, "reason": "At 1 life the only counter must be saved for the known Biotech Specialist, which kills me with any artifact sacrifice."},
+{"case": "R021C011", "answer": {"attackers": [{"id": 109, "target": "opponent"}]}, "reason": "The 3/4 flier attacks freely and makes a Map; the Illusion stays home to protect The Theorist, and Countersculpt mana remains."},
+{"case": "R021C012", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Dirge would return two creatures to an empty board from an empty hand; I have a second Countersculpt and it leaves a Jace token."},
+{"case": "R021C013", "answer": {"land": "Restless Anchorage", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage exiles Zealot, Biotech Specialist and the Lander for one Illusion, leaving four mana for a counterspell."},
+{"case": "R021C014", "answer": {"land": null, "cast": []}, "reason": "Attack the empty board with both Illusions; hold Seam Rip and Day of Judgment for the Dragon token, and use spare mana on Theorist's Sanctum."},
+{"case": "R021C015", "answer": {"attackers": [{"id": 187, "target": "opponent"}, {"id": 204, "target": "opponent"}, {"id": 225, "target": "opponent"}]}, "reason": "The opponent has no creatures, so three free damage while holding two No More Lies and Starcage."}
+]

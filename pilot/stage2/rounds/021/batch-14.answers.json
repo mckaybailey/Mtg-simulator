@@ -1,0 +1,7 @@
+[
+{"case": "R021C068", "answer": {"action": "counter", "with": "Spell Pierce"}, "reason": "Critique wins next turn; taxing 2 mana now denies them a Zealot or Sackville-Bagginses for a lethal Biotech sacrifice turn."},
+{"case": "R021C069", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Clean one-mana answer that denies a card, a Treasure and drain, and still leaves five mana for a kicked Burst Lightning on Smaug."},
+{"case": "R021C070", "answer": {"attackers": [{"id": 29, "target": "opponent"}, {"id": 14, "target": "opponent"}, {"id": 53, "target": "opponent"}]}, "reason": "Opponent is tapped out at 6 with one blocker; at least 9 damage gets through for lethal."},
+{"case": "R021C071", "answer": {"attackers": [{"id": 90, "target": "opponent"}, {"id": 130, "target": "opponent"}]}, "reason": "10 power is exactly lethal, so Zealot must chump the Crab; they fall to 5 and only Biotech's 1 damage can swing back at my 2 life."},
+{"case": "R021C072", "answer": {"land": "Island", "cast": [{"card": "Eddymurk Crab", "timing": "before", "target": null}]}, "reason": "Crab costs UU, leaving UU for Get Out as a counter or protection; attack with Hearth now to set up lethal next turn."}
+]

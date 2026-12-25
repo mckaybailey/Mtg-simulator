@@ -1,0 +1,8 @@
+[
+{"case": "R021C043", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}, {"card": "Ancestral Recall", "timing": "before", "target": "me"}]}, "reason": "Six mana lands a 5/5 warded flier through Cavern and leaves one blue for its prepared Ancestral Recall, refilling my hand."},
+{"case": "R021C044", "answer": {"blocks": []}, "reason": "Only Emeritus could block the flier; at 13 life I take 5, then swing Emeritus past a tapped Smaug for 5, leaving them at 1 and dead to their own Obsessive Pursuit upkeep trigger."},
+{"case": "R021C045", "answer": {"blocks": []}, "reason": "Smaug flies and neither Overlord nor the Illusion can block him; 15 life absorbs the hit."},
+{"case": "R021C046", "answer": {"land": "Shipwreck Marsh", "cast": []}, "reason": "Opponent is at 3 with one blocker and no mana: attack with both Uldaros and Spider-Man for lethal, no spell needed."},
+{"case": "R021C047", "answer": {"cast": [{"card": "Theorix Charm", "target": null}]}, "reason": "Use spare mana to mill three and draw, keeping the second Charm; Reef attacks for exactly lethal next turn while Smaug is tapped."},
+{"case": "R021C048", "answer": {"attackers": [{"id": 96, "target": "opponent"}, {"id": 122, "target": "opponent"}]}, "reason": "Opponent is at 5 with no creatures; 9 damage is lethal even if one attacker is removed by Overlord surviving, and Uldaros stays home to block."}
+]

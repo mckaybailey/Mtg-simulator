@@ -1,0 +1,2 @@
+[{"case": "R021C024", "answer": {"blocks": [{"blocker": 103, "attacker": 59}]}, "reason": "Hellkite eats the Zealot, their best attacker, and I stay at 5 life with lethal in the air next turn."},
+{"case": "R021C025", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 28, "target": "opponent"}, {"id": 30, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "Opponent is at 1 life with no fliers; four flying attackers are lethal through any single removal spell."}]

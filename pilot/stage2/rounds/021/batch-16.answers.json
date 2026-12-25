@@ -1,0 +1,12 @@
+[
+{"case": "R021C083", "answer": {"attackers": [{"id": 49, "target": 84}]}, "reason": "No flying blockers; Smaug kills The Theorist, their card-advantage engine, before it reaches its ultimate."},
+{"case": "R021C084", "answer": {"cast": [{"card": "Requiting Hex", "target": "#183"}]}, "reason": "Mana is otherwise wasted and the control deck has few other targets; removing the Robot clears the way for Sackville to attack."},
+{"case": "R021C085", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 79, "target": "opponent"}]}, "reason": "Their only creature is tapped, so the attack is free and Pursuit adds counters for the Saga already sacrificed; life 21 is safe."},
+{"case": "R021C086", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Dirge with both modes (tutor Umbral Collar Zealot, return Zealot plus Biotech), then Sackville: each artifact token sacrificed deals 5, lethal this turn while their fliers threaten exactly 8."},
+{"case": "R021C087", "answer": {"blocks": [{"blocker": 9, "attacker": 97}]}, "reason": "The fliers can't be blocked and no block prevents lethal; blocking Voice stops what damage it can."},
+{"case": "R021C088", "answer": {"blocks": [{"blocker": 133, "attacker": 21}]}, "reason": "No block prevents lethal at 1 life; block the best ground attacker."},
+{"case": "R021C089", "answer": {"blocks": [{"blocker": 119, "attacker": 8}, {"blocker": 80, "attacker": 200}]}, "reason": "Trampling Thorin can't be contained and no blocks survive; stop as much non-trample damage as possible."},
+{"case": "R021C090", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "Seven unblocked damage leaves them at 5 for next turn, while Sackville and the small Freebooter stay back so Restless Reef plus one removal spell can't kill me at 4 life."},
+{"case": "R021C091", "answer": {"attackers": []}, "reason": "The opponent decks first with one card in each library, so keep every blocker home and survive one more attack."},
+{"case": "R021C092", "answer": {"attackers": []}, "reason": "Pollinator would only die to untapped blockers; keep it home and attack with the Dragons next turn."}
+]
