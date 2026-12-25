@@ -1,0 +1,12 @@
+[
+{"case": "R014C083", "answer": {"attackers": [{"id": 57, "target": "opponent"}]}, "reason": "Only a 1/2 can block and Curiosity cannot block Smaug anyway, so attack for 4 and a card."},
+{"case": "R014C084", "answer": {"action": "pass"}, "reason": "My creatures are tapped, so Nay only taxes 2 and they have 4 mana; save it for a teamwork counter."},
+{"case": "R014C085", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "They have only 1 mana and cannot pay; my board is empty and Zealot is a real clock."},
+{"case": "R014C086", "answer": {"land": "Watery Grave", "cast": [{"card": "Enduring Curiosity", "timing": "during", "target": null}]}, "reason": "Attack with everything; the Dragon can block only one, and a second Curiosity flashed in after blocks doubles the draws to find an answer."},
+{"case": "R014C087", "answer": {"land": "Swamp", "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}, {"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Attack with everything for lethal on an empty board; the Beavers drain and a Map counter beat a removal spell on Curiosity."},
+{"case": "R014C088", "answer": {"attackers": [{"id": 103, "target": "opponent"}]}, "reason": "No untapped flyer can block, so Beavers connects and enables ninjutsu Kaito with my three mana."},
+{"case": "R014C089", "answer": {"attackers": [{"id": 52, "target": "opponent"}, {"id": 35, "target": "opponent"}, {"id": 36, "target": "opponent"}]}, "reason": "All their creatures are tapped, so 6 damage is free, and Drowner stays back as a blocker with another in hand."},
+{"case": "R014C090", "answer": {"land": null, "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}, {"card": "Dream Beavers", "timing": "after", "target": null}]}, "reason": "Attack with Beavers, ninjutsu Kaito returning it, then recast Beavers for the drain so Kaito's 0 draws a card."},
+{"case": "R014C091", "answer": {"land": null, "cast": []}, "reason": "Attack with Beavers and hold three mana for Tidebinder, Drowner or Wasp on the opponent's turn."},
+{"case": "R014C092", "answer": {"land": null, "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}, {"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "At 1 life I need the life point and two blockers, with one blue mana kept for Spell Snare on their lethal two-drops; no attack."}
+]

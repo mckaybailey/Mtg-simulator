@@ -1,0 +1,11 @@
+[
+{"case": "R014C133", "answer": {"land": null, "cast": [{"card": "Ajani Unrelenting", "timing": "before", "target": null}, {"card": "Superior Spider-Man", "timing": "before", "target": "#117"}]}, "reason": "Flip Ashling (pay U) for RR, cast Ajani and -3 to wipe Biotech/Sackville before their Treasure drain kills me; if Ajani is not payable, Spider-Man copying Deceit (UUBB) bounces and strips Biotech"},
+{"case": "R014C134", "answer": {"land": "Blood Crypt", "cast": [{"card": "Deceit", "timing": "before", "target": "#124"}]}, "reason": "Hard-cast Deceit with UUBB: bounce Smaug, then discard it, keep a 5/5, and attack into an empty board"},
+{"case": "R014C135", "answer": {"attackers": [{"id": 19, "target": "opponent"}, {"id": 18, "target": "opponent"}, {"id": 17, "target": "opponent"}]}, "reason": "Only Biotech Specialist can block and it kills nothing; 4+ damage sets up lethal next turn while Emeritus stays home to block Smaug"},
+{"case": "R014C136", "answer": {"attackers": [{"id": 53, "target": "opponent"}]}, "reason": "Only a 1/1 Freebooter can block and the crackback on the ground is tiny; Triumph is up for Smaug"},
+{"case": "R014C137", "answer": {"attackers": []}, "reason": "A 1/1 into three untapped blockers just dies; keep it to protect The Theorist"},
+{"case": "R014C138", "answer": {"land": null, "cast": [{"card": "Deceit", "timing": "before", "target": "#41"}]}, "reason": "At 3 life Biotech Specialist's sacrifice damage is lethal: bounce it and discard it with UUBB Deceit, adding a 5/5 blocker; hold creatures back"},
+{"case": "R014C139", "answer": {"land": "Watery Grave", "cast": [{"card": "Deceit", "timing": "before", "target": "#80"}]}, "reason": "Bounce the only blocker, then attack with all four Cadets for lethal against 2 life"},
+{"case": "R014C140", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#29"}]}, "reason": "Tap the only blocker, then attack with everything for lethal against 2 life"},
+{"case": "R014C141", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": "#49"}]}, "reason": "Theorist -2 bounces Smaug, costing them their next turn's mana, and starts drawing toward the lands I need"}
+]

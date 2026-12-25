@@ -1,0 +1,12 @@
+[
+{"case": "R014C332", "answer": {"attackers": []}, "reason": "Even with one Pursuit counter Sackville is only 2/2 and dies to the untapped 2/4 Icetill Explorer; keep the engine."},
+{"case": "R014C333", "answer": {"blocks": [{"blocker": 119, "attacker": 22}, {"blocker": 85, "attacker": 54}]}, "reason": "Both attackers trample, so block with everything to absorb as much damage as possible."},
+{"case": "R014C334", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "No untapped flyer or reach blocker; Smaug plus Treasures puts them in range of lethal next turn while the ground creatures stay as blockers."},
+{"case": "R014C335", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Staying home loses to their board; Pursuit grows Smaug and cracking Clue and Treasure makes X three for lifelink, and he beats the lone Treefolk blocker."},
+{"case": "R014C336", "answer": {"attackers": []}, "reason": "Harmonizer, Cultivator and Elves can block; attacking just loses Sackville while the Dragon is one turn away."},
+{"case": "R014C337", "answer": {"blocks": [{"blocker": 80, "attacker": 8}, {"blocker": 106, "attacker": 26}]}, "reason": "This split minimises damage taken: Pollinator absorbs three from the trampling Chocobo and Freebooter chumps Curator."},
+{"case": "R014C338", "answer": {"cast": [{"card": "Torch the Tower", "target": "#79"}]}, "reason": "Use the spare mana to kill Llanowar Elves while they are short on mana, keeping the second Torch for Hydra or Chocobo."},
+{"case": "R014C339", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "They have no untapped flyer or reach; Smaug cannot hold off a trampling, doubled Icetill anyway, so race for four in the air."},
+{"case": "R014C340", "answer": {"blocks": [{"blocker": 56, "attacker": 90}, {"blocker": 30, "attacker": 90}]}, "reason": "Zealot and Freebooter deal exactly four to kill Harmonizer, Freebooter leaves a Treasure, and seven damage from the rest is affordable."},
+{"case": "R014C341", "answer": {"attackers": []}, "reason": "Haliya and several other untapped blockers make attacks bad; keep Biotech and Zealot as engine pieces and blockers."}
+]

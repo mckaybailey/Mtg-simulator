@@ -1,0 +1,6 @@
+[
+{"case": "R014C117", "answer": {"land": "Island", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}, {"card": "Consult the Star Charts", "timing": "during", "target": null}]}, "reason": "Betrayal removes one of two blockers and pumps the Monks; attack with all four for lethal on 3 life, with Consult after blocks as an extra prowess pump."},
+{"case": "R014C118", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Kicked Consult (Gloomlake, Great Hall, one Tablet) digs for a land drop and gas while Fountain, Blood Crypt and the other Tablet hold up Inevitable Defeat."},
+{"case": "R014C119", "answer": {"attackers": [{"id": 55, "target": "opponent"}]}, "reason": "A 2/4 attacks safely into a lone 1/1 with an empty opposing hand, and five lands plus Tablet still cast Revelation."},
+{"case": "R014C120", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only 2 mana and cannot pay 3; it stops the Treasures and Dragon, and I still have the mana for Inevitable Defeat."}
+]

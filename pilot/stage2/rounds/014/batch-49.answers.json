@@ -1,0 +1,11 @@
+[
+{"case": "R014C398", "answer": {"attackers": [{"id": 5, "target": "opponent"}]}, "reason": "Specialist is tapped; the only blocker is Sackville-Bagginses, and trading Gecko for that engine piece is fine, otherwise 2 damage."},
+{"case": "R014C399", "answer": {"land": null, "cast": []}, "reason": "Only Swamp and an Island-type Passage: every card in hand needs red mana, so nothing is castable and there is no land to play."},
+{"case": "R014C400", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 86, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "Claw plus three Ingris pings make it 2, two blockers cannot stop all three attackers, so they fall to 1 or less and die to Obsessive Pursuit's upkeep life loss."},
+{"case": "R014C401", "answer": {"attackers": [{"id": 122, "target": "opponent"}]}, "reason": "Menace Master hits for 2 or trades for both 1/1s; Mentor would only risk a trade with a Freebooter and its trigger is useless with no mana."},
+{"case": "R014C402", "answer": {"attackers": [{"id": 14, "target": "opponent"}, {"id": 47, "target": "opponent"}]}, "reason": "One untapped blocker cannot block menace Master, and Vinelasher 2/2 trades with Zealot if blocked; keep up the pressure at 8 life."},
+{"case": "R014C403", "answer": {"attackers": [{"id": 87, "target": "opponent"}, {"id": 130, "target": "opponent"}]}, "reason": "Ingris makes each attacking Lizard ping for 1, plus 1 from Flamecaller: 4 damage on attack is exactly lethal."},
+{"case": "R014C404", "answer": {"land": null, "cast": [{"card": "Valley Flamecaller", "timing": "before", "target": null}]}, "reason": "Gev pings for 1, then attacking with everything gives 7 in boosted Ingris pings, and two blockers cannot stop the last 2 damage: lethal."},
+{"case": "R014C405", "answer": {"attackers": [{"id": 52, "target": "opponent"}, {"id": 13, "target": "opponent"}, {"id": 232, "target": "opponent"}]}, "reason": "Three Ingris pings plus unblocked damage against a single blocker; Mountain pings, Claw and a Cadet follow after combat."},
+{"case": "R014C406", "answer": {"blocks": [{"blocker": 127, "attacker": 49}, {"blocker": 79, "attacker": 58}]}, "reason": "No block is lethal with a Pollinator sacrifice, and at 5 life Smaug plus Specialist burn kills next turn; blocking both preserves 10 life."}
+]

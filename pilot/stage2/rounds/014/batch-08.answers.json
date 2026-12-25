@@ -1,0 +1,10 @@
+[
+{"case": "R014C053", "answer": {"blocks": []}, "reason": "Smaug flies and none of my creatures currently have flying, so no legal block exists."},
+{"case": "R014C054", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 33, "target": "opponent"}, {"id": 34, "target": "opponent"}]}, "reason": "No opposing fliers or reach; 7 free damage puts them to 1 while I am safe at 17."},
+{"case": "R014C055", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}, {"card": "Burst Lightning", "timing": "during", "target": "opponent"}]}, "reason": "Voice stops responses, then Smaug (4+1) and Clarion (3) attack in the air for lethal, with Burst as extra reach."},
+{"case": "R014C056", "answer": {"attackers": [{"id": 45, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "8 flying damage plus 2 from Smaug's trigger is lethal against 7 life with no possible blockers."},
+{"case": "R014C057", "answer": {"attackers": [{"id": 119, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "Opponent is at 2 with no fliers and Voice stops responses; either Dragon is lethal."},
+{"case": "R014C058", "answer": {"land": null, "cast": [{"card": "Momo, Friendly Flier", "timing": "after", "target": null}, {"card": "Smaug the Magnificent", "timing": "after", "target": null}]}, "reason": "Momo discounts Smaug to use all 4 mana; hold attacks to double-block the 6/6, then a discounted Nova from exile gives lethal next turn."},
+{"case": "R014C059", "answer": {"attackers": [{"id": 38, "target": "opponent"}, {"id": 33, "target": "opponent"}, {"id": 8, "target": "opponent"}, {"id": 48, "target": "opponent"}]}, "reason": "13 flying damage against 9 life with no flying blockers is lethal even through one removal spell."},
+{"case": "R014C060", "answer": {"land": null, "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Nova Hellkite", "timing": "before", "target": "#1"}]}, "reason": "Momo off Verge, then Nova from exile for 4 with the other lands; hasty Nova plus Clarion hit for 7 in the air, lethal against 6."}
+]

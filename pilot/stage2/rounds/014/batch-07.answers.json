@@ -1,0 +1,12 @@
+[
+{"case": "R014C043", "answer": {"attackers": [{"id": 45, "target": "opponent"}]}, "reason": "No untapped flier can block; 4 plus 2 from Treasures puts them to 1 and their own Obsessive Pursuit upkeep trigger finishes them."},
+{"case": "R014C044", "answer": {"blocks": [{"blocker": 20, "attacker": 118}]}, "reason": "Must block at 2 life; chump with Voice and keep Hellkite, since Smaug and Hellkite threaten lethal next turn."},
+{"case": "R014C045", "answer": {"land": null, "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Momo makes Clarion cost two, adding a second 3/3 flier and pumping Momo before an attack in the air."},
+{"case": "R014C046", "answer": {"attackers": [{"id": 34, "target": "opponent"}, {"id": 42, "target": "opponent"}]}, "reason": "Fliers are unblockable here for 7 and set up lethal with Nova next turn; Voice stays home, safe from a double block."},
+{"case": "R014C047", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 105, "target": "opponent"}]}, "reason": "Seven unblocked damage in the air takes them to 2, and their board cannot race my 20 life."},
+{"case": "R014C048", "answer": {"blocks": []}, "reason": "At 15 life I can take 4; chumping with Momo wastes a flier and the discount, and Voice cannot block a flier."},
+{"case": "R014C049", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 124, "target": "opponent"}, {"id": 119, "target": "opponent"}]}, "reason": "Ten flying damage against 6 life with no flying blockers and an empty hand is lethal."},
+{"case": "R014C050", "answer": {"land": null, "cast": [{"card": "Sarkhan, Dragon Ascendant", "timing": "before", "target": null}, {"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Sarkhan's Treasure pays for a hasty Smaug this turn; attack with Smaug for 4 and threaten lethal next turn with Hellkite."},
+{"case": "R014C051", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "Their whole team is tapped, so this deals 7 with the Treasure trigger while Hellkite stays back to block."},
+{"case": "R014C052", "answer": {"attackers": [{"id": 20, "target": "opponent"}, {"id": 30, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "The opponent has no creatures, so everything including mobilize tokens connects for 11, and I am safe at 20 life."}
+]

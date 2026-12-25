@@ -1,0 +1,12 @@
+[
+{"case": "R014C292", "answer": {"attackers": []}, "reason": "Crab and Battlemage can block; my small creatures are worth more as mana and chump-blockers."},
+{"case": "R014C293", "answer": {"land": "Blood Crypt", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}, {"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Develop the Saga and Elves on an empty board and use the remaining mana to crack Clues."},
+{"case": "R014C294", "answer": {"attackers": []}, "reason": "No lethal now; at 6 life I need both blockers, and next turn Saga, Zealot and Treasures with Smaug threaten lethal."},
+{"case": "R014C295", "answer": {"blocks": [{"blocker": 31, "attacker": 116}]}, "reason": "Freebooter chump saves 3 and leaves a Treasure, giving five mana for Lively Dirge with both modes."},
+{"case": "R014C296", "answer": {"attackers": []}, "reason": "One damage is not worth tapping my only blockers against the prowess creatures."},
+{"case": "R014C297", "answer": {"blocks": []}, "reason": "Show-Off flies so I cannot block it, and Biotech plus Zealot is lethal next turn anyway."},
+{"case": "R014C298", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Crack both Clues first for 4 Biotech damage, then attack with Biotech (+2 from Pursuit) and Elves for lethal; Freebooter only afterwards, hold Hex."},
+{"case": "R014C299", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out, so resolve both; sacrifice fodder to grow an attacking Freebooter while their only creature is tapped."},
+{"case": "R014C300", "answer": {"cast": []}, "reason": "Torch cannot kill a 5/5 or 4/5; keep it and the artifacts for my turn."},
+{"case": "R014C301", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: assemble the whole engine, feeding the Lander to Sackville for damage, a card and a Treasure."}
+]

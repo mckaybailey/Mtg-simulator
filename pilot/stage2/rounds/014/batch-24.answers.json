@@ -1,0 +1,12 @@
+[
+{"case": "R014C162", "answer": {"blocks": [{"blocker": 85, "attacker": 167}, {"blocker": 131, "attacker": 180}]}, "reason": "Must chump two to survive at 3; keep the flying Dragon, and Dirge off the top is then lethal with Biotech plus Sackville"},
+{"case": "R014C163", "answer": {"blocks": [{"blocker": 57, "attacker": 168}]}, "reason": "Zealot is shut off by Petrified Hamlet, so chump with it and save 7 life while the Saga makes a Dragon next turn"},
+{"case": "R014C164", "answer": {"cast": []}, "reason": "Torch cannot kill an 8/8 Construct and there is no drain engine out; keep Torches and fodder"},
+{"case": "R014C165", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Adds chump blockers against three 9/9s, can make a Treasure and a card, and sets up a five-mana Dirge next turn; no attack"},
+{"case": "R014C166", "answer": {"land": "Stomping Ground", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Opponent is at 1: Biotech, then crack the Clue or Lander with the remaining mana for 2 damage and the win"},
+{"case": "R014C167", "answer": {"attackers": []}, "reason": "Three untapped 8/8 blockers make attacks pointless; keep Biotech and the Freebooter as engine and chump blockers"},
+{"case": "R014C168", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Seven lands pay for both; Smaug attacks with three Treasures for 7 and Sackville adds 2 into an empty board"},
+{"case": "R014C169", "answer": {"attackers": [{"id": 107, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "Opponent is at 3 with no creatures: attacking with 4 power is lethal"},
+{"case": "R014C170", "answer": {"cast": []}, "reason": "Torch cannot kill a 7/7; hold it as an instant sacrifice outlet to bargain a chump-blocking Pollinator for Biotech damage"},
+{"case": "R014C171", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Freebooter chips in or dies into a Treasure at no loss; keep the engine pieces home for a near-certain combo kill next turn"}
+]

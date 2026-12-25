@@ -1,0 +1,5 @@
+[
+{"case": "R014C093", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "Tap Tidebinder for teamwork so the tax is 4; keeping Tidebinder keeps Smaug blank, and paying would burn all their Treasures."},
+{"case": "R014C094", "answer": {"attackers": [{"id": 33, "target": "opponent"}]}, "reason": "Opponent is at 2 with one untapped blocker: they must chump the Sackville-Bagginses or die, and Tidebinder cannot block Smaug anyway."},
+{"case": "R014C095", "answer": {"land": null, "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}]}, "reason": "Attack with Spyglass Siren, which they have no flyer to block, ninjutsu Kaito for 3 damage, then use his 0 after combat to surveil and draw towards lands."}
+]

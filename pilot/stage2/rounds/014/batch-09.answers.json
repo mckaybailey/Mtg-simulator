@@ -1,0 +1,11 @@
+[
+{"case": "R014C061", "answer": {"attackers": [{"id": 108, "target": "opponent"}]}, "reason": "Lethal if unblocked; first strike and hexproof make the attack safe, and the only untapped blocker just dies."},
+{"case": "R014C062", "answer": {"land": null, "cast": [{"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "I need a carrier; Company digs for a Mauler or other Dwarf and leaves 3 mana to equip Boots or Axe. The second Axe is useless now."},
+{"case": "R014C063", "answer": {"attackers": [{"id": 57, "target": "opponent"}]}, "reason": "Double strike, trample and deathtouch on 6 power is lethal through all three blockers; ward stops a one-mana answer, and Thorin stays home as insurance."},
+{"case": "R014C064", "answer": {"land": null, "cast": [{"card": "Dwalin, Weaponmaster", "timing": "before", "target": null}]}, "reason": "Hone counters make Kíli at least 8 power with double strike and trample, lethal through all four blockers; the free equip can add Blade. Attack with Kíli."},
+{"case": "R014C065", "answer": {"attackers": []}, "reason": "At 4 life facing 4 power plus sacrifice drain, Kíli must stay back as a blocker while I deploy more; 4 damage to a 20-life opponent does not win the race."},
+{"case": "R014C066", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Kíli with double strike, trample and ward beats even a double block by the 1/3s; Mauler would just die to a 1/3 blocker."},
+{"case": "R014C067", "answer": {"blocks": [{"blocker": 60, "attacker": 134}]}, "reason": "Trade the one-drop for the 5/4 Zealot, their biggest threat and sacrifice outlet, and stay at a safer 6 life; the Equipment remains."},
+{"case": "R014C068", "answer": {"attackers": [{"id": 165, "target": "opponent"}]}, "reason": "They have no mana and only small blockers; a gang block costs them two creatures for one token, and at 24 life the swing back is harmless."},
+{"case": "R014C069", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 123, "target": "opponent"}]}, "reason": "The opponent has no creatures, so 3 free damage puts them to 1 with 2 life gained, while Thorin stays untapped as a blocker."}
+]

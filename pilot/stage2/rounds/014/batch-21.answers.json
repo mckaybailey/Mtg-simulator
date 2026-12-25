@@ -1,0 +1,10 @@
+[
+{"case": "R014C142", "answer": {"attackers": [{"id": 17, "target": "opponent"}, {"id": 10, "target": "opponent"}]}, "reason": "Opponent has no untapped blockers, so both attack for 5 free damage."},
+{"case": "R014C143", "answer": {"attackers": [{"id": 18, "target": "opponent"}, {"id": 7, "target": "opponent"}]}, "reason": "All their creatures are tapped and the untapped Crab holds off any counterattack."},
+{"case": "R014C144", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "9 flying damage against 8 life with no flying blocker is lethal, with Secret Identity as backup."},
+{"case": "R014C145", "answer": {"land": null, "cast": [{"card": "Elusive Otter", "timing": "before", "target": null}]}, "reason": "Deploy the only threat and keep blue open for Secret Identity to protect it from removal."},
+{"case": "R014C146", "answer": {"attackers": [{"id": 31, "target": "opponent"}, {"id": 8, "target": "opponent"}, {"id": 19, "target": "opponent"}]}, "reason": "Opponent is tapped out; the lone 1/3 can only block Hearth Elemental and loses little for us."},
+{"case": "R014C147", "answer": {"cast": []}, "reason": "Keep Unsummon for my own turn, where it pumps two Slickshots, rather than rebuy a Biotech Specialist trigger."},
+{"case": "R014C148", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Vibrant Outburst", "timing": "during", "target": "opponent"}]}, "reason": "Two Slickshots with two spells hit for 10 in the air plus 3 from Outburst: lethal against 9 life."},
+{"case": "R014C149", "answer": {"land": "Island", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}, {"card": "Secret Identity", "timing": "before", "target": "#82"}]}, "reason": "Hasty second Slickshot, then Reveal on #82: 7+3 flying plus a 3-power Otter Sackville can't block is 13, lethal against 9; attack with everything."}
+]

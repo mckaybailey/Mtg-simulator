@@ -1,0 +1,12 @@
+[
+{"case": "R014C312", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Dirge with both modes: tutor The Sackville-Bagginses, return it with Biotech Specialist, sacrifice the Lander for 3 damage, a card and a Treasure, leaving two blockers."},
+{"case": "R014C313", "answer": {"blocks": []}, "reason": "Every attacker has menace, so a lone Gene Pollinator cannot legally block; I go to 2 life."},
+{"case": "R014C314", "answer": {"attackers": []}, "reason": "At 3 life facing four attackers, Freebooter is needed as a chump-blocker; 1 damage is irrelevant."},
+{"case": "R014C315", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Untapped Blood Crypt allows both two-drops, completing the drain engine with a free outlet and adding two blockers against menace."},
+{"case": "R014C316", "answer": {"attackers": []}, "reason": "The two Prowlers pump and with Miner threaten 10, so one removal spell would be lethal if Smaug taps; hold both back and attack once Treasures build up."},
+{"case": "R014C317", "answer": {"land": null, "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#31"}, {"card": "The Misty Mountains Cold", "timing": "after", "target": null}]}, "reason": "Torch Gollum first so the odd-cost Saga does not trigger it, attack with Smaug to shoot another X/1 with two Treasures, then cast the Saga from lands."},
+{"case": "R014C318", "answer": {"attackers": []}, "reason": "Keep Sackville home so that with a post-combat Biotech I can double-block a menace Saboteur; I win the longer game with two Dirges."},
+{"case": "R014C319", "answer": {"attackers": []}, "reason": "A 1/1 attack into an untapped Pursuer risks the drain engine for one damage."},
+{"case": "R014C320", "answer": {"attackers": []}, "reason": "At 3 life against a wide board, Biotech must stay back as a blocker and engine piece."},
+{"case": "R014C321", "answer": {"land": "Blood Crypt", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Cast both, sacrifice the Clue and Pollinators to Zealot before combat, and attack with a hasty flying Smaug that Pursuit makes huge with lifelink."}
+]

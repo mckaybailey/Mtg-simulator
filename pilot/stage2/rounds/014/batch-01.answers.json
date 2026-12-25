@@ -1,0 +1,12 @@
+[
+{"case": "R014C001", "answer": {"attackers": [{"id": 180, "target": "opponent"}]}, "reason": "A 9/9 attacks safely into two tiny creatures, and the crack-back is small at 11 life."},
+{"case": "R014C002", "answer": {"attackers": [{"id": 179, "target": "opponent"}, {"id": 189, "target": "opponent"}, {"id": 191, "target": "opponent"}, {"id": 196, "target": "opponent"}, {"id": 198, "target": "opponent"}, {"id": 202, "target": "opponent"}, {"id": 204, "target": "opponent"}]}, "reason": "Seven 14/14s against one blocker and 7 life is lethal."},
+{"case": "R014C003", "answer": {"attackers": [{"id": 167, "target": "opponent"}]}, "reason": "At 3 life they must block with Smaug and lose it or die; Starcage can remove the Treasures after combat."},
+{"case": "R014C004", "answer": {"blocks": [{"blocker": 161, "attacker": 119}]}, "reason": "The 7/7 safely kills Biotech Specialist, their most dangerous damage engine, and I take only 2."},
+{"case": "R014C005", "answer": {"cast": []}, "reason": "There is no tapped creature to hit, so keep Sawblades as real removal for an attacker."},
+{"case": "R014C006", "answer": {"blocks": [{"blocker": 199, "attacker": 106}]}, "reason": "The Construct cannot block fliers; blocking Freebooter saves a life point and removes an attacker at no risk."},
+{"case": "R014C007", "answer": {"land": null, "cast": [{"card": "Cryogen Relic", "timing": "before", "target": null}, {"card": "Perilous Snare", "timing": "before", "target": "#234"}]}, "reason": "Relic first to dig for Erode or Battlefront, then Snare a Dragon and make a Construct; two Dragons would kill me."},
+{"case": "R014C008", "answer": {"attackers": [{"id": 167, "target": "opponent"}, {"id": 174, "target": "opponent"}]}, "reason": "The opponent has no creatures and 22 damage beats 16 life."},
+{"case": "R014C009", "answer": {"land": null, "cast": [{"card": "Braided Net", "timing": "before", "target": null}]}, "reason": "Net makes a 9/9 Construct with haste from The Fire Crystal; their creatures are tapped and they are at 8, so attack for lethal, with 3 mana left for Bay."},
+{"case": "R014C010", "answer": {"attackers": [{"id": 160, "target": "opponent"}, {"id": 169, "target": "opponent"}, {"id": 171, "target": "opponent"}]}, "reason": "Three 11/11s against one chump blocker and 10 life is lethal."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R014C150", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Hearth Elemental", "timing": "before", "target": null}]}, "reason": "Five discounts make Hearth cost just R; a 4/5 blocker is the best use of my only mana at 1 life."},
+{"case": "R014C151", "answer": {"attackers": [{"id": 16, "target": "opponent"}, {"id": 54, "target": "opponent"}]}, "reason": "No blockers; 10 damage puts them to 1 and I am at a safe 15 life with Spell Snare up."},
+{"case": "R014C152", "answer": {"land": "Steam Vents", "cast": [{"card": "Traumatic Critique", "timing": "after", "target": "opponent"}, {"card": "Eddymurk Crab", "timing": "after", "target": null}]}, "reason": "Attack with Crab, then Critique at X=0 makes the second Crab cost UU, leaving one mana for Spell Pierce."},
+{"case": "R014C153", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 13, "target": "opponent"}]}, "reason": "Opponent has no creatures and is tapped out; 9 free damage and I am healthy at 14 life."},
+{"case": "R014C154", "answer": {"land": "Steam Vents", "cast": []}, "reason": "Attack with Crab; hold kicked Burst Lightning for Smaug and Spell Snare for a two-drop rather than burn Freebooters."},
+{"case": "R014C155", "answer": {"cast": []}, "reason": "No worthwhile target; keep Burst Lightning for a creature and Get Out as counter or protection."},
+{"case": "R014C156", "answer": {"action": "counter", "with": "Spell Pierce"}, "reason": "Opponent is tapped out so Pierce is a hard counter on a key two-creature reanimation spell."},
+{"case": "R014C157", "answer": {"attackers": [{"id": 106, "target": "opponent"}]}, "reason": "Even a double block deals only 3 to a 4/5, they are tapped out, and the crackback is small at 19 life."},
+{"case": "R014C158", "answer": {"attackers": [{"id": 29, "target": "opponent"}, {"id": 30, "target": "opponent"}]}, "reason": "They are at 2 with one untapped blocker and no mana, so one unblocked Hearth is lethal."},
+{"case": "R014C159", "answer": {"action": "counter", "with": "Get Out"}, "reason": "Zealot is a free sac outlet that with two known Biotech Specialists deals lethal; I win next turn with two Sunderflocks."}
+]

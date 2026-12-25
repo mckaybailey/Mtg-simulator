@@ -1,0 +1,12 @@
+[
+{"case": "R014C202", "answer": {"blocks": [{"blocker": 49, "attacker": 106}]}, "reason": "Only Smaug can block a flyer; going to 1 life would die to Pursuit's upkeep, and Biotech plus Sackville stay back with a Treasure for the lethal 3."},
+{"case": "R014C203", "answer": {"attackers": [{"id": 42, "target": "opponent"}, {"id": 44, "target": "opponent"}, {"id": 2, "target": "opponent"}, {"id": 3, "target": "opponent"}, {"id": 4, "target": "opponent"}]}, "reason": "No untapped blockers: 5 power plus 2 or more Pursuit counters, and the Pollinator kept home plus Starting Town cracks the Lander for 4 more, which is lethal."},
+{"case": "R014C204", "answer": {"blocks": []}, "reason": "Both attackers fly and Biotech Specialist has no reach, so no legal block exists."},
+{"case": "R014C205", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Sackville off Marsh and Elves, sacrificing the tapped Elves for a card and Treasure; Treasure plus Starting Town casts Biotech and drains 5, leaving a Lander worth 7 next turn. No attack into Thorin."},
+{"case": "R014C206", "answer": {"blocks": [{"blocker": 87, "attacker": 7}, {"blocker": 131, "attacker": 46}]}, "reason": "Double-striking trampling Kili threatens 10; one blocker on each attacker minimises damage and Zealot kills Dain's Company."},
+{"case": "R014C207", "answer": {"land": "Stomping Ground", "cast": []}, "reason": "At 1 life the land must enter tapped, and the lone Blood Crypt mana cannot cast anything in hand."},
+{"case": "R014C208", "answer": {"attackers": []}, "reason": "Freebooter would attack into Mauler and Thorin for no gain; it is needed as a chump-blocker and sacrifice fodder."},
+{"case": "R014C209", "answer": {"blocks": [{"blocker": 43, "attacker": 133}]}, "reason": "Mauler is the lethal attacker and Dwalin's 2 is survivable, so blocking Mauler is the only slim hope."},
+{"case": "R014C210", "answer": {"blocks": [{"blocker": 84, "attacker": 40}, {"blocker": 124, "attacker": 40}]}, "reason": "The double block deals exactly 6 to kill Thorin and absorbs 5 trample damage, leaving me at 4 with another Sackville in hand."},
+{"case": "R014C211", "answer": {"attackers": [{"id": 59, "target": "opponent"}]}, "reason": "Two sacrifices make Zealot a permanent 5/4 via Pursuit, with only a 2/1 Mauler able to block; Biotech and Pollinator stay home to block."}
+]

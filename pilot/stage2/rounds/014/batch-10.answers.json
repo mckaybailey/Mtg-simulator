@@ -1,0 +1,12 @@
+[
+{"case": "R014C070", "answer": {"blocks": [{"blocker": 44, "attacker": 132}]}, "reason": "Trade Spider-Man for the 5/4 Zealot, their only real threat, and save 5 life."},
+{"case": "R014C071", "answer": {"land": "Swamp", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}, {"card": "Doomsday Excruciator", "timing": "before", "target": null}]}, "reason": "Eight mana casts both: Betrayal clears the graveyard and a creature, Excruciator starts the clock and blocks Smaug."},
+{"case": "R014C072", "answer": {"attackers": []}, "reason": "Four untapped potential blockers can gang-block Spider-Man; keep him home and cast Excruciator after combat."},
+{"case": "R014C073", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Deceit", "timing": "before", "target": "opponent"}]}, "reason": "Evoke Deceit with BB to strip their last card, then animate Reef and attack with Spider-Man for 8; at 1 life their own Obsessive Pursuit kills them in upkeep."},
+{"case": "R014C074", "answer": {"land": "Restless Reef", "cast": [{"card": "Doomsday Excruciator", "timing": "before", "target": null}]}, "reason": "Six black sources cast Excruciator; the opponent is left with six cards against Reef mill and a 6/6 flier, so the win comes before I deck."},
+{"case": "R014C075", "answer": {"attackers": [{"id": 10, "target": "opponent"}, {"id": 43, "target": "opponent"}, {"id": 20, "target": "opponent"}]}, "reason": "Both their creatures are tapped and 4+4+2 is exactly lethal on 10 life."},
+{"case": "R014C076", "answer": {"attackers": []}, "reason": "Keep Reef untapped as the fourth mana for Spider-Man copying Deceit after combat, and avoid a double block."},
+{"case": "R014C077", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "Their three small blockers cannot kill a 4/4 even together; it deals 4 or eats a mana creature while Uldaros stays home to block."},
+{"case": "R014C078", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 121, "target": "opponent"}]}, "reason": "The opponent has no creatures and no hand, so attack with everything for 7 and mill 4."},
+{"case": "R014C079", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Deadly Cover-Up", "timing": "before", "target": null}]}, "reason": "At 4 life Biotech Specialist plus artifact sacrifices kills me, so remove it now; Theorist can follow next turn."}
+]

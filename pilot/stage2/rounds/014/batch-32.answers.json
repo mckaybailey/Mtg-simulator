@@ -1,0 +1,12 @@
+[
+{"case": "R014C242", "answer": {"blocks": [{"blocker": 105, "attacker": 37}, {"blocker": 76, "attacker": 37}]}, "reason": "Double block kills Cryomancer; Freebooter replaces itself with a Treasure, so it costs at most the Elves."},
+{"case": "R014C243", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Three sacrifices this turn make Freebooter a 4/4 lifelinker via Pursuit, and the opponent is tapped out with only a 1/1 to block."},
+{"case": "R014C244", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Use all five mana to rebuild a board against Jace and Overlord; Sackville eats the Clue for a card, a Treasure and 1 drain."},
+{"case": "R014C245", "answer": {"attackers": [{"id": 31, "target": "opponent"}, {"id": 2, "target": "opponent"}, {"id": 12, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana; 4 free damage takes them to 3."},
+{"case": "R014C246", "answer": {"attackers": [{"id": 5, "target": "opponent"}]}, "reason": "Pursuit makes Pollinator 3/4, forcing Cryomancer to block at 1 life; Biotech plus a Treasure can still finish after combat."},
+{"case": "R014C247", "answer": {"blocks": []}, "reason": "At 15 life take 4 rather than lose engine pieces to deathtouch; the full board with two Pursuits sets up a big swing next turn."},
+{"case": "R014C248", "answer": {"land": "Thornspire Verge", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Saga gives a steady Treasure stream against an empty hand, with mana left to crack a Clue; bargained Torch alone does not kill the 4/4, so hold it."},
+{"case": "R014C249", "answer": {"attackers": []}, "reason": "Untapped 4/4 Spider-Man would eat an attacker; keep Zealot and Pollinator for the Biotech plus Sackville combo next turn."},
+{"case": "R014C250", "answer": {"attackers": [{"id": 119, "target": "opponent"}, {"id": 84, "target": "opponent"}]}, "reason": "Opponent is at 2 with no blockers and no hand; the attack is lethal, with sacrifice drains as backup."},
+{"case": "R014C251", "answer": {"land": null, "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Deploy the only threat onto an empty board and hold both removal spells and the Treasure for their next creature."}
+]

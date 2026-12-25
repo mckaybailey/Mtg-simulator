@@ -1,0 +1,10 @@
+[
+{"case": "R014C365", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 196, "target": "opponent"}]}, "reason": "The two 3/2s force chumps or trades while their engine is tapped; Miner recurs off landfall, and the Vinelashers stay home as reach."},
+{"case": "R014C366", "answer": {"attackers": [{"id": 26, "target": "opponent"}]}, "reason": "Miner cannot block and is easily recurred, so it attacks freely; Vinelasher's pings are the path to the last 4 points, so keep it safe."},
+{"case": "R014C367", "answer": {"attackers": [{"id": 26, "target": "opponent"}, {"id": 16, "target": "opponent"}, {"id": 46, "target": "opponent"}]}, "reason": "Opponent has no creatures and no hand, so attack with everything for maximum damage."},
+{"case": "R014C368", "answer": {"land": null, "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Adds a hasty fourth attacker against two untapped blockers with the opponent at 1 life; attack with everything for lethal."},
+{"case": "R014C369", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 103, "target": "opponent"}, {"id": 90, "target": "opponent"}, {"id": 156, "target": "opponent"}, {"id": 119, "target": "opponent"}, {"id": 120, "target": "opponent"}]}, "reason": "Nine power against one untapped blocker, a tapped-out opponent and 5 life is lethal."},
+{"case": "R014C370", "answer": {"blocks": [{"blocker": 132, "attacker": 12}]}, "reason": "Trade Saboteur for the Sackville-Bagginses drain engine and save life; another Saboteur is in hand."},
+{"case": "R014C371", "answer": {"attackers": [{"id": 47, "target": "opponent"}]}, "reason": "Menace makes Pursuer unblockable against a single creature, so it is free damage."},
+{"case": "R014C372", "answer": {"attackers": [{"id": 100, "target": "opponent"}]}, "reason": "Miner cannot block and only dies to a double block, after which it can be recurred; Vinelashers stay home for landfall reach."}
+]

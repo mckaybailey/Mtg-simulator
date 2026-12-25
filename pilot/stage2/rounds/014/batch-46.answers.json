@@ -1,0 +1,12 @@
+[
+{"case": "R014C373", "answer": {"attackers": [{"id": 5, "target": "opponent"}, {"id": 57, "target": "opponent"}, {"id": 25, "target": "opponent"}]}, "reason": "Opponent at 5 with one blocker: any single block still lets at least 5 damage through"},
+{"case": "R014C374", "answer": {"attackers": [{"id": 133, "target": "opponent"}, {"id": 127, "target": "opponent"}]}, "reason": "Deathtouch and a land that returns when it dies attack safely; Hydra stays home to grow with next turn's fetch"},
+{"case": "R014C375", "answer": {"attackers": [{"id": 135, "target": "opponent"}, {"id": 100, "target": "opponent"}]}, "reason": "Opponent is tapped out with only a 1/3 blocker, so both attack safely"},
+{"case": "R014C376", "answer": {"blocks": [{"blocker": 177, "attacker": 124}, {"blocker": 183, "attacker": 124}, {"blocker": 201, "attacker": 124}]}, "reason": "Three Treefolk kill Smaug even through one removal spell, keeping Hydra out of risk"},
+{"case": "R014C377", "answer": {"attackers": [{"id": 100, "target": "opponent"}, {"id": 96, "target": "opponent"}]}, "reason": "Only 1/1 and 1/2 blockers; pressure from 7 life, then Nursery, second Explorer and Passage after combat"},
+{"case": "R014C378", "answer": {"attackers": [{"id": 21, "target": "opponent"}, {"id": 15, "target": "opponent"}]}, "reason": "95-power trampling Explorer is lethal through any blocks"},
+{"case": "R014C379", "answer": {"attackers": [{"id": 21, "target": "opponent"}]}, "reason": "17-power trampler is lethal through both Zealots; the rest can stay home"},
+{"case": "R014C380", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 89, "target": "opponent"}]}, "reason": "Chocobo forces a chump and Harmonizer adds pressure over tiny blockers, while the Explorer engine stays safe"},
+{"case": "R014C381", "answer": {"attackers": [{"id": 60, "target": "opponent"}, {"id": 40, "target": "opponent"}, {"id": 23, "target": "opponent"}]}, "reason": "Opponent has no untapped creatures or mana: 6 free damage"},
+{"case": "R014C382", "answer": {"attackers": [{"id": 134, "target": "opponent"}]}, "reason": "Deathtouch attacker trades with a blocker or connects and returns a fetch for Nursery; the others stay back to block at 7 life"}
+]

@@ -1,0 +1,2 @@
+[{"case": "R014C160", "answer": {"land": null, "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}]}, "reason": "Dig for a land drop or burn to finish while ahead (a land found leaves mana for Pierce); then attack with Sunderflock and Crab."},
+{"case": "R014C161", "answer": {"action": "counter", "with": "Spell Pierce"}, "reason": "They have only one untapped land and cannot pay 2; this stops a big spree Dirge that would reanimate two creatures."}]

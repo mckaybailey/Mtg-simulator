@@ -1,0 +1,12 @@
+[
+{"case": "R014C096", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "No land in hand: Cryomancer (blue from Watery Grave and Cavern) digs two cards deep and can bin Uldaros for Spider-Man to copy next turn."},
+{"case": "R014C097", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "The untapped sixth land allows Emeritus plus one blue for its prepared Ancestral Recall, and the 5/5 protects Jace."},
+{"case": "R014C098", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 122, "target": "opponent"}]}, "reason": "The opponent has only a 1/1 and Uldaros stays untapped as a blocker, so press for up to 6 damage."},
+{"case": "R014C099", "answer": {"cast": []}, "reason": "Hex cannot hit Smaug and Gene Pollinator is a poor target; save it for Zealot or Sackville-Bagginses."},
+{"case": "R014C100", "answer": {"land": "Watery Grave", "cast": [{"card": "Deceit", "timing": "before", "target": "#132"}]}, "reason": "Hardcast Deceit strips the known Smaug, bounces Zealot to clear a blocker, and leaves a fresh 5/5 to defend while the others attack."},
+{"case": "R014C101", "answer": {"attackers": [{"id": 95, "target": "opponent"}]}, "reason": "Overlord's trigger returns Deceit to evoke with UU and bounce Smaug; Emeritus must stay home as the flying blocker at 6 life."},
+{"case": "R014C102", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Reef attacks and mills for value; Deceit stays back because a Freebooter pumped by Obsessive Pursuit could kill me at 6 life with no blocker."},
+{"case": "R014C103", "answer": {"land": "Restless Reef", "cast": [{"card": "Uldaros Theorix", "timing": "before", "target": null}]}, "reason": "At 1 life Sackville-Bagginses must die: Uldaros copies Requiting Hex on it plus Strategic Betrayal for Zealot, then keep the old Uldaros and attack an empty board."},
+{"case": "R014C104", "answer": {"attackers": [{"id": 96, "target": "opponent"}]}, "reason": "Overlord outclasses the 1/3 blockers and its trigger returns Uldaros to cast after combat with six lands; the 1/1 stays home."},
+{"case": "R014C105", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Deceit", "timing": "before", "target": "#42"}]}, "reason": "The untapped sixth land hardcasts Deceit for both triggers: bounce Biotech Specialist, take the best card, and a 5/5 guards Jace."}
+]

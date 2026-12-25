@@ -1,0 +1,12 @@
+[
+{"case": "R014C032", "answer": {"attackers": [{"id": 39, "target": "opponent"}, {"id": 25, "target": "opponent"}]}, "reason": "No opposing fliers; 7 in the air puts them to 3 while the second Riddler stays home to block."},
+{"case": "R014C033", "answer": {"attackers": [{"id": 99, "target": "opponent"}]}, "reason": "Unblockable 5 damage in the air halves their life and sets up lethal next turn; 13 life is safe enough."},
+{"case": "R014C034", "answer": {"attackers": [{"id": 40, "target": "opponent"}, {"id": 151, "target": "opponent"}, {"id": 4, "target": "opponent"}, {"id": 29, "target": "opponent"}]}, "reason": "12 flying damage against 10 life with no flying blockers is lethal."},
+{"case": "R014C035", "answer": {"land": "Plains", "cast": [{"card": "Springleaf Drum", "timing": "before", "target": null}, {"card": "Sage of the Skies", "timing": "before", "target": null}, {"card": "Quantum Riddler", "timing": "before", "target": null}]}, "reason": "Drum enables a Momo-discounted Sage copy for two lifelinkers, then warped Riddler draws two with one card in hand; Momo is pumped for the attack."},
+{"case": "R014C036", "answer": {"blocks": [{"blocker": 99, "attacker": 49}]}, "reason": "Riddler 4/6 kills the 5/4 Smaug and survives; the opponent has no mana for a trick."},
+{"case": "R014C037", "answer": {"blocks": [{"blocker": 47, "attacker": 87}, {"blocker": 162, "attacker": 87}, {"blocker": 2, "attacker": 87}]}, "reason": "Exactly 6 damage kills the Bagginses, a main drain source, and lifelink gains 4; Mockingbird stays out of danger."},
+{"case": "R014C038", "answer": {"attackers": [{"id": 106, "target": "opponent"}]}, "reason": "They have no fliers and no untapped mana; 5 free damage while Hydra holds the ground."},
+{"case": "R014C039", "answer": {"blocks": [{"blocker": 108, "attacker": 58}]}, "reason": "Trade Shepherd for the Zealot sacrifice outlet and take only 2, staying at 5 out of drain range."},
+{"case": "R014C040", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Sage of the Skies", "timing": "before", "target": null}]}, "reason": "At 1 life the best available defence is an untapped 2/3 lifelink blocker; warp creatures leave before their attack."},
+{"case": "R014C041", "answer": {"blocks": []}, "reason": "Killing Freebooter gives a Treasure that could reach four for the 6/6 Dragon next turn, and blocking Smaug just loses Scholar; 5 damage is affordable."}
+]

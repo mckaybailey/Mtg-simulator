@@ -1,0 +1,12 @@
+[
+{"case": "R014C192", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Second Sackville (paid with the Marshes) sacrifices Freebooter for a card and two Treasures, which with Blood Crypt and Starting Town pay for Smaug while the opponent is tapped out, draining 2."},
+{"case": "R014C193", "answer": {"blocks": []}, "reason": "All attackers fly, so Biotech Specialist cannot block them."},
+{"case": "R014C194", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug's trigger deals 2 to kill Starfield Shepherd, and cracking Clues and Treasures makes him huge with lifelink through Pursuit; the Pollinators add little."},
+{"case": "R014C195", "answer": {"attackers": [{"id": 11, "target": "opponent"}]}, "reason": "My ground creatures cannot block their lethal fliers; Sackville with a Clue cracked for the Pursuit counter is a 3/3 that trades with Scholar or connects."},
+{"case": "R014C196", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "No flying blockers; sacrificing two Clues and the Treasure gives Smaug three counters and lifelink, while Pollinator stays home to block."},
+{"case": "R014C197", "answer": {"blocks": []}, "reason": "Both attackers fly, so Gene Pollinator cannot block."},
+{"case": "R014C198", "answer": {"land": "Blood Crypt", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "No lethal this turn, so play Crypt tapped to stay at 5 and use three lands plus Pollinator for Dirge's return mode on Smaug, a flying blocker that stops lethal; hold him back."},
+{"case": "R014C199", "answer": {"blocks": [{"blocker": 59, "attacker": 96}]}, "reason": "The damaged Zealot trades with Voice of Victory, a real card, while the Warriors are sacrificed at end step anyway."},
+{"case": "R014C200", "answer": {"blocks": []}, "reason": "Both attackers fly, so Biotech Specialist cannot block."},
+{"case": "R014C201", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 106, "target": "opponent"}, {"id": 84, "target": "opponent"}]}, "reason": "The opponent has no untapped blockers or mana, so 4 damage is free, and my ground creatures cannot stop their fliers anyway."}
+]

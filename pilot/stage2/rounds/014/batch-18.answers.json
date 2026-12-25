@@ -1,0 +1,12 @@
+[
+{"case": "R014C121", "answer": {"attackers": [{"id": 13, "target": "opponent"}, {"id": 1, "target": "opponent"}, {"id": 18, "target": "opponent"}]}, "reason": "Opponent's only card is a Mountain, so no tricks; two small blockers face 9 power while Emeritus stays home."},
+{"case": "R014C122", "answer": {"attackers": []}, "reason": "Keep Vraska and Scientist home to protect Dellian Fel at 2 loyalty, whose cards win the long game."},
+{"case": "R014C123", "answer": {"land": null, "cast": [{"card": "Doctor Doom", "timing": "after", "target": null}]}, "reason": "Attack while Smaug is tapped, then add 9 power and a card each turn to win the race."},
+{"case": "R014C124", "answer": {"attackers": []}, "reason": "Three untapped blockers make 2/2 attacks pointless; Vraska and Emeritus attack next turn."},
+{"case": "R014C125", "answer": {"land": null, "cast": [{"card": "Doctor Doom", "timing": "before", "target": null}]}, "reason": "Opponent is empty-handed; Doom gives 9 power, is indestructible and draws, with Vraska plus Pulse next turn. Attack with Shaper as there are no untapped blockers."},
+{"case": "R014C126", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Deadly Cover-Up", "timing": "after", "target": null}]}, "reason": "Attack with Vraska and Dreadknight first, then sweep four creatures from an empty-handed opponent; Dellian survives, Dreadknight can return and a second Vraska follows with six lands."},
+{"case": "R014C127", "answer": {"land": "Forest", "cast": [{"card": "Professor Dellian Fel", "timing": "before", "target": null}]}, "reason": "Dellian -3 kills Biotech Specialist, their only blocker, then attack with everything for 9; keep Pulse."},
+{"case": "R014C128", "answer": {"cast": [{"card": "Shoot the Sheriff", "target": "#43"}]}, "reason": "Use the spare mana now to kill the healthy Biotech Specialist, a key damage engine, since black mana is tight next turn."},
+{"case": "R014C129", "answer": {"attackers": [{"id": 92, "target": "opponent"}, {"id": 135, "target": "opponent"}, {"id": 89, "target": "opponent"}]}, "reason": "Opponent has no hand and one 1/1 blocker; at 19 life the counterattack is harmless, so press for damage."},
+{"case": "R014C130", "answer": {"land": "Swamp", "cast": [{"card": "Vraska, the Cutting Glare", "timing": "before", "target": "#18"}, {"card": "Emeritus of Abundance", "timing": "after", "target": null}]}, "reason": "Sixth land turns on Vraska's trigger to destroy the newer Saga, which stops a Dragon next turn, and Emeritus uses the rest of the mana."}
+]

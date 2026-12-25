@@ -1,0 +1,7 @@
+[
+{"case": "R014C393", "answer": {"land": null, "cast": [{"card": "Moseo, Vein's New Dean", "timing": "before", "target": null}]}, "reason": "Moseo and the Pest each trigger Sanctifier and Haliya for 4 Cleric drains, then the Cleric attacks in the air for the last 2: exactly lethal."},
+{"case": "R014C394", "answer": {"blocks": []}, "reason": "Only Moseo can block a flier and would die without killing Smaug; at 22 life, taking 4 is fine."},
+{"case": "R014C395", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Moseo, Vein's New Dean", "timing": "before", "target": null}]}, "reason": "Passage as an untapped Swamp; Case first, then Moseo and the Pest gain 6 life, solving Case and giving both Confidants a surveil that can draw almost anything."},
+{"case": "R014C396", "answer": {"blocks": [{"blocker": 101, "attacker": 43}]}, "reason": "Sanctifier blocks the 1/3 and survives; at 23 life the Zealot's 3 damage is fine and Liliana is worth keeping."},
+{"case": "R014C397", "answer": {"attackers": [{"id": 51, "target": "opponent"}]}, "reason": "The opponent has no fliers and the Cleric cannot block anyway, so attack for a free 2, then cast Haliya after combat."}
+]
