@@ -1,0 +1,4 @@
+[
+{"case": "R020C040", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Copy Uldaros Theorix (cast, so its trigger works): free Emeritus of Ideation plus Duress on Stir Up Trouble, with mana left for the prepared draw-three; attack with Cryomancer into the empty board."},
+{"case": "R020C041", "answer": {"land": null, "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "Attack with both Spider-Man and Deceit: one Dragon can block only one and the opponent is at 2 life with no hand; Emeritus is a flying blocker in case it somehow fails, and Cover-Up would only kill my attackers."}
+]

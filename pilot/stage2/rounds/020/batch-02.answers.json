@@ -1,0 +1,12 @@
+[
+{"case": "R020C009", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "If Specialist resolves, two Clues, Lander and Treasure plus Sackville drains deal exactly 12; the tax counters it or takes enough mana to keep me alive."},
+{"case": "R020C010", "answer": {"land": null, "cast": []}, "reason": "A lone Gene Pollinator is not worth Starcage; hold Countersculpt and keep Starcage for a wider board such as after Lively Dirge."},
+{"case": "R020C011", "answer": {"cast": [{"card": "Captain Marvel, Earth's Protector", "target": null}]}, "reason": "Flash in Marvel at end step, then untap with all mana and attack for 5 lifelink; almost nothing in their deck kills her."},
+{"case": "R020C012", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Sweep three creatures and keep three mana for Jace's Machinations or Consult at their end step."},
+{"case": "R020C013", "answer": {"blocks": [{"blocker": 185, "attacker": 133}, {"blocker": 189, "attacker": 133}]}, "reason": "Smaug flies; double-blocking kills the Zealot and saves 3 life, and the Illusions would die to my Day of Judgment anyway."},
+{"case": "R020C014", "answer": {"land": "Petrified Hamlet", "cast": []}, "reason": "Use the Theorist in play and hold Countersculpt plus Machinations for their turn to activate him again; a second Theorist is redundant now."},
+{"case": "R020C015", "answer": {"land": null, "cast": []}, "reason": "Their hand and board are empty: hold Countersculpt for the topdeck, otherwise cast a kicked Consult at their end step."},
+{"case": "R020C016", "answer": {"action": "pass"}, "reason": "They lack mana to use the Lander, so my second Starcage next turn exiles Zealot, Specialist and Lander together and I keep both counters."},
+{"case": "R020C017", "answer": {"land": "Deserted Beach", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#53"}]}, "reason": "Exile Obsessive Pursuit to stop their card flow, hold both No More Lies, and keep Starcage since it would exile my Illusions."},
+{"case": "R020C018", "answer": {"land": "Island", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Theorist -2 bounces Smaug, which is otherwise lethal; hold Machinations to bounce him again and draw on their turn."}
+]

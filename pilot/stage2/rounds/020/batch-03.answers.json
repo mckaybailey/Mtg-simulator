@@ -1,0 +1,12 @@
+[
+{"case": "R020C019", "answer": {"cast": [{"card": "Captain Marvel, Earth's Protector", "target": null}]}, "reason": "Flash in the lifelinker at end step, untap with Countersculpt mana to protect it and attack into an empty-handed opponent."},
+{"case": "R020C020", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#107"}]}, "reason": "At 1 life, exile the only attacker for one mana and keep a two-mana Countersculpt (Jace token beheld) for Lively Dirge or Sackville-Bagginses."},
+{"case": "R020C021", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "A full Lively Dirge returns Smaug or two creatures; it is their only card, and paying 3 would take everything they have."},
+{"case": "R020C022", "answer": {"land": "Petrified Hamlet", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#32"}]}, "reason": "Remove the only blocker, attack with Captain Marvel and the Illusion, and keep four coloured mana for both No More Lies."},
+{"case": "R020C023", "answer": {"blocks": []}, "reason": "One block cannot save the token without Machinations, and with it Jace survives anyway; trading with Freebooter only gives them a Treasure."},
+{"case": "R020C024", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are empty-handed and Sackville-Bagginses gives a card and a Treasure; countering stops it or costs 3 of their 4 mana, and I hold removal for the rest."},
+{"case": "R020C025", "answer": {"attackers": [{"id": 161, "target": "opponent"}, {"id": 162, "target": "opponent"}, {"id": 35, "target": "opponent"}]}, "reason": "Empty board and hand opposite: 9 damage plus 5 life, with Countersculpt up for their topdeck."},
+{"case": "R020C026", "answer": {"action": "pass"}, "reason": "A 1/2 mana creature is not worth a counter; use the three mana on Jace's Machinations at end step and save counters for real threats."},
+{"case": "R020C027", "answer": {"attackers": [{"id": 34, "target": "opponent"}, {"id": 171, "target": "opponent"}, {"id": 180, "target": "opponent"}]}, "reason": "5 damage against 4 life with no blockers and no untapped mana is lethal."},
+{"case": "R020C028", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Sackville-Bagginses with Clues and Obsessive Pursuit is an engine and a clock; counter it or tax 3 mana, as No More Lies only gets weaker."}
+]

@@ -1,0 +1,11 @@
+[
+{"case": "R020C068", "answer": {"attackers": [{"id": 1, "target": "opponent"}, {"id": 39, "target": "opponent"}]}, "reason": "6 damage against 5 life forces Smaug to block, and he dies to either attacker; Vraska follows after combat."},
+{"case": "R020C069", "answer": {"attackers": [{"id": 89, "target": "opponent"}, {"id": 114, "target": "opponent"}]}, "reason": "The opponent's board is empty, so 7 free damage halves their life; Emeritus has vigilance and stays as a blocker."},
+{"case": "R020C070", "answer": {"blocks": []}, "reason": "Smaug has flying, so none of my ground creatures can legally block him; I take 4."},
+{"case": "R020C071", "answer": {"land": "Swamp", "cast": [{"card": "Simulacrum Shaper", "timing": "after", "target": null}]}, "reason": "Vraska, Beast and Scientist attack for 10 into an empty board at 9 life; if they survive, add Shaper and hold Hex mana and Cover-Up."},
+{"case": "R020C072", "answer": {"land": "Swamp", "cast": [{"card": "Maelstrom Pulse", "timing": "before", "target": "#131"}, {"card": "Simulacrum Shaper", "timing": "after", "target": null}]}, "reason": "The opponent is tapped out at 1 life; Pulse removes the only blocker, then attack with everything for lethal."},
+{"case": "R020C073", "answer": {"attackers": [{"id": 132, "target": "opponent"}]}, "reason": "Their hand is known and the blockers deal at most 1 damage in total, so Shaper attacks safely for 2 or kills the 0/2 if it blocks."},
+{"case": "R020C074", "answer": {"attackers": [{"id": 41, "target": "opponent"}, {"id": 58, "target": "opponent"}, {"id": 36, "target": "opponent"}, {"id": 16, "target": "opponent"}, {"id": 1, "target": "opponent"}]}, "reason": "No blockers, no hand and 5 life: attacking with everything is lethal."},
+{"case": "R020C075", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Emeritus of Abundance", "timing": "before", "target": null}]}, "reason": "Attack with everything for lethal through one blocker; Emeritus first adds a body and a Regrowth for Pulse, and Duress has no target in an empty hand."},
+{"case": "R020C076", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 91, "target": "opponent"}, {"id": 115, "target": "opponent"}]}, "reason": "Smaug is tapped and only a 1/1 can block; the vigilant Emeriti still defend and I must race the fliers."}
+]

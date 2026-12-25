@@ -1,0 +1,7 @@
+[
+{"case": "R020C077", "answer": {"blocks": []}, "reason": "Smaug flies and neither of my creatures can block a flyer; 4 damage is affordable at 15 life."},
+{"case": "R020C078", "answer": {"attackers": [{"id": 44, "target": "opponent"}]}, "reason": "Overlord's attack trigger mills four and returns a card, and only 1/1 chump blockers face it; Ashling stays home to protect the Theorist."},
+{"case": "R020C079", "answer": {"land": null, "cast": [{"card": "Ajani Unrelenting", "timing": "before", "target": null}]}, "reason": "Ajani +1 gives a hasty Cadet and +1/+0: Spider-Man (Smaug) hits for 5 in the air plus a Treasure trigger, and one blocker cannot stop lethal on 7 life; attack with everything."},
+{"case": "R020C080", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Deceit", "timing": "after", "target": "opponent"}]}, "reason": "Opponent is at 1 life with no creatures and no hand, so attacking with everything wins; hold Triumph in case a blocker appears and add Deceit only if the game goes on."},
+{"case": "R020C081", "answer": {"blocks": [{"blocker": 109, "attacker": 41}]}, "reason": "At 2 life I must stop as much damage as possible; Deceit blocks and kills one Specialist."}
+]

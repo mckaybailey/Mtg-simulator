@@ -1,0 +1,12 @@
+[
+{"case": "R020C164", "answer": {"blocks": [{"blocker": 2, "attacker": 100}, {"blocker": 3, "attacker": 101}]}, "reason": "8 damage is lethal at 7; chump both Curators with Pollinators, keep Biotech, and stock the graveyard for Dirge."},
+{"case": "R020C165", "answer": {"blocks": []}, "reason": "Zealot would die without killing anything; at 13 life take 6 and keep the free outlet for a Dirge combo turn."},
+{"case": "R020C166", "answer": {"attackers": [{"id": 44, "target": "opponent"}, {"id": 41, "target": "opponent"}]}, "reason": "Only a 2/2 can block and it cannot kill a Biotech; we lose to the swing back anyway, so add damage before the Pursuit/Clue/Treasure burn."},
+{"case": "R020C167", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 5, "target": "opponent"}]}, "reason": "Opponent has no untapped blockers and we are at a healthy 14, so take 3 free damage."},
+{"case": "R020C168", "answer": {"blocks": [{"blocker": 2, "attacker": 113}, {"blocker": 44, "attacker": 84}]}, "reason": "Amalia must be chumped with Pollinator; Biotech kills Confidant and survives, leaving us at 8."},
+{"case": "R020C169", "answer": {"blocks": [{"blocker": 193, "attacker": 85}]}, "reason": "Dragon eats the lifelinker safely; Pollinator is worth more as a later chump than saving 1 now."},
+{"case": "R020C170", "answer": {"attackers": [{"id": 11, "target": "opponent"}]}, "reason": "Only Aunt May can block the 6/6 and Clues can pump it with Pursuit; Pollinators stay home as we face 7 power at 7 life."},
+{"case": "R020C171", "answer": {"blocks": [{"blocker": 49, "attacker": 127}, {"blocker": 31, "attacker": 83}, {"blocker": 56, "attacker": 166}]}, "reason": "Smaug kills the drain Cleric, Freebooter trades with Confidant for a Treasure, Zealot eats the Pest; only Moseo connects."},
+{"case": "R020C172", "answer": {"attackers": []}, "reason": "Five untapped blockers including Haliya make attacks unprofitable at 31 life; keep the engines and blockers home."},
+{"case": "R020C173", "answer": {"blocks": [{"blocker": 116, "attacker": 10}, {"blocker": 87, "attacker": 184}]}, "reason": "Opponent is tapped out; both blocks kill the attacker and our engine creatures survive, taking only 2."}
+]

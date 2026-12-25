@@ -1,0 +1,8 @@
+[
+{"case": "R020C050", "answer": {"attackers": [{"id": 21, "target": "opponent"}, {"id": 45, "target": "opponent"}, {"id": 35, "target": "opponent"}, {"id": 172, "target": "opponent"}, {"id": 57, "target": "opponent"}, {"id": 178, "target": "opponent"}]}, "reason": "18 power against 7 life with a single untapped blocker is lethal even through a removal spell."},
+{"case": "R020C051", "answer": {"attackers": [{"id": 45, "target": "opponent"}]}, "reason": "Even a double block deals only 3 to the 4/4, their hand is just Zealot, and Deceit stays home as a blocker."},
+{"case": "R020C052", "answer": {"attackers": [{"id": 46, "target": "opponent"}, {"id": 176, "target": "opponent"}]}, "reason": "They have no creatures and a known harmless hand; 5 free damage puts them to 4 while Deceit guards Jace."},
+{"case": "R020C053", "answer": {"action": "pass"}, "reason": "They have 3 spare mana to pay the 2; better to use the Charms as -2/-2 on the returned creatures and swing Reef for lethal."},
+{"case": "R020C054", "answer": {"land": "Restless Reef", "cast": [{"card": "Uldaros Theorix", "timing": "before", "target": null}]}, "reason": "Uldaros copies Duress (strips removal) and Overlord (total 6) before combat, then Overlord and Spider-Man attack for lethal into an empty board."},
+{"case": "R020C055", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 170, "target": "opponent"}, {"id": 88, "target": "opponent"}, {"id": 95, "target": "opponent"}]}, "reason": "15 power into 14 life with the opponent tapped out forces chump blocks, no big attacker can die, and Overlord returns a card."}
+]

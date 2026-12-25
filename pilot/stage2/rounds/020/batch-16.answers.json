@@ -1,0 +1,7 @@
+[
+{"case": "R020C089", "answer": {"attackers": [{"id": 30, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "Opponent is at 3 with no untapped flier and no mana; Sunderflock is lethal and Hearth adds pressure at no risk."},
+{"case": "R020C090", "answer": {"land": "Island", "cast": [{"card": "Sunderflock", "timing": "before", "target": null}]}, "reason": "The ninth land hard-casts Sunderflock, bouncing three mana creatures and giving a 5/5 flying clock with two Get Outs for later turns."},
+{"case": "R020C091", "answer": {"action": "counter", "with": "Get Out"}, "reason": "The Saga gives a stream of Treasures and a 6/6 flying Dragon; I am ahead on board and have a second Get Out for the next key spell."},
+{"case": "R020C092", "answer": {"attackers": [{"id": 16, "target": "opponent"}, {"id": 56, "target": "opponent"}]}, "reason": "Opponent is at 5 with no flier, so Sunderflock is lethal; Crab attacking too demands a second answer, and Spell Pierce backs it up."},
+{"case": "R020C093", "answer": {"blocks": [{"blocker": 89, "attacker": 30}]}, "reason": "Smaug flies and cannot be blocked by my untapped creatures; blocking Freebooter is the only damage I can stop."}
+]

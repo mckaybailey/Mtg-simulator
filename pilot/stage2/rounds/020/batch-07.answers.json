@@ -1,0 +1,8 @@
+[
+{"case": "R020C034", "answer": {"land": null, "cast": [{"card": "Lavaspur Boots", "timing": "before", "target": null}]}, "reason": "Attack with the double-striking trampler for lethal through all three blockers; Boots (1) leaves mana to equip it and the second Axe for extra margin."},
+{"case": "R020C035", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "Attack with all three creatures into two blockers for lethal on 2 life; the extra Company is only insurance."},
+{"case": "R020C036", "answer": {"blocks": []}, "reason": "Going to 4 is safe with their hand empty, and keeping both Dwarves gives lethal next turn by spreading Equipment past their single untapped blocker."},
+{"case": "R020C037", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "Trample, deathtouch and lifelink put them to 1 or 2 life, gain 9 for us, and kill Smaug if he blocks."},
+{"case": "R020C038", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Basilisk Collar", "timing": "before", "target": null}, {"card": "Thorin, Mountain-king", "timing": "before", "target": "#124"}]}, "reason": "Collar draws off Kíli, then Thorin takes both Collars and his deathtouch lifelink damage kills Smaug, who would otherwise be lethal next turn."},
+{"case": "R020C039", "answer": {"attackers": [{"id": 42, "target": "opponent"}, {"id": 8, "target": "opponent"}, {"id": 200, "target": "opponent"}, {"id": 45, "target": "opponent"}]}, "reason": "Two blockers cannot stop four attackers with an 8-power trampler from dealing the last 3 damage."}
+]

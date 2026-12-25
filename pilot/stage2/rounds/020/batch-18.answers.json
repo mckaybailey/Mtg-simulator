@@ -1,0 +1,12 @@
+[
+{"case": "R020C104", "answer": {"blocks": []}, "reason": "All three attackers fly and I have no flyers or reach, so no legal block; 14 life absorbs 6."},
+{"case": "R020C105", "answer": {"attackers": [{"id": 58, "target": "opponent"}, {"id": 10, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "Every opposing creature is tapped, and at 1 life against four flyers one flying blocker cannot save me, so take the free 9 damage."},
+{"case": "R020C106", "answer": {"blocks": [{"blocker": 49, "attacker": 110}]}, "reason": "One block cannot prevent lethal; blocking Clarion Conqueror at least kills the card that shuts off my artifacts."},
+{"case": "R020C107", "answer": {"attackers": [{"id": 59, "target": "opponent"}, {"id": 4, "target": "opponent"}, {"id": 32, "target": "opponent"}]}, "reason": "My ground creatures cannot block their lethal flyers, so press the race: only one blocker and they are at 7."},
+{"case": "R020C108", "answer": {"blocks": [{"blocker": 181, "attacker": 119}]}, "reason": "Must block to reduce damage; the Dragon kills Smaug, their most dangerous attacker, and survives."},
+{"case": "R020C109", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug hits for 4 in the air with no flying blockers, while both Biotechs stay home as blockers and engines."},
+{"case": "R020C110", "answer": {"blocks": [{"blocker": 32, "attacker": 120}]}, "reason": "Thorin tramples over any chump, so stop the Company's damage instead; no block prevents lethal."},
+{"case": "R020C111", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 42, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "Lander plus Pursuit's Clue deal 12 with three Biotechs, so two unblocked attackers make exactly 14, and single blocks do not kill a 1/3."},
+{"case": "R020C112", "answer": {"blocks": [{"blocker": 30, "attacker": 85}, {"blocker": 31, "attacker": 85}, {"blocker": 42, "attacker": 117}]}, "reason": "Freebooters absorb some of Kíli's first strike and leave Treasures for Biotech pings, while Biotech soaks all of Thorin's damage."},
+{"case": "R020C113", "answer": {"attackers": []}, "reason": "Thorin's 8+ trample, deathtouch and lifelink kills me at 8 life if I tap my blockers; 5 damage into 30 life is not worth it."}
+]

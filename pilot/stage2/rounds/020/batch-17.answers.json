@@ -1,0 +1,12 @@
+[
+{"case": "R020C094", "answer": {"blocks": []}, "reason": "At 19 life, 6 damage is affordable; Gene Pollinator would die without killing a Robot and is worth more as mana and fodder."},
+{"case": "R020C095", "answer": {"attackers": []}, "reason": "Smaug deals only 6 of 8, and tapping him leaves two chump-blockers against three 8/8s at 7 life; holding keeps three blockers and sets up lethal next turn."},
+{"case": "R020C096", "answer": {"cast": []}, "reason": "Save Torch for The Theorist, Jace Beleren; the Jace token at 2 loyalty is minor and Freebooter can attack it."},
+{"case": "R020C097", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Opponent is at 1: bait a counter with Pollinator, then Biotech with 3 mana spare for No More Lies; sacrificing any Treasure wins."},
+{"case": "R020C098", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "The Saga dodges creature removal, reaches four Treasures for a Dragon at chapter III, and leaves mana to pay for No More Lies; hold Stir Up Trouble for a real target."},
+{"case": "R020C099", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Resilient threat that makes mana; next turn Dirge returning Smaug with two Treasures plus Freebooter threatens lethal. Attack with Freebooter."},
+{"case": "R020C100", "answer": {"land": "Starting Town", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Four-mana return mode brings back Smaug with haste to attack in the air; we are the beatdown. Hold Pollinator against sweepers."},
+{"case": "R020C101", "answer": {"blocks": []}, "reason": "All attackers fly and Biotech Specialist cannot legally block them."},
+{"case": "R020C102", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Fliers kill us next turn, so pay for Pursuit with Pollinator's black (not Starting Town), sacrifice 3+ permanents to Zealot before combat and attack with a huge lifelinker."},
+{"case": "R020C103", "answer": {"blocks": []}, "reason": "Sage of the Skies flies and none of our untapped creatures can legally block it."}
+]

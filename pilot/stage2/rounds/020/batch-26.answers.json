@@ -1,0 +1,5 @@
+[
+{"case": "R020C179", "answer": {"cast": []}, "reason": "Practice kills nothing now; held for my attack it adds drain plus +1 power on an unblocked attacker with the opponent tapped out, and I can still afford it."},
+{"case": "R020C180", "answer": {"attackers": [{"id": 59, "target": "opponent"}, {"id": 58, "target": "opponent"}, {"id": 226, "target": "opponent"}]}, "reason": "Two blockers can stop only one menace Saboteur: 4 + 1 Spirit + 2 from Dissection Practice is exactly 7, lethal."},
+{"case": "R020C181", "answer": {"attackers": [{"id": 47, "target": "opponent"}, {"id": 59, "target": "opponent"}]}, "reason": "9 menace damage forces a double block with both untapped creatures or they die; the other attacker still deals 4-5, and at 15 life I survive the swing back."}
+]

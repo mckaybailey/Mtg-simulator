@@ -1,0 +1,10 @@
+[
+{"case": "R020C042", "answer": {"land": "Swamp", "cast": [{"card": "Floodpits Drowner", "timing": "before", "target": "#124"}]}, "reason": "Stun Smaug so he stays tapped, attack with Kaito into an empty board, draw with his 0 afterwards, and hold three mana for Tidebinder."},
+{"case": "R020C043", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "The opponent has no creatures and no hand; take free flying damage."},
+{"case": "R020C044", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "They have one untapped mana and cannot pay 2; Specialist with Clues and Sackville-Bagginses is their main damage engine."},
+{"case": "R020C045", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "If it resolves, two Treasure sacrifices with two Specialists deal 10 to my 8 life; they can pay, but there is nothing better to save the counter for."},
+{"case": "R020C046", "answer": {"attackers": []}, "reason": "At 4 life I need both Beavers as blockers and my mana open for Tidebinder on the Specialist trigger; 2 damage to a 17-life opponent is irrelevant."},
+{"case": "R020C047", "answer": {"attackers": [{"id": 130, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "Their only creature is tapped and their hand is empty, so both attackers connect safely."},
+{"case": "R020C048", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 30, "target": "opponent"}]}, "reason": "The opponent is at 2 with no blockers and no hand; attacking with both is lethal."},
+{"case": "R020C049", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Without a basic or an Island/Swamp I have no black mana this turn, so nothing is castable; play the tapped Reef for black next turn and attack with Wasp."}
+]

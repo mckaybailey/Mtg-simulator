@@ -1,0 +1,12 @@
+[
+{"case": "R020C134", "answer": {"land": "Starting Town", "cast": []}, "reason": "No targets for the removal; play the land, hold Torch and Stir Up, and attack the empty board with Llanowar Elves."},
+{"case": "R020C135", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Tomb untapped plus Pollinator mana (tapping Freebooter) pays for both; Zealot baits a counter, turns Freebooter into a Treasure, and Smaug hits for 5 to set up lethal next turn."},
+{"case": "R020C136", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Commit only two threats into possible sweepers and use the remaining mana to crack Clues for Biotech or Sackville."},
+{"case": "R020C137", "answer": {"blocks": [{"blocker": 106, "attacker": 172}]}, "reason": "Chump with Freebooter: saves 3 life and leaves a Treasure, which also gives red mana for Torch."},
+{"case": "R020C138", "answer": {"land": "Blood Crypt", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "At 1 life Pursuit and paying life are fatal; Crypt enters tapped and the mana allows two blockers, the most possible."},
+{"case": "R020C139", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug flies over for 4 plus 1 from the Treasure, leaving them at 6 and in lethal range next turn; the ground creatures stay home to block."},
+{"case": "R020C140", "answer": {"cast": []}, "reason": "Unbargained Torch deals only 2 to a 3/4; hold it until there is a token to bargain."},
+{"case": "R020C141", "answer": {"blocks": [{"blocker": 76, "attacker": 41}]}, "reason": "Must block to survive 7 damage; Elves chump the biggest attacker and Pollinator stays as mana, fodder and a later blocker."},
+{"case": "R020C142", "answer": {"blocks": [{"blocker": 32, "attacker": 133}]}, "reason": "One Freebooter chumps for a third Treasure (an immediate Dragon if I draw the Saga) and a scry; keep the other for Vraska or as sacrifice fodder."},
+{"case": "R020C143", "answer": {"blocks": []}, "reason": "At 19 life take 5; keeping Zealot and Sackville gives lethal next turn with hasty Smaug for 4 plus a Clue sacrifice drain."}
+]

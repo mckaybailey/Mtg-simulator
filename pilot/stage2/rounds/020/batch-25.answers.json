@@ -1,0 +1,7 @@
+[
+{"case": "R020C174", "answer": {"blocks": [{"blocker": 44, "attacker": 113}]}, "reason": "Chump Amalia with one Biotech: with Starscape Cleric drains and fliers, 8 life matters more, another Biotech is in hand and Dirge can return this one."},
+{"case": "R020C175", "answer": {"attackers": []}, "reason": "Biotech would only die to several untapped blockers; it is the key engine piece and must stay home."},
+{"case": "R020C176", "answer": {"blocks": [{"blocker": 117, "attacker": 46}, {"blocker": 87, "attacker": 46}]}, "reason": "No block survives alone, so double-block a menace Master to cut the most damage and crack a Clue now for the lethal 3 (Biotech 2 + Sackville 1)."},
+{"case": "R020C177", "answer": {"attackers": [{"id": 132, "target": "opponent"}, {"id": 117, "target": "opponent"}]}, "reason": "Only one blocker: sacrificing the Clue puts them to 3, and Pursuit counters on Biotech make either unblocked attacker lethal."},
+{"case": "R020C178", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Stuck on two lands with no land in hand; Pursuit uses all the mana and supplies Clues to dig for lands and feed later sacrifices."}
+]

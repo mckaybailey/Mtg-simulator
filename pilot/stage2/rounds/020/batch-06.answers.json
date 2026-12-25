@@ -1,0 +1,5 @@
+[
+{"case": "R020C031", "answer": {"attackers": [{"id": 85, "target": "opponent"}, {"id": 107, "target": "opponent"}, {"id": 97, "target": "opponent"}, {"id": 110, "target": "opponent"}]}, "reason": "Fliers deal exactly 7 for lethal, they have no flying blocker and Voice stops any spells; Voice attacking adds more damage."},
+{"case": "R020C032", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 21, "target": "opponent"}, {"id": 51, "target": "opponent"}]}, "reason": "Opponent is at 1 with no untapped flier and cannot cast spells through Voice, so any flying hit is lethal."},
+{"case": "R020C033", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Hasty Smaug also gives Sarkhan flying, so four fliers attack an opponent at 1 life with no flying blocker and one card in hand."}
+]

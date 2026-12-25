@@ -1,0 +1,12 @@
+[
+{"case": "R020C154", "answer": {"attackers": []}, "reason": "Untapped Sunderflock 5/5 flyer would block and kill Smaug; at 6 life he is my only blocker."},
+{"case": "R020C155", "answer": {"attackers": [{"id": 41, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "No untapped blockers: 5 damage leaves them at 2, then Smaug's upkeep Treasure sacrificed to Zealot with Biotech finishes; Zealot stays back to block."},
+{"case": "R020C156", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Opponent is tapped out with no blockers: attack with both for 3, then cast Sackville, sacrificing the old one (not Biotech), to draw and make a Treasure worth 2 more, with many draws lethal."},
+{"case": "R020C157", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "Smaug in the air for 7 plus 3 from Treasures plus Pursuit counters, with Sackville drains from Treasures and Clue, is lethal from 14."},
+{"case": "R020C158", "answer": {"blocks": [{"blocker": 5, "attacker": 131}, {"blocker": 43, "attacker": 131}, {"blocker": 1, "attacker": 91}]}, "reason": "Three menace attackers cannot all be blocked; this stops the most damage and kills Saboteur."},
+{"case": "R020C159", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "No flying blockers: 5 damage now sets up lethal next turn with more Treasures and Sackville drains, while two blockers stay home."},
+{"case": "R020C160", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "At 3 life I need the most blockers; Pollinator can chump and then be sacrificed to Zealot for 2, and Stir plus Saga come next turn. No attack."},
+{"case": "R020C161", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug hits freely in the air for 4; Biotech and Zealot stay back as blockers against the swing back."},
+{"case": "R020C162", "answer": {"blocks": [{"blocker": 133, "attacker": 56}, {"blocker": 84, "attacker": 56}]}, "reason": "Taking 6 would leave me at 1 facing Vinelasher pings; double-block to kill Saboteur, keeping Biotech and with a spare Zealot in hand."},
+{"case": "R020C163", "answer": {"attackers": []}, "reason": "One damage against 18 life is not worth losing my only blocker and mana source."}
+]

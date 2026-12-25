@@ -1,0 +1,5 @@
+[
+{"case": "R020C194", "answer": {"blocks": []}, "reason": "Trading for Greedy Freebooter hands them a Treasure worth 3 damage with Biotech Specialist and Sackville-Bagginses; take 2 and keep both creatures."},
+{"case": "R020C195", "answer": {"blocks": []}, "reason": "Opponent is at 1 life and I am at 18; keep Hired Claw and Ingris alive so any attack trigger wins next turn."},
+{"case": "R020C196", "answer": {"blocks": []}, "reason": "Smaug has flying and neither of my creatures can block it legally; keep both for the attack back."}
+]

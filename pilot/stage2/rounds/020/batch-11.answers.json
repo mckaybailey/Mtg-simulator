@@ -1,0 +1,12 @@
+[
+{"case": "R020C056", "answer": {"attackers": [{"id": 55, "target": "opponent"}, {"id": 166, "target": "opponent"}, {"id": 167, "target": "opponent"}]}, "reason": "Opponent is at 3 with no untapped blocker; 4 damage is lethal and Inevitable Defeat backs it up."},
+{"case": "R020C057", "answer": {"land": null, "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Avatar lacks a second blue source; sweep Zealot and Sackville-Bagginses to stop the drain and Pursuit attacks."},
+{"case": "R020C058", "answer": {"attackers": [{"id": 55, "target": "opponent"}, {"id": 160, "target": "opponent"}, {"id": 172, "target": "opponent"}]}, "reason": "Opponent has no creatures and is at 5; 6 damage is lethal."},
+{"case": "R020C059", "answer": {"blocks": []}, "reason": "At 24 life 5 damage is affordable; blocks cannot kill Smaug, and the Monks can pressure a 9-life opponent."},
+{"case": "R020C060", "answer": {"land": "Cori Mountain Monastery", "cast": []}, "reason": "Attack with the Monk and hold Revelation for the opponent's turn to bounce their topdeck, deal 4 and set up lethal."},
+{"case": "R020C061", "answer": {"land": "Deserted Beach", "cast": [{"card": "Together as One", "timing": "before", "target": "#132"}]}, "reason": "Pay with five colours (green from Great Hall): kill the Zealot, gain 5, draw 5, with four mana left for a drawn answer; Thor lacks RR."},
+{"case": "R020C062", "answer": {"attackers": [{"id": 187, "target": "opponent"}, {"id": 188, "target": "opponent"}]}, "reason": "Opponent at 1 with no mana must block both Monks or die, and Deadly Cover-Up after combat would kill the Monks anyway."},
+{"case": "R020C063", "answer": {"attackers": [{"id": 171, "target": "opponent"}]}, "reason": "The Monk attacks safely into Gene Pollinator; Great Hall stays untapped as the only white source for Revelation."},
+{"case": "R020C064", "answer": {"land": "Plains", "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Kicked Consult sees 7 cards for Revelation, Defeat or Helix, leaving 7 mana to cast the find or hold No More Lies."},
+{"case": "R020C065", "answer": {"attackers": []}, "reason": "At 3 life facing four potential attackers, all three creatures are needed as blockers and the opponent is at 19."}
+]

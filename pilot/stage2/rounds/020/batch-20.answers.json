@@ -1,0 +1,12 @@
+[
+{"case": "R020C124", "answer": {"attackers": [{"id": 32, "target": 127}, {"id": 1, "target": 127}, {"id": 59, "target": "opponent"}]}, "reason": "One blocker cannot stop both 1-power attackers, so Kaito dies; Zealot pressures face, trades with Curiosity if blocked, and can sacrifice a blocked creature."},
+{"case": "R020C125", "answer": {"attackers": [{"id": 133, "target": 52}, {"id": 116, "target": 52}, {"id": 86, "target": "opponent"}]}, "reason": "No untapped blockers or mana: Zealot plus Biotech deal exactly 4 to kill Kaito, Sackville hits face, and the new Biotech stays back."},
+{"case": "R020C126", "answer": {"attackers": [{"id": 44, "target": "opponent"}, {"id": 12, "target": "opponent"}]}, "reason": "Opponent is at 7 and tapped out; three Treasures are worth 3 each with both engines, so all damage goes to face for lethal."},
+{"case": "R020C127", "answer": {"blocks": [{"blocker": 76, "attacker": 59}]}, "reason": "Chump with the Elves to deny two Curiosity draws; Smaug with three Treasures threatens exactly 7 next turn."},
+{"case": "R020C128", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug hits for 4 in the air against only a 1/1 Siren while the others stay home as blockers and fodder."},
+{"case": "R020C129", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Rebuild with a threat on an empty board, use the remaining mana to crack the Clue, and hold Torch for a creature."},
+{"case": "R020C130", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Only Emeritus can block Smaug; sacrificing Pollinator and a Zealot to the Pursuit trigger makes him a 7/6 lifelinker, while Biotech and a Zealot stay back."},
+{"case": "R020C131", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Their only flyer is tapped, so Smaug connects with a Pursuit counter; Zealot and Pollinator stay home to chump the ground attackers."},
+{"case": "R020C132", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "No green source, so Smaug is the strongest use of four mana and the only card that can block the flying Theorix."},
+{"case": "R020C133", "answer": {"blocks": [{"blocker": 87, "attacker": 14}, {"blocker": 77, "attacker": 12}]}, "reason": "Must chump both; keeping Zealot and two Pollinators makes a drawn Biotech (Lander plus two Pollinators = 6) or Dirge lethal next turn."}
+]

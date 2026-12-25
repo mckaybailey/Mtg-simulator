@@ -1,0 +1,745 @@
+YOUR DECK'S GUIDE (Jund Sacrifice)
+
+# Jund Sacrifice: pilot guide
+
+## Sources
+
+Sources 1–8 were fetched and read as whole pages. Sources 9–11 refuse automated requests and were read only as search-result summaries. The two guides that cover play in depth, [4] and [5], play somewhat different lists (Callous Inspector, Rottenmouth Viper, Deadly Precision and others), so their advice on those cards is left out. Card text comes from Forge's card scripts. Claims marked [list] come from the decklist and card text alone.
+
+1. Frank Karsten, "Metagame Mentor: Hottest Standard Decks Winning September 2026 RCQs", magic.gg, 24 Sep 2026.
+2. Zachary Fink, "MTG Best Standard Decks – September 2026", mtgrocks.com, 22 Sep 2026.
+3. Peter Smith, "Underrated Bloomburrow Snake Revives Jund Sacrifice Strategy", draftsim.com, 23 Sep 2026.
+4. "Jund Sacrifice (Standard) Deck Guide: How to Play", moxgate.com (undated).
+5. "Jund: Sideboard Guide & Decklist (Standard)", postboard.gg, 4 Dec 2026 (a later metagame).
+6. Allie Atkin, "MTG Standard Spree Spell Spikes 355% Thanks to New Competitive Deck", mtgrocks.com, 22 Sep 2026.
+7. MTGGoldfish, Jund Sacrifice archetype page (average list, results to Dec 2026).
+8. Cardsrealm, Standard Jund Sacrifice meta-deck page (average list only; its strategy text describes an older deck).
+9. ChrisCee, "Jund Sacrifice Makes Old Hobbits Die Hard", aetherhub.com, 19 Sep 2026 (summary).
+10. "Jund Sacrifice Standard Play & Sideboard Guide", tcgcontender.com, updated 18 Nov 2026 (summary).
+11. mtgdecks.net Jund Sacrifice archetype pages (summary).
+
+## Game plan
+
+- **The combo:** With Biotech Specialist and The Sackville-Bagginses in play, each artifact token you sacrifice costs the opponent 3 life. A board of Clues can suddenly be lethal [1][2].
+- **The role:** Play as an aggro deck that burns out the last 8–10 points, not as a slow grind [4]. Obsessive Pursuit gives a grindy backup plan, which is strongest against slow decks [1].
+- **Against fast decks** you are the control deck: chump-block with fodder and trade until the drain takes over. Hyper-aggressive decks are the deck's weak spot [2].
+- **Key turns:** On turns 1–3, play fodder, a one-drop and the two-drop engines. On turns 4–6, play Sackville on spent fodder, sacrifice before combat and cast Dirge with both modes [4].
+
+## Key cards and interactions
+
+- **Fodder:** Nearly every card leaves an artifact behind; Freebooter, which dies into a Treasure, is the ideal sacrifice [4].
+- **Damage per sacrifice** [list]:
+  - A token artifact is worth 3 with both engines.
+  - Gene Pollinator is a non-token artifact, worth 2 with Biotech only.
+  - Freebooter is worth nothing itself but leaves a Treasure.
+- **Umbral Collar Zealot** is the free outlet. It turns Clues and Landers into damage when you lack mana to crack them [1].
+- **Gene Pollinator** fixes the three colours. A tapped Clue can still be cracked [4].
+- **Lively Dirge:**
+  - With both modes (5 mana), the tutor puts one piece into the graveyard and the return brings back up to two creatures with total mana value 4 or less. Biotech plus Sackville is exactly 4 [list].
+  - It works as a double tutor only when the other piece is already in the graveyard, from surveils or the opponent's removal [1].
+  - Do not cast the four-mana return on turn 4 into a thin graveyard; wait for both modes [4].
+- **Sackville's enter trigger:** feed it Freebooter, or a token once Biotech is out [list].
+- **Pursuit** counts only permanents already sacrificed this turn, so sacrifice in your first main phase. Three sacrifices give the attacker lifelink [4]. Treasures spent for mana count [list].
+- **Removal** [list]:
+  - Torch the Tower deals 3 when bargained with a token.
+  - Stir Up Trouble costs B plus a sacrifice.
+  - Requiting Hex can blight your own Freebooter.
+- **Life:** Shocks, Starting Town and Pursuit cost life [4].
+
+## Mulligan
+
+- **Keep:** two or three lands, a one-drop, and a two-drop that makes or uses artifacts. Starting Town or Pollinator can cover a missing colour [4].
+- **Mulligan:** payoffs without fodder, one-landers and hands with five or more lands [4].
+- **Against aggro** a hand also needs a cheap blocker or Torch/Hex. Against control, a slower Pursuit plus Dirge hand is fine [list].
+- **At six,** keep any two- to four-lander that has black and an engine piece [list].
+  - Bottom Smaug, extra Sagas or a second Dirge first.
+
+## Matchups
+
+- **Azorius Artifacts:** Pinnacle Starcage exiles your two-drops and tokens [1]; Torpor Orb stops Sackville's and Biotech's enter triggers. Keep threats in hand. Pursuit, the Saga and Smaug survive. After sideboarding, Gorilla, Reclamation or Pulse on Starcage returns your cards [list].
+- **Azorius Control:** You are the beatdown, and they are the hard matchup. Duress their sweepers and counters, and rebuild with four-mana Dirge after a wipe [4][5].
+- **Azorius Momo:** Kill Momo and Steamcore Scholar early and race [list].
+- **Boros Dragons:** Clarion Conqueror shuts off Zealot, Pollinator, Treasures, Clues and the Lander [1]; a bargained Torch kills it. Pressure early and save Stir Up for the first Hellkite [4].
+- **Boros Dwarves:** Hyper-aggressive decks are the deck's weak spot [2]. Kill Kíli and equipped creatures, block with Biotech and Zealot, and combo before the equipment adds up [list].
+- **Dimir Excruciator:** Once Excruciator resolves, each library has six cards, so drain fast. Strategic Betrayal strands Dirge [list].
+- **Dimir Midrange:** Death triggers and Dirge returns beat one-for-one answers; save Dirge until they have spent removal [4]. Tidebinder and The Wondrous Wasp blank an engine, so bait them first [list]. Duress after sideboarding [5].
+- **Dimir Uldaros:** Heavy interaction. Superior Spider-Man exiles a creature card from your graveyard. Keep pressure on and Dirge for later [4][list].
+- **Four-Color Control:** Unfavoured. Commit two or three threats at a time, keep Pursuit as a threat outside creatures, and sacrifice in response to sweepers [4]. Inevitable Defeat can't be countered [list].
+- **Golgari Midrange:** Witherbloom Charm and Hex kill two-drops, and Vraska and Dellian Fel grind. Win long with Clues and Dirge [list].
+- **Grixis Reanimator:** Spider-Man, Overlord and Rewrite Regrets recur threats. Race them; Strategic Betrayal after sideboarding exiles their graveyard [list].
+- **Izzet Prowess:** Even. Play shocks tapped when you can afford it, block with Biotech, and hold Hex for their cheap threats [4].
+- **Izzet Spellementals:** Spread threats so one answer doesn't stop artifact production, and burn them out with Biotech triggers [4]. Sunderflock bounces creatures, but your tokens stay [list].
+- **Mono-Black Aggro:** They are the beatdown. Hex their two-drops, and remember that Desolation Prowler can pump +2/+2 [list].
+- **Mono-Green Landfall:** They have little interaction, so the combo shines [1]. Kill Mossborn Hydra before it grows [list].
+- **Orzhov Lifegain:** Haliya gains life against your drain. Kill her first and count their life gains [list].
+- **Rakdos Lizards:** They are the beatdown. Gev's ward costs 2 life and Burst Lightning kills your pieces. Block with Biotech [list].
+
+## Play tips
+
+- **Check for lethal every turn,** counting Biotech pings, Sackville drains and combat [1][4].
+- **Hold Clues and the Lander until Biotech is out.** Meanwhile, tap them for Pollinator mana [4].
+- **Sacrifice before combat.** It powers Pursuit [4].
+- **Respond to removal** by sacrificing the target to Zealot. This also beats Floodpits Drowner's shuffle [list].
+- **Chump-block with Freebooter or Pollinator,** and keep a token for Torch's bargain [list].
+- **Respect sweepers:** don't overextend into Day of Judgment or Starcage [4][5].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Abandoned Air Temple — Land
+This land enters tapped unless you control a basic land.
+{T}: Add {W}.
+{3}{W}, {T}: Put a +1/+1 counter on each creature you control.
+
+Basilisk Collar {1} — Artifact — Equipment
+Equipped creature has deathtouch and lifelink.
+Equip {2}
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Burst Lightning {R} — Instant
+Kicker {4} (You may pay an additional {4} as you cast this spell.)
+Burst Lightning deals 2 damage to any target. If this spell was kicked, it deals 4 damage instead.
+
+Cavern of Souls — Land
+As Cavern of Souls enters, choose a creature type.
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+
+Chainsaw {1}{R} — Artifact — Equipment
+When Chainsaw enters, it deals 3 damage to up to one target creature.
+Whenever one or more creatures die, put a rev counter on Chainsaw.
+Equipped creature gets +X/+0, where X is the number of rev counters on Chainsaw.
+Equip {3}
+
+Clarion Conqueror {2}{W} — Creature — Dragon 3/3
+Flying
+Activated abilities of artifacts, creatures, and planeswalkers can't be activated.
+
+Clue Token — token Artifact Clue
+{2}, Sacrifice this token: Draw a card.
+
+Daydream {W} — Sorcery
+Exile target creature you control, then return that card to the battlefield under its owner's control with a +1/+1 counter on it.
+Flashback {2}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+
+Dragonfire Blade {1} — Artifact — Equipment
+Equipped creature gets +2/+2 and has hexproof from monocolored.
+Equip {4}. This ability costs {1} less to activate for each color of the creature it targets.
+
+Dwalin, Weaponmaster {1}{RW} — Legendary Creature — Dwarf Warrior 2/1
+First strike
+Whenever Dwalin enters or attacks, put a hone counter on each Equipment you control. (Each hone counter on an Equipment grants +1/+0 to equipped creature.)
+
+Dwarven Mauler {R} — Creature — Dwarf Warrior 2/1
+Equip abilities you activate that target this creature cost {2} less to activate.
+
+Dáin's Company {R}{W} — Creature — Dwarf Warrior 2/2
+This creature has lifelink as long as you control another Dwarf.
+When this creature enters, look at the top four cards of your library. You may reveal a Dwarf or Equipment card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+
+Erode {W} — Instant
+Destroy target creature or planeswalker. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Floodfarm Verge — Land
+{T}: Add {W}.
+{T}: Add {U}. Activate only if you control a Plains or an Island.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Gleaming Bastion — Land
+{T}: Add {C}.
+{T}: Add {W} or {U}. Activate only if this land entered this turn or if your control a basic land.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Guiding Hydra {X}{W} — Creature — Hydra Horror 1/0
+This creature enters with X +1/+1 counters on it.
+At the beginning of combat on your turn, you may remove a +1/+1 counter from this creature. If you do, put a +1/+1 counter on each other creature you control.
+
+Hallowed Fountain — Land — Plains Island
+({T}: Add {W} or {U}.)
+As Hallowed Fountain enters, you may pay 2 life. If you don't, it enters tapped.
+
+Inspiring Vantage — Land
+Inspiring Vantage enters tapped unless you control two or fewer other lands.
+{T}: Add {R} or {W}.
+
+Island — Basic Land — Island
+({T}: Add {U}.)
+
+Kíli the Resourceful {1}{W} — Legendary Creature — Dwarf Scout 1/2
+Storied (If you control three or more artifacts, legendaries, and/or Sagas, you have an enduring story for the rest of the game.)
+As long as you have an enduring story, you may pay {0} rather than pay the equip cost of the first equip ability you activate each turn.
+Whenever another Dwarf or Equipment you control enters, draw a card. This ability triggers only once each turn.
+
+Lander Token — token Artifact Lander
+{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Lavaspur Boots {1} — Artifact — Equipment
+Equipped creature gets +1/+0 and has haste and ward {1}.
+Equip {1}
+
+Leyline Axe {4} — Artifact — Equipment
+If this card is in your opening hand, you may begin the game with it on the battlefield.
+Equipped creature gets +1/+1 and has double strike and trample.
+Equip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Maelstrom of the Spirit Dragon — Land
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a Dragon spell or an Omen spell.
+{4}, {T}, Sacrifice this land: Search your library for a Dragon card, reveal it, put it into your hand, then shuffle.
+
+Magmatic Hellkite {2}{R}{R} — Creature — Dragon 4/5
+Flying
+When this creature enters, destroy target nonbasic land an opponent controls. Its controller searches their library for a basic land card, puts it on the battlefield tapped with a stun counter on it, then shuffles. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+
+Mockingbird {X}{U} — Creature — Bird Bard 1/1
+Flying
+You may have Mockingbird enter the battlefield as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast Mockingbird, except it's a Bird in addition to its other types and it has flying.
+
+Momo, Friendly Flier {W} — Legendary Creature — Lemur Bat Ally 1/1
+Flying
+The first non-Lemur creature spell with flying you cast during each of your turns costs {1} less to cast.
+Whenever another creature you control with flying enters, Momo gets +1/+1 until end of turn.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Multiversal Passage — Land
+As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+This land is the chosen type.
+
+Nova Hellkite {3}{R}{R} — Creature — Dragon 4/5
+Flying, haste
+When this creature enters, it deals 1 damage to target creature an opponent controls.
+Warp {2}{R} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+
+Nurturing Pixie {W} — Creature — Faerie Rogue 1/1
+Flying
+When Nurturing Pixie enters, return up to one target non-Faerie, nonland permanent you control to its owner's hand. If a permanent was returned this way, put a +1/+1 counter on Nurturing Pixie.
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Plains — Basic Land — Plains
+({T}: Add {W}.)
+
+Practiced Offense {2}{W} — Sorcery
+Put a +1/+1 counter on each creature target player controls. Target creature gains your choice of double strike or lifelink until end of turn.
+Flashback {1}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+
+Quantum Riddler {3}{U}{U} — Creature — Sphinx 4/6
+Flying
+When this creature enters, draw a card.
+As long as you have one or fewer cards in hand, if you would draw one or more cards, you draw that many cards plus one instead.
+Warp {1}{U}
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Sacred Foundry — Land — Mountain Plains
+({T}: Add {R} or {W}.)
+As Sacred Foundry enters, you may pay 2 life. If you don't, it enters tapped.
+
+Sage of the Skies {2}{W} — Creature — Human Monk 2/3
+When you cast this spell, if you've cast another spell this turn, copy this spell. (The copy becomes a token.)
+Flying, lifelink
+
+Sarkhan, Dragon Ascendant {1}{R} — Legendary Creature — Human Druid 2/2
+When Sarkhan enters, you may behold a Dragon. If you do, create a Treasure token. (To behold a Dragon, choose a Dragon you control or reveal a Dragon card from your hand.)
+Whenever a Dragon you control enters, put a +1/+1 counter on Sarkhan. Until end of turn, Sarkhan becomes a Dragon in addition to its other types and gains flying.
+
+Seam Rip {W} — Enchantment
+When this enchantment enters, exile target nonland permanent an opponent controls with mana value 2 or less until this enchantment leaves the battlefield.
+
+Skateboard {1} — Artifact — Equipment
+When this Equipment enters, tap target permanent.
+Equipped creature gets +1/+0 and has haste.
+Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Springleaf Drum {1} — Artifact
+{T}, Tap an untapped creature you control: Add one mana of any color.
+
+Starfield Shepherd {3}{W}{W} — Creature — Angel 3/2
+Flying
+When this creature enters, search your library for a basic Plains card or a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle.
+Warp {1}{W} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Steamcore Scholar {2}{U} — Creature — Weird Detective 2/2
+Flying, vigilance
+When Steamcore Scholar enters, draw two cards. Then discard two cards unless you discard an instant or sorcery card or a creature card with flying.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Sunbillow Verge — Land
+{T}: Add {W}.
+{T}: Add {R}. Activate only if you control a Mountain or a Plains.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Lonely Mountain — Land — Mountain
+({T}: Add {R}.)
+This land enters tapped unless you control an Equipment.
+{4}{R}, {T}: Create a 2/2 red Dwarf creature token. This ability costs {1} less to activate for each Equipment you control. Activate only as a sorcery.
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thorin, Mountain-king {3}{R} — Legendary Creature — Dwarf Noble 3/4
+Trample
+When Thorin enters, attach any number of target Equipment you control to target creature you control. When one or more Equipment become attached to that creature this way, that creature deals damage equal to its power to up to one target creature.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Treasure Token — token Artifact Treasure
+{T}, Sacrifice this token: Add one mana of any color.
+
+Twinmaw Stormbrood {5}{W} — Creature — Dragon 5/4
+Flying
+When this creature enters, you gain 5 life.
+  (other face) Charring Bite {1}{R} — Sorcery — Omen
+Charring Bite deals 5 damage to target creature without flying. (Then shuffle this card into its owner's library.)
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Voice of Victory {1}{W} — Creature — Human Bard 1/3
+Mobilize 2 (Whenever this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.)
+Your opponents can't cast spells during your turn.
+
+
+CASES
+
+=== CASE R020C104 ===
+You are playing Jund Sacrifice against Azorius Momo (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Abandoned Air Temple, 4 Daydream, 3 Erode, 4 Floodfarm Verge, 3 Gleaming Bastion, 1 Guiding Hydra, 4 Hallowed Fountain, 1 Island, 1 Mockingbird, 4 Momo, Friendly Flier, 2 Nurturing Pixie, 8 Plains, 3 Practiced Offense, 4 Quantum Riddler, 4 Sage of the Skies, 1 Seam Rip, 4 Springleaf Drum, 4 Starfield Shepherd, 4 Steamcore Scholar
+Turn 13 of the game (turns of both players counted together; your opponent went first), your opponent's declare blockers step.
+YOU: life 14, library 46 cards, hand (1): Lively Dirge.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #122 Blooming Marsh (tapped); #96 Stomping Ground (tapped); #99 Forest (tapped); #103 Mountain (tapped); #82 Swamp (tapped)
+  Other permanents:
+    #80 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #116 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #173 Lander Token (token: {2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.) [Artifact - Lander] — untapped
+    #79 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #94 The Misty Mountains Cold [Enchantment - Saga] — untapped; 1 lore counter
+    #92 The Misty Mountains Cold [Enchantment - Saga] — untapped; 1 lore counter
+  Graveyard: Stir Up Trouble, Torch the Tower, Biotech Specialist
+OPPONENT: life 12, library 41 cards, 2 cards in hand.
+  Lands played this turn: 1. Untapped mana available: 2.
+  Lands: #52 Gleaming Bastion (untapped); #8 Hallowed Fountain (untapped); #49 Plains (tapped); #54 Plains (tapped); #46 Island (tapped); #55 Plains (tapped)
+  Other permanents:
+    #5 Sage of the Skies 2/3 [Creature - Human Monk] — tapped
+    #47 Nurturing Pixie 1/1 [Creature - Faerie Rogue] — tapped
+    #2 Sage of the Skies 3/4 [Creature - Human Monk] — tapped; 1 p1p1 counter
+    #29 Steamcore Scholar 2/2 [Creature - Weird Detective] — untapped; summoning sick
+  Graveyard: Daydream, Daydream, Starfield Shepherd, Daydream, Erode, Steamcore Scholar
+  Exile (face up): Quantum Riddler
+Spells cast last turn: you The Misty Mountains Cold, The Misty Mountains Cold, Torch the Tower; opponent none.
+Spells cast so far this turn: you none; opponent Erode, Steamcore Scholar.
+Abilities and triggers put on the stack last turn — you: The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent). | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Steamcore Scholar trigger: When Steamcore Scholar enters, draw two cards. Then discard two cards unless you discard an instant or sorcery card or a creature card with flying..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0; creatures died: Biotech Specialist.
+This turn so far, opponent: crimes committed 1; life gained 0; life lost 0; cards drawn 3; tokens created 0; discarded: Steamcore Scholar.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #2 Sage of the Skies 3/4 attacking you; #5 Sage of the Skies 2/3 attacking you; #47 Nurturing Pixie 1/1 attacking you. Your untapped creatures: #80 Gene Pollinator 1/2; #116 Biotech Specialist 1/3; #79 Gene Pollinator 1/2. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R020C105 ===
+You are playing Jund Sacrifice against Azorius Momo (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Abandoned Air Temple, 4 Daydream, 3 Erode, 4 Floodfarm Verge, 3 Gleaming Bastion, 1 Guiding Hydra, 4 Hallowed Fountain, 1 Island, 1 Mockingbird, 4 Momo, Friendly Flier, 2 Nurturing Pixie, 8 Plains, 3 Practiced Offense, 4 Quantum Riddler, 4 Sage of the Skies, 1 Seam Rip, 4 Springleaf Drum, 4 Starfield Shepherd, 4 Steamcore Scholar
+Turn 11 of the game (turns of both players counted together; you went first), your declare attackers step.
+YOU: life 1, library 48 cards, hand (2): Lively Dirge, The Misty Mountains Cold.
+  Lands played this turn: 1. Untapped mana available: 1.
+  Lands: #47 Blooming Marsh (tapped); #38 Blood Crypt (tapped); #16 Starting Town (tapped); #48 Blooming Marsh (untapped); #15 Starting Town (tapped)
+  Other permanents:
+    #58 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped
+    #10 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped
+    #49 Smaug the Magnificent 4/3 [Legendary Creature - Dragon] — untapped
+  Graveyard: The Sackville-Bagginses, Greedy Freebooter
+OPPONENT: life 31, library 47 cards, 3 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #124 Plains (tapped); #121 Island (tapped); #90 Plains (tapped); #83 Hallowed Fountain (tapped)
+  Other permanents:
+    #123 Nurturing Pixie 3/3 [Creature - Faerie Rogue] — tapped; 2 p1p1 counters
+    #86 Springleaf Drum [Artifact] — tapped
+    #88 Springleaf Drum [Artifact] — tapped
+    #158 Sage of the Skies (token: When you cast this spell, if you've cast another spell this turn, copy this spell. (The copy becomes a token.) Flying, lifelink) 4/5 [Creature - Human Monk] — tapped; 2 p1p1 counters
+    #79 Sage of the Skies 4/5 [Creature - Human Monk] — tapped; 2 p1p1 counters
+    #100 Quantum Riddler 6/8 [Creature - Sphinx] — tapped; 2 p1p1 counters
+  Graveyard: empty
+  Exile (face up): Practiced Offense
+Spells cast last turn: you none; opponent Practiced Offense, Practiced Offense.
+Spells cast so far this turn: you Smaug the Magnificent; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting opponent). | opponent: none.
+This turn so far, you: crimes committed 1; life gained 0; life lost 0; cards drawn 1; tokens created 0; sacrificed: Treasure Token.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 1; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #58 Umbral Collar Zealot 3/2; #10 The Sackville-Bagginses 2/2; #49 Smaug the Magnificent 4/3. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R020C106 ===
+You are playing Jund Sacrifice against Boros Dragons (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Burst Lightning, 3 Cavern of Souls, 4 Clarion Conqueror, 2 Erode, 4 Inspiring Vantage, 3 Maelstrom of the Spirit Dragon, 4 Magmatic Hellkite, 4 Momo, Friendly Flier, 1 Mountain, 4 Multiversal Passage, 4 Nova Hellkite, 1 Plains, 4 Sacred Foundry, 4 Sarkhan, Dragon Ascendant, 4 Smaug the Magnificent, 4 Sunbillow Verge, 2 Twinmaw Stormbrood, 4 Voice of Victory
+Turn 13 of the game (turns of both players counted together; your opponent went first), your opponent's declare blockers step.
+YOU: life 2, library 45 cards, hand (3): Gene Pollinator, The Misty Mountains Cold, Umbral Collar Zealot.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #50 Overgrown Tomb (tapped); #40 Blood Crypt (tapped); #51 Overgrown Tomb (tapped); #28 Mountain (tapped); #15 Starting Town (tapped); #48 Blooming Marsh (tapped)
+  Other permanents:
+    #43 Biotech Specialist 1/3 [Creature - Insect Scientist] — tapped
+    #160 Lander Token (token: {2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.) [Artifact - Lander] — untapped
+    #49 Smaug the Magnificent 4/3 [Legendary Creature - Dragon] — untapped
+  Graveyard: Torch the Tower, Blood Crypt, Umbral Collar Zealot, Lively Dirge
+OPPONENT: life 19, library 47 cards, 3 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #87 Sunbillow Verge (tapped); #79 Maelstrom of the Spirit Dragon (tapped); #128 Multiversal Passage (tapped; chose type Island); #91 Sacred Foundry (tapped); #78 Cavern of Souls (tapped; chose type Dragon)
+  Other permanents:
+    #110 Clarion Conqueror 3/3 [Creature - Dragon] — tapped
+    #105 Magmatic Hellkite 4/5 [Creature - Dragon] — tapped
+    #125 Nova Hellkite 4/5 [Creature - Dragon] — tapped
+  Graveyard: Burst Lightning
+  Exile (face up): Momo, Friendly Flier
+Spells cast last turn: you Lively Dirge; opponent none.
+Spells cast so far this turn: you none; opponent Nova Hellkite.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Nova Hellkite trigger: When this creature enters, it deals 1 damage to target creature an opponent controls. (targeting Smaug the Magnificent (49))..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 1; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #105 Magmatic Hellkite 4/5 attacking you; #125 Nova Hellkite 4/5 attacking you; #110 Clarion Conqueror 3/3 attacking you. Your untapped creatures: #49 Smaug the Magnificent 4/3. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R020C107 ===
+You are playing Jund Sacrifice against Boros Dragons (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Burst Lightning, 3 Cavern of Souls, 4 Clarion Conqueror, 2 Erode, 4 Inspiring Vantage, 3 Maelstrom of the Spirit Dragon, 4 Magmatic Hellkite, 4 Momo, Friendly Flier, 1 Mountain, 4 Multiversal Passage, 4 Nova Hellkite, 1 Plains, 4 Sacred Foundry, 4 Sarkhan, Dragon Ascendant, 4 Smaug the Magnificent, 4 Sunbillow Verge, 2 Twinmaw Stormbrood, 4 Voice of Victory
+Turn 11 of the game (turns of both players counted together; you went first), your declare attackers step.
+YOU: life 8, library 48 cards, hand (1): Blazemire Verge.
+  Lands played this turn: 0. Untapped mana available: 6.
+  Lands: #40 Blood Crypt (untapped); #7 Swamp (untapped); #28 Mountain (untapped); #24 Forest (tapped)
+  Other permanents:
+    #59 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped
+    #17 The Misty Mountains Cold [Enchantment - Saga] — untapped; 3 lore counters
+    #161 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #4 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #164 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #32 Greedy Freebooter 1/1 [Creature - Human Pirate] — untapped
+    #168 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Llanowar Elves, Umbral Collar Zealot, Stomping Ground
+OPPONENT: life 7, library 48 cards, 2 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #90 Sunbillow Verge (tapped); #76 Cavern of Souls (tapped; chose type Dragon); #128 Multiversal Passage (tapped; chose type Island); #89 Sunbillow Verge (tapped); #93 Sacred Foundry (tapped)
+  Other permanents:
+    #84 Momo, Friendly Flier 1/1 [Legendary Creature - Lemur Bat Ally] — tapped
+    #109 Clarion Conqueror 3/3 [Creature - Dragon] — tapped
+    #103 Magmatic Hellkite 4/5 [Creature - Dragon] — untapped; summoning sick
+  Graveyard: Erode, Burst Lightning
+Spells cast last turn: you none; opponent Burst Lightning, Magmatic Hellkite.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Magmatic Hellkite trigger: When this creature enters, destroy target nonbasic land an opponent controls. Its controller searches their library for a basic land card, puts it on the battlefield tapped with a stun counter on i.; Momo, Friendly Flier trigger: Whenever another creature you control with flying enters, Momo gets +1/+1 until end of turn..
+Abilities and triggers put on the stack so far this turn — you: The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art. | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 1.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #59 Umbral Collar Zealot 3/2; #4 Gene Pollinator 1/2; #32 Greedy Freebooter 1/1. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R020C108 ===
+You are playing Jund Sacrifice against Boros Dragons (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Burst Lightning, 3 Cavern of Souls, 4 Clarion Conqueror, 2 Erode, 4 Inspiring Vantage, 3 Maelstrom of the Spirit Dragon, 4 Magmatic Hellkite, 4 Momo, Friendly Flier, 1 Mountain, 4 Multiversal Passage, 4 Nova Hellkite, 1 Plains, 4 Sacred Foundry, 4 Sarkhan, Dragon Ascendant, 4 Smaug the Magnificent, 4 Sunbillow Verge, 2 Twinmaw Stormbrood, 4 Voice of Victory
+Turn 16 of the game (turns of both players counted together; you went first), your opponent's declare blockers step.
+YOU: life 8, library 43 cards, hand (1): Overgrown Tomb.
+  Lands played this turn: 0. Untapped mana available: 13.
+  Lands: #48 Blooming Marsh (untapped); #28 Mountain (untapped); #40 Blood Crypt (untapped); #24 Forest (untapped); #37 Blood Crypt (untapped); #16 Starting Town (untapped); #7 Swamp (untapped); #22 Stomping Ground (untapped); #60 Thornspire Verge (untapped); #51 Overgrown Tomb (tapped)
+  Other permanents:
+    #168 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #172 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #176 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #179 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #181 Dragon Token (token: Flying) 6/6 [Creature - Dragon] — untapped
+  Graveyard: Llanowar Elves, Starting Town, Umbral Collar Zealot, Biotech Specialist, The Misty Mountains Cold, Torch the Tower
+OPPONENT: life 8, library 47 cards, 4 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #99 Inspiring Vantage (tapped); #129 Multiversal Passage (tapped; chose type Island); #80 Maelstrom of the Spirit Dragon (tapped); #77 Cavern of Souls (tapped; chose type Dragon)
+  Other permanents:
+    #103 Magmatic Hellkite 4/5 [Creature - Dragon] — tapped
+    #119 Smaug the Magnificent 4/3 [Legendary Creature - Dragon] — tapped
+    #124 Nova Hellkite 4/5 [Creature - Dragon] — tapped
+  Graveyard: Erode
+  Exile (face up): Nova Hellkite
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent Nova Hellkite.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Smaug the Magnificent trigger: At the beginning of your upkeep, create a Treasure token.; Nova Hellkite trigger: When this creature enters, it deals 1 damage to target creature an opponent controls. (targeting Dragon Token (181)).; Smaug the Magnificent trigger: Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target. (targeting you)..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 2; life gained 0; life lost 0; cards drawn 1; tokens created 1; sacrificed: Treasure Token.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #103 Magmatic Hellkite 4/5 attacking you; #119 Smaug the Magnificent 4/3 attacking you; #124 Nova Hellkite 4/5 attacking you. Your untapped creatures: #181 Dragon Token 6/6. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R020C109 ===
+You are playing Jund Sacrifice against Boros Dwarves (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 2 Basilisk Collar, 4 Cavern of Souls, 2 Chainsaw, 4 Dragonfire Blade, 3 Dwalin, Weaponmaster, 4 Dwarven Mauler, 4 Dáin's Company, 4 Inspiring Vantage, 4 Kíli the Resourceful, 4 Lavaspur Boots, 4 Leyline Axe, 1 Mountain, 2 Plains, 4 Sacred Foundry, 2 Skateboard, 4 Sunbillow Verge, 4 The Lonely Mountain, 4 Thorin, Mountain-king
+Turn 12 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 10, library 44 cards, hand (2): Biotech Specialist, Lively Dirge.
+  Lands played this turn: 1. Untapped mana available: 0.
+  Lands: #123 Blooming Marsh (tapped); #90 Starting Town (tapped); #82 Swamp (tapped); #103 Mountain (tapped); #122 Blooming Marsh (tapped)
+  Other permanents:
+    #76 Llanowar Elves 1/1 [Creature - Elf Druid] — tapped
+    #119 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #118 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #124 Smaug the Magnificent 4/3 [Legendary Creature - Dragon] — untapped
+  Graveyard: Greedy Freebooter, Umbral Collar Zealot, Torch the Tower, The Sackville-Bagginses, Lively Dirge
+OPPONENT: life 14, library 47 cards, 3 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #18 Sacred Foundry (tapped); #16 Sacred Foundry (tapped); #20 Sunbillow Verge (tapped); #50 The Lonely Mountain (tapped)
+  Other permanents:
+    #53 Lavaspur Boots [Artifact - Equipment] — untapped; 1 hone counter
+    #43 Thorin, Mountain-king 4/4 [Legendary Creature - Dwarf Noble] — tapped
+    #9 Kíli the Resourceful 1/2 [Legendary Creature - Dwarf Scout] — untapped; summoning sick
+    #6 Chainsaw [Artifact - Equipment] — untapped; 1 rev counter; attached to #43
+  Graveyard: Dáin's Company
+  Exile (face up): Dwalin, Weaponmaster
+Spells cast last turn: you none; opponent Kíli the Resourceful, Chainsaw.
+Spells cast so far this turn: you Lively Dirge; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Chainsaw trigger: When Chainsaw enters, it deals 3 damage to up to one target creature. (targeting The Sackville-Bagginses (85)).; Kíli the Resourceful trigger: Whenever another Dwarf or Equipment you control enters, draw a card. This ability triggers only once each turn.; Chainsaw trigger: Whenever one or more creatures die, put a rev counter on Chainsaw.; Chainsaw ability: Chainsaw (6) -  Attach to Thorin, Mountain-king (43)..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #119 Biotech Specialist 1/3; #118 Biotech Specialist 1/3; #124 Smaug the Magnificent 4/3. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R020C110 ===
+You are playing Jund Sacrifice against Boros Dwarves (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 2 Basilisk Collar, 4 Cavern of Souls, 2 Chainsaw, 4 Dragonfire Blade, 3 Dwalin, Weaponmaster, 4 Dwarven Mauler, 4 Dáin's Company, 4 Inspiring Vantage, 4 Kíli the Resourceful, 4 Lavaspur Boots, 4 Leyline Axe, 1 Mountain, 2 Plains, 4 Sacred Foundry, 2 Skateboard, 4 Sunbillow Verge, 4 The Lonely Mountain, 4 Thorin, Mountain-king
+Turn 13 of the game (turns of both players counted together; your opponent went first), your opponent's declare blockers step.
+YOU: life 3, library 46 cards, hand (1): Blooming Marsh.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #48 Blooming Marsh (tapped); #14 Starting Town (untapped); #51 Overgrown Tomb (tapped); #8 Blazemire Verge (tapped); #22 Stomping Ground (untapped); #16 Starting Town (tapped)
+  Other permanents:
+    #52 Obsessive Pursuit [Enchantment] — untapped
+    #171 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #32 Greedy Freebooter 1/1 [Creature - Human Pirate] — untapped; summoning sick
+  Graveyard: Requiting Hex, Lively Dirge, Lively Dirge, Greedy Freebooter, Umbral Collar Zealot
+OPPONENT: life 30, library 44 cards, 2 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #96 Sunbillow Verge (tapped); #124 The Lonely Mountain (tapped); #79 Cavern of Souls (tapped; chose type Dwarf); #77 Cavern of Souls (tapped; chose type Dwarf); #90 Sacred Foundry (tapped)
+  Other permanents:
+    #130 Lavaspur Boots [Artifact - Equipment] — untapped; attached to #118
+    #120 Dáin's Company 2/2 [Creature - Dwarf Warrior] — tapped
+    #80 Chainsaw [Artifact - Equipment] — untapped; 3 rev counters; attached to #118
+    #118 Thorin, Mountain-king 10/6 [Legendary Creature - Dwarf Noble] — tapped
+    #100 Dragonfire Blade [Artifact - Equipment] — untapped; attached to #118
+    #129 Lavaspur Boots [Artifact - Equipment] — untapped; attached to #118
+  Graveyard: Dáin's Company, Dáin's Company, Dwarven Mauler
+Spells cast last turn: you Greedy Freebooter; opponent none.
+Spells cast so far this turn: you none; opponent Lavaspur Boots.
+Abilities and triggers put on the stack last turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Clue Token ability: Clue Token (173) - you draws a card. | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Chainsaw ability: Chainsaw (80) -  Attach to Thorin, Mountain-king (118).; Lavaspur Boots ability: Lavaspur Boots (129) -  Attach to Thorin, Mountain-king (118)..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #118 Thorin, Mountain-king 10/6 attacking you; #120 Dáin's Company 2/2 attacking you. Your untapped creatures: #32 Greedy Freebooter 1/1. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R020C111 ===
+You are playing Jund Sacrifice against Boros Dwarves (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 2 Basilisk Collar, 4 Cavern of Souls, 2 Chainsaw, 4 Dragonfire Blade, 3 Dwalin, Weaponmaster, 4 Dwarven Mauler, 4 Dáin's Company, 4 Inspiring Vantage, 4 Kíli the Resourceful, 4 Lavaspur Boots, 4 Leyline Axe, 1 Mountain, 2 Plains, 4 Sacred Foundry, 2 Skateboard, 4 Sunbillow Verge, 4 The Lonely Mountain, 4 Thorin, Mountain-king
+Turn 13 of the game (turns of both players counted together; you went first), your declare attackers step.
+YOU: life 6, library 45 cards, hand (1): Obsessive Pursuit.
+  Lands played this turn: 1. Untapped mana available: 8.
+  Lands: #46 Blooming Marsh (untapped); #28 Mountain (untapped); #7 Swamp (untapped); #22 Stomping Ground (untapped); #20 Stomping Ground (untapped); #24 Forest (untapped); #50 Overgrown Tomb (untapped); #14 Starting Town (untapped); #16 Starting Town (tapped)
+  Other permanents:
+    #43 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #42 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #44 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #168 Lander Token (token: {2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.) [Artifact - Lander] — untapped
+  Graveyard: Stir Up Trouble, Lively Dirge
+OPPONENT: life 14, library 42 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 1 (Cavern of Souls's other colours: Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered).
+  Lands: #91 Sacred Foundry (tapped); #95 Sunbillow Verge (tapped); #125 The Lonely Mountain (tapped); #76 Cavern of Souls (tapped; chose type Dwarf); #127 The Lonely Mountain (tapped); #78 Cavern of Souls (untapped; chose type Dwarf)
+  Other permanents:
+    #82 Kíli the Resourceful 4/3 [Legendary Creature - Dwarf Scout] — tapped
+    #128 Lavaspur Boots [Artifact - Equipment] — untapped; attached to #82
+    #134 Dwarven Mauler 2/1 [Creature - Dwarf Warrior] — untapped
+    #89 Leyline Axe [Artifact - Equipment] — untapped; attached to #82
+    #130 Lavaspur Boots [Artifact - Equipment] — untapped; attached to #82
+    #176 Dwarf Token (token: no abilities) 2/2 [Creature - Dwarf] — untapped; summoning sick
+    #122 Dáin's Company 2/2 [Creature - Dwarf Warrior] — untapped; summoning sick
+  Graveyard: Thorin, Mountain-king
+Spells cast last turn: you none; opponent Dáin's Company.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Lavaspur Boots ability: Lavaspur Boots (130) -  Attach to Kíli the Resourceful (82).; The Lonely Mountain ability: The Lonely Mountain (125) - opponent creates a 2/2 red Dwarf creature token. This ability costs {1} less to activate for each Equipment they control. Activate only as a sorcery.; Kíli the Resourceful trigger: Whenever another Dwarf or Equipment you control enters, draw a card. This ability triggers only once each turn.; Dáin's Company trigger: When this creature enters, look at the top four cards of your library. You may reveal a Dwarf or Equipment card from among them and put it into your hand. Put the rest on the bottom of your library..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #43 Biotech Specialist 1/3; #42 Biotech Specialist 1/3; #44 Biotech Specialist 1/3. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R020C112 ===
+You are playing Jund Sacrifice against Boros Dwarves (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 2 Basilisk Collar, 4 Cavern of Souls, 2 Chainsaw, 4 Dragonfire Blade, 3 Dwalin, Weaponmaster, 4 Dwarven Mauler, 4 Dáin's Company, 4 Inspiring Vantage, 4 Kíli the Resourceful, 4 Lavaspur Boots, 4 Leyline Axe, 1 Mountain, 2 Plains, 4 Sacred Foundry, 2 Skateboard, 4 Sunbillow Verge, 4 The Lonely Mountain, 4 Thorin, Mountain-king
+Turn 14 of the game (turns of both players counted together; you went first), your opponent's declare blockers step.
+YOU: life 6, library 45 cards, hand (0): empty.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #47 Blooming Marsh (tapped); #13 Starting Town (untapped); #7 Swamp (tapped); #8 Blazemire Verge (tapped); #15 Starting Town (tapped)
+  Other permanents:
+    #30 Greedy Freebooter 2/2 [Creature - Human Pirate] — untapped; 1 p1p1 counter
+    #42 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #53 Obsessive Pursuit [Enchantment] — untapped
+    #161 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+    #166 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+    #31 Greedy Freebooter 1/1 [Creature - Human Pirate] — untapped; summoning sick
+  Graveyard: Torch the Tower, Torch the Tower, Lively Dirge, Gene Pollinator, Lively Dirge, Smaug the Magnificent
+OPPONENT: life 9, library 41 cards, 3 cards in hand.
+  Lands played this turn: 1. Untapped mana available: 5 (Cavern of Souls's other colours: Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered).
+  Lands: #94 Sunbillow Verge (untapped); #103 Inspiring Vantage (tapped); #106 Inspiring Vantage (tapped); #78 Cavern of Souls (untapped; chose type Dwarf); #97 Sunbillow Verge (untapped); #76 Cavern of Souls (untapped; chose type Dwarf); #95 Sunbillow Verge (untapped)
+  Other permanents:
+    #135 Dwarven Mauler 2/1 [Creature - Dwarf Warrior] — tapped
+    #87 Leyline Axe [Artifact - Equipment] — untapped; attached to #85
+    #80 Chainsaw [Artifact - Equipment] — untapped; 2 rev counters; attached to #85
+    #85 Kíli the Resourceful 6/5 [Legendary Creature - Dwarf Scout] — tapped
+    #117 Thorin, Mountain-king 3/4 [Legendary Creature - Dwarf Noble] — tapped
+    #99 Dragonfire Blade [Artifact - Equipment] — untapped; attached to #85
+    #133 Dwarven Mauler 2/1 [Creature - Dwarf Warrior] — untapped; summoning sick
+  Graveyard: empty
+  Exile (face up): Dáin's Company, Kíli the Resourceful
+Spells cast last turn: you Greedy Freebooter; opponent none.
+Spells cast so far this turn: you none; opponent Dragonfire Blade, Dwarven Mauler.
+Abilities and triggers put on the stack last turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Clue Token ability: Clue Token (158) - you draws a card.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent). | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Kíli the Resourceful trigger: Whenever another Dwarf or Equipment you control enters, draw a card. This ability triggers only once each turn.; Dragonfire Blade ability: Dragonfire Blade (99) -  Attach to Kíli the Resourceful (85)..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 2; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #85 Kíli the Resourceful 6/5 attacking you; #117 Thorin, Mountain-king 3/4 attacking you; #135 Dwarven Mauler 2/1 attacking you. Your untapped creatures: #30 Greedy Freebooter 2/2; #42 Biotech Specialist 1/3; #31 Greedy Freebooter 1/1. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R020C113 ===
+You are playing Jund Sacrifice against Boros Dwarves (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 2 Basilisk Collar, 4 Cavern of Souls, 2 Chainsaw, 4 Dragonfire Blade, 3 Dwalin, Weaponmaster, 4 Dwarven Mauler, 4 Dáin's Company, 4 Inspiring Vantage, 4 Kíli the Resourceful, 4 Lavaspur Boots, 4 Leyline Axe, 1 Mountain, 2 Plains, 4 Sacred Foundry, 2 Skateboard, 4 Sunbillow Verge, 4 The Lonely Mountain, 4 Thorin, Mountain-king
+Turn 16 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 8, library 43 cards, hand (1): Llanowar Elves.
+  Lands played this turn: 0. Untapped mana available: 5.
+  Lands: #45 Blooming Marsh (untapped); #37 Blood Crypt (untapped); #46 Blooming Marsh (untapped); #40 Blood Crypt (untapped); #24 Forest (untapped)
+  Other permanents:
+    #5 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #2 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #11 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped
+    #43 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+  Graveyard: Requiting Hex, Torch the Tower, Lively Dirge, Umbral Collar Zealot, Greedy Freebooter, Lively Dirge, Smaug the Magnificent
+OPPONENT: life 30, library 46 cards, 0 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #103 Inspiring Vantage (tapped); #76 Cavern of Souls (tapped; chose type Dwarf); #125 The Lonely Mountain (tapped); #124 The Lonely Mountain (tapped); #126 The Lonely Mountain (tapped)
+  Other permanents:
+    #101 Dragonfire Blade [Artifact - Equipment] — untapped; attached to #116
+    #111 Basilisk Collar [Artifact - Equipment] — untapped; attached to #116
+    #131 Lavaspur Boots [Artifact - Equipment] — untapped; attached to #116
+    #116 Thorin, Mountain-king 8/8 [Legendary Creature - Dwarf Noble] — tapped
+    #98 Dragonfire Blade [Artifact - Equipment] — untapped; attached to #116
+    #99 Dragonfire Blade [Artifact - Equipment] — untapped
+  Graveyard: Dwarven Mauler, Dwarven Mauler
+  Exile (face up): Kíli the Resourceful
+Spells cast last turn: you none; opponent Dragonfire Blade, Dragonfire Blade.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Dragonfire Blade ability: Dragonfire Blade (98) -  Attach to Thorin, Mountain-king (116)..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #5 Gene Pollinator 1/2; #2 Gene Pollinator 1/2; #11 The Sackville-Bagginses 2/2; #43 Biotech Specialist 1/3. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
