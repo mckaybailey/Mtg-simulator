@@ -1,0 +1,12 @@
+[
+{"case": "R015C200", "answer": {"blocks": []}, "reason": "Every attacker is flying this turn and none of my creatures can block fliers."},
+{"case": "R015C201", "answer": {"attackers": []}, "reason": "Untapped Thorin 3/4 would eat a Biotech for one damage; keep the engine pieces home as blockers."},
+{"case": "R015C202", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Deploy both engine pieces for blockers plus a free sacrifice outlet that drains 2 per artifact; Crypt can enter tapped with Pollinator mana."},
+{"case": "R015C203", "answer": {"blocks": [{"blocker": 118, "attacker": 57}, {"blocker": 133, "attacker": 57}, {"blocker": 134, "attacker": 57}]}, "reason": "Unblocked double strike is lethal; blocking with everything soaks the most trample damage and is the only chance to survive."},
+{"case": "R015C204", "answer": {"land": "Starting Town", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "after", "target": null}]}, "reason": "Hasty flying Smaug attacks for exactly the last 4 life with no flying blocker; Sackville sacrificing Pollinator is the backup."},
+{"case": "R015C205", "answer": {"land": "Forest", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Need blockers and a card: Sackville can turn Pollinator into a draw plus Treasure, leaving four mana for a drawn Dirge."},
+{"case": "R015C206", "answer": {"blocks": []}, "reason": "At 20 life take 6; double strike and trample would kill Biotechs for no trade, and they are my win condition."},
+{"case": "R015C207", "answer": {"land": null, "cast": [{"card": "Stir Up Trouble", "timing": "after", "target": "#106"}, {"card": "Torch the Tower", "timing": "after", "target": "#104"}]}, "reason": "Attack with everything into an empty board for 5, then sacrifice the Clue to Stir Up Trouble so Sackville drains the last point."},
+{"case": "R015C208", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug's Treasure trigger kills Dwalin and he hits in the air for 5 with the Pursuit counter."},
+{"case": "R015C209", "answer": {"land": null, "cast": []}, "reason": "Keep the Treasures and attack with Smaug: his trigger or 4 flying damage finishes the opponent at 1 life."}
+]

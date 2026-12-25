@@ -1,0 +1,12 @@
+[
+{"case": "R015C087", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}, {"card": "Jeskai Revelation", "timing": "after", "target": "#55"}]}, "reason": "11 mana: sweep Smaug and Zealot, then Revelation bounces Obsessive Pursuit, burns face for 4, makes Monks and draws two."},
+{"case": "R015C088", "answer": {"land": null, "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}, {"card": "Stock Up", "timing": "before", "target": null}]}, "reason": "Betrayal exiles their only creature and graveyard; Stock Up refills and finds land, using all 5 mana."},
+{"case": "R015C089", "answer": {"attackers": [{"id": 160, "target": "opponent"}]}, "reason": "At 29 life with Lesson and No More Lies up, the 2/2 Monk pressures safely past a lone 1/1."},
+{"case": "R015C090", "answer": {"blocks": [{"blocker": 55, "attacker": 107}]}, "reason": "The 2/4 Great Hall kills the 1/1 and survives anything short of a bargained Torch."},
+{"case": "R015C091", "answer": {"land": null, "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "#157"}]}, "reason": "Bounce a Treasure to weaken Smaug, 4 to face, and attack with both prowess Monks to leave them at 3; I go to 10 with Flashback on Revelation lethal next turn."},
+{"case": "R015C092", "answer": {"land": "Island", "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "#131"}]}, "reason": "Island enables Revelation: bounce Zealot, 4 damage kills Biotech Specialist, gain 4, two blockers and two cards."},
+{"case": "R015C093", "answer": {"attackers": [{"id": 187, "target": "opponent"}, {"id": 188, "target": "opponent"}]}, "reason": "No blockers; 4 damage puts them at 1, and casting No More Lies on any response makes it lethal through prowess."},
+{"case": "R015C094", "answer": {"blocks": []}, "reason": "Life is healthy at 19; trading a Monk for Freebooter only hands them a Treasure to sacrifice for 3 damage."},
+{"case": "R015C095", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Dirge is a key engine card, they appear to have only 2 mana to pay, and I have no other use for my mana."},
+{"case": "R015C096", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Deadly Cover-Up", "timing": "before", "target": null}]}, "reason": "At 4 life sweep the board without paying life to Great Hall; collect evidence and exile all copies of The Sackville-Bagginses to cut the drain."}
+]

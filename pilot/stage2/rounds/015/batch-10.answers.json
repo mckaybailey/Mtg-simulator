@@ -1,0 +1,7 @@
+[
+{"case": "R015C075", "answer": {"attackers": [{"id": 51, "target": "opponent"}, {"id": 60, "target": "opponent"}, {"id": 34, "target": "opponent"}]}, "reason": "Opponent is at 3 with no creatures; attacking with everything is 7 damage and survives one removal spell."},
+{"case": "R015C076", "answer": {"attackers": [{"id": 101, "target": "opponent"}]}, "reason": "They have no flyers, so Beavers connects or is returned for a ninjutsu Kaito."},
+{"case": "R015C077", "answer": {"attackers": [{"id": 94, "target": "opponent"}]}, "reason": "5/5 flying vigilance hits freely into a tapped-out opponent, 8 to 3, and still blocks."},
+{"case": "R015C078", "answer": {"action": "counter", "with": "We Say Thee Nay!"}, "reason": "Smaug is their best threat and they cannot make the 2 mana to pay; it also saves the unconditional removal."},
+{"case": "R015C079", "answer": {"attackers": [{"id": 111, "target": "opponent"}]}, "reason": "No flying blockers, so the Siren is unblocked and enables ninjutsu Kaito with the three open mana."}
+]

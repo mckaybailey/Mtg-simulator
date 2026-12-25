@@ -1,0 +1,12 @@
+[
+{"case": "R015C011", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Smaug with two Pursuits and five Clues is lethal next turn; sweep him now while I have no creatures of my own."},
+{"case": "R015C012", "answer": {"action": "pass"}, "reason": "They can easily pay {3}, and a 1/1 Freebooter is not worth No More Lies; save it for a real threat."},
+{"case": "R015C013", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "One Zealot is not worth a sweeper that also kills my Illusions; hold No More Lies plus a kicked Consult for their end step."},
+{"case": "R015C014", "answer": {"action": "pass"}, "reason": "Smaug is the real danger; the mana is needed for Consult at end step to find an answer, which can also sweep the Zealot."},
+{"case": "R015C015", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Board is empty; hold Three Steps Ahead as a counter, or cast Machinations at their end step to use the Jace token on both turns."},
+{"case": "R015C016", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Mana is otherwise wasted; gives an extra Theorist activation now plus an 8-loyalty Jace token that draws now and again next turn."},
+{"case": "R015C017", "answer": {"blocks": [{"blocker": 110, "attacker": 49}]}, "reason": "Blocking Smaug kills their best threat, gains 5 and leaves only 2 damage, safe even if Marvel is removed."},
+{"case": "R015C018", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Opponent is tapped out and my mana untaps next; Jace goes to 9 loyalty and draws a card now and another on my turn."},
+{"case": "R015C019", "answer": {"land": "Island", "cast": []}, "reason": "Opponent is topdecking with one 1/1; tick up Theorist for a blocker and keep No More Lies or flash Captain Marvel available."},
+{"case": "R015C020", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Smaug is their best threat and would kill Theorist; I have four Countersculpts at two mana each with a Jace in play."}
+]

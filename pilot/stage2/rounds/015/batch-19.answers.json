@@ -1,0 +1,5 @@
+[
+{"case": "R015C136", "answer": {"land": "Island", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}, {"card": "Elusive Otter", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out with no fliers: use all the mana well, add a hasty second Slickshot and Otter, and attack with both Slickshots for 4."},
+{"case": "R015C137", "answer": {"attackers": [{"id": 10, "target": "opponent"}, {"id": 8, "target": "opponent"}]}, "reason": "No flying blockers; 6 in the air plus Vibrant Outburst (+4 and 3 to the face) is 13, lethal against 9 life."},
+{"case": "R015C138", "answer": {"attackers": [{"id": 94, "target": "opponent"}, {"id": 82, "target": "opponent"}, {"id": 84, "target": "opponent"}]}, "reason": "11 damage against 9 life; the only blocker has power 2, so it can block neither the 3-power Otter nor the fliers."}
+]

@@ -1,0 +1,2 @@
+[{"case": "R015C045", "answer": {"attackers": []}, "reason": "The untapped 6/6 flier eats an attacker and I'd be tapped out at 8 life; holding both threatens a double block, and next turn a recast hasty Nova gives three fliers for exactly 8 through one blocker."},
+{"case": "R015C046", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 125, "target": "opponent"}]}, "reason": "7 flying damage is lethal against 6 life; no flying blockers, lands tapped and Clarion shuts off the Treasure."}]

@@ -1,0 +1,12 @@
+[
+{"case": "R015C035", "answer": {"blocks": []}, "reason": "Smaug flies and neither Voice nor Sarkhan can block fliers now; 18 life is plenty."},
+{"case": "R015C036", "answer": {"attackers": [{"id": 42, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "8 flying damage against 6 life with no untapped blockers is lethal, and waiting at 2 life loses."},
+{"case": "R015C037", "answer": {"attackers": [{"id": 85, "target": "opponent"}, {"id": 107, "target": "opponent"}, {"id": 97, "target": "opponent"}]}, "reason": "Five in the air plus mobilize damage past one blocker; Voice stops tricks and the second Clarion stays home to block."},
+{"case": "R015C038", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 21, "target": "opponent"}]}, "reason": "Hellkite and Voice push about 6 damage safely while Momo stays home to chump a pumped Smaug and discount the next Dragon."},
+{"case": "R015C039", "answer": {"attackers": [{"id": 117, "target": "opponent"}]}, "reason": "No flying blockers, so take 4 free damage and race, with Hellkites to follow."},
+{"case": "R015C040", "answer": {"land": null, "cast": [{"card": "Clarion Conqueror", "timing": "before", "target": null}]}, "reason": "Clarion shuts off Treasure and Zealot, Voice stops spells, then Hellkite attacks in the air for lethal."},
+{"case": "R015C041", "answer": {"attackers": []}, "reason": "Attacking taps my blockers and lets Smaug, his Treasures and the ground team swing for lethal on 11 life."},
+{"case": "R015C042", "answer": {"attackers": [{"id": 38, "target": "opponent"}, {"id": 33, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "Opponent is at 1 with no fliers; Smaug's trigger or any flier wins now."},
+{"case": "R015C043", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 108, "target": "opponent"}]}, "reason": "7 flying damage plus Smaug's Treasure trigger is lethal, and Voice stops any spell in response."},
+{"case": "R015C044", "answer": {"attackers": [{"id": 96, "target": "opponent"}, {"id": 97, "target": "opponent"}, {"id": 95, "target": "opponent"}]}, "reason": "Nine attackers with mobilize against one untapped blocker and 1 life is lethal."}
+]

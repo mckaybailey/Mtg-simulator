@@ -1,0 +1,12 @@
+[
+{"case": "R015C180", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Biotech plus cracking the Clue deals 3 (opponent to 2) and draws; a land, Torch or Stir Up then sacrifices the Lander for lethal, so keep the 3 other mana for that."},
+{"case": "R015C181", "answer": {"attackers": []}, "reason": "Untapped 4/4 and 4/6 blockers eat any small attacker; keep the engine pieces."},
+{"case": "R015C182", "answer": {"attackers": []}, "reason": "No Treasures now and Shepherd can trade with Smaug; holding him sets up a lethal Sackville, Treasure and Smaug turn next turn."},
+{"case": "R015C183", "answer": {"attackers": [{"id": 131, "target": "opponent"}, {"id": 107, "target": "opponent"}, {"id": 80, "target": "opponent"}, {"id": 87, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "Opponent is at 1 with a single blocker, so attacking with everything is lethal (as is any token sacrifice)."},
+{"case": "R015C184", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Uses all four lands and keeps two Treasures; sacrificing Freebooter to Zealot makes a third, so the Saga makes the 6/6 flying Dragon next turn."},
+{"case": "R015C185", "answer": {"attackers": [{"id": 59, "target": "opponent"}, {"id": 9, "target": "opponent"}]}, "reason": "My ground creatures cannot block their fliers at 1 life, so staying home gains nothing; attack to trade with or remove the fliers that block."},
+{"case": "R015C186", "answer": {"blocks": []}, "reason": "Sage of the Skies has flying and none of my creatures can block it."},
+{"case": "R015C187", "answer": {"attackers": [{"id": 29, "target": "opponent"}]}, "reason": "Freebooter either connects or dies into a Treasure for Smaug; Zealot stays out of Riddler's way as the sacrifice outlet."},
+{"case": "R015C188", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 79, "target": "opponent"}]}, "reason": "At 2 life I cannot survive their fliers by holding back; Smaug is lethal unless Hellkite blocks, and Pollinator adds pressure."},
+{"case": "R015C189", "answer": {"blocks": []}, "reason": "Both attackers fly and I have no fliers; 18 life can take 7."}
+]

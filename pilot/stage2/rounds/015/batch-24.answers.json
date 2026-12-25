@@ -1,0 +1,12 @@
+[
+{"case": "R015C170", "answer": {"cast": [{"card": "Torch the Tower", "target": "#81"}]}, "reason": "Opponent has one untapped mana, so an unbargained Torch safely kills The Theorist at 1 loyalty before it draws more; keep all Treasures for the Dragon."},
+{"case": "R015C171", "answer": {"cast": []}, "reason": "Torches cannot kill the 5-loyalty Jace without spending the Treasure Smaug needs for near-lethal damage next turn; hold them."},
+{"case": "R015C172", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out and empty-handed: Sackville eats Freebooter for a card and two Treasures, which drain 2 and pay for Biotech, whose Lander fixes my mana."},
+{"case": "R015C173", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out, so use all four mana (only one green source) to land an engine with a Lander plus the grindy Pursuit."},
+{"case": "R015C174", "answer": {"land": "Blood Crypt", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out with no creatures: resolve Zealot as a clock and keep the remaining mana for cracking Clues; Stir Up has no target."},
+{"case": "R015C175", "answer": {"attackers": [{"id": 3, "target": "opponent"}, {"id": 10, "target": "opponent"}, {"id": 56, "target": "opponent"}]}, "reason": "No blockers and only one open mana: 7 damage puts them at 3, within one combo sacrifice; a 1-loyalty Jace matters less."},
+{"case": "R015C176", "answer": {"blocks": []}, "reason": "Both attackers fly and I have no flyers or reach, so no block is legal; I go to 3."},
+{"case": "R015C177", "answer": {"attackers": [{"id": 29, "target": "opponent"}, {"id": 2, "target": "opponent"}, {"id": 12, "target": "opponent"}]}, "reason": "My ground creatures cannot block their lethal flyers, so attack with everything: sacrificing Treasures and the Clue drains 4 and Pursuit gives a big lifelinker, up to exactly 13 damage."},
+{"case": "R015C178", "answer": {"blocks": []}, "reason": "All attackers fly, so Sackville cannot legally block any of them."},
+{"case": "R015C179", "answer": {"blocks": []}, "reason": "Starfield Shepherd flies, so I cannot block it; going to 8 is acceptable."}
+]

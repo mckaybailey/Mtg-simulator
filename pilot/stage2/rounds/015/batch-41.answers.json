@@ -1,0 +1,12 @@
+[
+{"case": "R015C337", "answer": {"attackers": [{"id": 26, "target": "opponent"}, {"id": 16, "target": "opponent"}, {"id": 46, "target": "opponent"}]}, "reason": "Opponent has no creatures and 4 life; 6 damage is lethal."},
+{"case": "R015C338", "answer": {"attackers": [{"id": 28, "target": "opponent"}, {"id": 160, "target": "opponent"}, {"id": 25, "target": "opponent"}, {"id": 48, "target": "opponent"}]}, "reason": "Three 3-power attackers against two blockers and 3 life, opponent tapped out: lethal."},
+{"case": "R015C339", "answer": {"cast": []}, "reason": "Practice kills nothing alone now; hold it to finish Smaug in combat on my turn."},
+{"case": "R015C340", "answer": {"attackers": [{"id": 158, "target": "opponent"}, {"id": 103, "target": "opponent"}, {"id": 125, "target": "opponent"}, {"id": 173, "target": "opponent"}]}, "reason": "Four attackers against two blockers with the opponent at 1 life: lethal."},
+{"case": "R015C341", "answer": {"cast": []}, "reason": "It does not kill the 3/3 now and mana is plentiful next turn; keep it as a combat trick or to kill an X/1."},
+{"case": "R015C342", "answer": {"cast": []}, "reason": "On my turn with four lands, Practice kills Sackville-Bagginses and the crime also returns Forsaken Miner for B."},
+{"case": "R015C343", "answer": {"attackers": [{"id": 26, "target": "opponent"}, {"id": 28, "target": "opponent"}, {"id": 59, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "Four real attackers against two blockers with the opponent at 3 life is lethal; the 0/1 adds nothing."},
+{"case": "R015C344", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "Only Zealot can block and the pump beats it; unblocked, a pumped Prowler puts them to 1."},
+{"case": "R015C345", "answer": {"land": null, "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}]}, "reason": "Uses all three mana for a body plus a lasting enchantment; keep the token home as a blocker at 5 life."},
+{"case": "R015C346", "answer": {"cast": []}, "reason": "Sackville is tapped so Zealot alone cannot block menace; hold both Practices for one-for-one combat kills."}
+]

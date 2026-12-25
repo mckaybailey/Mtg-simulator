@@ -1,0 +1,12 @@
+[
+{"case": "R015C300", "answer": {"blocks": [{"blocker": 56, "attacker": 119}]}, "reason": "Facing 9 damage at 5 life; one block cannot save me, but blocking a Prowler prevents the most damage."},
+{"case": "R015C301", "answer": {"blocks": [{"blocker": 44, "attacker": 100}, {"blocker": 31, "attacker": 100}]}, "reason": "Double block kills the Miner; Biotech survives 2 damage and Freebooter dying only gives me a Treasure."},
+{"case": "R015C302", "answer": {"attackers": []}, "reason": "Two untapped Vinelashers could double-block and kill Sackville, a combo engine; 2 damage is not worth that."},
+{"case": "R015C303", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "after", "target": null}]}, "reason": "Lands pay for Biotech and Saga, attack with Smaug and Sackville for 9 with 3 Treasures, then crack all Treasures (two paying for Pursuit) at 3 damage each for lethal."},
+{"case": "R015C304", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "after", "target": null}]}, "reason": "No possible blockers: attack with Smaug and Biotech for 7 with 2 Treasures, then sacrifice both Treasures (to Zealot or for Pursuit) for 4 more, lethal from 10."},
+{"case": "R015C305", "answer": {"blocks": [{"blocker": 87, "attacker": 5}]}, "reason": "Must stop the biggest attacker; still facing exactly 5, so crack Clues looking for Torch or Hex to survive."},
+{"case": "R015C306", "answer": {"blocks": []}, "reason": "At 13 life I can take 4; blocking loses mana creatures for a land that returns or to a deathtouch body."},
+{"case": "R015C307", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug is unblockable in practice and puts them to 4, in Biotech range; Freebooter and Biotech stay home as blockers."},
+{"case": "R015C308", "answer": {"blocks": []}, "reason": "Biotech is the engine and would die without killing anything; 12 life can absorb 5."},
+{"case": "R015C309", "answer": {"blocks": [{"blocker": 30, "attacker": 100}]}, "reason": "Freebooter chumps Curator and leaves a Treasure; go to 5 and make Dragons next turn, while keeping Pollinator out of the graveyard for Curator."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R015C065", "answer": {"attackers": [{"id": 4, "target": "opponent"}, {"id": 49, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "Only Gene Pollinator can block and they are tapped out; 8 power against 7 life leaves them nearly dead at no real risk from 22 life."},
+{"case": "R015C066", "answer": {"blocks": [{"blocker": 19, "attacker": 124}]}, "reason": "Trade Wan Shi Tong for Smaug, their best threat and Treasure engine, while they have no mana for tricks."},
+{"case": "R015C067", "answer": {"cast": []}, "reason": "Freebooter is a poor Hex target that leaves a Treasure; save Hex for Zealot, Sackville-Bagginses or Biotech Specialist."},
+{"case": "R015C068", "answer": {"attackers": [{"id": 79, "target": "opponent"}, {"id": 110, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "They are tapped out with one ground blocker that dies to the deathtouch Reef; at 20 life I can press the full attack."},
+{"case": "R015C069", "answer": {"action": "pass"}, "reason": "They can pay 2 with Starting Town and Gene Pollinator; keep Nay for a stronger topdeck."},
+{"case": "R015C070", "answer": {"land": "Swamp", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "after", "target": null}]}, "reason": "Attack with Wasp into a tapped board for 3, then cast Kaito after combat and -2 to double-stun the tapped Smaug, keeping Wasp in play."},
+{"case": "R015C071", "answer": {"attackers": [{"id": 29, "target": "opponent"}]}, "reason": "Beavers is unblockable in the air here; Yuriko would just die to the 1/3 blocker, and there is no mana for ninjutsu."},
+{"case": "R015C072", "answer": {"land": null, "cast": []}, "reason": "Everything is instant speed and nothing could attack this turn; hold Triumph for a haste Smaug or the best target and flash in Wasp and Yuriko on their turn."},
+{"case": "R015C073", "answer": {"blocks": []}, "reason": "Going to 9 is safe with no lifelink; keeping both flyers gives lethal next turn: Wasp 2 plus ninjutsu Kaito 3 off Siren against 5 life."},
+{"case": "R015C074", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 135, "target": "opponent"}, {"id": 109, "target": "opponent"}]}, "reason": "The Dragon can block only one attacker, so I draw two cards and deal 2 to 5 damage; Curiosity returns as an enchantment if blocked."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R015C139", "answer": {"land": "Island", "cast": [{"card": "Opt", "timing": "before", "target": null}, {"card": "Eddymurk Crab", "timing": "before", "target": "#133"}, {"card": "Sunderflock", "timing": "before", "target": null}]}, "reason": "Crab makes Sunderflock cost UU, which clears their board so Hearth attacks freely, and leaves an untapped Crab to block"},
+{"case": "R015C140", "answer": {"attackers": [{"id": 13, "target": "opponent"}]}, "reason": "Only two 1/1s can block and they are nearly tapped out; keep pressure on at a healthy 15 life"},
+{"case": "R015C141", "answer": {"land": "Spirebluff Canal", "cast": []}, "reason": "Attack with Crab into the empty board and hold both Get Outs, with Critique as an instant-speed option"},
+{"case": "R015C142", "answer": {"land": "Steam Vents", "cast": []}, "reason": "Pay 2 life for an untapped Vents so Get Out is up on their turn; attack with the Elementals"},
+{"case": "R015C143", "answer": {"action": "counter", "with": "Spell Snare"}, "reason": "Clean one-mana trade for a five- or six-mana spree Dirge that would rebuild their board"},
+{"case": "R015C144", "answer": {"blocks": []}, "reason": "Smaug has flying and neither Hearth Elemental has flying or reach, so no block is legal"},
+{"case": "R015C145", "answer": {"action": "counter", "with": "Spell Pierce"}, "reason": "At worst it taxes two mana or Treasures on their big turn; Pierce only gets worse as they gain mana"},
+{"case": "R015C146", "answer": {"land": null, "cast": []}, "reason": "Two flying Sunderflocks attack for 10 against 6 life with no fliers and no open mana: lethal without casting anything"},
+{"case": "R015C147", "answer": {"attackers": [{"id": 16, "target": "opponent"}, {"id": 56, "target": "opponent"}]}, "reason": "Their only blocker is a 1/2 and the crackback is tiny at 16 life; this puts them within one hit of dead"},
+{"case": "R015C148", "answer": {"land": "Island", "cast": []}, "reason": "At 1 life hold Crab to flash in at their combat and tap Smaug plus another attacker, Pierce up; attack with Sunderflock only"}
+]

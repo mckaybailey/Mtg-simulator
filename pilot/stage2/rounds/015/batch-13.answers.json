@@ -1,0 +1,8 @@
+[
+{"case": "R015C097", "answer": {"attackers": [{"id": 153, "target": "opponent"}, {"id": 154, "target": "opponent"}]}, "reason": "Opponent has no untapped blocker or mana, so 4 free damage; two fresh Monks stay home."},
+{"case": "R015C098", "answer": {"attackers": [{"id": 132, "target": "opponent"}, {"id": 157, "target": "opponent"}, {"id": 158, "target": "opponent"}, {"id": 160, "target": "opponent"}, {"id": 161, "target": "opponent"}]}, "reason": "Opponent is at 3 with one blocker; attacking with everything is lethal even through a block and a removal spell."},
+{"case": "R015C099", "answer": {"land": "Godless Shrine", "cast": [{"card": "North Wind Avatar", "timing": "before", "target": null}]}, "reason": "Avatar threatens lethal next turn; Shrine untapped plus both Tablets keeps Inevitable Defeat up at instant speed for a Specialist, Zealot or the last points of drain."},
+{"case": "R015C100", "answer": {"blocks": [{"blocker": 173, "attacker": 116}]}, "reason": "At 3 life against Specialist and Sackville drain, each life point is worth more than a 1/1 token."},
+{"case": "R015C101", "answer": {"cast": [{"card": "Jeskai Revelation", "target": "#104"}]}, "reason": "Use the open mana at end step: bounce Freebooter, 4 damage to the opponent's face, two Monks, two cards; three Revelations plus Defeat is exactly 15."},
+{"case": "R015C102", "answer": {"cast": [{"card": "Inevitable Defeat", "target": "#10"}]}, "reason": "The mana is otherwise wasted; exile Sackville-Bagginses, go to 7 life, and untap with Cover-Up available."}
+]

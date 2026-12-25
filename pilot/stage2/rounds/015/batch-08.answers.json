@@ -1,0 +1,12 @@
+[
+{"case": "R015C055", "answer": {"attackers": [{"id": 45, "target": "opponent"}]}, "reason": "Pressure plus their own Obsessive Pursuit drain races well; Day of Black Sun after combat clears the small creatures, and a 4/4 ground blocker does not stop Smaug anyway."},
+{"case": "R015C056", "answer": {"land": "Watery Grave", "cast": []}, "reason": "Keep mana to animate Restless Reef and attack with it and Excruciator: the Reef mills their last 4 cards and they lose on their next draw."},
+{"case": "R015C057", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}, {"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Uses all five mana: strip their last card, then land Jace for card advantage and a bounce or a blocker."},
+{"case": "R015C058", "answer": {"attackers": [{"id": 109, "target": "opponent"}]}, "reason": "Their blockers cannot kill a 5/5 without a trick, Excruciator stays back to block, and we need to end the game before we deck."},
+{"case": "R015C059", "answer": {"blocks": [{"blocker": 48, "attacker": 124}]}, "reason": "Either unblocked attacker is lethal; block Smaug, since Emeritus's Ancestral Recall with the last two mana can find Requiting Hex for the Zealot but nothing for Smaug."},
+{"case": "R015C060", "answer": {"attackers": [{"id": 44, "target": "opponent"}]}, "reason": "Only a 1/2 can block, Excruciator stays untapped to defend, and the damage speeds up a race against our own library."},
+{"case": "R015C061", "answer": {"land": null, "cast": [{"card": "Duress", "timing": "after", "target": "opponent"}]}, "reason": "Attack with Deceit and Spider-Man for 9 against 7 life with no untapped blockers or mana; Duress only matters if the game somehow goes on."},
+{"case": "R015C062", "answer": {"cast": [{"card": "Theorix Charm", "target": null}]}, "reason": "Mill three and draw a card: the mana is otherwise wasted, they can easily pay for the counter, and we need to find a threat such as Spider-Man."},
+{"case": "R015C063", "answer": {"land": null, "cast": []}, "reason": "Spend the mana animating Restless Reef and attack with it and Spider-Man for 7 into an empty board; Duress has no target and Cover-Up would kill only our own creature."},
+{"case": "R015C064", "answer": {"attackers": [{"id": 121, "target": "opponent"}]}, "reason": "The opponent has no mana for tricks and all three blockers together deal only 3 damage to a 4/4, so the attack is free."}
+]

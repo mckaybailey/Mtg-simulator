@@ -1,0 +1,12 @@
+[
+{"case": "R015C210", "answer": {"blocks": [{"blocker": 59, "attacker": 165}, {"blocker": 32, "attacker": 165}]}, "reason": "Zealot plus Freebooter deal exactly 4 and kill the token; Freebooter leaves a Treasure, both are Dirge targets and Sackville stays safe."},
+{"case": "R015C211", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "The new Saga should make the fourth Treasure for a 6/6 Dragon, then both Sackvilles dig two cards for an answer to Thorin while draining."},
+{"case": "R015C212", "answer": {"attackers": []}, "reason": "At 8 life facing Thorin, Kili and Mauler I need both creatures as blockers, and Biotech is the key engine."},
+{"case": "R015C213", "answer": {"attackers": []}, "reason": "The opponent decks first because of Excruciator's extra draws, so keep Freebooter as a chump blocker rather than poke for 1."},
+{"case": "R015C214", "answer": {"attackers": []}, "reason": "No lethal through two big blockers; keep the engine intact, burn them out with sacrifices and let Excruciator deck them."},
+{"case": "R015C215", "answer": {"attackers": []}, "reason": "Attacking into untapped Deceit gains nothing and cannot reach three sacrifices for lifelink; keep Freebooter as a chump blocker."},
+{"case": "R015C216", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Dirge with both modes (5 mana) tutors and returns Biotech; Zealot then sacrifices two Treasures, Clue and Lander for 3 each, 12 damage against 9 life."},
+{"case": "R015C217", "answer": {"blocks": []}, "reason": "At 19 life I can take 4; keep the mana creatures while the Saga builds toward the Dragon."},
+{"case": "R015C218", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Smaug cast off lands has haste and flying; 2 Treasure damage on attack plus 4 in the air beats 3 life, so attack for lethal."},
+{"case": "R015C219", "answer": {"attackers": []}, "reason": "With no Treasures Smaug's trigger does nothing and the untapped 5/5 flyer would eat either attacker; hold and build Treasures."}
+]

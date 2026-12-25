@@ -1,0 +1,9 @@
+[
+{"case": "R015C080", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Uldaros Theorix", "timing": "before", "target": null}]}, "reason": "Uldaros adds a 5/5 flier plus a free Deceit body (or removal) and sets up lethal; then attack with the big creatures."},
+{"case": "R015C081", "answer": {"land": "Restless Reef", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Copy Seasoned Cryomancer: loot away Deceit and another spare nonland to stun two blockers, protecting Jace and letting Overlord attack."},
+{"case": "R015C082", "answer": {"attackers": []}, "reason": "The 1/1 Illusion runs into an untapped 1/2 for nothing; keep it as a chump blocker."},
+{"case": "R015C083", "answer": {"attackers": [{"id": 48, "target": "opponent"}, {"id": 14, "target": "opponent"}]}, "reason": "Only a 2/2 can block and the opponent is tapped out; 9 power presses the win while the fresh Deceit stays back to defend."},
+{"case": "R015C084", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Dig two cards deep and stun creatures while holding Cover-Up for after they commit the Sackvilles and Zealot in hand."},
+{"case": "R015C085", "answer": {"attackers": []}, "reason": "At 1 life with no lethal, both 5/5s must stay home to block their two attackers."},
+{"case": "R015C086", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Only an Elves can block a 4/4 deathtouch and Stir Up Trouble is a sorcery; attack for damage and mill fuel."}
+]

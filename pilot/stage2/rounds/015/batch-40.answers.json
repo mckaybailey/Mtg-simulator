@@ -1,0 +1,9 @@
+[
+{"case": "R015C330", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Smaug hits for 4 plus 4 from the trigger, Zealot adds 2 or trades with Gev; the 6/6 Dragon and 22 life keep me safe"},
+{"case": "R015C331", "answer": {"blocks": [{"blocker": 4, "attacker": 134}, {"blocker": 12, "attacker": 116}]}, "reason": "Must stop Gev and one other to stay at 1; Sackville kills Hired Claw and survives, leaving the Clue-into-Hex out in upkeep"},
+{"case": "R015C332", "answer": {"blocks": [{"blocker": 1, "attacker": 122}, {"blocker": 29, "attacker": 122}]}, "reason": "Opponent has no mana or hand, so the double block kills Master of Barbs; Freebooter leaves a Treasure and Dirge can rebuy the creatures"},
+{"case": "R015C333", "answer": {"blocks": [{"blocker": 133, "attacker": 14}]}, "reason": "Master has menace, so block Vinelasher: trade with it and stay at 5 life, with another Zealot in hand"},
+{"case": "R015C334", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Must win now, as Pursuit kills me next upkeep: Sackville sacrifices the Treasure (3), spend the new Treasure on Freebooter (3), then attack with Biotech plus Pursuit counters into no untapped blockers; Tomb enters tapped"},
+{"case": "R015C335", "answer": {"attackers": []}, "reason": "Attack plus Lander is 7, one short of lethal; at 4 life keep Smaug as a fourth blocker and win next turn with Lander, new Treasure and Smaug"},
+{"case": "R015C336", "answer": {"blocks": [{"blocker": 87, "attacker": 13}]}, "reason": "Sackville kills the 1/2 Vinelasher and survives, removing a recurring damage source"}
+]

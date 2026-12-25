@@ -1,0 +1,12 @@
+[
+{"case": "R015C190", "answer": {"blocks": []}, "reason": "Both attackers fly, so Biotech cannot block; I go to 2 and keep the engine."},
+{"case": "R015C191", "answer": {"attackers": [{"id": 56, "target": "opponent"}, {"id": 59, "target": "opponent"}, {"id": 4, "target": "opponent"}]}, "reason": "Opponent has no untapped blockers and my ground creatures cannot block their flyers anyway, so take 7 free damage."},
+{"case": "R015C192", "answer": {"blocks": []}, "reason": "All attackers fly and I have no flyer or reach, so no legal block exists."},
+{"case": "R015C193", "answer": {"attackers": []}, "reason": "At 5 life I need Smaug to block a Hellkite and Sackville to block Sarkhan; attacking into the untapped Hellkite gets me killed."},
+{"case": "R015C194", "answer": {"attackers": [{"id": 117, "target": "opponent"}, {"id": 80, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "I am dead to their flyers next turn; Smaug trigger 2, two Treasure sacrifices for 4 and combat are lethal unless Hellkite blocks Smaug."},
+{"case": "R015C195", "answer": {"blocks": []}, "reason": "All three attackers fly, so I cannot block; I take 7 and stay at 1."},
+{"case": "R015C196", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#125"}]}, "reason": "Kill Nova Hellkite, which is lethal next turn, sacrificing the Saga's Treasure; hold Torch with mana up and attack with both Zealots into an empty board."},
+{"case": "R015C197", "answer": {"attackers": [{"id": 58, "target": "opponent"}, {"id": 5, "target": "opponent"}, {"id": 41, "target": "opponent"}]}, "reason": "Opponent has no untapped blockers and my creatures cannot block the flying Conqueror, so push all the damage."},
+{"case": "R015C198", "answer": {"blocks": []}, "reason": "Both attackers fly, so neither of my creatures can legally block."},
+{"case": "R015C199", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 41, "target": "opponent"}]}, "reason": "Their flyers kill me next turn and I cannot block them; attacking with both is exactly 3 damage if they do not block."}
+]

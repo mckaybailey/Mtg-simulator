@@ -1,0 +1,1 @@
+[{"case": "R015C125", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 181, "target": "opponent"}, {"id": 186, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Opponent is at 2 life with one untapped blocker and no hand; four attackers each dealing 2 or more is lethal."}]

@@ -1,0 +1,10 @@
+[
+{"case": "R015C366", "answer": {"land": "Plains", "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Starscape Cleric", "timing": "before", "target": null}]}, "reason": "Case then Cleric gives 4 life-gain triggers: drain 4 and grow Amalia, then attack with everything for lethal into an empty board"},
+{"case": "R015C367", "answer": {"attackers": [{"id": 126, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 101, "target": "opponent"}]}, "reason": "Opponent is at 2 with no flying blockers: Cleric is lethal, and the others force blocks if it is removed"},
+{"case": "R015C368", "answer": {"land": "Godless Shrine", "cast": [{"card": "Liliana the Faultless", "timing": "before", "target": null}, {"card": "Lunar Convocation", "timing": "before", "target": null}]}, "reason": "Liliana triggers Haliya and Amalia, Convocation adds drain and a Bat, with mana left to pay 2 life and draw"},
+{"case": "R015C369", "answer": {"attackers": []}, "reason": "Biotech Specialist and Gene Pollinator block and kill our X/1s for no gain; build the board after combat instead"},
+{"case": "R015C370", "answer": {"land": "Godless Shrine", "cast": [{"card": "Aunt May", "timing": "before", "target": null}, {"card": "Moseo, Vein's New Dean", "timing": "before", "target": null}]}, "reason": "Untapped Shrine allows May then Moseo for 8 life, and Moseo returns Starscape Cleric at end step with drains"},
+{"case": "R015C371", "answer": {"attackers": []}, "reason": "Two untapped 1/2 blockers stop our small Sisters; keep the enablers home"},
+{"case": "R015C372", "answer": {"land": "Godless Shrine", "cast": [{"card": "Amalia Benavides Aguirre", "timing": "before", "target": null}, {"card": "Starscape Cleric", "timing": "before", "target": null}]}, "reason": "Shrine untapped; Amalia first explores four times off Case and Sanctifier, and Cleric drains 2 on entering"},
+{"case": "R015C373", "answer": {"blocks": [{"blocker": 115, "attacker": 49}]}, "reason": "Haliya trades with Smaug while the opponent has no mana, and another Haliya waits in exile"}
+]

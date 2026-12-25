@@ -1,0 +1,6 @@
+[
+{"case": "R015C021", "answer": {"action": "pass"}, "reason": "They can pay {3}, Seam Rip answers it next turn, and the mana is better kept for Jace's Machinations with The Theorist."},
+{"case": "R015C022", "answer": {"land": "Island", "cast": []}, "reason": "The board is empty, so Seam Rip has no target; play the eighth land and hold Countersculpt mana (or Starcage's ability)."},
+{"case": "R015C023", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are tapped out so it is a hard counter now, I hold a second copy, and it keeps the board clear for The Theorist next turn."},
+{"case": "R015C024", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Starcage would only take a Clue; save it for real creatures and keep No More Lies up."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R015C310", "answer": {"blocks": [{"blocker": 117, "attacker": 21}, {"blocker": 79, "attacker": 21}]}, "reason": "A 95-power trampler is lethal whatever I do; absorb as much of it as possible."},
+{"case": "R015C311", "answer": {"blocks": [{"blocker": 131, "attacker": 21}, {"blocker": 134, "attacker": 21}]}, "reason": "17 trample against 4 life is lethal either way; both blocks absorb the most damage."},
+{"case": "R015C312", "answer": {"blocks": [{"blocker": 3, "attacker": 82}]}, "reason": "Chocobo has no trample, so chump it with the least valuable body and take 4 from Harmonizer at 15 life, keeping both engines."},
+{"case": "R015C313", "answer": {"attackers": []}, "reason": "At 6 life I need every blocker against three growing attackers, and an attack is not lethal at 18."},
+{"case": "R015C314", "answer": {"blocks": []}, "reason": "Take 2 rather than lose a body to deathtouch; Zealot plus four artifacts with Biotech is already 8 damage against 7 life."},
+{"case": "R015C315", "answer": {"land": "Swamp", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}]}, "reason": "Start the Saga and hold Torch, castable off Pollinator, for Hydra or Chocobo; attack with Sackville into a tapped board."},
+{"case": "R015C316", "answer": {"attackers": []}, "reason": "The untapped deathtouch Cultivator blocks well, and I need Sackville as an engine and blocker."},
+{"case": "R015C317", "answer": {"attackers": []}, "reason": "Three untapped blockers make 1-power attacks pointless; keep Biotech and blockers until the Dragon arrives next turn."},
+{"case": "R015C318", "answer": {"attackers": []}, "reason": "One-power attacks into many blockers at 37 life achieve nothing; keep the engine and blockers home."},
+{"case": "R015C319", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 106, "target": "opponent"}]}, "reason": "Smaug is unblockable in practice and his trigger kills an X/1; Freebooter gladly trades with an X/1 blocker while the others stay home to defend."}
+]

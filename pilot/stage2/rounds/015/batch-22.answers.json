@@ -1,0 +1,12 @@
+[
+{"case": "R015C150", "answer": {"blocks": [{"blocker": 107, "attacker": 180}]}, "reason": "Chump the 9/9 with Freebooter: saves 9 life and leaves a Treasure plus scry"},
+{"case": "R015C151", "answer": {"blocks": [{"blocker": 9, "attacker": 179}]}, "reason": "Lethal either way; block one attacker in case anything changes"},
+{"case": "R015C152", "answer": {"attackers": []}, "reason": "An 8/8 can block and there is no lethal; keep Freebooter as a chump blocker"},
+{"case": "R015C153", "answer": {"attackers": []}, "reason": "A 9/9 can block, and three 9/9s threaten me at 11 life, so I need every chump blocker"},
+{"case": "R015C154", "answer": {"attackers": [{"id": 239, "target": "opponent"}]}, "reason": "6 flying damage plus Biotech pings from sacrificing Clue and Treasure is lethal from 8; Biotech stays safe"},
+{"case": "R015C155", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 87, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana; hit with everything, plus Smaug's Treasure damage and Pursuit counters"},
+{"case": "R015C156", "answer": {"attackers": []}, "reason": "No lethal through the untapped 7/7; keep Biotech for burn and both creatures as blockers"},
+{"case": "R015C157", "answer": {"attackers": [{"id": 134, "target": "opponent"}, {"id": 132, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "Only two 2/2 blockers and I am at 19 life; pressure before another Starcage, and a dying Freebooter becomes a Treasure"},
+{"case": "R015C158", "answer": {"blocks": [{"blocker": 104, "attacker": 160}]}, "reason": "Lethal either way; chump with Freebooter as the best available block"},
+{"case": "R015C159", "answer": {"attackers": [{"id": 133, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "Only one untapped blocker, so one attacker connects; brings them into Smaug and Biotech burn range while Biotech stays home"}
+]

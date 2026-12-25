@@ -1,0 +1,12 @@
+[
+{"case": "R015C260", "answer": {"attackers": []}, "reason": "Three untapped 3/3s would simply eat Sackville; keep the engine piece."},
+{"case": "R015C261", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Develop the engine on an empty board and hold Hex and Torch for their next creature."},
+{"case": "R015C262", "answer": {"attackers": []}, "reason": "Untapped Emeritus 3/4 blocks and kills Zealot, my only creature and blocker."},
+{"case": "R015C263", "answer": {"blocks": [{"blocker": 29, "attacker": 89}]}, "reason": "Chump Vraska with Freebooter: saves 4 life and leaves a Treasure."},
+{"case": "R015C264", "answer": {"attackers": []}, "reason": "Three untapped blockers including a 3/4 make any attack a loss; at 8 life I need defenders."},
+{"case": "R015C265", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug flies over with no flying blockers, and Zealot and Sackville stay home to block."},
+{"case": "R015C266", "answer": {"blocks": [{"blocker": 116, "attacker": 17}]}, "reason": "Biotech 1/3 survives blocking a 2/2 and saves 2 life ahead of a lethal artifact-sacrifice turn."},
+{"case": "R015C267", "answer": {"attackers": [{"id": 106, "target": "opponent"}]}, "reason": "Opponent is tapped out; Freebooter deals 1 or dies into a Treasure, while Elves stay home for mana."},
+{"case": "R015C268", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug has no flying blockers and his trigger deals 4 more with four Treasures; Dragon and Pollinator stay as blockers."},
+{"case": "R015C269", "answer": {"attackers": [{"id": 105, "target": 7}, {"id": 79, "target": 7}, {"id": 78, "target": 7}]}, "reason": "Pressure Jace at 2 loyalty with cheap fodder; Pursuit plus a cracked Clue can pump one, and 16 life absorbs the backswing."}
+]

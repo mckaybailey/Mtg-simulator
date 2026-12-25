@@ -1,0 +1,12 @@
+[
+{"case": "R015C290", "answer": {"blocks": []}, "reason": "At 18 life, 4 damage is cheap; both engine pieces must survive for the drain."},
+{"case": "R015C291", "answer": {"blocks": [{"blocker": 116, "attacker": 29}]}, "reason": "One blocker cannot stop both lethal attackers; blocking one is the best available."},
+{"case": "R015C292", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Smaug paid with lands attacks for 4 plus 4 from Treasures, leaving them at 4; Freebooter stays back to chump."},
+{"case": "R015C293", "answer": {"cast": []}, "reason": "Torch cannot kill a 4/5 even bargained; keep it and the Treasure."},
+{"case": "R015C294", "answer": {"blocks": [{"blocker": 30, "attacker": 196}]}, "reason": "Freebooter chumps and leaves a Treasure; Sackville and Biotech survive for lethal with Clues next turn."},
+{"case": "R015C295", "answer": {"blocks": [{"blocker": 80, "attacker": 26}, {"blocker": 104, "attacker": 26}]}, "reason": "The double block kills Miner and protects my low life, at the cost of one cheap body at most."},
+{"case": "R015C296", "answer": {"attackers": []}, "reason": "At 4 life, tapping Smaug lets Skeleton and Prowler kill me; he must stay back to block."},
+{"case": "R015C297", "answer": {"cast": [{"card": "Torch the Tower", "target": "#131"}]}, "reason": "Use the spare mana to kill Saboteur, discarding the extra Saga to ward; this also turns off ferocious."},
+{"case": "R015C298", "answer": {"attackers": []}, "reason": "Sackville would run into untapped blockers, and I need it alive as an engine and blocker."},
+{"case": "R015C299", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "No untapped blockers: Smaug hits for 4 and his trigger kills a creature, while the Pollinators stay home to block."}
+]

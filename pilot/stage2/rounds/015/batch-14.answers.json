@@ -1,0 +1,12 @@
+[
+{"case": "R015C103", "answer": {"attackers": [{"id": 135, "target": "opponent"}, {"id": 133, "target": "opponent"}, {"id": 90, "target": "opponent"}]}, "reason": "Smaug is tapped, the opponent has no mana and one 1/1 blocker; Doctor Doom after combat supplies the blockers."},
+{"case": "R015C104", "answer": {"land": "Forest", "cast": [{"card": "Simulacrum Shaper", "timing": "before", "target": null}, {"card": "Vraska, the Cutting Glare", "timing": "before", "target": "#52"}]}, "reason": "Six mana casts both: Shaper ramps, and Vraska's trigger destroys Obsessive Pursuit while both bodies protect Dellian."},
+{"case": "R015C105", "answer": {"attackers": [{"id": 59, "target": "opponent"}, {"id": 15, "target": "opponent"}, {"id": 40, "target": "opponent"}]}, "reason": "The opponent has no creatures and no mana, so 9 free damage; Emeritus has vigilance and still guards Dellian."},
+{"case": "R015C106", "answer": {"blocks": [{"blocker": 114, "attacker": 44}]}, "reason": "Keep life highest against Specialist's sacrifice damage; Emeritus survives, and both attackers are tapped for my lethal swing back."},
+{"case": "R015C107", "answer": {"blocks": [{"blocker": 120, "attacker": 10}]}, "reason": "Doctor Doom is indestructible with Doombots around and kills The Sackville-Bagginses at no risk."},
+{"case": "R015C108", "answer": {"land": null, "cast": [{"card": "Simulacrum Shaper", "timing": "after", "target": null}]}, "reason": "Attack with an animated Restless Cottage to force a block and make a Food, then add Shaper as a blocker; Duress has no target in an empty hand."},
+{"case": "R015C109", "answer": {"land": null, "cast": [{"card": "Simulacrum Shaper", "timing": "before", "target": null}]}, "reason": "The untapped lands make only green, so Shaper is the only castable spell; it fetches a Swamp and sets up Vraska with six lands."},
+{"case": "R015C110", "answer": {"blocks": []}, "reason": "The Dragon flies and neither of my creatures can block it."},
+{"case": "R015C111", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 92, "target": "opponent"}]}, "reason": "The only opposing creature is tapped, so 5 free damage; Emeritus has vigilance and Vraska stays home to block."},
+{"case": "R015C112", "answer": {"attackers": [{"id": 133, "target": "opponent"}]}, "reason": "Blockers are only 1/1s and the opponent has no hand; Shaper draws a card if it dies, and two other creatures stay home."}
+]

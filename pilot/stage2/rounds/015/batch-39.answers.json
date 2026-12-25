@@ -1,0 +1,12 @@
+[
+{"case": "R015C320", "answer": {"blocks": []}, "reason": "Moseo flies and I have no flyer or reach creature, so no legal block."},
+{"case": "R015C321", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Assemble the combo and add two blockers, Biotech first so Sackville's sacrifice drains 3; a second Pursuit costs too much life at 6. No attack."},
+{"case": "R015C322", "answer": {"attackers": [{"id": 134, "target": "opponent"}]}, "reason": "Amalia is tapped and the opponent has no mana; Zealot pressures while Biotech and Freebooter stay home to block."},
+{"case": "R015C323", "answer": {"blocks": []}, "reason": "Starscape Cleric flies, so the Pollinators cannot block it."},
+{"case": "R015C324", "answer": {"land": "Stomping Ground", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Untapped Stomping Ground allows both Dirge modes: tutor Biotech, return it with Sackville, drain, draw a card and get two blockers."},
+{"case": "R015C325", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Dirge with both modes finds Zealot and returns it with Sackville next to Biotech; Treasures and Freebooter then drain for up to 9."},
+{"case": "R015C326", "answer": {"attackers": [{"id": 58, "target": "opponent"}, {"id": 56, "target": "opponent"}]}, "reason": "Sacrificing Freebooter and its Treasure makes three sacrifices, so Pursuit gives a Zealot counters and lifelink, which I need at 3 life."},
+{"case": "R015C327", "answer": {"attackers": [{"id": 117, "target": "opponent"}]}, "reason": "A 2/4 attacks safely into a lone 2/1, and Pursuit adds counters for any Clue or Treasure sacrificed."},
+{"case": "R015C328", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 132, "target": "opponent"}, {"id": 85, "target": "opponent"}, {"id": 80, "target": "opponent"}]}, "reason": "The opponent is at 1 life with no blockers; attacking with everything beats a single removal spell."},
+{"case": "R015C329", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#45"}]}, "reason": "Biotech turns on artifact damage, Torch removes the only untapped blocker and pump engine, then Zealot attacks with Pursuit counters."}
+]

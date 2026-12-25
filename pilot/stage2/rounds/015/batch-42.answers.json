@@ -1,0 +1,5 @@
+[
+{"case": "R015C347", "answer": {"land": null, "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}, {"card": "Desolation Prowler", "timing": "after", "target": null}]}, "reason": "Attack with everything: menace Saboteur is lethal past one blocker, and Corpses adds a hasty 3/2 token and a bigger Miner so a removal spell does not save them; Prowler follows if the game goes on."},
+{"case": "R015C348", "answer": {"attackers": []}, "reason": "Smaug or the Dragon would just block and kill Vinelasher; keep it, since Obsessive Pursuit drops them to 1 and my next land's ping is then lethal."},
+{"case": "R015C349", "answer": {"attackers": [{"id": 53, "target": "opponent"}, {"id": 26, "target": "opponent"}, {"id": 28, "target": "opponent"}]}, "reason": "They have one blocker and no mana; even if the 5/4 is blocked, 4+2=6 damage kills them from 5."}
+]
