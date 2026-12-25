@@ -1,0 +1,12 @@
+[
+{"case": "R017C255", "answer": {"attackers": [{"id": 11, "target": "opponent"}]}, "reason": "Two permanents sacrificed and two Pursuits make Sackville a permanent 6/6; opponent has no mana and only a five-creature block kills it."},
+{"case": "R017C256", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Untapped land without life loss allows both Dirge modes: tutor Biotech and return it with Pollinator; Pursuit's life loss is too risky at 7 life."},
+{"case": "R017C257", "answer": {"blocks": [{"blocker": 119, "attacker": 28}, {"blocker": 117, "attacker": 169}]}, "reason": "Each Biotech kills its attacker and survives, and taking 8 leaves me at a safe 10."},
+{"case": "R017C258", "answer": {"attackers": [{"id": 41, "target": "opponent"}]}, "reason": "Pursuits make Biotech at least 5/7, which survives a full gang block, while Pollinator stays back to help crack a Clue."},
+{"case": "R017C259", "answer": {"blocks": []}, "reason": "The Bat flies and neither of my untapped creatures can block it."},
+{"case": "R017C260", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Add a body, keep Treasures for the Saga's Dragon and hold Torch at instant speed for Amalia or Haliya."},
+{"case": "R017C261", "answer": {"attackers": []}, "reason": "Biotech would only run into an untapped 4/4 Amalia; it is worth more as a drain engine."},
+{"case": "R017C262", "answer": {"blocks": [{"blocker": 43, "attacker": 111}, {"blocker": 41, "attacker": 99}]}, "reason": "Must chump Amalia; blocking Sanctifier keeps the second Biotech alive as the win engine and leaves me at 4."},
+{"case": "R017C263", "answer": {"attackers": []}, "reason": "Cracking three Clues with seven mana deals the lethal 6 through Biotech, so there is no need to risk it in combat."},
+{"case": "R017C264", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 173, "target": "opponent"}]}, "reason": "Smaug's trigger deals 5 with five Treasures, which is lethal, and the fliers are unblockable for the opponent anyway."}
+]

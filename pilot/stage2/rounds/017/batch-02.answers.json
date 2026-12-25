@@ -1,0 +1,12 @@
+[
+{"case": "R017C009", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Hold five-plus mana to flash in Captain Marvel as a blocker or counter a threat; the double Pursuit attack is the danger and they lose 2 life each upkeep."},
+{"case": "R017C010", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only two mana and cannot pay {3}; Pursuit is their best topdecked card-advantage engine."},
+{"case": "R017C011", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "At 2 life facing Smaug I must dig for Day of Judgment now, so all mana is free to cast it next turn."},
+{"case": "R017C012", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Jace goes to 9 loyalty at their end step, can draw at once and again on my turn, with my mana untapping."},
+{"case": "R017C013", "answer": {"action": "pass"}, "reason": "Pollinator is low impact and Seam Rip or Day answers it; save Countersculpt for their last card or Smaug."},
+{"case": "R017C014", "answer": {"land": null, "cast": []}, "reason": "Opponent is empty-handed with no board: hold Three Steps Ahead as a counter, or cast a kicked Consult at their end step."},
+{"case": "R017C015", "answer": {"attackers": [{"id": 165, "target": "opponent"}, {"id": 167, "target": "opponent"}]}, "reason": "Starcage after combat would exile the Illusions along with Zealot, so get damage in first."},
+{"case": "R017C016", "answer": {"attackers": [{"id": 168, "target": "opponent"}, {"id": 176, "target": "opponent"}]}, "reason": "The opponent has no creatures and no hand, so this is two free damage."},
+{"case": "R017C017", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Keep both No More Lies and Theorist's Sanctum mana up; Starcage would exile my own Illusions for only a Clue. Attack with the Illusions."},
+{"case": "R017C018", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Dirge can fetch and reanimate Smaug, which with the Dragon and four Treasures is exactly lethal for 14."}
+]

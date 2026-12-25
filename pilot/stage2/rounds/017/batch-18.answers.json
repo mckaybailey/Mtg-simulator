@@ -1,0 +1,12 @@
+[
+{"case": "R017C125", "answer": {"blocks": [{"blocker": 84, "attacker": 167}]}, "reason": "Four 17/17 attackers are lethal regardless; block one as the only thing available."},
+{"case": "R017C126", "answer": {"blocks": [{"blocker": 9, "attacker": 168}]}, "reason": "Unblocked, the 11/11 kills me; chump it and take 5 from the Chariot, going to 4."},
+{"case": "R017C127", "answer": {"attackers": []}, "reason": "A 1/2 cannot attack profitably into three untapped 2/2 Robots; keep Pollinator for mana and blocking."},
+{"case": "R017C128", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Two 6/6 fliers attack for lethal against 7 life with no flying blockers; Sackville first adds Treasure drains as insurance."},
+{"case": "R017C129", "answer": {"attackers": [{"id": 239, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "Opponent is at 3 with no untapped creatures or mana, so the attack is lethal, and token sacrifices with Biotech back it up."},
+{"case": "R017C130", "answer": {"blocks": [{"blocker": 31, "attacker": 172}, {"blocker": 56, "attacker": 174}]}, "reason": "Two chumps keep me at 8 life; Freebooter leaves a Treasure and I keep Biotech plus a Zealot outlet for the race."},
+{"case": "R017C131", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "With Biotech, Sackville and Zealot, sacrificing Clue, Lander and Treasure deals 9 against 7 life; attacking with Smaug and Sackville into an empty board is also lethal."},
+{"case": "R017C132", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Smaug's trigger deals 2, then sacrificing tokens to Zealot with Pursuit's trigger on the stack makes flying Smaug 8 or more power for lethal."},
+{"case": "R017C133", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "The board is empty and the opponent has one card and one mana; start a clock and leave fodder, holding Torch for a target."},
+{"case": "R017C134", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 105, "target": "opponent"}, {"id": 107, "target": "opponent"}]}, "reason": "Opponent is at 5 with no blockers or mana; Smaug's 4 plus 1 from the Treasure trigger plus two Freebooters is lethal."}
+]

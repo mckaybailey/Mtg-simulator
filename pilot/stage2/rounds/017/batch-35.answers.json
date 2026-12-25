@@ -1,0 +1,9 @@
+[
+{"case": "R017C282", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 40, "target": "opponent"}, {"id": 7, "target": "opponent"}, {"id": 23, "target": "opponent"}]}, "reason": "Amalia is lethal unblocked so she must be chumped, only two weak blockers for four attackers, and at 31 life the crack-back is harmless"},
+{"case": "R017C283", "answer": {"land": "Plains", "cast": []}, "reason": "No black source, so nothing in hand is castable; play Plains, use Dalkovan Encampment's ability and attack while their only creature is tapped"},
+{"case": "R017C284", "answer": {"attackers": []}, "reason": "Four untapped blockers can gang up on Haliya or trade with Confidant; keep the board and develop Convocation"},
+{"case": "R017C285", "answer": {"land": null, "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Cases first, then Haliya (paid with the Islands) gains about 6 life, solving both Cases, drawing a card and letting Moseo rebuy the extra Haliya"},
+{"case": "R017C286", "answer": {"blocks": []}, "reason": "At 24 life I can take 5; blocking cannot kill the 5/6 and would only throw away a life-gain engine piece"},
+{"case": "R017C287", "answer": {"land": null, "cast": [{"card": "Moseo, Vein's New Dean", "timing": "before", "target": null}]}, "reason": "Two bodies trigger Liliana twice, growing Amalia before she attacks, and Moseo returns Enlightened Confidant at end step"},
+{"case": "R017C288", "answer": {"attackers": [{"id": 51, "target": "opponent"}, {"id": 40, "target": "opponent"}]}, "reason": "Opponent is at 2 with no fliers: Starscape Cleric in the air is lethal, Haliya adds a second threat"}
+]

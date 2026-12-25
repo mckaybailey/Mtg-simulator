@@ -1,0 +1,12 @@
+[
+{"case": "R017C145", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Attack with Sackville and Pollinator for exactly lethal 3; Zealot first baits their three open mana and turns Get Lost Maps into drain; hold the rest against a sweeper."},
+{"case": "R017C146", "answer": {"blocks": []}, "reason": "Every attacker flies and I have no flier or reach creature, so no block is legal."},
+{"case": "R017C147", "answer": {"attackers": []}, "reason": "The counterattack has about 10 flying damage against my 8 life, so Smaug must stay home to block a flier and the others to block Hydra."},
+{"case": "R017C148", "answer": {"blocks": []}, "reason": "Quantum Riddler flies and neither of my creatures can block it."},
+{"case": "R017C149", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Any artifact sacrifice with Biotech is lethal at 2 life: crack a Clue with two lands; the Saga's Treasure is another way to do it."},
+{"case": "R017C150", "answer": {"blocks": []}, "reason": "They have no instant pump so I survive at 2, and keeping Smaug with Biotech, Zealot, Sackville and the Treasures threatens lethal next turn."},
+{"case": "R017C151", "answer": {"attackers": []}, "reason": "Two untapped 3/4 Sages stop small attackers and 1 damage does not matter at 19 life; keep the fodder."},
+{"case": "R017C152", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Three lands pay for both and keep the Treasures for Smaug's attack trigger; Pursuit adds a Clue and attack counters."},
+{"case": "R017C153", "answer": {"attackers": []}, "reason": "Two Biotechs make each artifact worth 4 and two Sagas plus the Lander threaten the last 12 next turn; do not risk engines into untapped blockers."},
+{"case": "R017C154", "answer": {"blocks": []}, "reason": "All attackers fly and I have no flier or reach creature, so no block is legal."}
+]

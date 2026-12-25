@@ -1,0 +1,12 @@
+[
+{"case": "R017C074", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only 1 mana so it is a hard counter now; later it is weak against 8 lands, and it denies Treasure, sacrifice fodder and edict protection."},
+{"case": "R017C075", "answer": {"attackers": []}, "reason": "Biotech Specialist would simply block and kill the Monk, while Obsessive Pursuit's upkeep trigger kills them from 1 life anyway."},
+{"case": "R017C076", "answer": {"attackers": [{"id": 52, "target": "opponent"}, {"id": 179, "target": "opponent"}]}, "reason": "5 + 4 = 9 damage is exactly lethal with no blockers."},
+{"case": "R017C077", "answer": {"land": null, "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}, {"card": "Inevitable Defeat", "timing": "before", "target": "#52"}]}, "reason": "Tablet pays RR toward Defeat on the same turn; exile the Pursuit engine and keep Day of Judgment for Zealot plus whatever joins it."},
+{"case": "R017C078", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "A five-mana Dirge tutors and returns two creatures, and with 1 mana left they cannot pay."},
+{"case": "R017C079", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Firebending Lesson", "timing": "during", "target": "#132"}]}, "reason": "Animate Great Hall and attack with it and both Monks for lethal on an empty board; Lesson on the 2/4 Hall adds prowess damage; hold Cover-Up."},
+{"case": "R017C080", "answer": {"attackers": [{"id": 158, "target": "opponent"}]}, "reason": "Trading a token for The Sackville-Bagginses is good for us, otherwise it deals 2; at 25 life the counterattack is no danger."},
+{"case": "R017C081", "answer": {"land": "Plains", "cast": [{"card": "Together as One", "timing": "before", "target": "#132"}]}, "reason": "Five colours with Great Hall: kill Zealot, gain 5 and draw 5, with three lands left for a cheap spell; keep the Monk home to block."},
+{"case": "R017C082", "answer": {"action": "pass"}, "reason": "They can easily pay 3; save the counter for Misty Mountains Cold or a blocker once their mana is lower, as two Monks still threaten lethal."},
+{"case": "R017C083", "answer": {"land": null, "cast": [{"card": "North Wind Avatar", "timing": "before", "target": null}]}, "reason": "The opponent has no hand and no creatures, so land a 5/5 flier plus a sideboard card now and follow with Revelations."}
+]

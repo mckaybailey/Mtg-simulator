@@ -1,0 +1,5 @@
+[
+{"case": "R017C114", "answer": {"attackers": [{"id": 31, "target": "opponent"}, {"id": 8, "target": "opponent"}, {"id": 19, "target": "opponent"}]}, "reason": "No untapped blockers and no open mana: 6 damage leaves them at 1, and Obsessive Pursuit's upkeep trigger then kills them."},
+{"case": "R017C115", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "Opponent has no creatures and 4 life; 7 damage is lethal even through one removal spell."},
+{"case": "R017C116", "answer": {"blocks": [{"blocker": 92, "attacker": 3}]}, "reason": "Unblocked damage is exactly lethal at 4 life, so I must block one attacker to survive at 1."}
+]

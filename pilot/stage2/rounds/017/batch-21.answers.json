@@ -1,0 +1,12 @@
+[
+{"case": "R017C155", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Facing 7 flying damage at 7 life: Dirge with both modes, tutoring and returning Smaug as a flying blocker; keep creatures home to block."},
+{"case": "R017C156", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "No untapped blockers, so Biotech pings for free; Smaug stays home as the only flying blocker at 2 life."},
+{"case": "R017C157", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Lethal: Zealot sacrifices four Clues, two Pursuits give Smaug +8, and Smaug's Treasure trigger kills Momo, the only blocker."},
+{"case": "R017C158", "answer": {"blocks": [{"blocker": 84, "attacker": 36}, {"blocker": 124, "attacker": 28}]}, "reason": "The only blocks that survive: Sackville chumps Sarkhan, Smaug blocks a flying Hellkite, take 4 and stay at 1."},
+{"case": "R017C159", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Second Pursuit, then crack the new Clue using the Treasure: two drains and two +3 triggers make attacking with both creatures lethal on an empty board; Freebooter only if mana is left."},
+{"case": "R017C160", "answer": {"blocks": []}, "reason": "Magmatic Hellkite flies and none of my creatures can block it."},
+{"case": "R017C161", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug's attack trigger deals 2 with two Treasures, lethal on an opponent at 1 life."},
+{"case": "R017C162", "answer": {"attackers": [{"id": 131, "target": "opponent"}]}, "reason": "Zealot cannot block flyers, so it attacks for 3 or trades with the only untapped Conqueror."},
+{"case": "R017C163", "answer": {"attackers": []}, "reason": "Attacking invites a double block or a lethal 8-point flying swing back at 8 life; keep the Dragon as a blocker."},
+{"case": "R017C164", "answer": {"blocks": [{"blocker": 31, "attacker": 134}, {"blocker": 57, "attacker": 122}]}, "reason": "Freebooter trades with the 5/1 Mauler and leaves a Treasure, Zealot trades with Dain's Company; take 7 and stay at 4."}
+]

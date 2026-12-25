@@ -1,0 +1,590 @@
+YOUR DECK'S GUIDE (Golgari Midrange)
+
+# Golgari Midrange: pilot guide
+
+## Sources
+
+Read in full: [1], [2], [3], [4], [5], [6]. Search summary only: [7] (mtgdecks.net refuses automated requests). No full primer for this build exists. [4] is the only matchup guide, and it covers best-of-three sideboarding against a field partly different from this one. Advice drawn from the decklist and Forge's card text alone is marked [list].
+
+1. Magic.gg, "Metagame Mentor: The First Standard Results with Reality Fracture" (Oct 2026).
+2. Magic.gg, "Metagame Mentor: Mapping the Standard Frontier Before Magic World Championship 32" (Nov 2026).
+3. MTG Arena Zone, "Bo1 Standard Metagame Tier List and Rankings" (4 Dec 2026).
+4. postboard.gg, "Golgari Midrange Sideboard Guide & Decklist — Standard" (3 Dec 2026).
+5. mtg.cardsrealm.com, "Golgari Vraska" Standard meta-deck page (Nov–Dec 2026).
+6. MTGGoldfish, Golgari Midrange archetype page (30 Nov 2026).
+7. mtgdecks.net, Vraska, the Cutting Glare card page (search summary).
+
+## Game plan
+
+The deck disrupts early with discard and cheap removal, controls the board, and wins with creatures, manlands and planeswalkers [5]. Simulacrum Shaper and Environmental Scientist find basics, so the deck reliably reaches six lands for Vraska's trigger [1].
+
+- **Against aggro you are the control deck.** The deck can struggle against aggressive decks in best-of-one, and it has no fast clock, so aggro often gets to rebuild [3]. Kill the cheap creatures, block with 4/4 deathtouch Vraska and 3/4 Emeritus [list].
+- **Against control you are the beatdown.** A turn-3 Vraska is a 4/4 deathtouch that fills the curve [1]. Duress takes their key spell, then add walkers and Cottage attacks [list].
+- **Key turns** [list]: 2 (Scientist, or Hex/Charm open), 3 (Shaper or Vraska/Emeritus), 4 (Dellian Fel), 6+ (Vraska's trigger, Cover-Up, Doom).
+
+## Key cards and interactions
+
+- **Vraska, the Cutting Glare** is the deck's centrepiece [5][7]. Early she is a deathtouch body. With six or more lands, her enter trigger destroys any opposing permanent, lands included, which can wreck a control deck's mana [1].
+- **Simulacrum Shaper** (1GG) gives ramp, card advantage, a body and synergy with Vraska [1]. It draws when it dies, so it is the best target for Witherbloom Charm's sacrifice mode or Requiting Hex's blight [list].
+- **Professor Dellian Fel**: −3 kills a creature, 0 draws, +2 gains 3 life [list].
+- **Witherbloom Charm** (instant): sacrifice a spare land or Shaper to draw two, gain 5 life, or destroy a nonland permanent with mana value 2 or less [list].
+- **Requiting Hex** (B, instant) kills a creature with mana value 2 or less, plus 2 life if you blight one of your creatures [list].
+- **Shoot the Sheriff** misses outlaws (Assassins, Mercenaries, Pirates, Rogues, Warlocks) [list].
+- **Deadly Cover-Up** is a five-mana sorcery sweeper. With evidence 6 it also exiles every copy of one card the opponent owns [list].
+- **Strategic Betrayal**: the opponent picks the creature, and you exile their graveyard. It denies graveyard recursion such as Lively Dirge [4].
+- **Emeritus of Abundance** (3/4 vigilance) enters prepared: you can cast a copy of Regrowth to return Vraska, removal or Cover-Up [list].
+- **Garruk** exiles opposing creatures that would die, and his −3 empties hands. His sacrifice mode is weak against tokens [4].
+- Cottage and Ba Sing Se are mana sinks when flooded [list].
+
+## Mulligan
+
+- The deck can have awkward draws in best-of-one, because many single copies and demanding colours strain its mana [3][5]. Keep for lands and colours first.
+- Keep seven: 3–4 lands with both colours, or two lands plus Scientist, and an early play (Scientist, Shaper, Hex, Charm, Duress). Two-landers are fine on the draw and borderline on the play [list].
+- Mulligan hands with 0–1 or 6+ lands, and hands of only five- and six-drops [list].
+- On six, keep any 2–4 lander that plays by turn 3. Bottom Doom, Cover-Up and Virtue before cheap interaction [list].
+
+## Matchups
+
+- **Azorius Artifacts**: you are the beatdown. Charm hits Cryogen Relic and Candy Trail, and Pulse or Vraska handles Synthesizer and Starcage [list].
+- **Azorius Control**: you are the beatdown. Duress is at its best, since nearly everything they cast is noncreature, and Dreadknight dies too easily to removal [4]. Use Vraska's trigger on lands [1].
+- **Azorius Momo**: Hex Momo at once. You can't block fliers, so race with walkers [list].
+- **Boros Dragons**: save Bitter Triumph, Sheriff and Dellian for Hellkites and Smaug. Hex hits Sarkhan and Momo [list].
+- **Boros Dwarves**: you are the control deck. Hex Kíli and Mauler, Charm Boots or Blade, and Pulse Leyline Axe [list].
+- **Dimir Excruciator**: kill or Duress before they reach six black mana. Betrayal or Triumph answers Spider-Man [list].
+- **Dimir Midrange**: favour cheap removal over slow threats [4]. Hex Siren and Drowner; Pulse or Triumph Kaito [list].
+- **Dimir Uldaros**: empty their graveyard with Betrayal and Cottage, and Duress Winternight Stories [list].
+- **Four-Color Control**: you are the beatdown. This is one of the deck's weakest matchups [5]. Duress Revelation and Inevitable Defeat, and don't overextend into Day of Judgment [list].
+- **Grixis Reanimator**: graveyard hate matters, so use Betrayal, Cottage and Garruk's exile. Hex Ashling early [list].
+- **Izzet Prowess**: you are the control deck. Kill cheap threats, use Charm for 5 life, and keep blockers home [3][list].
+- **Izzet Spellementals**: Betrayal and Duress are good here, and Garruk is weaker [4]. Crab and Sunderflock tap or bounce creatures, so lean on walkers [list].
+- **Jund Sacrifice**: a grindy matchup decided by card advantage, and one of the deck's weakest [4][5]. Duress strips removal or payoffs, and Betrayal denies Lively Dirge [4]. Garruk's exile stops death triggers, and Biotech Specialist should be Hexed [list].
+- **Mono-Black Aggro**: you are the control deck. Spend removal freely and gain life. Sheriff misses Forsaken Miner and Sunset Saboteur [list].
+- **Mono-Green Landfall**: Duress and Scientist are weak here [4]. Kill Mossborn Hydra and Mightform Harmonizer with Sheriff, Triumph or Dellian, and Cover-Up a wide board [list].
+- **Orzhov Lifegain**: kill Amalia (ward: pay 3 life) and Haliya early. Charm destroys Case of the Uneaten Feast [list].
+- **Rakdos Lizards**: you are the control deck. Sheriff misses Gev, Hired Claw, Vinelasher and Gecko, so Hex and Charm do the work [list].
+
+## Play tips
+
+- Late in the game, count lands before you cast Vraska. If you are one short and not under pressure, wait a turn for her trigger [list].
+- Protect your card-advantage sources, which are how the deck wins long games [3].
+- Wastewood Verge makes B only with a Swamp or Forest (Overgrown Tomb counts), so fetch basics accordingly [list].
+- Cast sorcery removal before creatures, and hold instants when nothing better is open [list].
+- Clear attackers before casting a walker [list].
+- Against aggro, pay for Bitter Triumph with a spare land, not 3 life, and don't sweep when spot removal would do [list].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Ba Sing Se — Land
+This land enters tapped unless you control a basic land.
+{T}: Add {G}.
+{2}{G}, {T}: Earthbend 2. Activate only as a sorcery. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Bitter Triumph {1}{B} — Instant
+As an additional cost to cast this spell, discard a card or pay 3 life.
+Destroy target creature or planeswalker.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Clue Token — token Artifact Clue
+{2}, Sacrifice this token: Draw a card.
+
+Deadly Cover-Up {3}{B}{B} — Sorcery
+As an additional cost to cast this spell, you may collect evidence 6.
+Destroy all creatures. If evidence was collected, exile a card from an opponent's graveyard. Then search its owner's graveyard, hand, and library for any number of cards with that name and exile them. That player shuffles, then draws a card for each card exiled from their hand this way.
+
+Deathcap Glade — Land
+Deathcap Glade enters tapped unless you control two or more other lands.
+{T}: Add {B} or {G}.
+
+Doctor Doom {4}{B}{B} — Legendary Creature — Human Scientist Villain 3/3
+When Doctor Doom enters, create two 3/3 colorless Robot Villain artifact creature tokens named Doombot.
+As long as you control an artifact creature or a Plan, Doctor Doom has indestructible.
+At the beginning of your end step, you draw a card and lose 1 life.
+
+Duress {B} — Sorcery
+Target opponent reveals their hand. You choose a noncreature, nonland card from it. That player discards that card.
+
+Emeritus of Abundance {2}{G} — Creature — Elf Druid 3/4
+Vigilance
+This creature enters prepared.
+Whenever this creature attacks, if you control eight or more lands, this creature becomes prepared.
+
+Environmental Scientist {1}{G} — Creature — Human Druid 2/2
+When this creature enters, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle.
+
+Food Token — token Artifact Food
+{2}, {T}, Sacrifice this token: You gain 3 life.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Garruk, Veiled Butcher {3}{B}{B} — Legendary Planeswalker — Garruk
+If a creature an opponent controls would die, exile it instead.
+[+2]: Up to one target creature gets -4/-1 until your next turn.
+[-2]: Each player sacrifices a creature of their choice. If you sacrificed a creature this way, create a 4/4 green Beast creature token with trample.
+[-3]: Each opponent discards two cards. For each opponent who didn't discard two nonland cards this way, you draw a card.
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Maelstrom Pulse {1}{B}{G} — Sorcery
+Destroy target nonland permanent and all other permanents with the same name as that permanent.
+
+Mosswood Dreadknight {1}{G} — Creature — Human Knight 3/2
+Trample
+When Mosswood Dreadknight dies, you may cast it from your graveyard as an Adventure until the end of your next turn.
+  (adventure) Dread Whispers {1}{B} — Sorcery — Adventure
+You draw a card and you lose 1 life. (Then exile this card. You may cast the creature later from exile.)
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Professor Dellian Fel {2}{B}{G} — Legendary Planeswalker — Dellian
+[+2]: You gain 3 life.
+[0]: You draw a card and lose 1 life.
+[-3]: Destroy target creature.
+[-6]: You get an emblem with "Whenever you gain life, target opponent loses that much life."
+
+Ral Zarek, Guest Lecturer {1}{B}{B} — Legendary Planeswalker — Ral
+[+1]: Surveil 2.
+[-1]: Any number of target players each discard a card.
+[-2]: Return target creature card with mana value 3 or less from your graveyard to the battlefield.
+[-7]: Flip five coins. Target opponent skips their next X turns, where X is the number of coins that came up heads.
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Restless Cottage — Land
+Restless Cottage enters tapped.
+{T}: Add {B} or {G}.
+{2}{B}{G}: Restless Cottage becomes a 4/4 black and green Horror creature until end of turn. It's still a land.
+Whenever Restless Cottage attacks, create a Food token and exile up to one target card from a graveyard.
+
+Shoot the Sheriff {1}{B} — Instant
+Destroy target non-outlaw creature. (Assassins, Mercenaries, Pirates, Rogues, and Warlocks are outlaws. Everyone else is fair game.)
+
+Simulacrum Shaper {1}{G}{G} — Creature — Elf Druid 2/2
+When this creature enters, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.
+When this creature dies, draw a card.
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Strategic Betrayal {1}{B} — Sorcery
+Target opponent exiles a creature they control and their graveyard.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Treasure Token — token Artifact Treasure
+{T}, Sacrifice this token: Add one mana of any color.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Virtue of Persistence {5}{B}{B} — Enchantment
+At the beginning of your upkeep, put target creature card from a graveyard onto the battlefield under your control.
+  (adventure) Locthwain Scorn {1}{B} — Sorcery — Adventure
+Target creature gets -3/-3 until end of turn. You gain 2 life.
+
+Vraska, the Cutting Glare {B}{B}{G} — Legendary Creature — Gorgon Assassin 4/4
+Deathtouch
+When Vraska enters, if you control six or more lands, destroy target permanent an opponent controls. They create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Wastewood Verge — Land
+{T}: Add {G}.
+{T}: Add {B}. Activate only if you control a Swamp or a Forest.
+
+Witherbloom Charm {B}{G} — Instant
+Choose one —
+• You may sacrifice a permanent. If you do, draw two cards.
+• You gain 5 life.
+• Destroy target nonland permanent with mana value 2 or less.
+
+
+CASES
+
+=== CASE R017C090 ===
+You are playing Golgari Midrange against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Ba Sing Se, 1 Bitter Triumph, 2 Deadly Cover-Up, 2 Deathcap Glade, 1 Doctor Doom, 2 Duress, 3 Emeritus of Abundance, 3 Environmental Scientist, 3 Forest, 1 Garruk, Veiled Butcher, 1 Maelstrom Pulse, 1 Mosswood Dreadknight, 4 Overgrown Tomb, 3 Professor Dellian Fel, 1 Ral Zarek, Guest Lecturer, 3 Requiting Hex, 4 Restless Cottage, 1 Shoot the Sheriff, 4 Simulacrum Shaper, 1 Strategic Betrayal, 5 Swamp, 1 Virtue of Persistence, 4 Vraska, the Cutting Glare, 4 Wastewood Verge, 3 Witherbloom Charm
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 12 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 16, library 46 cards, hand (3): Deadly Cover-Up, Garruk, Veiled Butcher, Vraska, the Cutting Glare.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #49 Deathcap Glade (untapped); #44 Forest (tapped); #32 Swamp (tapped); #42 Forest (untapped)
+  Other permanents:
+    #1 Mosswood Dreadknight 3/2 [Creature - Human Knight] — untapped
+    #39 Emeritus of Abundance 3/4 [Creature - Elf Druid] — untapped
+  Graveyard: Shoot the Sheriff, Duress, Environmental Scientist, Vraska, the Cutting Glare
+  Exile (face up): Emeritus of Abundance, Virtue of Persistence
+OPPONENT: life 11, library 47 cards, 0 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #121 Blooming Marsh (tapped); #135 Thornspire Verge (tapped); #82 Swamp (tapped); #91 Starting Town (untapped); #122 Blooming Marsh (tapped); #95 Stomping Ground (tapped); #103 Mountain (untapped)
+  Other permanents:
+    #157 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Greedy Freebooter, The Sackville-Bagginses, Greedy Freebooter, Gene Pollinator, Stir Up Trouble, Biotech Specialist
+Spells cast last turn: you none; opponent Stir Up Trouble.
+Spells cast so far this turn: you Virtue of Persistence; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 1; life gained 2; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0; creatures died: Biotech Specialist.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #1 Mosswood Dreadknight 3/2; #39 Emeritus of Abundance 3/4. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R017C091 ===
+You are playing Golgari Midrange against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Ba Sing Se, 1 Bitter Triumph, 2 Deadly Cover-Up, 2 Deathcap Glade, 1 Doctor Doom, 2 Duress, 3 Emeritus of Abundance, 3 Environmental Scientist, 3 Forest, 1 Garruk, Veiled Butcher, 1 Maelstrom Pulse, 1 Mosswood Dreadknight, 4 Overgrown Tomb, 3 Professor Dellian Fel, 1 Ral Zarek, Guest Lecturer, 3 Requiting Hex, 4 Restless Cottage, 1 Shoot the Sheriff, 4 Simulacrum Shaper, 1 Strategic Betrayal, 5 Swamp, 1 Virtue of Persistence, 4 Vraska, the Cutting Glare, 4 Wastewood Verge, 3 Witherbloom Charm
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 12 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 5, library 45 cards, hand (6): Deadly Cover-Up, Deathcap Glade, Emeritus of Abundance, Ral Zarek, Guest Lecturer, Simulacrum Shaper, Virtue of Persistence.
+  Lands played this turn: 0. Untapped mana available: 5.
+  Lands: #82 Ba Sing Se (untapped); #96 Wastewood Verge (untapped); #106 Swamp (untapped); #105 Swamp (untapped); #101 Overgrown Tomb (untapped)
+  Other permanents:
+    #92 Environmental Scientist 2/2 [Creature - Human Druid] — untapped
+    #89 Vraska, the Cutting Glare 4/4 [Legendary Creature - Gorgon Assassin] — untapped
+    #85 Professor Dellian Fel [Legendary Planeswalker - Dellian] — untapped; 2 loyalty counters
+  Graveyard: Maelstrom Pulse
+OPPONENT: life 15, library 46 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #22 Stomping Ground (tapped); #47 Blooming Marsh (tapped); #7 Swamp (tapped); #16 Starting Town (untapped); #8 Blazemire Verge (tapped)
+  Other permanents:
+    #53 Obsessive Pursuit [Enchantment] — untapped
+    #158 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+    #11 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped
+    #3 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #164 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+    #49 Smaug the Magnificent 5/4 [Legendary Creature - Dragon] — tapped; 1 p1p1 counter
+  Graveyard: Lively Dirge, Greedy Freebooter, Biotech Specialist, Lively Dirge
+Spells cast last turn: you none; opponent Lively Dirge.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting you).; Smaug the Magnificent trigger: Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target. (targeting Professor Dellian Fel (85)).; Obsessive Pursuit trigger: Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R017C092 ===
+You are playing Golgari Midrange against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Ba Sing Se, 1 Bitter Triumph, 2 Deadly Cover-Up, 2 Deathcap Glade, 1 Doctor Doom, 2 Duress, 3 Emeritus of Abundance, 3 Environmental Scientist, 3 Forest, 1 Garruk, Veiled Butcher, 1 Maelstrom Pulse, 1 Mosswood Dreadknight, 4 Overgrown Tomb, 3 Professor Dellian Fel, 1 Ral Zarek, Guest Lecturer, 3 Requiting Hex, 4 Restless Cottage, 1 Shoot the Sheriff, 4 Simulacrum Shaper, 1 Strategic Betrayal, 5 Swamp, 1 Virtue of Persistence, 4 Vraska, the Cutting Glare, 4 Wastewood Verge, 3 Witherbloom Charm
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 13 of the game (turns of both players counted together; your opponent went first), your opponent's declare blockers step.
+YOU: life 16, library 45 cards, hand (2): Doctor Doom, Forest.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #123 Deathcap Glade (tapped); #106 Swamp (tapped); #97 Wastewood Verge (tapped); #95 Wastewood Verge (tapped); #118 Forest (tapped); #107 Swamp (tapped)
+  Other permanents:
+    #92 Environmental Scientist 2/2 [Creature - Human Druid] — untapped
+    #93 Environmental Scientist 2/2 [Creature - Human Druid] — untapped
+    #88 Vraska, the Cutting Glare 4/4 [Legendary Creature - Gorgon Assassin] — untapped; summoning sick
+    #114 Emeritus of Abundance 3/4 [Creature - Elf Druid] — untapped; summoning sick
+  Graveyard: Witherbloom Charm, Witherbloom Charm, Professor Dellian Fel
+  Exile (face up): Emeritus of Abundance
+OPPONENT: life 18, library 43 cards, 0 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #60 Thornspire Verge (tapped); #48 Blooming Marsh (tapped); #15 Starting Town (tapped); #24 Forest (tapped); #37 Blood Crypt (tapped)
+  Other permanents:
+    #5 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — tapped
+    #3 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — tapped
+    #10 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped
+    #49 Smaug the Magnificent 4/3 [Legendary Creature - Dragon] — tapped
+    #57 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped; summoning sick
+  Graveyard: Obsessive Pursuit, The Sackville-Bagginses, Lively Dirge, The Misty Mountains Cold, Lively Dirge, The Misty Mountains Cold, Lively Dirge
+Spells cast last turn: you Vraska, the Cutting Glare, Emeritus of Abundance; opponent none.
+Spells cast so far this turn: you none; opponent Lively Dirge, Umbral Collar Zealot.
+Abilities and triggers put on the stack last turn — you: Vraska, the Cutting Glare trigger: When Vraska enters, if you control six or more lands, destroy target permanent an opponent controls. They create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of. | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting you).; Smaug the Magnificent trigger: Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target. (targeting you)..
+This turn so far, you: crimes committed 0; life gained 0; life lost 1; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 2; life gained 0; life lost 1; cards drawn 1; tokens created 0; sacrificed: Treasure Token.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #49 Smaug the Magnificent 4/3 attacking you. Your untapped creatures: #92 Environmental Scientist 2/2; #93 Environmental Scientist 2/2; #88 Vraska, the Cutting Glare 4/4; #114 Emeritus of Abundance 3/4. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R017C093 ===
+You are playing Golgari Midrange against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Ba Sing Se, 1 Bitter Triumph, 2 Deadly Cover-Up, 2 Deathcap Glade, 1 Doctor Doom, 2 Duress, 3 Emeritus of Abundance, 3 Environmental Scientist, 3 Forest, 1 Garruk, Veiled Butcher, 1 Maelstrom Pulse, 1 Mosswood Dreadknight, 4 Overgrown Tomb, 3 Professor Dellian Fel, 1 Ral Zarek, Guest Lecturer, 3 Requiting Hex, 4 Restless Cottage, 1 Shoot the Sheriff, 4 Simulacrum Shaper, 1 Strategic Betrayal, 5 Swamp, 1 Virtue of Persistence, 4 Vraska, the Cutting Glare, 4 Wastewood Verge, 3 Witherbloom Charm
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 17 of the game (turns of both players counted together; you went first), your declare attackers step.
+YOU: life 20, library 41 cards, hand (3): Maelstrom Pulse, Overgrown Tomb, Vraska, the Cutting Glare.
+  Lands played this turn: 1. Untapped mana available: 3.
+  Lands: #21 Wastewood Verge (untapped); #29 Swamp (tapped); #30 Swamp (tapped); #25 Overgrown Tomb (untapped); #42 Forest (tapped); #43 Forest (untapped); #36 Restless Cottage (tapped)
+  Other permanents:
+    #60 Simulacrum Shaper 1/1 [Creature - Elf Druid] — untapped; 1 m1m1 counter
+    #45 Doctor Doom 3/3 [Legendary Creature - Human Scientist Villain] — untapped
+    #164 Doombot (token: no abilities) 3/3 [Artifact Creature - Robot Villain] — untapped
+    #165 Doombot (token: no abilities) 3/3 [Artifact Creature - Robot Villain] — untapped
+    #14 Vraska, the Cutting Glare 4/4 [Legendary Creature - Gorgon Assassin] — untapped; summoning sick
+  Graveyard: Witherbloom Charm, Environmental Scientist, Witherbloom Charm, Requiting Hex, Vraska, the Cutting Glare, Professor Dellian Fel
+OPPONENT: life 12, library 43 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 11.
+  Lands: #97 Stomping Ground (untapped); #135 Thornspire Verge (untapped); #82 Swamp (untapped); #125 Overgrown Tomb (untapped); #99 Forest (untapped); #112 Blood Crypt (untapped); #88 Starting Town (untapped); #121 Blooming Marsh (untapped)
+  Other permanents:
+    #158 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #160 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #169 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Biotech Specialist, Requiting Hex, Obsessive Pursuit, The Sackville-Bagginses, Greedy Freebooter, Umbral Collar Zealot, Stir Up Trouble, The Sackville-Bagginses
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you Vraska, the Cutting Glare; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: Vraska, the Cutting Glare trigger: When Vraska enters, if you control six or more lands, destroy target permanent an opponent controls. They create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of. | opponent: none.
+This turn so far, you: crimes committed 1; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 1; creatures died: The Sackville-Bagginses.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #60 Simulacrum Shaper 1/1; #45 Doctor Doom 3/3; #164 Doombot 3/3; #165 Doombot 3/3. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R017C094 ===
+You are playing Golgari Midrange against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Ba Sing Se, 1 Bitter Triumph, 2 Deadly Cover-Up, 2 Deathcap Glade, 1 Doctor Doom, 2 Duress, 3 Emeritus of Abundance, 3 Environmental Scientist, 3 Forest, 1 Garruk, Veiled Butcher, 1 Maelstrom Pulse, 1 Mosswood Dreadknight, 4 Overgrown Tomb, 3 Professor Dellian Fel, 1 Ral Zarek, Guest Lecturer, 3 Requiting Hex, 4 Restless Cottage, 1 Shoot the Sheriff, 4 Simulacrum Shaper, 1 Strategic Betrayal, 5 Swamp, 1 Virtue of Persistence, 4 Vraska, the Cutting Glare, 4 Wastewood Verge, 3 Witherbloom Charm
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 13 of the game (turns of both players counted together; your opponent went first), your opponent's declare blockers step.
+YOU: life 14, library 44 cards, hand (3): Deadly Cover-Up, Garruk, Veiled Butcher, Requiting Hex.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #102 Overgrown Tomb (tapped); #95 Wastewood Verge (tapped); #118 Forest (tapped); #105 Swamp (tapped); #99 Overgrown Tomb (tapped); #117 Forest (tapped); #107 Swamp (tapped)
+  Other permanents:
+    #86 Professor Dellian Fel [Legendary Planeswalker - Dellian] — untapped; 1 loyalty counter
+    #135 Simulacrum Shaper 2/2 [Creature - Elf Druid] — untapped; summoning sick
+    #90 Vraska, the Cutting Glare 4/4 [Legendary Creature - Gorgon Assassin] — untapped; summoning sick
+  Graveyard: Mosswood Dreadknight, Vraska, the Cutting Glare, Deadly Cover-Up
+OPPONENT: life 15, library 46 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #60 Thornspire Verge (tapped); #39 Blood Crypt (tapped); #8 Blazemire Verge (untapped); #28 Mountain (tapped); #45 Blooming Marsh (tapped)
+  Other permanents:
+    #159 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #49 Smaug the Magnificent 4/3 [Legendary Creature - Dragon] — tapped
+  Graveyard: Lively Dirge, Greedy Freebooter, Gene Pollinator, The Sackville-Bagginses, Gene Pollinator, Umbral Collar Zealot, Obsessive Pursuit
+Spells cast last turn: you Simulacrum Shaper, Vraska, the Cutting Glare; opponent none.
+Spells cast so far this turn: you none; opponent Smaug the Magnificent.
+Abilities and triggers put on the stack last turn — you: Simulacrum Shaper trigger: When this creature enters, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.; Vraska, the Cutting Glare trigger: When Vraska enters, if you control six or more lands, destroy target permanent an opponent controls. They create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of.; Professor Dellian Fel ability: Professor Dellian Fel (86) - you draws a card. you loses 1 life. | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Smaug the Magnificent trigger: Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target. (targeting Professor Dellian Fel (86))..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 1; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #49 Smaug the Magnificent 4/3 attacking Professor Dellian Fel. Your untapped creatures: #135 Simulacrum Shaper 2/2; #90 Vraska, the Cutting Glare 4/4. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R017C095 ===
+You are playing Golgari Midrange against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Ba Sing Se, 1 Bitter Triumph, 2 Deadly Cover-Up, 2 Deathcap Glade, 1 Doctor Doom, 2 Duress, 3 Emeritus of Abundance, 3 Environmental Scientist, 3 Forest, 1 Garruk, Veiled Butcher, 1 Maelstrom Pulse, 1 Mosswood Dreadknight, 4 Overgrown Tomb, 3 Professor Dellian Fel, 1 Ral Zarek, Guest Lecturer, 3 Requiting Hex, 4 Restless Cottage, 1 Shoot the Sheriff, 4 Simulacrum Shaper, 1 Strategic Betrayal, 5 Swamp, 1 Virtue of Persistence, 4 Vraska, the Cutting Glare, 4 Wastewood Verge, 3 Witherbloom Charm
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 14 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 13, library 45 cards, hand (2): Maelstrom Pulse, Restless Cottage.
+  Lands played this turn: 0. Untapped mana available: 7.
+  Lands: #25 Overgrown Tomb (untapped); #21 Wastewood Verge (untapped); #48 Deathcap Glade (untapped); #30 Swamp (untapped); #20 Wastewood Verge (untapped); #43 Forest (untapped); #44 Forest (untapped)
+  Other permanents:
+    #59 Simulacrum Shaper 2/2 [Creature - Elf Druid] — untapped
+    #15 Vraska, the Cutting Glare 4/4 [Legendary Creature - Gorgon Assassin] — untapped
+    #40 Emeritus of Abundance 3/4 [Creature - Elf Druid] — untapped
+    #12 Professor Dellian Fel [Legendary Planeswalker - Dellian] — untapped; 2 loyalty counters
+  Graveyard: Witherbloom Charm
+  Exile (face up): Professor Dellian Fel, Emeritus of Abundance
+OPPONENT: life 6, library 47 cards, 3 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #95 Stomping Ground (tapped); #90 Starting Town (untapped); #82 Swamp (tapped)
+  Other permanents:
+    #127 Obsessive Pursuit [Enchantment] — untapped
+    #163 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+    #85 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped; summoning sick
+    #165 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Gene Pollinator, Torch the Tower, Umbral Collar Zealot, The Sackville-Bagginses, Biotech Specialist
+Spells cast last turn: you none; opponent The Sackville-Bagginses.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; The Sackville-Bagginses trigger: When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting you)..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #59 Simulacrum Shaper 2/2; #15 Vraska, the Cutting Glare 4/4; #40 Emeritus of Abundance 3/4. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R017C096 ===
+You are playing Golgari Midrange against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Ba Sing Se, 1 Bitter Triumph, 2 Deadly Cover-Up, 2 Deathcap Glade, 1 Doctor Doom, 2 Duress, 3 Emeritus of Abundance, 3 Environmental Scientist, 3 Forest, 1 Garruk, Veiled Butcher, 1 Maelstrom Pulse, 1 Mosswood Dreadknight, 4 Overgrown Tomb, 3 Professor Dellian Fel, 1 Ral Zarek, Guest Lecturer, 3 Requiting Hex, 4 Restless Cottage, 1 Shoot the Sheriff, 4 Simulacrum Shaper, 1 Strategic Betrayal, 5 Swamp, 1 Virtue of Persistence, 4 Vraska, the Cutting Glare, 4 Wastewood Verge, 3 Witherbloom Charm
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 16 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 15, library 42 cards, hand (3): Deadly Cover-Up, Deadly Cover-Up, Simulacrum Shaper.
+  Lands played this turn: 1. Untapped mana available: 8.
+  Lands: #97 Wastewood Verge (untapped); #107 Swamp (untapped); #104 Swamp (untapped); #101 Overgrown Tomb (untapped); #102 Overgrown Tomb (untapped); #118 Forest (untapped); #103 Swamp (untapped); #106 Swamp (untapped)
+  Other permanents:
+    #93 Environmental Scientist 2/2 [Creature - Human Druid] — untapped
+    #89 Vraska, the Cutting Glare 4/4 [Legendary Creature - Gorgon Assassin] — untapped
+    #120 Doctor Doom 3/3 [Legendary Creature - Human Scientist Villain] — untapped
+    #187 Doombot (token: no abilities) 3/3 [Artifact Creature - Robot Villain] — untapped
+    #188 Doombot (token: no abilities) 3/3 [Artifact Creature - Robot Villain] — untapped
+  Graveyard: Requiting Hex, Duress
+  Exile (face up): Environmental Scientist, Emeritus of Abundance
+OPPONENT: life 6, library 39 cards, 3 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 8.
+  Lands: #60 Thornspire Verge (untapped); #46 Blooming Marsh (untapped); #40 Blood Crypt (untapped); #51 Overgrown Tomb (untapped); #28 Mountain (tapped); #39 Blood Crypt (untapped); #24 Forest (tapped); #7 Swamp (tapped); #16 Starting Town (tapped)
+  Other permanents:
+    #53 Obsessive Pursuit [Enchantment] — untapped
+    #55 Obsessive Pursuit [Enchantment] — untapped
+    #179 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #181 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #193 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+    #195 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+    #17 The Misty Mountains Cold [Enchantment - Saga] — untapped; 1 lore counter
+    #199 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Torch the Tower, Torch the Tower, Biotech Specialist, Gene Pollinator, Greedy Freebooter, The Sackville-Bagginses
+Spells cast last turn: you none; opponent The Misty Mountains Cold.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Obsessive Pursuit trigger: Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until.; Obsessive Pursuit trigger: Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until.; The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #93 Environmental Scientist 2/2; #89 Vraska, the Cutting Glare 4/4; #120 Doctor Doom 3/3; #187 Doombot 3/3; #188 Doombot 3/3. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R017C097 ===
+You are playing Golgari Midrange against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Ba Sing Se, 1 Bitter Triumph, 2 Deadly Cover-Up, 2 Deathcap Glade, 1 Doctor Doom, 2 Duress, 3 Emeritus of Abundance, 3 Environmental Scientist, 3 Forest, 1 Garruk, Veiled Butcher, 1 Maelstrom Pulse, 1 Mosswood Dreadknight, 4 Overgrown Tomb, 3 Professor Dellian Fel, 1 Ral Zarek, Guest Lecturer, 3 Requiting Hex, 4 Restless Cottage, 1 Shoot the Sheriff, 4 Simulacrum Shaper, 1 Strategic Betrayal, 5 Swamp, 1 Virtue of Persistence, 4 Vraska, the Cutting Glare, 4 Wastewood Verge, 3 Witherbloom Charm
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 18 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 15, library 34 cards, hand (2): Duress, Overgrown Tomb.
+  Lands played this turn: 1. Untapped mana available: 1.
+  Lands: #96 Wastewood Verge (tapped); #98 Wastewood Verge (tapped); #104 Swamp (tapped); #103 Swamp (tapped); #118 Forest (tapped); #97 Wastewood Verge (tapped); #108 Restless Cottage (untapped); #105 Swamp (tapped); #102 Overgrown Tomb (tapped); #82 Ba Sing Se (tapped); #117 Forest (tapped)
+  Other permanents:
+    #119 Forest 2/2 [Basic Creature Land - Forest] — tapped; 2 p1p1 counters
+    #182 Food Token (token: {2}, {T}, Sacrifice this token: You gain 3 life.) [Artifact - Food] — untapped
+    #115 Emeritus of Abundance 3/4 [Creature - Elf Druid] — untapped
+    #76 Mosswood Dreadknight 3/2 [Creature - Human Knight] — untapped
+    #89 Vraska, the Cutting Glare 4/4 [Legendary Creature - Gorgon Assassin] — untapped; summoning sick
+    #134 Simulacrum Shaper 2/2 [Creature - Elf Druid] — untapped; summoning sick
+  Graveyard: Deadly Cover-Up, Environmental Scientist, Requiting Hex, Overgrown Tomb, Professor Dellian Fel, Ral Zarek, Guest Lecturer, Maelstrom Pulse
+  Exile (face up): Virtue of Persistence, Emeritus of Abundance
+OPPONENT: life 11, library 44 cards, 0 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 6.
+  Lands: #60 Thornspire Verge (untapped); #22 Stomping Ground (untapped); #14 Starting Town (untapped); #7 Swamp (untapped); #20 Stomping Ground (untapped); #21 Stomping Ground (untapped); #46 Blooming Marsh (tapped)
+  Other permanents:
+    #1 Llanowar Elves 1/1 [Creature - Elf Druid] — untapped; summoning sick
+  Graveyard: Biotech Specialist, Gene Pollinator, Umbral Collar Zealot, Gene Pollinator, The Misty Mountains Cold, The Misty Mountains Cold, Stir Up Trouble
+  Exile (face up): Smaug the Magnificent
+Spells cast last turn: you none; opponent Llanowar Elves.
+Spells cast so far this turn: you Vraska, the Cutting Glare, Maelstrom Pulse; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: Vraska, the Cutting Glare trigger: When Vraska enters, if you control six or more lands, destroy target permanent an opponent controls. They create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of.; Ral Zarek, Guest Lecturer ability: Ral Zarek, Guest Lecturer (83) - Return Simulacrum Shaper (134) from the graveyard to the battlefield.; Simulacrum Shaper trigger: When this creature enters, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.; Ba Sing Se ability: Ba Sing Se (82) - Earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put  two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield. | opponent: none.
+This turn so far, you: crimes committed 2; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 1; creatures died: Dragon Token (token).
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #115 Emeritus of Abundance 3/4; #76 Mosswood Dreadknight 3/2. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R017C098 ===
+You are playing Golgari Midrange against Jund Sacrifice (Standard, best-of-one, both decklists are open).
+Your decklist (60): 2 Ba Sing Se, 1 Bitter Triumph, 2 Deadly Cover-Up, 2 Deathcap Glade, 1 Doctor Doom, 2 Duress, 3 Emeritus of Abundance, 3 Environmental Scientist, 3 Forest, 1 Garruk, Veiled Butcher, 1 Maelstrom Pulse, 1 Mosswood Dreadknight, 4 Overgrown Tomb, 3 Professor Dellian Fel, 1 Ral Zarek, Guest Lecturer, 3 Requiting Hex, 4 Restless Cottage, 1 Shoot the Sheriff, 4 Simulacrum Shaper, 1 Strategic Betrayal, 5 Swamp, 1 Virtue of Persistence, 4 Vraska, the Cutting Glare, 4 Wastewood Verge, 3 Witherbloom Charm
+Opponent's decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Turn 18 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 12, library 43 cards, hand (2): Deadly Cover-Up, Doctor Doom.
+  Lands played this turn: 1. Untapped mana available: 7.
+  Lands: #100 Overgrown Tomb (untapped); #106 Swamp (untapped); #117 Forest (untapped); #104 Swamp (untapped); #98 Wastewood Verge (untapped); #105 Swamp (untapped); #81 Ba Sing Se (untapped)
+  Other permanents:
+    #121 Garruk, Veiled Butcher [Legendary Planeswalker - Garruk] — untapped; 1 loyalty counter
+    #163 Beast Token (token: Trample) 4/4 [Creature - Beast] — untapped
+    #88 Vraska, the Cutting Glare 4/4 [Legendary Creature - Gorgon Assassin] — untapped
+    #168 Beast Token (token: Trample) 4/4 [Creature - Beast] — untapped
+    #76 Mosswood Dreadknight 3/2 [Creature - Human Knight] — untapped
+  Graveyard: Shoot the Sheriff, Duress, Maelstrom Pulse, Vraska, the Cutting Glare, Witherbloom Charm
+OPPONENT: life 1, library 44 cards, 0 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 8.
+  Lands: #46 Blooming Marsh (untapped); #24 Forest (untapped); #28 Mountain (untapped); #7 Swamp (untapped); #50 Overgrown Tomb (untapped); #13 Starting Town (untapped); #8 Blazemire Verge (untapped)
+  Other permanents:
+    #165 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Biotech Specialist, Requiting Hex, The Misty Mountains Cold, Lively Dirge
+  Exile (face up): Greedy Freebooter, Gene Pollinator, Biotech Specialist, Greedy Freebooter, Smaug the Magnificent
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #163 Beast Token 4/4; #88 Vraska, the Cutting Glare 4/4; #168 Beast Token 4/4; #76 Mosswood Dreadknight 3/2. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)

@@ -1,0 +1,11 @@
+[
+{"case": "R017C025", "answer": {"blocks": [{"blocker": 26, "attacker": 85}]}, "reason": "Riddler stops the biggest attacker and can kill Sackville-Bagginses; I take only 2 and have lethal in the air next turn."},
+{"case": "R017C026", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Steamcore Scholar", "timing": "after", "target": null}]}, "reason": "Attack with Riddler: 5 flying damage is lethal against 4 life with no flying blockers; Scholar afterwards only if the game goes on."},
+{"case": "R017C027", "answer": {"blocks": [{"blocker": 172, "attacker": 59}, {"blocker": 78, "attacker": 59}, {"blocker": 105, "attacker": 32}]}, "reason": "Take no damage, kill the Zealot and gain 4 from lifelink, while keeping enough fliers for lethal with Practiced Offense next turn."},
+{"case": "R017C028", "answer": {"attackers": [{"id": 40, "target": "opponent"}, {"id": 23, "target": "opponent"}]}, "reason": "Opponent has no flying blockers; both pumped fliers attack, lethal if Riddler has double strike."},
+{"case": "R017C029", "answer": {"attackers": [{"id": 103, "target": "opponent"}, {"id": 101, "target": "opponent"}]}, "reason": "8 unblockable-in-practice flying damage plus an Abandoned Air Temple activation makes exactly 10, lethal."},
+{"case": "R017C030", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 176, "target": "opponent"}, {"id": 79, "target": "opponent"}]}, "reason": "11 flying damage plus Air Temple's pump or double strike is lethal against 12 life with no flying blockers."},
+{"case": "R017C031", "answer": {"land": "Plains", "cast": [{"card": "Starfield Shepherd", "timing": "after", "target": null}]}, "reason": "Attack with all fliers for lethal against 1 life and no flying blockers; Shepherd afterwards only if needed."},
+{"case": "R017C032", "answer": {"attackers": [{"id": 79, "target": "opponent"}, {"id": 100, "target": "opponent"}]}, "reason": "No flying blockers, so both pumped fliers hit freely, and at 16 life plus lifelink the small counterattack is no danger."},
+{"case": "R017C033", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 114, "target": "opponent"}]}, "reason": "5 flying damage is lethal against 4 life; Smaug, the only flier, is tapped."}
+]

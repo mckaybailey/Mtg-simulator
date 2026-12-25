@@ -1,0 +1,12 @@
+[
+{"case": "R017C225", "answer": {"land": "Forest", "cast": []}, "reason": "No opposing creatures, so hold Hex and Torch, make the land drop and use mana on Clues."},
+{"case": "R017C226", "answer": {"blocks": []}, "reason": "At 7 life I keep Biotech, so next turn's Dirge for Biotech plus Sackville with Zealot drains about 10."},
+{"case": "R017C227", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Four-mana Dirge returns Biotech and Sackville with their Snares and Pierce spent; Treasure and Pollinator mana then casts the second Sackville for more drain and cards."},
+{"case": "R017C228", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Develop mana and a chump blocker, and hold Torch since there is no target; no attack."},
+{"case": "R017C229", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 41, "target": "opponent"}]}, "reason": "Their only creature is tapped and they have no mana, so this is 3 free damage while Zealot stays home."},
+{"case": "R017C230", "answer": {"blocks": [{"blocker": 42, "attacker": 105}]}, "reason": "The fliers cannot be blocked and are lethal anyway; blocking Hearth Elemental is the only damage I can prevent."},
+{"case": "R017C231", "answer": {"cast": []}, "reason": "Even a bargained Torch leaves the Crab at 4 total damage on 5 toughness, so hold it."},
+{"case": "R017C232", "answer": {"blocks": []}, "reason": "Sunderflock flies and I am at 16; cracking a Lander with Biotech out finishes the opponent at 1 life."},
+{"case": "R017C233", "answer": {"attackers": []}, "reason": "At 5 life facing Crab and Hearth Elemental, Freebooter is needed as a chump blocker."},
+{"case": "R017C234", "answer": {"attackers": []}, "reason": "At 2 life against several menace attackers, every blocker must stay home; 2 damage is not lethal."}
+]

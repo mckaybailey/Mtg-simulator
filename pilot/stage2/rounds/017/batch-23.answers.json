@@ -1,0 +1,12 @@
+[
+{"case": "R017C175", "answer": {"blocks": [{"blocker": 31, "attacker": 113}]}, "reason": "Freebooter chump leaves a Treasure worth 3 with both engines; with 4 attack damage next turn that is exactly 7, and I only fall to 16."},
+{"case": "R017C176", "answer": {"land": "Starting Town", "cast": []}, "reason": "Hex cannot hit the mana value 3 Cryomancer and a 1/1 is not worth Stir Up Trouble; hold removal for a real threat."},
+{"case": "R017C177", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Cast Sackville with the two lands and sacrifice a Clue for 5, then pay for Pursuit with two Treasures at 5 each: 15 damage against 12 life."},
+{"case": "R017C178", "answer": {"land": "Starting Town", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#29"}]}, "reason": "Opponent is tapped out: with the Saga Treasure use both Dirge modes for Biotech plus Sackville, feed Freebooter, then a bargained Torch on Beavers adds drain."},
+{"case": "R017C179", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 41, "target": "opponent"}]}, "reason": "No untapped blockers, and holding back cannot stop two fliers at 1 life; maximise damage so upkeep Clue sacrifices might finish."},
+{"case": "R017C180", "answer": {"blocks": [{"blocker": 78, "attacker": 57}]}, "reason": "Chump Curiosity to stay at 6 instead of 2 and deny a card; Siren flies and cannot be blocked."},
+{"case": "R017C181", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 3, "target": "opponent"}]}, "reason": "No blockers: 5 damage puts them at 3, so next turn's two Treasures with any Biotech are lethal."},
+{"case": "R017C182", "answer": {"attackers": [{"id": 116, "target": "opponent"}]}, "reason": "Pursuit makes Biotech 3/5 and they have no mana; unblocked damage plus the Treasure is lethal, and blocks cannot kill it."},
+{"case": "R017C183", "answer": {"blocks": []}, "reason": "Both attackers fly and none of my creatures can block them; I go to 2."},
+{"case": "R017C184", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Pay for Smaug with lands only and attack the player: Dragon 6 + Smaug 4 + 2 from two Treasures (after the Saga trigger) is exactly 12, with no blockers or open mana."}
+]

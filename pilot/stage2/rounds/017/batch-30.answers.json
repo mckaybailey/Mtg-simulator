@@ -1,0 +1,12 @@
+[
+{"case": "R017C245", "answer": {"attackers": []}, "reason": "At 4 life with no Treasures for Smaug, two reach Treefolk can block and kill him; everyone is needed as a blocker."},
+{"case": "R017C246", "answer": {"attackers": []}, "reason": "Icetill Explorer and the 2/2 land block well, and both engine pieces are needed for the combo and as blockers."},
+{"case": "R017C247", "answer": {"blocks": [{"blocker": 118, "attacker": 40}, {"blocker": 105, "attacker": 60}]}, "reason": "Seven damage is lethal; Biotech survives blocking the Forest, Freebooter chumps the deathtoucher and leaves a Treasure, and I stay at 3."},
+{"case": "R017C248", "answer": {"attackers": []}, "reason": "Two damage does not set up lethal, and Sackville is needed as a blocker and drain engine against a huge counterattack."},
+{"case": "R017C249", "answer": {"blocks": [{"blocker": 1, "attacker": 82}, {"blocker": 11, "attacker": 113}]}, "reason": "14 damage is coming at 10 life; chumping Chocobo and stopping a Forest is the only set of blocks that could survive, if Chocobo lacks trample."},
+{"case": "R017C250", "answer": {"blocks": [{"blocker": 59, "attacker": 114}]}, "reason": "Zealot trades with Haliya, their key life-gain engine, with no tricks possible, while Biotech stays safe."},
+{"case": "R017C251", "answer": {"attackers": []}, "reason": "Small attackers would die to untapped blockers for no gain; hold them as chump blockers until the Saga makes a Dragon next turn."},
+{"case": "R017C252", "answer": {"blocks": [{"blocker": 189, "attacker": 111}, {"blocker": 193, "attacker": 111}]}, "reason": "Two Dragons deal 12 and kill the 7/7 Amalia for at most one Dragon; the opponent has no mana or cards for a trick."},
+{"case": "R017C253", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Four-mana return mode brings back Biotech Specialist and Greedy Freebooter: chump blockers for Amalia, a Lander for the missing land and the engine; no attack."},
+{"case": "R017C254", "answer": {"blocks": [{"blocker": 41, "attacker": 160}]}, "reason": "Biotech 1/3 kills a Pest token and survives, removing a life-gain source."}
+]

@@ -1,0 +1,9 @@
+[
+{"case": "R017C041", "answer": {"attackers": [{"id": 43, "target": "opponent"}]}, "reason": "Thorin 4/4 trample outclasses the 1/3 blockers and their crack-back is small, so keep the pressure on."},
+{"case": "R017C042", "answer": {"attackers": [{"id": 123, "target": "opponent"}]}, "reason": "Double strike and trample kill any blockers before they deal damage, the opponent has no mana, and at least 4 damage goes through."},
+{"case": "R017C043", "answer": {"blocks": [{"blocker": 7, "attacker": 124}]}, "reason": "Every block leaves lethal on board, so block the largest attacker to prevent the most damage."},
+{"case": "R017C044", "answer": {"attackers": [{"id": 45, "target": "opponent"}, {"id": 32, "target": "opponent"}, {"id": 9, "target": "opponent"}]}, "reason": "They must chump the Company, and the other two attackers push damage or trade while the opponent is empty-handed at 4 life."},
+{"case": "R017C045", "answer": {"attackers": [{"id": 9, "target": "opponent"}]}, "reason": "At 1 life the lifelink is needed whether or not Kíli is blocked, and Thorin after combat can move Collar and Chainsaw to kill Smaug."},
+{"case": "R017C046", "answer": {"land": "The Lonely Mountain", "cast": [{"card": "Thorin, Mountain-king", "timing": "before", "target": "#49"}]}, "reason": "Attach Blade, Collar and Boots to Thorin himself, kill Smaug with 6 lifelink damage, then attack with haste into a fully tapped board."},
+{"case": "R017C047", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 123, "target": "opponent"}, {"id": 82, "target": "opponent"}]}, "reason": "Opponent is at 1 life with two blockers; three attackers including a 12-power double-striking trampler are lethal."}
+]

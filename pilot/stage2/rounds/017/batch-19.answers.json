@@ -1,0 +1,12 @@
+[
+{"case": "R017C135", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Both-mode Dirge fetches Biotech and returns it with another creature, with spare mana to pay for No More Lies; hold Pollinator against sweepers."},
+{"case": "R017C136", "answer": {"cast": []}, "reason": "A 1-loyalty Jace token does little; save the only Torch for The Theorist, Jace Beleren."},
+{"case": "R017C137", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Both modes: tutor Sackville, return it with Biotech for the full combo, with 4 mana left to pay for No More Lies."},
+{"case": "R017C138", "answer": {"cast": [{"card": "Torch the Tower", "target": "#172"}]}, "reason": "Opponent is tapped out and my last mana would be wasted; killing a Robot clears a blocker for the lethal race."},
+{"case": "R017C139", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 78, "target": "opponent"}]}, "reason": "No blockers and opponent tapped out: 5+2+1 puts them to 1, and the two Torches (one bargained) can finish the 5-loyalty Jace after combat."},
+{"case": "R017C140", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "after", "target": null}, {"card": "The Misty Mountains Cold", "timing": "after", "target": null}, {"card": "Gene Pollinator", "timing": "after", "target": null}]}, "reason": "Attack Jace with Freebooter first so Countersculpt costs more, then run out several threats against only three open mana."},
+{"case": "R017C141", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Hasty flying Smaug plus Freebooter puts them to 2, dodges Starcage and threatens to win next turn; attack with both."},
+{"case": "R017C142", "answer": {"blocks": []}, "reason": "Captain Marvel has flying, so neither creature can block her; 5 damage is affordable at 17 life."},
+{"case": "R017C143", "answer": {"land": "Overgrown Tomb", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out, so both resolve and threaten the 1-loyalty Jace."},
+{"case": "R017C144", "answer": {"land": "Stomping Ground", "cast": [{"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Attack with Zealot first, then add Freebooter as fodder; hold Stir Up Trouble for Captain Marvel."}
+]

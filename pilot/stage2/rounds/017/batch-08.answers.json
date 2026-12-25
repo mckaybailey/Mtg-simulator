@@ -1,0 +1,12 @@
+[
+{"case":"R017C055","answer":{"blocks":[{"blocker":102,"attacker":5},{"blocker":103,"attacker":5}]},"reason":"Double-block kills a Gene Pollinator for at most one 1/1 and keeps Kaito alive at 1 loyalty."},
+{"case":"R017C056","answer":{"cast":[{"card":"Enduring Curiosity","target":null}]},"reason":"Opponent's board is empty; flash in a resilient 4/3 at end step and attack for cards next turn with lands untapped."},
+{"case":"R017C057","answer":{"attackers":[{"id":27,"target":"opponent"}]},"reason":"No flying blockers and Enduring Curiosity draws a card on damage."},
+{"case":"R017C058","answer":{"attackers":[{"id":110,"target":"opponent"},{"id":102,"target":"opponent"}]},"reason":"No flyers to block; three evasive damage a turn races before the Dragon, with Nay mana still up."},
+{"case":"R017C059","answer":{"blocks":[{"blocker":32,"attacker":79}]},"reason":"Must chump to stay out of burn range; keeping Wan Shi Tong and Wasp gives exactly 5 flying damage for lethal next turn."},
+{"case":"R017C060","answer":{"attackers":[{"id":130,"target":"opponent"}]},"reason":"Wasp is unblockable in the air; Yuriko would just run into the 2/2, and Tidebinder mana stays up."},
+{"case":"R017C061","answer":{"attackers":[{"id":35,"target":"opponent"},{"id":36,"target":"opponent"}]},"reason":"No untapped or flying blockers and we are well ahead on life; press the air clock."},
+{"case":"R017C062","answer":{"attackers":[{"id":29,"target":"opponent"},{"id":55,"target":"opponent"}]},"reason":"Neither flyer can be blocked; ninjutsu Kaito by returning Dream Beavers while Wasp connects."},
+{"case":"R017C063","answer":{"attackers":[{"id":111,"target":"opponent"},{"id":130,"target":"opponent"}]},"reason":"No flying blockers; ninjutsu Kaito returning Siren, recast it with the last mana, and race the Treasure drain."},
+{"case":"R017C064","answer":{"action":"counter","with":"We Say Thee Nay!"},"reason":"Paying 2 would need Pollinator to tap itself and a creature, protecting Kaito; otherwise the Dragon and Treasure engine is countered."}
+]

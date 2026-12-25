@@ -1,0 +1,8 @@
+[
+{"case": "R017C265", "answer": {"attackers": []}, "reason": "One damage is not worth tapping Freebooter; with Zealot it can double-block a menace attacker."},
+{"case": "R017C266", "answer": {"blocks": [{"blocker": 134, "attacker": 3}, {"blocker": 80, "attacker": 3}]}, "reason": "Ingris flies and cannot be blocked; double-block the menace Warlock, the only block available."},
+{"case": "R017C267", "answer": {"attackers": []}, "reason": "Smaug is my only untapped blocker; attacking lets Hired Claw plus Master of Barbs deal 6 to my 5 life."},
+{"case": "R017C268", "answer": {"blocks": [{"blocker": 133, "attacker": 55}, {"blocker": 84, "attacker": 57}, {"blocker": 118, "attacker": 30}]}, "reason": "Block everything and trade off their whole board while keeping Smaug back, who is lethal next turn with Treasures and the second Sackville."},
+{"case": "R017C269", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug hits for 5 in the air and sets up lethal next turn with two Treasures; Biotech stays home to block."},
+{"case": "R017C270", "answer": {"blocks": []}, "reason": "At 14 life I can take 2; keep Biotech and Pollinator safe from tricks for a lethal Smaug and sacrifice turn next."}
+]

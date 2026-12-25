@@ -1,0 +1,12 @@
+[
+{"case": "R017C195", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Opponent has no hand or board; land Biotech, crack the Lander for 2 damage and a land, hold removal for their next threat; attack with Elves."},
+{"case": "R017C196", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "after", "target": "#180"}]}, "reason": "Opponent is tapped out, so resolve Pursuit safely, crack the Clue, and use spare mana to remove a Monk that pressures my 9 life."},
+{"case": "R017C197", "answer": {"cast": []}, "reason": "Smaug plus two Treasures is exactly 6 lethal next turn; do not risk a Treasure or life on a Monk that cannot block a flyer."},
+{"case": "R017C198", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 106, "target": "opponent"}]}, "reason": "Opponent is tapped out; Sackville and Freebooter trade well with Monks or deal 3, while Pollinator stays home for mana."},
+{"case": "R017C199", "answer": {"land": "Blood Crypt", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Biotech turns Clue cracks into damage and a second Pursuit is a sweeper-proof engine; hold the small creatures against another wipe."},
+{"case": "R017C200", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Attack with everything into an empty board (12 to 5), add only sweeper-resilient Freebooter, and hold Zealot and Dirge to rebuild."},
+{"case": "R017C201", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug has haste and flying, nothing can block him, and four 1/1 Monks do not threaten my 16 life."},
+{"case": "R017C202", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 117, "target": "opponent"}]}, "reason": "Opponent is tapped out at 5 life; 1/3s attack safely into 1/1 Monks and my other creatures stay back as blockers."},
+{"case": "R017C203", "answer": {"cast": []}, "reason": "The only mana is the Treasure, so Torch could not be bargained; keep the Treasure for Smaug's trigger and a bargained Torch next turn."},
+{"case": "R017C204", "answer": {"cast": []}, "reason": "Unbargained Torch deals only 2 and does not kill the 3/4 Emeritus; hold it."}
+]

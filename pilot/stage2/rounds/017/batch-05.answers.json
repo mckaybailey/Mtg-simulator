@@ -1,0 +1,9 @@
+[
+{"case": "R017C034", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Voice of Victory", "timing": "before", "target": null}]}, "reason": "Smaug in the air is lethal against 2 life with no flying blocker; Voice first shuts off any reply, Treasure kept for his trigger."},
+{"case": "R017C035", "answer": {"attackers": [{"id": 98, "target": "opponent"}, {"id": 114, "target": "opponent"}, {"id": 120, "target": "opponent"}]}, "reason": "Opponent is at 2 with only a ground blocker; flying Sarkhan and Smaug are each lethal."},
+{"case": "R017C036", "answer": {"attackers": [{"id": 34, "target": "opponent"}, {"id": 20, "target": "opponent"}, {"id": 42, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "11 flying damage plus Smaug's Treasure trigger is lethal against 11 life with no flying blockers."},
+{"case": "R017C037", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Burst Lightning", "timing": "before", "target": "#56"}, {"card": "Magmatic Hellkite", "timing": "before", "target": "#40"}]}, "reason": "Foundry can enter tapped; Burst kills a Zealot, discounted Hellkite holds the ground while Clarion and Momo attack, setting up lethal next turn."},
+{"case": "R017C038", "answer": {"land": "Maelstrom of the Spirit Dragon", "cast": [{"card": "Magmatic Hellkite", "timing": "after", "target": "#123"}]}, "reason": "Smaug and Hellkite attack for lethal in the air with Treasures kept for the trigger; develop only if the game somehow goes on."},
+{"case": "R017C039", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Hasty flying Smaug hits for exactly 4, lethal with the opponent tapped out and no flying blocker."},
+{"case": "R017C040", "answer": {"attackers": [{"id": 106, "target": "opponent"}, {"id": 108, "target": "opponent"}]}, "reason": "7 flying damage against 4 life, no flying blockers, and Clarion shuts off their activations: lethal."}
+]

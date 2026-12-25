@@ -1,0 +1,8 @@
+[
+{"case": "R017C019", "answer": {"cast": [{"card": "Captain Marvel, Earth's Protector", "target": null}]}, "reason": "Opponent has an empty board and hand; flash in a 5/4 flying lifelinker, then untap with all mana to protect it and Jace."},
+{"case": "R017C020", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Grows the Jace token to 9 and lets both Jaces activate now (Illusion plus a card), then I untap with Countersculpt mana."},
+{"case": "R017C021", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Opponent's board is only tokens; hold No More Lies and Get Lost for their turn and Seam Rip for the known Sackville-Bagginses."},
+{"case": "R017C022", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#116"}, {"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Exile the only blocker and attack with both Robots; kicked Consult digs eight deep for a land and Theorist, leaving three mana for Countersculpt."},
+{"case": "R017C023", "answer": {"attackers": [{"id": 34, "target": "opponent"}, {"id": 163, "target": "opponent"}, {"id": 171, "target": "opponent"}, {"id": 180, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana, so 7 free damage puts them to 4, with little haste to punish tapping."},
+{"case": "R017C024", "answer": {"action": "pass"}, "reason": "They can pay {3}, and a Gene Pollinator is a cheap threat the second Starcage in hand cleans up; save the counter."}
+]

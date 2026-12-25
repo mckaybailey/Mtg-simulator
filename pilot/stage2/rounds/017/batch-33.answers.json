@@ -1,0 +1,10 @@
+[
+{"case": "R017C271", "answer": {"attackers": [{"id": 92, "target": "opponent"}, {"id": 101, "target": "opponent"}, {"id": 196, "target": "opponent"}, {"id": 93, "target": "opponent"}, {"id": 205, "target": "opponent"}]}, "reason": "Opponent is at 1 life with three blockers; five attackers leave two unblocked for lethal."},
+{"case": "R017C272", "answer": {"blocks": []}, "reason": "Smaug flies, so my creatures cannot block it, and at 19 life I can take 7 and keep Vinelasher for reach."},
+{"case": "R017C273", "answer": {"attackers": [{"id": 133, "target": "opponent"}, {"id": 120, "target": "opponent"}]}, "reason": "Saboteur's menace and a pumpable Prowler with Dissection Practice press hard against two small blockers; Vinelasher stays safe as landfall reach."},
+{"case": "R017C274", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 44, "target": "opponent"}, {"id": 27, "target": "opponent"}]}, "reason": "Opponent is tapped out; two Prowler pumps plus Practice threaten lethal and win combat against Smaug, and Miner can come back."},
+{"case": "R017C275", "answer": {"attackers": [{"id": 100, "target": "opponent"}, {"id": 123, "target": "opponent"}, {"id": 165, "target": "opponent"}]}, "reason": "Opponent is tapped out with one small blocker; Miner's 4 power turns on Pursuer, so attack with everything."},
+{"case": "R017C276", "answer": {"attackers": [{"id": 47, "target": "opponent"}]}, "reason": "Menace against a single untapped blocker is unblockable, and Saboteur enables ferocious for 5 damage."},
+{"case": "R017C277", "answer": {"blocks": []}, "reason": "Both attackers fly and Miner cannot block; I go to 3 and keep both attackers with the opponent at 1."},
+{"case": "R017C278", "answer": {"blocks": []}, "reason": "Forsaken Miner cannot block; I take 5 and stay at 2 with Dissection Practice available."}
+]

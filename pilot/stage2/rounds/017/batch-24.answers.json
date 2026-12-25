@@ -1,0 +1,12 @@
+[
+{"case": "R017C185", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 56, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Smaug's attack trigger deals 4 with four Treasures, lethal against 3 life; the Zealots add backup damage."},
+{"case": "R017C186", "answer": {"attackers": [{"id": 59, "target": 127}, {"id": 32, "target": 127}, {"id": 2, "target": 127}, {"id": 1, "target": 127}]}, "reason": "Opponent is tapped out with one 1/1 blocker; everything at Kaito kills him or leaves him at 1."},
+{"case": "R017C187", "answer": {"attackers": [{"id": 49, "target": 124}, {"id": 3, "target": "opponent"}]}, "reason": "Smaug's 4 damage kills Kaito exactly, and Pollinator gets a free hit on an empty, tapped-out board."},
+{"case": "R017C188", "answer": {"blocks": [{"blocker": 80, "attacker": 21}]}, "reason": "Chump the Overlord with Pollinator, go to 7 and keep both Biotechs and Sackville, so each Lander is worth 5 damage."},
+{"case": "R017C189", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug flies over the only untapped blocker for 5 plus 2 from Treasures, with Clues to crack for Pursuit."},
+{"case": "R017C190", "answer": {"attackers": []}, "reason": "Spider-Man eats an attacker; at 7 life hold the Zealots as a double block and build with Biotech after combat."},
+{"case": "R017C191", "answer": {"blocks": [{"blocker": 133, "attacker": 21}, {"blocker": 84, "attacker": 21}]}, "reason": "The opponent is tapped out, and Zealot plus Sackville deal exactly 5 to kill the recurring Overlord."},
+{"case": "R017C192", "answer": {"cast": []}, "reason": "Even a bargained Torch deals only 3 to the 4/4 Spider-Man; keep it and the Treasures for the Saga's Dragon."},
+{"case": "R017C193", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "No lethal this turn; deploy both as blockers and a sacrifice outlet and do not attack at 5 life."},
+{"case": "R017C194", "answer": {"blocks": []}, "reason": "At 14 life take 4 and keep Biotech and Pollinator for the combo turn with Sackville."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R017C165", "answer": {"attackers": []}, "reason": "Three Biotechs with Lander and Pursuit Clues threaten lethal next turn; keep the engines home as blockers rather than risk them for 1-2 damage."},
+{"case": "R017C166", "answer": {"blocks": [{"blocker": 5, "attacker": 84}]}, "reason": "Kili's 9 damage is exactly lethal and has no trample, so chump with the shrunken Pollinator and keep Biotech."},
+{"case": "R017C167", "answer": {"blocks": [{"blocker": 32, "attacker": 108}]}, "reason": "12 damage is lethal without trample; chump with Freebooter, which leaves a Treasure to drain with, and keep Sackville."},
+{"case": "R017C168", "answer": {"attackers": []}, "reason": "No lethal available and three bigger untapped blockers; at 6 life every body is needed on defence."},
+{"case": "R017C169", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Six lands pay for both: Sackville turns the Clue into a card, a Treasure and a drain, then hasty Smaug attacks with all Treasures intact to shoot Thorin."},
+{"case": "R017C170", "answer": {"blocks": [{"blocker": 119, "attacker": 60}, {"blocker": 79, "attacker": 8}]}, "reason": "Biotech kills Mauler and survives, Pollinator chumps Kili; I take only 5 from Thorin and stay at 3 with the engine alive."},
+{"case": "R017C171", "answer": {"blocks": [{"blocker": 1, "attacker": 112}, {"blocker": 5, "attacker": 83}]}, "reason": "The 10 damage is exactly lethal; chump both with the mana creatures and keep Biotech and Sackville for the drain."},
+{"case": "R017C172", "answer": {"attackers": [{"id": 104, "target": 4}, {"id": 105, "target": "opponent"}]}, "reason": "No blockers and no open mana: one Freebooter kills Jace at 1 loyalty, the other hits face with the Pursuit counters."},
+{"case": "R017C173", "answer": {"attackers": []}, "reason": "Untapped 6/6 Excruciator would eat Sackville even with counters; keep the drain engine while the opponent's library runs down."},
+{"case": "R017C174", "answer": {"blocks": [{"blocker": 104, "attacker": 38}]}, "reason": "Freebooter chump saves 6 life and replaces itself with a Treasure and a scry while the opponent decks first."}
+]

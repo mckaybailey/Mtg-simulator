@@ -1,0 +1,6 @@
+[
+{"case": "R017C289", "answer": {"attackers": [{"id": 126, "target": "opponent"}, {"id": 119, "target": "opponent"}, {"id": 82, "target": "opponent"}]}, "reason": "Three Ingris pings put them at 5 and give the team +3/+0; flying Ingris plus whichever of Master or Gecko is unblocked is lethal."},
+{"case": "R017C290", "answer": {"attackers": []}, "reason": "Biotech Specialist and Freebooter block both attackers well, and with no trick or castable follow-up an attack only loses Mentor."},
+{"case": "R017C291", "answer": {"land": null, "cast": [{"card": "Stinging Vitriol", "timing": "before", "target": "opponent"}]}, "reason": "No line is lethal this turn, so strip Lively Dirge or a better card, pump the team through Master, and choose attacks knowing their hand while keeping a blocker for the Zealot."},
+{"case": "R017C292", "answer": {"attackers": [{"id": 52, "target": "opponent"}, {"id": 232, "target": "opponent"}, {"id": 43, "target": "opponent"}, {"id": 274, "target": "opponent"}]}, "reason": "The board is empty: four Ingris pings, one Hired Claw ping and 5 combat damage make 10 against 9 life."}
+]

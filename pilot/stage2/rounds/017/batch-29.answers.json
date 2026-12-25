@@ -1,0 +1,12 @@
+[
+{"case": "R017C235", "answer": {"blocks": [{"blocker": 78, "attacker": 58}, {"blocker": 80, "attacker": 58}]}, "reason": "Both attackers have menace; double-blocking Saboteur is the only block that survives (take 3, go to 1) and it kills Saboteur."},
+{"case": "R017C236", "answer": {"blocks": []}, "reason": "Both Saboteurs have menace, so a lone creature cannot block; take 8 and go to 7."},
+{"case": "R017C237", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 42, "target": "opponent"}]}, "reason": "Opponent is at 1 with one blocker and no mana; two attackers means one connects for lethal."},
+{"case": "R017C238", "answer": {"blocks": [{"blocker": 84, "attacker": 285}]}, "reason": "Saboteur has menace and cannot be blocked alone; no block prevents lethal, so trade with the Skeleton token."},
+{"case": "R017C239", "answer": {"attackers": []}, "reason": "Biotech is the key engine and a good blocker; attacking a 1/3 into four untapped creatures gains nothing."},
+{"case": "R017C240", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Crypt untapped: Saga makes a Treasure, whose mana casts Zealot while draining 3, and I gain a fourth blocker; no attack."},
+{"case": "R017C241", "answer": {"attackers": []}, "reason": "One damage is not worth tapping my only chump-blockers and mana creatures at 9 life."},
+{"case": "R017C242", "answer": {"attackers": []}, "reason": "An untapped 3/3 Curator eats any attacker; at 7 life I need the blockers and Biotech alive."},
+{"case": "R017C243", "answer": {"land": "Starting Town", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Town enters tapped, so deploy Zealot as blocker and free outlet, hold the Clues, and set up five-mana Dirge with Biotech next turn; no attack."},
+{"case": "R017C244", "answer": {"blocks": [{"blocker": 3, "attacker": 122}, {"blocker": 2, "attacker": 131}, {"blocker": 57, "attacker": 90}]}, "reason": "Trample makes this lethal anyway; blocking the three largest attackers leaves the least unblocked damage."}
+]

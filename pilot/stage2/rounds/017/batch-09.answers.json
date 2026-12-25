@@ -1,0 +1,4 @@
+[
+{"case": "R017C065", "answer": {"land": null, "cast": []}, "reason": "No land in hand and, without a basic, Island or Swamp, my lands make only U plus two colorless, so nothing is castable; attack with Wasp."},
+{"case": "R017C066", "answer": {"blocks": [{"blocker": 59, "attacker": 105}]}, "reason": "Curiosity cannot block the flying Smaug; it blocks Freebooter safely, saves a life and removes a body, and Curiosity returns as an enchantment if they use a burn spell."}
+]

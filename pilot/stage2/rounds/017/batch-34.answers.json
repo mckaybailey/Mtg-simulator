@@ -1,0 +1,5 @@
+[
+{"case": "R017C279", "answer": {"attackers": [{"id": 21, "target": "opponent"}, {"id": 5, "target": "opponent"}, {"id": 15, "target": "opponent"}, {"id": 26, "target": "opponent"}]}, "reason": "Explorer is 63/12 with trample against 6 life, two small blockers and no open mana; the others add redundancy while the Treefolk stay home."},
+{"case": "R017C280", "answer": {"blocks": [{"blocker": 122, "attacker": 59}, {"blocker": 101, "attacker": 43}, {"blocker": 78, "attacker": 1}]}, "reason": "Smaug flies, so block the most damage possible: the indestructible Forest kills Zealot, Curator kills Specialist, Elves trade with Elves."},
+{"case": "R017C281", "answer": {"land": null, "cast": [{"card": "Earthbender Ascension", "timing": "before", "target": "#117"}]}, "reason": "No land in hand and only three mana: Ascension fetches a land, adds a quest counter and makes a 4/4, setting up Explorer or Hydra next turn."}
+]

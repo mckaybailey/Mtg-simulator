@@ -1,0 +1,12 @@
+[
+{"case": "R017C205", "answer": {"attackers": [{"id": 192, "target": "opponent"}, {"id": 131, "target": "opponent"}]}, "reason": "Opponent is at 3 with no flying blocker, so the Dragon is lethal; Zealot plus Treasures with Sackville drains the last 3 as backup."},
+{"case": "R017C206", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: Smaug hits for 4 in the air now, and next turn's Treasure with two Biotechs threatens lethal."},
+{"case": "R017C207", "answer": {"blocks": [{"blocker": 133, "attacker": 1}]}, "reason": "Zealot blocks Dreadknight, and Torch can exile it before damage so Zealot survives and it cannot recur."},
+{"case": "R017C208", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug flies over for 4 plus 2 from Treasures with no flying blockers; the 6/6 Dragon and Freebooter stay home to block."},
+{"case": "R017C209", "answer": {"blocks": [{"blocker": 77, "attacker": 19}, {"blocker": 80, "attacker": 19}, {"blocker": 78, "attacker": 41}]}, "reason": "Double-block kills a Scientist, and chumping Emeritus keeps me at a safer 6 life."},
+{"case": "R017C210", "answer": {"attackers": []}, "reason": "The 1/1s attack into bigger untapped blockers for nothing; keep them as chump-blockers and sacrifice fodder."},
+{"case": "R017C211", "answer": {"blocks": [{"blocker": 43, "attacker": 107}]}, "reason": "Biotech cannot block the flying Emeritus, so just stop the largest ground attacker."},
+{"case": "R017C212", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "A Treasure for red deals 2 via Biotech, then Smaug attacks for 4 in the air plus Treasure damage, which is lethal from 7."},
+{"case": "R017C213", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Pursuit puts five or more counters on Smaug and gives lifelink; opponent is tapped out with no flying blocker."},
+{"case": "R017C214", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 78, "target": "opponent"}, {"id": 106, "target": "opponent"}, {"id": 116, "target": "opponent"}]}, "reason": "Opponent at 3, tapped out with two blockers: Smaug's trigger plus unblocked attackers is lethal, and Clue sacrifices with Biotech also finish it."}
+]

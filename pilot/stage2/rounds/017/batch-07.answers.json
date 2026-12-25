@@ -1,0 +1,9 @@
+[
+{"case": "R017C048", "answer": {"attackers": [{"id": 45, "target": "opponent"}, {"id": 35, "target": "opponent"}]}, "reason": "Opponent is at 4 with one possible blocker, so whichever attacker is unblocked is lethal."},
+{"case": "R017C049", "answer": {"land": "Swamp", "cast": []}, "reason": "Hold all mana to animate Restless Reef and attack: its trigger mills their last 4 cards, so they deck on their draw step; attack with Excruciator too."},
+{"case": "R017C050", "answer": {"land": "Restless Reef", "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": null}]}, "reason": "Loot away redundant Spider-Men to stun blockers, then attack with Uldaros and Spider-Man before the Dragon arrives."},
+{"case": "R017C051", "answer": {"blocks": [{"blocker": 111, "attacker": 49}]}, "reason": "No single block prevents lethal; block the largest attacker and kill Smaug."},
+{"case": "R017C052", "answer": {"attackers": [{"id": 122, "target": "opponent"}]}, "reason": "Opponent is tapped out and only Smaug could block and would die; 5 in the air sets up a kill next turn, and Spider-Man stays back to block."},
+{"case": "R017C053", "answer": {"land": null, "cast": [{"card": "Deceit", "timing": "before", "target": "#202"}]}, "reason": "Pay UU so Deceit bounces the Dragon token, their only blocker, then Spider-Man attacks for lethal against 2 life."},
+{"case": "R017C054", "answer": {"land": null, "cast": []}, "reason": "Attack with flying Uldaros and the Smaug-copy Spider-Man: they have no fliers, no hand and 3 life, so it is lethal without spells."}
+]

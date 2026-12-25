@@ -1,0 +1,11 @@
+[
+{"case": "R017C090", "answer": {"attackers": [{"id": 1, "target": "opponent"}, {"id": 39, "target": "opponent"}]}, "reason": "Opponent has no creatures and no hand; 6 free damage, and Emeritus has vigilance so it still blocks."},
+{"case": "R017C091", "answer": {"land": "Deathcap Glade", "cast": [{"card": "Deadly Cover-Up", "timing": "after", "target": null}]}, "reason": "At 5 life Smaug kills me next turn and only Cover-Up removes it; attack with Vraska and Scientist first while Smaug is tapped, then sweep and keep Dellian."},
+{"case": "R017C092", "answer": {"blocks": []}, "reason": "Smaug has flying and none of my creatures can block it; 16 life absorbs the 4 damage."},
+{"case": "R017C093", "answer": {"attackers": [{"id": 60, "target": "opponent"}, {"id": 45, "target": "opponent"}, {"id": 164, "target": "opponent"}, {"id": 165, "target": "opponent"}]}, "reason": "Empty opposing board: 10 damage puts them to 2, and at 20 life with Vraska untapped the backswing is harmless."},
+{"case": "R017C094", "answer": {"blocks": []}, "reason": "Smaug flies, so neither Shaper nor Vraska can legally block it."},
+{"case": "R017C095", "answer": {"attackers": [{"id": 59, "target": "opponent"}, {"id": 15, "target": "opponent"}, {"id": 40, "target": "opponent"}]}, "reason": "9 power against 6 life and one blocker: they must chump Vraska and still fall to 1, while Emeritus stays untapped to defend."},
+{"case": "R017C096", "answer": {"attackers": [{"id": 93, "target": "opponent"}, {"id": 89, "target": "opponent"}, {"id": 120, "target": "opponent"}, {"id": 187, "target": "opponent"}, {"id": 188, "target": "opponent"}]}, "reason": "15 power into an empty board at 6 life is lethal even through a couple of removal spells."},
+{"case": "R017C097", "answer": {"attackers": [{"id": 115, "target": "opponent"}, {"id": 76, "target": "opponent"}]}, "reason": "Only a Llanowar Elves can block and they have no hand; Emeritus has vigilance and re-prepares with eight lands, while Vraska and Shaper stay home."},
+{"case": "R017C098", "answer": {"attackers": [{"id": 163, "target": "opponent"}, {"id": 88, "target": "opponent"}, {"id": 168, "target": "opponent"}, {"id": 76, "target": "opponent"}]}, "reason": "Opponent is at 1 life with no blockers and no hand; attacking with everything is lethal."}
+]

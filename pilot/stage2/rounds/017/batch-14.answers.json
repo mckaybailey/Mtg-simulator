@@ -1,0 +1,7 @@
+[
+{"case": "R017C099", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 173, "target": "opponent"}, {"id": 194, "target": "opponent"}, {"id": 211, "target": "opponent"}]}, "reason": "13 damage against 12 life with one possible blocker; Biotech plus Treasures can kill us at 3 life, so force the block or win now."},
+{"case": "R017C100", "answer": {"attackers": []}, "reason": "A 1/1 Illusion only dies to the untapped Zealot or Sackville-Bagginses; keep it as a chump blocker."},
+{"case": "R017C101", "answer": {"attackers": [{"id": 53, "target": "opponent"}, {"id": 54, "target": "opponent"}]}, "reason": "Both 4/4s outclass the blockers and one flies; Cryomancer stays home to guard Jace, and 13 life absorbs a counterattack."},
+{"case": "R017C102", "answer": {"attackers": [{"id": 32, "target": "opponent"}]}, "reason": "Unblocked it puts them to 2; if the damaged Dragon blocks it dies, a fine trade, and Deceit cannot block a flier anyway."},
+{"case": "R017C103", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Deceit", "timing": "before", "target": "#168"}, {"card": "Ashling, Rekindled", "timing": "after", "target": null}]}, "reason": "Deceit with UUBB strips their last card and erases the Clue, then Overlord attacks into an empty board to rebuy Ajani; Ashling loots the spare land."}
+]

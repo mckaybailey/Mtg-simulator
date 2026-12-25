@@ -1,0 +1,10 @@
+[
+{"case": "R017C117", "answer": {"attackers": [{"id": 30, "target": "opponent"}, {"id": 13, "target": "opponent"}, {"id": 56, "target": "opponent"}, {"id": 16, "target": "opponent"}]}, "reason": "Only two untapped blockers, so at least 9 of 10 damage connects and their own Obsessive Pursuit upkeep trigger takes the last point."},
+{"case": "R017C118", "answer": {"land": null, "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#124"}]}, "reason": "Joke kills Smaug, their only blocker, and they are tapped out at 1 life; attack with both for the win."},
+{"case": "R017C119", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 13, "target": "opponent"}]}, "reason": "One small blocker against two fatties: they drop to 1 or 0 and lose Biotech if it blocks; at 12 life I risk little on the swing back."},
+{"case": "R017C120", "answer": {"cast": [{"card": "Eddymurk Crab", "target": null}]}, "reason": "Crab costs exactly three, all Torches are spent, and it untaps to attack an empty board while I keep all my mana next turn for Get Out and Critique."},
+{"case": "R017C121", "answer": {"blocks": [{"blocker": 15, "attacker": 118}]}, "reason": "Crab eats Biotech Specialist, their best damage engine, and survives unless they have a bargained Torch."},
+{"case": "R017C122", "answer": {"attackers": [{"id": 90, "target": "opponent"}, {"id": 130, "target": "opponent"}]}, "reason": "They have a single 1/3 blocker, are tapped out, and little can attack back next turn, so press the clock with both."},
+{"case": "R017C123", "answer": {"action": "counter", "with": "Spell Pierce"}, "reason": "They spent five mana on a full-spree Dirge and have only one left, so Pierce is a hard counter on a big reanimation turn."},
+{"case": "R017C124", "answer": {"land": null, "cast": []}, "reason": "Hold UU to flash in Eddymurk Crab at their beginning of combat, tapping Smaug and Freebooter; tapping mana now means dying to Smaug."}
+]

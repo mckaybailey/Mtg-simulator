@@ -1,0 +1,12 @@
+[
+{"case": "R017C104", "answer": {"attackers": [{"id": 93, "target": "opponent"}, {"id": 83, "target": "opponent"}, {"id": 114, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "10 power against 6 life and only Smaug can block one attacker: lethal"},
+{"case": "R017C105", "answer": {"attackers": [{"id": 18, "target": "opponent"}, {"id": 7, "target": "opponent"}, {"id": 16, "target": "opponent"}]}, "reason": "Otter cannot be blocked by power 1 creatures, Slickshot flies, Crab survives any block, and the counterattack is weak"},
+{"case": "R017C106", "answer": {"land": null, "cast": []}, "reason": "No win this turn; hold all three mana to flash in Eddymurk Crab on their turn and tap Smaug before he attacks, the only way to survive"},
+{"case": "R017C107", "answer": {"attackers": []}, "reason": "Two untapped blockers stop both 1/1s and I have no instant, so attacking only loses creatures"},
+{"case": "R017C108", "answer": {"attackers": []}, "reason": "Two 1/3 blockers stop the 1/1 and I have no instant-speed pump; keep it for a later lethal turn"},
+{"case": "R017C109", "answer": {"attackers": [{"id": 20, "target": "opponent"}]}, "reason": "Untapped creatures have power 1 and cannot block a 2-power Otter; 2 damage is lethal"},
+{"case": "R017C110", "answer": {"cast": []}, "reason": "Nothing to protect from now; keep both Secret Identities as pump or protection for my own turn"},
+{"case": "R017C111", "answer": {"land": null, "cast": [{"card": "Flow State", "timing": "before", "target": null}]}, "reason": "Instant and sorcery are in the graveyard, so Flow State takes two cards; hold Secret Identity until I have a creature"},
+{"case": "R017C112", "answer": {"attackers": [{"id": 8, "target": "opponent"}]}, "reason": "No flying blockers; 3 damage leaves them at 1 and their own Obsessive Pursuit upkeep loss then kills them"},
+{"case": "R017C113", "answer": {"land": "Island", "cast": [{"card": "Slickshot Show-Off", "timing": "before", "target": null}, {"card": "Improvised Act", "timing": "before", "target": null}, {"card": "Secret Identity", "timing": "before", "target": "#114"}]}, "reason": "All their creatures are tapped: Slickshot, Improvised Act (discard Spirebluff Canal) and Secret Identity in Reveal mode, then attack with everything for 5+5+3 = 13, exactly lethal"}
+]
