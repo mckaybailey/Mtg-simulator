@@ -1,0 +1,12 @@
+[
+{"case": "R018C138", "answer": {"attackers": [{"id": 5, "target": "opponent"}, {"id": 2, "target": "opponent"}, {"id": 11, "target": "opponent"}]}, "reason": "Opponent has no untapped creatures or mana, so 4 free damage; these small bodies barely slow a trampling deathtouch Thorin anyway."},
+{"case": "R018C139", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "No flying blockers; Smaug hits for 4 and his trigger deals 4 with four Treasures, killing Thorin, while Dragon and Sackville stay home to block."},
+{"case": "R018C140", "answer": {"blocks": [{"blocker": 182, "attacker": 116}, {"blocker": 9, "attacker": 123}]}, "reason": "Lethal cannot be stopped with two blockers against three attackers at 1 life; absorb as much damage as possible."},
+{"case": "R018C141", "answer": {"attackers": []}, "reason": "Biotech is a key engine and needed blocker at 3 life; attacking into two untapped 2/2s just loses it."},
+{"case": "R018C142", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "Opponent has no creatures and no haste threats, so attacking is free damage."},
+{"case": "R018C143", "answer": {"attackers": [{"id": 3, "target": "opponent"}, {"id": 41, "target": "opponent"}, {"id": 12, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "Both opposing creatures are tapped: 5 combat damage plus Zealot sacrifices with Biotech and Sackville is lethal from 7."},
+{"case": "R018C144", "answer": {"blocks": [{"blocker": 107, "attacker": 35}]}, "reason": "Either unblocked attacker is lethal at 4 life; chump the biggest attacker as the best available."},
+{"case": "R018C145", "answer": {"blocks": []}, "reason": "Smaug would die without killing the 5/5; at 11 life take 5 and keep Smaug for Treasures and a counterattack."},
+{"case": "R018C146", "answer": {"attackers": [{"id": 124, "target": 50}, {"id": 104, "target": 50}]}, "reason": "Kill Kaito before he generates more advantage; the only blocker is a 1/1 Beavers and Freebooter is happy to trade."},
+{"case": "R018C147", "answer": {"attackers": []}, "reason": "Tidebinder has stripped Smaug's abilities, so he would be double-blocked, and at 5 life he is needed as a blocker."}
+]

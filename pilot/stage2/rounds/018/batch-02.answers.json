@@ -1,0 +1,12 @@
+[
+{"case": "R018C006", "answer": {"land": null, "cast": []}, "reason": "No land to play; hold mana to flash in Captain Marvel on the opponent's turn, dodging sorcery-speed removal and still attacking next turn."},
+{"case": "R018C007", "answer": {"action": "pass"}, "reason": "They have four mana and can pay {3}; Day of Judgment cleans up whatever returns, and No More Lies is better on a follow-up spell this turn."},
+{"case": "R018C008", "answer": {"land": null, "cast": []}, "reason": "Theorist is not castable on three mana; hold everything and keep counters up."},
+{"case": "R018C009", "answer": {"action": "pass"}, "reason": "Elves is a minor threat that Day of Judgment sweeps next turn; save Countersculpt for a real topdeck."},
+{"case": "R018C010", "answer": {"action": "counter", "with": "Three Steps Ahead"}, "reason": "The opponent is topdecking, I have no removal in hand and a second Three Steps Ahead, so a clean one-for-one keeps the board empty."},
+{"case": "R018C011", "answer": {"land": "Plains", "cast": []}, "reason": "The opponent's board is empty; make the land drop, hold Day of Judgment and Seam Rip for real threats, and attack with both Illusions."},
+{"case": "R018C012", "answer": {"attackers": [{"id": 187, "target": "opponent"}, {"id": 204, "target": "opponent"}]}, "reason": "The opponent has no creatures, so it is free damage, and two No More Lies cover a haste threat."},
+{"case": "R018C013", "answer": {"land": "Theorist's Sanctum", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "At 1 life Smaug must die now; the Sanctum enters untapped by beholding the Jace token, giving the fourth mana for Day of Judgment."},
+{"case": "R018C014", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "The Saga makes Treasures and a 6/6 flier; they can pay for No More Lies, so use the hard counter, which also leaves a Jace token."},
+{"case": "R018C015", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Smaug is their best threat, a hasty flier, and I am at 7 life with no other answer to it."}
+]

@@ -1,0 +1,9 @@
+[
+{"case": "R018C016", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Dig five deep for a land drop, keep No More Lies mana up, and attack an empty board with Captain Marvel."},
+{"case": "R018C017", "answer": {"land": "Theorist's Sanctum", "cast": []}, "reason": "Sanctum enters untapped; hold double Countersculpt plus Consult, and keep the Illusions rather than exiling them with Starcage."},
+{"case": "R018C018", "answer": {"attackers": [{"id": 161, "target": "opponent"}, {"id": 162, "target": "opponent"}]}, "reason": "Opponent has no creatures, hand or untapped mana; four free damage with Captain Marvel or Countersculpt up on their turn."},
+{"case": "R018C019", "answer": {"land": "Plains", "cast": []}, "reason": "Opponent is topdecking; hold three mana for a counter, or Machinations on their turn for a second Theorist activation."},
+{"case": "R018C020", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage removes Gene Pollinator and the Clue with nothing of mine lost, still leaving No More Lies mana."},
+{"case": "R018C021", "answer": {"action": "pass"}, "reason": "A 1/1 is not worth Countersculpt; keep the mana to flash in Captain Marvel at end step."},
+{"case": "R018C022", "answer": {"action": "pass"}, "reason": "The two creatures in play threaten exactly lethal; I need all three mana for Machinations to make an Illusion blocker."}
+]

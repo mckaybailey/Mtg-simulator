@@ -1,0 +1,12 @@
+[
+{"case": "R018C168", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Zealot then Sackville: sacrificing three Clues plus the Treasure drains exactly 4 for lethal, and they cannot make WU for No More Lies"},
+{"case": "R018C169", "answer": {"land": null, "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#170"}, {"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out, so resolve the Saga and Pollinator and use spare mana to kill a Monk, Torch first so no Treasure is bargained"},
+{"case": "R018C170", "answer": {"cast": []}, "reason": "The only target is a 2/4 Great Hall that even a bargained Torch cannot kill; keep the tokens and the card"},
+{"case": "R018C171", "answer": {"attackers": [{"id": 4, "target": "opponent"}, {"id": 2, "target": "opponent"}]}, "reason": "Opponent has no creatures and is at 5; both Pollinators should get damage in"},
+{"case": "R018C172", "answer": {"attackers": []}, "reason": "At 5 life, tapping Smaug lets Dreadknight and Emeritus swing back for lethal 6; he must stay home to block"},
+{"case": "R018C173", "answer": {"land": "Forest", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "after", "target": "#135"}]}, "reason": "Attack with Smaug for 6 to set up lethal next turn, keep both Treasures, add two chump blockers and remove an attacker to survive the swing back"},
+{"case": "R018C174", "answer": {"cast": [{"card": "Torch the Tower", "target": "#60"}]}, "reason": "The mana is free now and the 1/1 Shaper is the only creature Torch can kill; at 2 life every attacker matters"},
+{"case": "R018C175", "answer": {"blocks": [{"blocker": 85, "attacker": 15}]}, "reason": "9 damage is coming at 6 life; only blocking Vraska keeps me alive through combat"},
+{"case": "R018C176", "answer": {"land": null, "cast": []}, "reason": "No fodder but Biotech itself and no good removal target; hold Sackville for a card, Treasure and drain once an artifact arrives, and keep Hex and Torch ready"},
+{"case": "R018C177", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug hits freely in the air for 4; the Biotechs stay home as blockers and engines for a likely lethal next turn"}
+]

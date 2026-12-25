@@ -1,0 +1,12 @@
+[
+{"case": "R018C098", "answer": {"land": "Forest", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville feeds on the tapped Treasure or Clue to dig for blockers and drain, and stays home to chump; Torch has no useful target."},
+{"case": "R018C099", "answer": {"cast": []}, "reason": "Torch cannot kill a 14/14; keep the Torches and tokens as cheap sacrifices for a drawn Biotech, since the opponent is at 5."},
+{"case": "R018C100", "answer": {"attackers": [{"id": 180, "target": "opponent"}, {"id": 184, "target": "opponent"}]}, "reason": "Twelve flying damage against 7 life with no flying blockers is lethal."},
+{"case": "R018C101", "answer": {"blocks": [{"blocker": 56, "attacker": 162}, {"blocker": 11, "attacker": 171}, {"blocker": 57, "attacker": 181}]}, "reason": "Any unblocked 13/13 kills me at 11 life, so all three must be chump-blocked."},
+{"case": "R018C102", "answer": {"cast": []}, "reason": "Torch cannot kill a 12/12 Construct, so hold it."},
+{"case": "R018C103", "answer": {"attackers": [{"id": 87, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "The opponent is at 4 with no creatures, so attacking with both is lethal."},
+{"case": "R018C104", "answer": {"blocks": [{"blocker": 78, "attacker": 158}]}, "reason": "Chump one with Pollinator, go to 2 life and keep Biotech, the only route to burning them out next turn."},
+{"case": "R018C105", "answer": {"attackers": [{"id": 44, "target": "opponent"}, {"id": 9, "target": "opponent"}, {"id": 57, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "Two Constructs cannot stop four attackers: Freebooter and its Treasure sacrificed to Zealot drain 3, and unblocked damage plus the Pursuit counter (best on Biotech) covers the last 2."},
+{"case": "R018C106", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 105, "target": "opponent"}]}, "reason": "The opponent has no creatures, so both Freebooters attack freely."},
+{"case": "R018C107", "answer": {"land": "Blazemire Verge", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Go for lethal: the Saga baits a counter and makes a Treasure, then with Biotech and Sackville two Clues, the Lander and the Treasure deal 12; then attack with Sackville."}
+]

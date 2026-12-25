@@ -1,0 +1,8 @@
+[
+{"case": "R018C056", "answer": {"land": null, "cast": [{"card": "Deadly Cover-Up", "timing": "after", "target": null}]}, "reason": "Smaug plus Treasures is lethal next turn; swing Spider-Man first while Smaug is tapped, then wipe the board and follow with Emeritus."},
+{"case": "R018C057", "answer": {"land": "Restless Reef", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "A 5/5 warded flier against an empty hand, with mana left for its prepared draw-three; Spider-Man stays home to block."},
+{"case": "R018C058", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Opponent has no fliers, so Emeritus hits for 5 and can re-prepare; Overlord and the Illusion stay back as blockers."},
+{"case": "R018C059", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 122, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Opponent is tapped out with one 2/2 blocker; attacking with everything leaves them at 5 or less, so Uldaros threatens lethal next turn."},
+{"case": "R018C060", "answer": {"attackers": [{"id": 96, "target": "opponent"}, {"id": 111, "target": "opponent"}]}, "reason": "Opponent has no creatures: 6 free damage, and Overlord's attack trigger returns Spider-Man to cast with the four open mana."},
+{"case": "R018C061", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "The only untapped blocker is a 1/3 that dies to deathtouch; the attack pressures them and mills four, and the known Stir Up Trouble is a sorcery."}
+]

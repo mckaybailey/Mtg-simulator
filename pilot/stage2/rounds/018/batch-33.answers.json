@@ -1,0 +1,7 @@
+[
+{"case": "R018C251", "answer": {"land": null, "cast": []}, "reason": "No land in hand and no black source (Passage is an Island), so nothing is castable; attack and use the mana on Hired Claw's counter."},
+{"case": "R018C252", "answer": {"attackers": [{"id": 45, "target": "opponent"}]}, "reason": "Menace Master cannot be blocked by one creature and deals 5 with the ping; Ingris stays home because a full attack leaves them at 2 and me dead to Zealot plus Specialist, with a spare Ingris in hand."},
+{"case": "R018C253", "answer": {"attackers": [{"id": 77, "target": "opponent"}, {"id": 121, "target": "opponent"}]}, "reason": "Both have menace and they have only two blockers while tapped out, so at least one connects and any double block trades fine for me."},
+{"case": "R018C254", "answer": {"attackers": [{"id": 47, "target": "opponent"}]}, "reason": "Master alone still triggers Claw's ping and cannot be blocked by Smaug alone, putting them at 1; Claw stays safe and Ingris comes down after combat for a near-certain kill next turn."},
+{"case": "R018C255", "answer": {"attackers": [{"id": 3, "target": "opponent"}]}, "reason": "Menace Warlock is unblockable by the lone Specialist and Claw pings, for 4 damage; Mentor would just die to a block, and I need its second-main trigger to find burn."}
+]

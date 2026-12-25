@@ -1,0 +1,9 @@
+[
+{"case": "R018C029", "answer": {"attackers": [{"id": 45, "target": "opponent"}, {"id": 37, "target": "opponent"}]}, "reason": "Opponent is at 2 with no untapped flier and Voice stops their spells: Smaug's trigger plus 4 in the air is lethal."},
+{"case": "R018C030", "answer": {"land": null, "cast": [{"card": "Nova Hellkite", "timing": "before", "target": "#49"}]}, "reason": "Hard-cast hasty Nova, ping Smaug, attack with three fliers into one flying blocker for lethal; opponent is tapped out."},
+{"case": "R018C031", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 109, "target": "opponent"}]}, "reason": "No flying blockers; 5 damage puts them at 8, which sets up lethal next turn while Hellkite stays home to block."},
+{"case": "R018C032", "answer": {"attackers": [{"id": 44, "target": "opponent"}, {"id": 29, "target": "opponent"}]}, "reason": "Opponent is at 5 with no fliers and no hand: 8 in the air plus 2 from Smaug's trigger is lethal."},
+{"case": "R018C033", "answer": {"attackers": [{"id": 8, "target": "opponent"}, {"id": 33, "target": "opponent"}, {"id": 34, "target": "opponent"}, {"id": 32, "target": "opponent"}]}, "reason": "Opponent is at 1 with no flying blockers and no hand; any unblocked flier wins."},
+{"case": "R018C034", "answer": {"attackers": [{"id": 118, "target": "opponent"}]}, "reason": "Hasty Smaug hits for exactly 4 in the air; opponent is at 4, tapped out, with no flying blocker."},
+{"case": "R018C035", "answer": {"land": null, "cast": [{"card": "Momo, Friendly Flier", "timing": "before", "target": null}, {"card": "Nova Hellkite", "timing": "before", "target": "#181"}]}, "reason": "Momo then discounted Nova from exile uses all 5 mana; attack with three 4-power fliers past the lone Dragon blocker for exactly 8, lethal."}
+]

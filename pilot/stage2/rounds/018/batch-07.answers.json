@@ -1,0 +1,9 @@
+[
+{"case": "R018C039", "answer": {"land": "Restless Reef", "cast": []}, "reason": "Play the tapped Reef so six black sources cast Excruciator next turn; keep mana for the untapped Reef to block as a 4/4 deathtouch, and hold Deceit for full value."},
+{"case": "R018C040", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "after", "target": null}]}, "reason": "Attack with Excruciator (13 to 7), then add a plain 4/4 to threaten lethal next turn; hold the Cryomancers because drawing now would deck me."},
+{"case": "R018C041", "answer": {"attackers": [{"id": 7, "target": "opponent"}, {"id": 44, "target": "opponent"}, {"id": 38, "target": "opponent"}, {"id": 198, "target": "opponent"}]}, "reason": "Reef's trigger mills their last four cards so they lose on their next draw, and the full attack may be lethal at once."},
+{"case": "R018C042", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Only tiny blockers face the 4/4 and the 5/5 flier, and at 14 life I am safe; keep the Illusion to chump the coming Dragon."},
+{"case": "R018C043", "answer": {"land": null, "cast": [{"card": "Winternight Stories", "timing": "before", "target": null}]}, "reason": "Their board is empty, so dig three cards deep for a land or Spider-Man, with four mana left to copy the graveyard Excruciator at once."},
+{"case": "R018C044", "answer": {"attackers": []}, "reason": "The untapped 6/6 Dragon would simply block and eat the 3/3, and one mana cannot stop that; Cover-Up can clear the way next turn."},
+{"case": "R018C045", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 57, "target": "opponent"}, {"id": 46, "target": "opponent"}]}, "reason": "They are at 3 with no fliers and no hand, so either flying attacker is lethal; send everything."}
+]

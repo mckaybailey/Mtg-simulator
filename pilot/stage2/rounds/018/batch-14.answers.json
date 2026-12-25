@@ -1,0 +1,135 @@
+[
+ {
+  "case": "R018C084",
+  "answer": {
+   "attackers": [
+    {
+     "id": 17,
+     "target": "opponent"
+    },
+    {
+     "id": 39,
+     "target": "opponent"
+    },
+    {
+     "id": 19,
+     "target": "opponent"
+    },
+    {
+     "id": 38,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "One untapped blocker and no enemy mana: at least 3 damage puts them to 3, and at 17 life the crackback is harmless."
+ },
+ {
+  "case": "R018C085",
+  "answer": {
+   "land": null,
+   "cast": [
+    {
+     "card": "Slickshot Show-Off",
+     "timing": "before",
+     "target": null
+    },
+    {
+     "card": "Flow State",
+     "timing": "before",
+     "target": null
+    },
+    {
+     "card": "Wild Ride",
+     "timing": "before",
+     "target": null
+    },
+    {
+     "card": "Secret Identity",
+     "timing": "during",
+     "target": null
+    }
+   ]
+  },
+  "reason": "Lethal in the air: put Wild Ride and Secret Identity on Slickshot; with Flow State it is a 10+ power hasty flier against 9 life, and Secret Identity (held for combat) also answers removal. Attack with Slickshot."
+ },
+ {
+  "case": "R018C086",
+  "answer": {
+   "attackers": [
+    {
+     "id": 106,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "Staying home cannot stop a flying Smaug or Biotech triggers at 1 life; pressure with Hearth and keep mana for Crab to tap their attackers."
+ },
+ {
+  "case": "R018C087",
+  "answer": {
+   "attackers": [
+    {
+     "id": 40,
+     "target": "opponent"
+    },
+    {
+     "id": 9,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "Their only creature is tapped and they have no mana, so both attackers connect freely, with Secret Identity for extra damage."
+ },
+ {
+  "case": "R018C088",
+  "answer": {
+   "attackers": [
+    {
+     "id": 114,
+     "target": "opponent"
+    },
+    {
+     "id": 107,
+     "target": "opponent"
+    },
+    {
+     "id": 91,
+     "target": "opponent"
+    },
+    {
+     "id": 106,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "Fifteen power into three tiny blockers forces chumps across the board, and at 19 life there is no dangerous crackback."
+ },
+ {
+  "case": "R018C089",
+  "answer": {
+   "attackers": [
+    {
+     "id": 116,
+     "target": "opponent"
+    },
+    {
+     "id": 114,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "Battlemages hit freely for 4; Slickshot stays home as the only creature able to block a flying Smaug, who otherwise threatens lethal from 8."
+ },
+ {
+  "case": "R018C090",
+  "answer": {
+   "attackers": [
+    {
+     "id": 83,
+     "target": "opponent"
+    }
+   ]
+  },
+  "reason": "They have no flying blocker and holding back does not stop Biotech or Sackville drain at 1 life, so race with 3 in the air."
+ }
+]

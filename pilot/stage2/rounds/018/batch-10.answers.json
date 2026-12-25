@@ -1,0 +1,12 @@
+[
+{"case": "R018C062", "answer": {"attackers": [{"id": 55, "target": "opponent"}]}, "reason": "Opponent has no hand and only a 1/1; the 2/4 Hall attacks safely and Revelation can follow for 4 more."},
+{"case": "R018C063", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Tablet of Discovery", "timing": "before", "target": null}, {"card": "Consult the Star Charts", "timing": "before", "target": null}, {"card": "Jeskai Revelation", "timing": "before", "target": "#1"}]}, "reason": "Revelation bounces the Elves and deals 4 to the opponent's face; three prowess triggers make the Monk 4/4, so attacking is exactly lethal for 8."},
+{"case": "R018C064", "answer": {"attackers": [{"id": 132, "target": "opponent"}, {"id": 174, "target": "opponent"}, {"id": 175, "target": "opponent"}]}, "reason": "Opponent is at 4 with no blockers; attacking with everything is exactly lethal."},
+{"case": "R018C065", "answer": {"blocks": [{"blocker": 163, "attacker": 84}, {"blocker": 164, "attacker": 84}]}, "reason": "Double-block kills The Sackville-Bagginses, a key drain piece, for at most two tokens; 1 damage from Freebooter is fine."},
+{"case": "R018C066", "answer": {"attackers": [{"id": 57, "target": "opponent"}]}, "reason": "No untapped blockers and the Hall stops being a creature at end of turn, so it attacks freely; the Monk stays as chump blocker at 2 life."},
+{"case": "R018C067", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Bagginses blocks and drains with five tokens; countering stops it or taxes 3 of their 5 mana, helping the Monks deal the last point."},
+{"case": "R018C068", "answer": {"land": "Plains", "cast": [{"card": "Jeskai Revelation", "timing": "during", "target": "opponent"}]}, "reason": "Attack with Avatar and Monk for lethal 6 into an empty board; Revelation adds 4 to face as insurance, with No More Lies mana left."},
+{"case": "R018C069", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Use the four open mana for a kicked Consult at end step: two cards of the top six."},
+{"case": "R018C070", "answer": {"blocks": []}, "reason": "Smaug flies, so Monks cannot block; take 4 and exile it with Inevitable Defeat next turn."},
+{"case": "R018C071", "answer": {"blocks": []}, "reason": "Opponent has no mana or artifacts to add damage; going to 3 is safe now and the Monks absorb bigger attackers next turn."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R018C046", "answer": {"land": "Shipwreck Marsh", "cast": [{"card": "Enduring Curiosity", "timing": "before", "target": null}]}, "reason": "Curiosity first, then attack with the three flyers and Kaito: only Zealot can block, so 4+ damage draws 3-4 cards, with one mana left for a drawn Beavers and Kaito's 0 after combat."},
+{"case": "R018C047", "answer": {"land": null, "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}]}, "reason": "Beavers drains and scries before Curiosity attacks an empty board and draws; hold Wasp with flash for a reanimated Smaug."},
+{"case": "R018C048", "answer": {"land": null, "cast": []}, "reason": "Opponent is at 1 with no untapped creatures, mana or hand: attack with both flyers for the win, Nay held up."},
+{"case": "R018C049", "answer": {"land": "Island", "cast": [{"card": "The Wondrous Wasp", "timing": "before", "target": "#44"}]}, "reason": "At 3 life Biotech's sacrifice triggers are lethal, so Wasp blanks it; Kaito -2 stuns Smaug, and three mana remains for We Say Thee Nay!."},
+{"case": "R018C050", "answer": {"blocks": [{"blocker": 2, "attacker": 116}]}, "reason": "3 damage plus a Treasure sacrifice (3 more) is lethal at 4 life, so chump with Yuriko and keep the flyers to enable ninjutsu Kaito."},
+{"case": "R018C051", "answer": {"attackers": [{"id": 35, "target": "opponent"}, {"id": 36, "target": "opponent"}]}, "reason": "Opponent has no creatures and is at 5; two free damage, and at 15 life I need no blockers."},
+{"case": "R018C052", "answer": {"blocks": [{"blocker": 101, "attacker": 59}]}, "reason": "Blocking Zealot cuts the damage to 3, so Kaito survives at 1 loyalty and can attack into a fully tapped board next turn."},
+{"case": "R018C053", "answer": {"land": "Swamp", "cast": []}, "reason": "Opponent is at 5 with no untapped blockers: spend the mana on animating Soulstone Sanctuary and attack with it and Kaito for 6, lethal."},
+{"case": "R018C054", "answer": {"land": null, "cast": [{"card": "Enduring Curiosity", "timing": "before", "target": null}]}, "reason": "Smaug plus three Treasures is exactly lethal next turn; a second Curiosity doubles the draws from attacking with the first, leaving two mana for a drawn answer."},
+{"case": "R018C055", "answer": {"land": "Restless Reef", "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Play the tapped land and Siren, and hold two mana for Drowner on Smaug in the opponent's combat so it can be shuffled away on my next turn."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R018C148", "answer": {"blocks": []}, "reason": "Dream Beavers flies and neither of my creatures can block it."},
+{"case": "R018C149", "answer": {"blocks": []}, "reason": "Both attackers fly; I have no flyer or reach creature."},
+{"case": "R018C150", "answer": {"attackers": [{"id": 11, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "Only a 1/1 can block, and at 15 life I am safe on the crack-back, so press for 6."},
+{"case": "R018C151", "answer": {"attackers": [{"id": 191, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "6 + 4 in the air plus Smaug's trigger for 2 Treasures is exactly 12, lethal with the opponent tapped out."},
+{"case": "R018C152", "answer": {"blocks": []}, "reason": "Both attackers fly, so no legal block exists."},
+{"case": "R018C153", "answer": {"blocks": []}, "reason": "Wasp and Siren both fly; Sackville cannot block them."},
+{"case": "R018C154", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Sackville turns a spent mana creature into a card and a Treasure and baits a counter, then Dirge returns hasty Smaug to attack at once."},
+{"case": "R018C155", "answer": {"attackers": []}, "reason": "Lander sacrifices are not lethal this turn, and at 7 life I need every creature as a blocker against their large board."},
+{"case": "R018C156", "answer": {"attackers": []}, "reason": "An untapped 4/4 Spider-Man would eat either attacker; keep the engine pieces home."},
+{"case": "R018C157", "answer": {"attackers": []}, "reason": "Spider-Man 4/4 blocks and beats Pollinator even with two Pursuit counters; keep it for mana and chump-blocking."}
+]

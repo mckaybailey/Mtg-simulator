@@ -1,0 +1,7 @@
+[
+{"case": "R018C232", "answer": {"attackers": [{"id": 46, "target": "opponent"}]}, "reason": "Opponent has no mana or hand; Prowler can pump to 4/4 and beats any block, and I must race Smaug, which I cannot block."},
+{"case": "R018C233", "answer": {"land": null, "cast": [{"card": "Desolation Prowler", "timing": "before", "target": null}]}, "reason": "Attack with everything for lethal: three blockers cannot stop three menace attackers plus Vinelasher; Prowler is a backup ferocious enabler if Saboteur is removed."},
+{"case": "R018C234", "answer": {"blocks": [{"blocker": 213, "attacker": 32}]}, "reason": "At 1 life with one blocker for two attackers, no block survives; stop the largest attacker."},
+{"case": "R018C235", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 122, "target": "opponent"}]}, "reason": "Prowler can pump to win any single block and Pursuer's menace needs both blockers; Vinelashers stay home as reach."},
+{"case": "R018C236", "answer": {"attackers": [{"id": 101, "target": "opponent"}, {"id": 216, "target": "opponent"}, {"id": 103, "target": "opponent"}]}, "reason": "Opponent is at 1 life with a single untapped blocker, so three attackers are lethal."}
+]

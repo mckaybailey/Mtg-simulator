@@ -1,0 +1,12 @@
+[
+{"case": "R018C178", "answer": {"cast": []}, "reason": "Keep all six Treasures: drawing Biotech or Dirge is exactly lethal next turn (6 Treasures plus Lander = 14), and bargaining one away would leave it a point short."},
+{"case": "R018C179", "answer": {"blocks": []}, "reason": "11 life absorbs 6; the Elves chump a bigger attacker such as Vraska next turn or serve as sacrifice fodder."},
+{"case": "R018C180", "answer": {"attackers": []}, "reason": "A 1/2 attacks into an untapped 3/4 for nothing; at 6 life Pollinator is needed as a blocker and for mana."},
+{"case": "R018C181", "answer": {"blocks": [{"blocker": 119, "attacker": 43}]}, "reason": "The attack is 13 against 12 life, so stop the 6 from Overlord and stay out of Pursuit range; sacrificing Treasures with Biotech out is lethal on their 3 life."},
+{"case": "R018C182", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Uses all five mana while they are tapped out: Smaug attacks in the air for 4 and Pollinator adds fodder and mana."},
+{"case": "R018C183", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug's trigger deals 2 with two Treasures and 4 flying damage follows, lethal on 5 life; Treasure sacrifices with Biotech back it up."},
+{"case": "R018C184", "answer": {"attackers": []}, "reason": "Even as a 3/3 with Pursuit it just gets eaten by the untapped 5/5 Overlord; better kept as a chump blocker that leaves a Treasure."},
+{"case": "R018C185", "answer": {"blocks": [{"blocker": 131, "attacker": 53}, {"blocker": 76, "attacker": 53}]}, "reason": "The Smaug copy flies, but Zealot plus Elves deal exactly 4 and kill the Deceit copy while saving 4 life."},
+{"case": "R018C186", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "after", "target": null}, {"card": "Llanowar Elves", "timing": "after", "target": null}]}, "reason": "Cracking the Lander with three Biotechs is 6 damage against 2 life, and attacking with all three into one blocker is also lethal; spells wait and still leave two mana for the Lander."},
+{"case": "R018C187", "answer": {"attackers": []}, "reason": "Sacrifices plus an attack reach only about 9 of 12 this turn; keep blockers at 6 life and win next turn with Pursuit's Clue plus both Pollinators."}
+]

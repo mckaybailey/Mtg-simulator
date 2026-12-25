@@ -1,0 +1,7 @@
+[
+{"case": "R018C001", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "United Battlefront", "timing": "before", "target": null}]}, "reason": "Battlefront with Synthesizer out makes Constructs, and leaves mana for Repurposing Bay to turn a 3-drop into The Fire Crystal for haste; the Crystal in hand is uncastable with one red source."},
+{"case": "R018C002", "answer": {"land": null, "cast": [{"card": "United Battlefront", "timing": "after", "target": null}]}, "reason": "Attack with the 9/9 Construct for lethal into an empty board and hand; Battlefront afterwards only as insurance."},
+{"case": "R018C003", "answer": {"attackers": [{"id": 158, "target": "opponent"}, {"id": 11, "target": "opponent"}]}, "reason": "Opponent is at 4 with no blockers and no hand; either attacker is lethal, so send both against a topdecked answer."},
+{"case": "R018C004", "answer": {"attackers": [{"id": 159, "target": "opponent"}, {"id": 162, "target": "opponent"}]}, "reason": "Only Biotech Specialist can block, so at least 8 damage lands or it chumps; Constructs cannot block flying Smaug, and the third one stays home."},
+{"case": "R018C005", "answer": {"blocks": [{"blocker": 85, "attacker": 57}]}, "reason": "Smaug flies and cannot be blocked; the 5/5 Chariot kills or stops the Zealot and keeps me at 4 instead of 1."}
+]

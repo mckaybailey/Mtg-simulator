@@ -1,0 +1,12 @@
+[
+{"case": "R018C118", "answer": {"blocks": []}, "reason": "Both attackers fly and Biotech Specialist has no reach, so no legal block; keep Biotech for the drain."},
+{"case": "R018C119", "answer": {"blocks": []}, "reason": "Riddler and Scholar both fly; none of my creatures can block them."},
+{"case": "R018C120", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 134, "target": "opponent"}, {"id": 80, "target": "opponent"}]}, "reason": "Smaug trigger for 3 plus at least 4 combat damage past one blocker sets up exact lethal with Sackville and sacrifices after combat; Biotech and one Pollinator (mana) stay safe at home."},
+{"case": "R018C121", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 105, "target": "opponent"}]}, "reason": "Three sacrifices make Smaug a 7/6 lifelink flier via Pursuit; Freebooter adds pressure and is happy to die into a Treasure."},
+{"case": "R018C122", "answer": {"blocks": []}, "reason": "Scholar and both Sages fly; I have no flying or reach blockers and survive at 1 or more from the visible 11 damage."},
+{"case": "R018C123", "answer": {"blocks": []}, "reason": "Riddler and Sage both fly, so Zealot and Sackville cannot block; keep them for the counterattack."},
+{"case": "R018C124", "answer": {"blocks": []}, "reason": "Momo and Sage both fly; the Gene Pollinators cannot legally block them."},
+{"case": "R018C125", "answer": {"blocks": [{"blocker": 58, "attacker": 98}]}, "reason": "Smaug and Sarkhan fly and cannot be blocked; the best legal block is Zealot killing Voice of Victory."},
+{"case": "R018C126", "answer": {"attackers": [{"id": 56, "target": "opponent"}]}, "reason": "Zealot trades with the lone untapped Conqueror or deals 3; Sackville stays home to block a ground attacker, as blockers cannot stop their fliers anyway."},
+{"case": "R018C127", "answer": {"blocks": [{"blocker": 80, "attacker": 161}, {"blocker": 117, "attacker": 162}]}, "reason": "The three Dragons fly and cannot be blocked; block the 1/1 Warriors to prevent what damage I can without losing Biotech."}
+]

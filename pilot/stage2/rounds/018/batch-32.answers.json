@@ -1,0 +1,10 @@
+[
+{"case": "R018C243", "answer": {"land": "Plains", "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Enlightened Confidant", "timing": "before", "target": null}, {"card": "Deep-Cavern Bat", "timing": "before", "target": null}]}, "reason": "Case first, then two creatures give six life triggers, growing Amalia to at most 17, solving the Case and drawing off Haliya; attack with Amalia."},
+{"case": "R018C244", "answer": {"attackers": [{"id": 26, "target": "opponent"}, {"id": 8, "target": "opponent"}]}, "reason": "Their only creature is tapped, so 3 free damage plus lifelink puts them at 5 with two Pursuits draining them each upkeep."},
+{"case": "R018C245", "answer": {"blocks": []}, "reason": "At 29 life, taking 6 is better than losing three engine creatures to kill one 6/6."},
+{"case": "R018C246", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Moseo is unblockable in practice (no fliers or reach); ground creatures would only die to their four blockers and are needed at home."},
+{"case": "R018C247", "answer": {"blocks": [{"blocker": 83, "attacker": 41}]}, "reason": "At 8 life facing Biotech drains I must chump; Confidant gains 2 from lifelink and I have spares, keeping the Sisters."},
+{"case": "R018C248", "answer": {"land": "Dalkovan Encampment", "cast": [{"card": "Haliya, Guided by Light", "timing": "before", "target": null}]}, "reason": "Recast warped Haliya from exile: five life triggers solve the Case, draw a card and turn on Confidant and Moseo, keeping my hand."},
+{"case": "R018C249", "answer": {"land": null, "cast": [{"card": "Starscape Cleric", "timing": "before", "target": null}, {"card": "Deep-Cavern Bat", "timing": "before", "target": null}]}, "reason": "Cleric then Bat gives four life triggers, four drains and up to four Amalia counters, and Bat strips a card; Haliya waits safely in exile."},
+{"case": "R018C250", "answer": {"attackers": [{"id": 36, "target": "opponent"}]}, "reason": "Amalia 9/9 beats any block and forces a chump or 9 damage; Liliana stays home, and at 24 life the swing back is harmless."}
+]

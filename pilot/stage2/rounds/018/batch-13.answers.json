@@ -1,0 +1,7 @@
+[
+{"case": "R018C079", "answer": {"land": null, "cast": [{"card": "Ashling, Rekindled", "timing": "before", "target": null}, {"card": "The Theorist, Jace Beleren", "timing": "before", "target": "#124"}]}, "reason": "Ashling loots a spare Regrets looking for Hex with the last mana, then Theorist -2 bounces the 10/9 Smaug and wipes its counters; creatures stay home to block."},
+{"case": "R018C080", "answer": {"blocks": [{"blocker": 57, "attacker": 124}, {"blocker": 44, "attacker": 116}]}, "reason": "Emeritus is the only flier that can stop Smaug; Overlord blocks Biotech Specialist, the best ground attacker, which stops the most damage possible."},
+{"case": "R018C081", "answer": {"land": "Watery Grave", "cast": [{"card": "Emeritus of Ideation", "timing": "before", "target": null}]}, "reason": "Emeritus, then Ajani +1 gives haste and +1/+0: Emeritus 6 plus two Cadets for 3 each is lethal on 7 life with an empty board; attack with everything and hold Triumph."},
+{"case": "R018C082", "answer": {"attackers": [{"id": 44, "target": "opponent"}]}, "reason": "No untapped blockers, so Overlord hits for 5 and its trigger returns Ajani or Cryomancer; Deceit and the Illusion stay back to guard the Theorist."},
+{"case": "R018C083", "answer": {"blocks": [{"blocker": 76, "attacker": 11}]}, "reason": "Smaug flies and no black mana is up for Hex, so blocking The Sackville-Bagginses stops the most damage Ashling can."}
+]

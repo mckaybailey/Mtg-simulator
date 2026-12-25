@@ -1,0 +1,9 @@
+[
+{"case": "R018C091", "answer": {"attackers": [{"id": 16, "target": "opponent"}, {"id": 54, "target": "opponent"}]}, "reason": "Opponent is at 1 life, tapped out, with no blockers: attack with everything for lethal."},
+{"case": "R018C092", "answer": {"cast": []}, "reason": "No creature to hit and the opponent is at 11; keep Burst Lightning as removal for the next threat."},
+{"case": "R018C093", "answer": {"land": null, "cast": []}, "reason": "Attack with Crab and hold Get Out, Spell Snare and an end-step Traumatic Critique against an empty board."},
+{"case": "R018C094", "answer": {"land": "Spirebluff Canal", "cast": [{"card": "Sunderflock", "timing": "before", "target": null}]}, "reason": "Sunderflock costs UU with Crab out, bounces both of their creatures and clears the way for Crab to attack."},
+{"case": "R018C095", "answer": {"attackers": [{"id": 29, "target": "opponent"}, {"id": 14, "target": "opponent"}]}, "reason": "All their creatures and lands are tapped, so 9 free damage, then Sunderflock after combat resets their board."},
+{"case": "R018C096", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Winternight Stories", "timing": "after", "target": null}]}, "reason": "Attack with Hearth, refill with Stories, and keep UU open for Get Out or a flashed-in two-mana Crab on their turn."},
+{"case": "R018C097", "answer": {"land": "Riverpyre Verge", "cast": [{"card": "Eddymurk Crab", "timing": "before", "target": "#106"}]}, "reason": "Crab for UU taps both blockers (#106 and #77), then Crab and Hearth attack for 9 against 5 life with Get Out held."}
+]
