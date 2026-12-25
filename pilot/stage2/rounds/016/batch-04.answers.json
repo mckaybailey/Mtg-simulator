@@ -1,0 +1,12 @@
+[
+{"case": "R016C026", "answer": {"attackers": [{"id": 187, "target": "opponent"}, {"id": 204, "target": "opponent"}]}, "reason": "Opponent has no creatures and almost no ground haste, so two free damage with No More Lies mana still up."},
+{"case": "R016C027", "answer": {"land": "Plains", "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Kicked Consult digs six cards for an answer to the 6/6 Dragon, leaving two mana for Get Lost or Erode; opponent is empty-handed."},
+{"case": "R016C028", "answer": {"land": "Island", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Opponent's small creatures are tapped; land Theorist with three mana left, so Countersculpt (Jace in play) or No More Lies protects him."},
+{"case": "R016C029", "answer": {"land": null, "cast": []}, "reason": "Cards, not mana, are scarce: save Seam Rip for Zealot, Sackville-Bagginses or Specialist and hold Countersculpt up."},
+{"case": "R016C030", "answer": {"attackers": [{"id": 110, "target": "opponent"}]}, "reason": "Captain Marvel hits for 5 lifelink in the air with no flyers and the opponent tapped out; the Illusion stays home to block for Jace."},
+{"case": "R016C031", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Safe end-step window: an extra Theorist activation now, plus an 8-loyalty Jace token that can draw a card."},
+{"case": "R016C032", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out with one card in hand and only a Pollinator; the ideal moment to land Theorist, who also finds lands."},
+{"case": "R016C033", "answer": {"land": "Plains", "cast": []}, "reason": "Keep the hand full: Theorist's -6 gives three Illusions about +11/+11, lethal through one blocker with the opponent tapped out; attack with all."},
+{"case": "R016C034", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Everything is an instant or flash: pass with six mana for Countersculpt plus Consult, or flash Captain Marvel in to ambush Zealot."},
+{"case": "R016C035", "answer": {"land": "Plains", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Theorist bounces Zealot or makes a blocker now, and three mana stays up for Machinations (second activation) or Countersculpt on their turn."}
+]

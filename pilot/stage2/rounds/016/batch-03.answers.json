@@ -1,0 +1,12 @@
+[
+{"case": "R016C016", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Clear the 4/4 Sackville-Bagginses now while the opponent is nearly out of cards, keeping Countersculpt for the next threat."},
+{"case": "R016C017", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "At 5 life facing Smaug, the Specialist's extra damage must be stopped and the Jace token may absorb an attack."},
+{"case": "R016C018", "answer": {"action": "pass"}, "reason": "They can pay {3} and a 1/2 mana creature is not worth a counter; save it for a real threat."},
+{"case": "R016C019", "answer": {"land": "Meticulous Archive", "cast": []}, "reason": "Sweeping now gives a Freebooter Treasure and turns on the Saga's Dragon next upkeep; play the tapped land and keep five mana for a flashed Captain Marvel or a kicked Consult."},
+{"case": "R016C020", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "With four Maps and a Treasure the Specialist deals a lot of damage and grows; they can pay for No More Lies, so use the hard counter."},
+{"case": "R016C021", "answer": {"attackers": []}, "reason": "The untapped 3/2 Zealot would eat an Illusion for one damage; keep them as blockers."},
+{"case": "R016C022", "answer": {"action": "pass"}, "reason": "They easily pay {3} and a 1/1 Freebooter is a low-value target; keep mana for Get Lost and Machinations."},
+{"case": "R016C023", "answer": {"action": "pass"}, "reason": "Pollinator is minor and Seam Rip or Day of Judgment handles it; save the hard counter for a real threat."},
+{"case": "R016C024", "answer": {"land": "Petrified Hamlet", "cast": []}, "reason": "The opponent is stuck on three lands; hold up both counters, keep the Illusions as a double block, and save Starcage for more value. No attack."},
+{"case": "R016C025", "answer": {"land": "Island", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#76"}]}, "reason": "Exile their only creature cheaply, keep Day of Judgment and the Illusions, and attack with both Illusions into an empty board."}
+]

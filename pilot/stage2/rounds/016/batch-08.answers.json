@@ -1,0 +1,12 @@
+[
+{"case": "R016C057", "answer": {"land": null, "cast": [{"card": "Kíli the Resourceful", "timing": "before", "target": null}, {"card": "Chainsaw", "timing": "before", "target": "#119"}]}, "reason": "Kíli first so Chainsaw draws a card, kills a Biotech Specialist and turns on storied for free equips."},
+{"case": "R016C058", "answer": {"attackers": [{"id": 117, "target": "opponent"}, {"id": 108, "target": "opponent"}]}, "reason": "The opponent has no creatures and 11 life; Thorin alone is lethal with haste from Skateboard."},
+{"case": "R016C059", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 133, "target": "opponent"}, {"id": 121, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "The opponent is at 1 life with no blockers; attacking with everything beats a single removal spell."},
+{"case": "R016C060", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 134, "target": "opponent"}, {"id": 122, "target": "opponent"}, {"id": 120, "target": "opponent"}]}, "reason": "14 power with lifelink into two small blockers and no open mana; at 26 life the backswing is harmless."},
+{"case": "R016C061", "answer": {"land": "Sacred Foundry", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}, {"card": "Dáin's Company", "timing": "after", "target": null}]}, "reason": "Blade on Dwalin and a free Chainsaw equip on Kíli give three lethal attackers against two blockers; attack with all."},
+{"case": "R016C062", "answer": {"attackers": [{"id": 84, "target": "opponent"}]}, "reason": "Kíli 9/6 threatens lethal and forces a chump block; Mauler would only die to Biotech Specialist, so it stays back to block."},
+{"case": "R016C063", "answer": {"attackers": [{"id": 108, "target": "opponent"}]}, "reason": "At 3 life facing a flying Smaug, holding back does not save us; Dwalin hits for 12, lethal if unblocked."},
+{"case": "R016C064", "answer": {"attackers": []}, "reason": "Mauler would just die to an untapped blocker; next turn Kíli with Axe and Chainsaw plus Thorin can attack."},
+{"case": "R016C065", "answer": {"attackers": []}, "reason": "A 1/2 Kíli attacking into The Sackville-Bagginses risks the card engine for one damage."},
+{"case": "R016C066", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Dragonfire Blade", "timing": "before", "target": null}, {"card": "Dáin's Company", "timing": "before", "target": null}]}, "reason": "Blade draws off Kíli and can go on Thorin, whose double strike and trample is lethal through both blockers; attack."}
+]

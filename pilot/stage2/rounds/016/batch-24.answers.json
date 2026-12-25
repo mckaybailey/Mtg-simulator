@@ -1,0 +1,12 @@
+[
+{"case": "R016C185", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Sackville turns fodder into a card and a Treasure and powers Pursuit; Pollinator uses the last mana; then the Freebooters attack Jace and the open board"},
+{"case": "R016C186", "answer": {"blocks": [{"blocker": 5, "attacker": 109}, {"blocker": 3, "attacker": 109}]}, "reason": "Two Pollinators plus a bargained Torch kill Deceit while keeping Sackville; the opponent is tapped out and will deck first"},
+{"case": "R016C187", "answer": {"attackers": []}, "reason": "Pollinator would just die to the untapped blockers; keep it as a chump-blocker and for mana"},
+{"case": "R016C188", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug gets +3 counters from Pursuit and hits for 7 in the air, lethal against 6 life with no flying blocker"},
+{"case": "R016C189", "answer": {"attackers": []}, "reason": "Two blockers stop enough 1-power attackers that Jace survives; keep the bodies home and get the Dragon next turn"},
+{"case": "R016C190", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 56, "target": "opponent"}, {"id": 30, "target": "opponent"}, {"id": 3, "target": "opponent"}]}, "reason": "Smaug in the air is lethal against 3 life, and the opponent is tapped out with one ground blocker"},
+{"case": "R016C191", "answer": {"attackers": [{"id": 87, "target": "opponent"}]}, "reason": "Four Treasures drain 4, so an unblocked Sackville wins; their fliers kill me next turn otherwise"},
+{"case": "R016C192", "answer": {"blocks": [{"blocker": 32, "attacker": 121}]}, "reason": "Freebooter chumps and leaves a Treasure worth 4 damage with two Biotechs; both Biotechs stay safe"},
+{"case": "R016C193", "answer": {"blocks": [{"blocker": 77, "attacker": 4}]}, "reason": "8 damage is lethal; blocking the Reef leaves me at 3, while any other block leaves 1 and Pursuit's upkeep loss kills me"},
+{"case": "R016C194", "answer": {"attackers": [{"id": 5, "target": 126}, {"id": 43, "target": 126}, {"id": 44, "target": 126}, {"id": 3, "target": 126}]}, "reason": "Four damage kills Kaito if unblocked, and any 1/1 flier that blocks dies to my tougher bodies, which cuts their clock"}
+]

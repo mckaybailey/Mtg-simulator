@@ -1,0 +1,12 @@
+[
+{"case": "R016C225", "answer": {"land": "Starting Town", "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Opponent is nearly tapped out, so Smaug dodges No More Lies and attacks in the air for 4 at once; the Town enters tapped anyway."},
+{"case": "R016C226", "answer": {"blocks": [{"blocker": 4, "attacker": 157}]}, "reason": "The attack is lethal whatever I block; blocking a 2-power attacker is the most I can prevent."},
+{"case": "R016C227", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Lethal: Sackville sacrifices a Zealot for a Treasure, and sacrificing that Treasure deals 2+2 from two Biotechs plus 1 from Sackville = 5."},
+{"case": "R016C228", "answer": {"attackers": []}, "reason": "Biotech cannot attack profitably into an untapped 3/4 and is needed as blocker and engine."},
+{"case": "R016C229", "answer": {"blocks": [{"blocker": 32, "attacker": 90}]}, "reason": "Freebooter chumps Vraska, saving 4 life and leaving a Treasure that adds to Smaug's attack trigger."},
+{"case": "R016C230", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug hits for 4 in the air with no flyers opposing; Sackville stays home as engine and blocker, and 18 life is safe."},
+{"case": "R016C231", "answer": {"attackers": [{"id": 49, "target": 86}]}, "reason": "Smaug kills Dellian Fel unblocked, stopping the card flow and future removal, while the Treasure trigger can still hit face."},
+{"case": "R016C232", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sackville eats a Clue for a card, a Treasure and a drain, leaving Treasure plus a land to crack the other Clue or cast a drawn card, and gives a blocker."},
+{"case": "R016C233", "answer": {"land": "Blood Crypt", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Crypt untapped, Dirge with both modes from five lands: tutor Biotech, return it with Sackville, sacrifice Freebooter to Sackville, then four Treasures and the Lander at 3 each deal exactly 15."},
+{"case": "R016C234", "answer": {"blocks": []}, "reason": "At 17 life, 2 damage is cheap; Shaper replaces itself if it dies, and I keep Freebooter and Elves as fodder and mana."}
+]

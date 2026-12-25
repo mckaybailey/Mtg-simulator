@@ -1,0 +1,7 @@
+[
+{"case": "R016C011", "answer": {"land": "Castle Doom", "cast": [{"card": "Braided Net", "timing": "before", "target": null}, {"card": "Clay-Fired Bricks", "timing": "before", "target": null}]}, "reason": "Smaug plus Treasures is lethal next turn: Net can tap him on their upkeep, and Bricks (2 life, a Plains) is Bay fodder to fetch Perilous Snare for Smaug with the remaining mana; no attack."},
+{"case": "R016C012", "answer": {"land": null, "cast": [{"card": "Repurposing Bay", "timing": "before", "target": null}]}, "reason": "Bay makes a Construct, and the last 2 mana activates the Bay in play (sacrifice Relic for Perilous Snare on Biotech Specialist); Net taps Gene Pollinator and both big Constructs attack for lethal."},
+{"case": "R016C013", "answer": {"land": null, "cast": [{"card": "Candy Trail", "timing": "before", "target": null}, {"card": "Repurposing Bay", "timing": "before", "target": null}]}, "reason": "Candy Trail scrys, Bay triggers Synthesizer, and the last 2 mana activates Bay, sacrificing the tapped Irencrag for Starcage to sweep their whole creature board."},
+{"case": "R016C014", "answer": {"blocks": [{"blocker": 210, "attacker": 132}, {"blocker": 211, "attacker": 134}]}, "reason": "They have no mana for tricks; trading vanilla 2/2 tokens for both Zealots removes their sacrifice outlets and leaves only 1 damage."},
+{"case": "R016C015", "answer": {"blocks": [{"blocker": 162, "attacker": 133}]}, "reason": "The 5/5 Construct kills the Zealot, or forces a removal spell, and prevents the larger damage while I am at 9 life."}
+]

@@ -1,0 +1,11 @@
+[
+{"case": "R016C086", "answer": {"attackers": [{"id": 21, "target": "opponent"}, {"id": 45, "target": "opponent"}]}, "reason": "Overlord's attack trigger gives a card and the two big bodies force chumps, while Uldaros, Cryomancer and the Illusion stay back to guard Jace."},
+{"case": "R016C087", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Spider-Man copies Uldaros and recasts Strategic Betrayal free to exile Smaug (their only creature) plus Theorix Charm; the Verge holds up Spell Snare, and Cryomancer can attack."},
+{"case": "R016C088", "answer": {"attackers": []}, "reason": "Two Zealots can double-block and kill my only creature; hold it as a blocker and use the mana on Cryomancer's draw two."},
+{"case": "R016C089", "answer": {"attackers": [{"id": 21, "target": "opponent"}]}, "reason": "The Overlord trigger mills four and returns a creature, any multi-block costs them two creatures, and Spider-Man stays home to protect Jace."},
+{"case": "R016C090", "answer": {"blocks": [{"blocker": 45, "attacker": 84}]}, "reason": "Blocking Sackville-Bagginses removes the drain engine and keeps Spider-Man alive; I go to 3 and a deathtouch Reef can block the Zealot next turn."},
+{"case": "R016C091", "answer": {"attackers": [{"id": 122, "target": "opponent"}]}, "reason": "Only a 1/2 Pollinator can block, so pressure them before the Saga makes a Dragon."},
+{"case": "R016C092", "answer": {"attackers": [{"id": 47, "target": "opponent"}]}, "reason": "They have no lands untapped and only 1-power blockers, so the 4/4 attacks safely and Cryomancer stays home."},
+{"case": "R016C093", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 89, "target": "opponent"}]}, "reason": "Nine power against 8 life with one blocker, and Requiting Hex can kill the Freebooter before blocks for lethal."},
+{"case": "R016C094", "answer": {"land": "Swamp", "cast": [{"card": "Vraska's Final Mercy", "timing": "before", "target": "#42"}, {"card": "Overlord of the Balemurk", "timing": "before", "target": null}]}, "reason": "Uses all seven mana: kill the only blocker and damage engine, land a 5/5 that returns Jace, and attack with Deceit into an empty board."}
+]

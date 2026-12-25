@@ -1,0 +1,7 @@
+[
+{"case": "R016C321", "answer": {"blocks": []}, "reason": "Smaug flies and none of my untapped creatures has flying or reach; I survive at 4."},
+{"case": "R016C322", "answer": {"attackers": [{"id": 22, "target": "opponent"}]}, "reason": "Their only creature is a 1/1 that cannot profitably block a 2/4, and at 17 life the crack-back is negligible."},
+{"case": "R016C323", "answer": {"attackers": [{"id": 122, "target": "opponent"}, {"id": 99, "target": "opponent"}, {"id": 90, "target": "opponent"}, {"id": 131, "target": "opponent"}]}, "reason": "Two huge tramplers plus more attackers than they have blockers is lethal against 3 life, even through a removal spell."},
+{"case": "R016C324", "answer": {"attackers": [{"id": 60, "target": "opponent"}, {"id": 40, "target": "opponent"}, {"id": 23, "target": "opponent"}]}, "reason": "They have two weak blockers and no hand; every attack is safe, the Forest returns if it dies, and I still have 5 mana for Nursery plus Curator afterwards."},
+{"case": "R016C325", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 113, "target": "opponent"}, {"id": 82, "target": "opponent"}, {"id": 79, "target": "opponent"}, {"id": 133, "target": "opponent"}]}, "reason": "14 power with a trampling Chocobo deals at least 10 through any two blocks, which is exactly lethal."}
+]

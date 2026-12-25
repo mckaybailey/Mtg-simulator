@@ -1,0 +1,8 @@
+[
+{"case": "R016C305", "answer": {"attackers": [{"id": 132, "target": "opponent"}]}, "reason": "Three sacrifices this turn make Zealot a 6/5 lifelinker via Pursuit, and only a 2/1 can block."},
+{"case": "R016C306", "answer": {"land": null, "cast": [{"card": "Torch the Tower", "timing": "before", "target": "#105"}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Use all three mana: kill the card-advantage Mentor and add a blocker and sacrifice outlet; Freebooter's Treasure helps Smaug next turn."},
+{"case": "R016C307", "answer": {"land": "Blazemire Verge", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Four lands plus Pollinator pay for both modes: tutor Biotech Specialist, return it with Zealot for the full engine and two blockers."},
+{"case": "R016C308", "answer": {"blocks": []}, "reason": "Both attackers have menace, so a lone Biotech cannot block; 13 life is plenty."},
+{"case": "R016C309", "answer": {"blocks": [{"blocker": 30, "attacker": 82}, {"blocker": 11, "attacker": 134}]}, "reason": "Block the biggest ground attackers to minimise damage; the flying Ingris cannot be blocked."},
+{"case": "R016C310", "answer": {"attackers": []}, "reason": "Two damage is not worth exposing the engine piece and losing my only blocker at 9 life against an Ingris board."}
+]

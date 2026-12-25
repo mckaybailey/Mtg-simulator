@@ -1,0 +1,12 @@
+[
+{"case": "R016C155", "answer": {"land": "Starting Town", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "I need a body to carry Obsessive Pursuit counters; it baits a counter cheaply and leaves mana to crack the Clue; Hex has no target."},
+{"case": "R016C156", "answer": {"attackers": [{"id": 85, "target": "opponent"}, {"id": 78, "target": "opponent"}, {"id": 105, "target": "opponent"}]}, "reason": "I am dead to fliers next turn; only one untapped blocker, and Biotech plus Lander and two Treasures after combat adds up to 9."},
+{"case": "R016C157", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 59, "target": "opponent"}]}, "reason": "With the Pursuit counter the attack threatens exactly 6, forcing the fliers to block and trade; staying home cannot block fliers and faces 7 damage."},
+{"case": "R016C158", "answer": {"blocks": []}, "reason": "Every attacker has flying, so Biotech Specialist cannot legally block."},
+{"case": "R016C159", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "after", "target": null}]}, "reason": "Three lands plus Pollinator cast Smaug, the only flying blocker against 8 or more flying damage; a Freebooter sacrificed to Zealot gives a Treasure for the second one."},
+{"case": "R016C160", "answer": {"attackers": [{"id": 11, "target": "opponent"}]}, "reason": "At 2 life they must block a 3/3 Sackville with their only creature, which trades and removes the Practiced Offense lifelink target, while Biotech plus a Clue wins next turn."},
+{"case": "R016C161", "answer": {"blocks": []}, "reason": "All attackers fly, so no block is legal; I go to 2 life."},
+{"case": "R016C162", "answer": {"attackers": []}, "reason": "Three untapped blockers including a 4/4 and two lifelinkers make attacks poor; keep the Zealots and Biotech for the Treasure combo."},
+{"case": "R016C163", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#5"}]}, "reason": "With two Biotechs each Treasure is worth 4 damage; two Sagas set up lethal next turn and a bargained Torch kills a lifelinker while dealing 4."},
+{"case": "R016C164", "answer": {"blocks": [{"blocker": 9, "attacker": 153}]}, "reason": "The opponent has no mana for tricks, so Sackville safely kills a 1/1 Warrior and saves a point of damage."}
+]

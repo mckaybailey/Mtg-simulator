@@ -1,0 +1,12 @@
+[
+{"case": "R016C095", "answer": {"action": "pass"}, "reason": "They have 4 mana to pay the 3, and Strategic Betrayal cleanly answers a lone Specialist next turn."},
+{"case": "R016C096", "answer": {"land": "Sunbillow Verge", "cast": [{"card": "Flashback", "timing": "before", "target": null}, {"card": "Sear", "timing": "before", "target": "#118"}]}, "reason": "Flashback on Sear in the graveyard kills the only blocker; two prowess triggers make Monk #179 4/4, so Avatar 5 + Monk 4 = exactly 9 lethal. Attack with both."},
+{"case": "R016C097", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "No More Lies is nearly dead against 8 lands later; now it saves a Monk or burns their Treasures, and Helix mana stays up."},
+{"case": "R016C098", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Use the otherwise wasted 2 mana to dig six cards deep, leaving next turn's mana for Day of Judgment plus another spell."},
+{"case": "R016C099", "answer": {"attackers": [{"id": 164, "target": "opponent"}, {"id": 165, "target": "opponent"}]}, "reason": "Opponent has no creatures, and Monks cannot block the flying Smaug anyway, so take the free damage."},
+{"case": "R016C100", "answer": {"blocks": [{"blocker": 164, "attacker": 132}]}, "reason": "Must chump at 2 life; there is no trample and a double block does not kill a 4/3, so keep the other Monk."},
+{"case": "R016C101", "answer": {"action": "pass"}, "reason": "They have 6 open mana and an empty hand, so they simply pay 3; keep the counter for when they tap low cracking Clues."},
+{"case": "R016C102", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Day of Judgment", "timing": "after", "target": null}]}, "reason": "Attack with Monks into the tapped board, then sweep four creatures using the Halls for WW; hold kicked Consult for their end step."},
+{"case": "R016C103", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They have only 1 mana spare, so this is a hard counter that exiles their best threat for 2 mana."},
+{"case": "R016C104", "answer": {"land": "Great Hall of the Biblioplex", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "At 5 life Smaug and Specialist must die now; Day of Judgment leaves 4 mana for instant-speed Inevitable Defeat on their turn."}
+]

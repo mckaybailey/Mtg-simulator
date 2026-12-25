@@ -1,0 +1,12 @@
+[
+{"case": "R016C036", "answer": {"blocks": [{"blocker": 105, "attacker": 12}, {"blocker": 116, "attacker": 2}]}, "reason": "Riddler is lethal next turn; the danger is a post-combat Biotech Specialist with Treasures and Sackville-Bagginses, so trade with Sackville and keep life high"},
+{"case": "R016C037", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Practiced Offense", "timing": "before", "target": "#23"}, {"card": "Practiced Offense", "timing": "before", "target": "#23"}]}, "reason": "Cast plus flashback (5 mana): Riddler 6/8 double strike and Momo 3/3 fly for 15, lethal against 14 with no flying blockers; attack with both"},
+{"case": "R016C038", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 102, "target": "opponent"}, {"id": 98, "target": "opponent"}, {"id": 99, "target": "opponent"}, {"id": 123, "target": "opponent"}]}, "reason": "15 flying damage against 9 life, no flying blockers and no open mana"},
+{"case": "R016C039", "answer": {"attackers": []}, "reason": "At 3 life facing Zealot and Biotech, 2 damage does not matter; keep Pixie as a second blocker"},
+{"case": "R016C040", "answer": {"attackers": [{"id": 25, "target": "opponent"}]}, "reason": "7/9 flier with double strike deals 14 against 11 life and they have no fliers"},
+{"case": "R016C041", "answer": {"land": "Plains", "cast": [{"card": "Quantum Riddler", "timing": "after", "target": null}, {"card": "Sage of the Skies", "timing": "after", "target": null}, {"card": "Starfield Shepherd", "timing": "after", "target": null}]}, "reason": "Attack with both fliers, holding mana for Air Temple's pump, which makes it exactly lethal (10); if they survive, warp Riddler, copy Sage and warp Shepherd after combat"},
+{"case": "R016C042", "answer": {"attackers": [{"id": 4, "target": "opponent"}, {"id": 31, "target": "opponent"}]}, "reason": "Only Smaug can block and he dies to either attacker; lifelink keeps us far ahead, while Momo would only offer a free block"},
+{"case": "R016C043", "answer": {"blocks": [{"blocker": 3, "attacker": 131}]}, "reason": "No block prevents lethal; block the largest attacker to stop the most damage"},
+{"case": "R016C044", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Vigilant flier, their only flier is tapped, so 2 free damage and it still can block"},
+{"case": "R016C045", "answer": {"blocks": []}, "reason": "Opponent is at 1 life with no hand and we are at 20; keep every flier for lethal next turn"}
+]

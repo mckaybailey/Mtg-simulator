@@ -1,0 +1,9 @@
+[
+{"case": "R016C138", "answer": {"blocks": [{"blocker": 32, "attacker": 80}]}, "reason": "One blocker against three attackers at 1 life with no mana; block and kill a Gene Pollinator, nothing better exists."},
+{"case": "R016C139", "answer": {"land": null, "cast": [{"card": "Flow State", "timing": "before", "target": null}]}, "reason": "Flow State takes two cards and leaves one mana for Burst Lightning or Impractical Joke, either of which makes the attack lethal; otherwise hold Spell Pierce."},
+{"case": "R016C140", "answer": {"attackers": [{"id": 30, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "Opponent is tapped out with one 1/3 blocker and we are at 16 life; press the damage."},
+{"case": "R016C141", "answer": {"attackers": [{"id": 29, "target": "opponent"}]}, "reason": "Opponent is tapped out with only a 1/2; attack freely and keep a two-mana flash Crab for defence."},
+{"case": "R016C142", "answer": {"attackers": [{"id": 107, "target": "opponent"}, {"id": 89, "target": "opponent"}]}, "reason": "Both opposing creatures are tapped, so 9 unblocked damage is lethal against 6 life."},
+{"case": "R016C143", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 129, "target": "opponent"}, {"id": 130, "target": "opponent"}]}, "reason": "Two fliers deal 10 with no flying blockers and no open mana: lethal against 6 life."},
+{"case": "R016C144", "answer": {"attackers": [{"id": 131, "target": "opponent"}]}, "reason": "No lethal is available; hit for 5 in the air and keep Hearth and Crab as blockers, with flash Crab to tap Smaug and another attacker."}
+]

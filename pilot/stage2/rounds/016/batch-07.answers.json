@@ -1,0 +1,10 @@
+[
+{"case": "R016C049", "answer": {"blocks": [{"blocker": 29, "attacker": 124}, {"blocker": 37, "attacker": 79}]}, "reason": "Only Hellkite can block the lethal flying Smaug; Sarkhan stops the Pollinator, and my Smaug wins next turn."},
+{"case": "R016C050", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Hasty flying Smaug (and Sarkhan flying) attacks for lethal at 2 life with no untapped flying blocker."},
+{"case": "R016C051", "answer": {"cast": [{"card": "Burst Lightning", "target": "#56"}]}, "reason": "Use otherwise idle mana to kill a 3-power attacker; Clarion stops them sacrificing in response."},
+{"case": "R016C052", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 28, "target": "opponent"}, {"id": 30, "target": "opponent"}]}, "reason": "Attacking with everything forces both untapped creatures to chump and leaves them at 1 at best, while I am safe at 15."},
+{"case": "R016C053", "answer": {"blocks": [{"blocker": 29, "attacker": 124}]}, "reason": "Hellkite kills Smaug and survives, I take only 2, and my own Smaug threatens lethal next turn."},
+{"case": "R016C054", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "Hellkite's 4 flying damage is lethal at 3 life with no flying blockers; Voice stays safe at home."},
+{"case": "R016C055", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Magmatic Hellkite", "timing": "after", "target": "#50"}]}, "reason": "Attack with Clarion for lethal in the air against tapped creatures and an empty hand; Hellkite afterwards only as insurance."},
+{"case": "R016C056", "answer": {"blocks": [{"blocker": 108, "attacker": 41}]}, "reason": "Must block one to survive; killing Biotech Specialist leaves me at 1 but stops Lively Dirge returning Sackville-Bagginses for a lethal sacrifice, and Hellkite is lethal next turn."}
+]

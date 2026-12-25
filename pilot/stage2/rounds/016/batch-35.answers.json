@@ -1,0 +1,12 @@
+[
+{"case": "R016C295", "answer": {"blocks": [{"blocker": 133, "attacker": 35}]}, "reason": "Cleric flies and cannot be blocked by Zealot; stopping Amalia is the only meaningful block."},
+{"case": "R016C296", "answer": {"blocks": [{"blocker": 2, "attacker": 83}]}, "reason": "Trade Pollinator for the lifelinking Confidant, which fuels Starscape Cleric drains and card advantage."},
+{"case": "R016C297", "answer": {"attackers": []}, "reason": "Five untapped blockers make attacks bad trades; keep the engine and blockers and win through sacrifices."},
+{"case": "R016C298", "answer": {"blocks": [{"blocker": 4, "attacker": 115}, {"blocker": 3, "attacker": 101}]}, "reason": "Cleric cannot be blocked because it flies; block everything else to minimise damage."},
+{"case": "R016C299", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Use all mana to add Treasure and Clue sources that Biotech turns into 2 damage each; no real attack needed."},
+{"case": "R016C300", "answer": {"cast": []}, "reason": "Hold Torch for Haliya, Moseo, Cleric or Confidant rather than a 1-drop that Liliana can protect."},
+{"case": "R016C301", "answer": {"attackers": [{"id": 78, "target": "opponent"}]}, "reason": "Four sacrifices make Pursuit turn Pollinator into a 5/6 lifelinker that survives any block and gains 5."},
+{"case": "R016C302", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Uses all five mana; three Biotechs make every Lander or Treasure worth 6 damage, and no attack into Amalia."},
+{"case": "R016C303", "answer": {"attackers": []}, "reason": "At 2 life with nothing sacrificed, Pollinators do nothing on offence and are needed as blockers."},
+{"case": "R016C304", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug hits for 4 in the air with no flying blocker; Biotech stays home to block Lizards."}
+]

@@ -1,0 +1,12 @@
+[
+{"case": "R016C165", "answer": {"attackers": []}, "reason": "One or two damage into a 20-life opponent is not worth tapping the blockers needed against Voice and its Warriors."},
+{"case": "R016C166", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Dirge with both modes: put Smaug in the graveyard and return him as the only possible flying blocker; keep him home."},
+{"case": "R016C167", "answer": {"blocks": [{"blocker": 105, "attacker": 28}]}, "reason": "Chump the Hellkite with Freebooter: saves 4 life and leaves a Treasure for a big Smaug swing next turn."},
+{"case": "R016C168", "answer": {"cast": []}, "reason": "Paying with the Treasure now would cost a second real permanent to bargain; next turn a Clue bargains Torch or feeds Stir Up Trouble."},
+{"case": "R016C169", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Pay with lands/Elves; with two Biotechs each artifact sacrificed to Zealot deals 4, so Lander plus Treasures is lethal from 9."},
+{"case": "R016C170", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Sackville sacrifices the Lander for 3 and a Treasure, then Dirge with both modes finds and returns Smaug for the biggest possible swing with four Treasures."},
+{"case": "R016C171", "answer": {"attackers": [{"id": 56, "target": "opponent"}, {"id": 59, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana, so 6 free damage; Zealots would not block their hasty fliers anyway."},
+{"case": "R016C172", "answer": {"blocks": []}, "reason": "Both attackers fly and Biotech Specialist cannot legally block them."},
+{"case": "R016C173", "answer": {"blocks": []}, "reason": "Blocking cannot save me; instead use Starting Town plus Pollinator (tapping Pursuit) to crack the Lander for 4 Biotech damage, lethal on 3 life."},
+{"case": "R016C174", "answer": {"cast": [{"card": "Torch the Tower", "target": "#119"}]}, "reason": "Bargain a Treasure to exile Smaug while the opponent is tapped out, using mana that untaps right away."}
+]

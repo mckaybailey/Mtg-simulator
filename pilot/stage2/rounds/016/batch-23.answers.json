@@ -1,0 +1,12 @@
+[
+{"case": "R016C175", "answer": {"blocks": [{"blocker": 10, "attacker": 125}]}, "reason": "7 damage is lethal at 6 life; chump the bigger attacker to stay at 3"},
+{"case": "R016C176", "answer": {"attackers": []}, "reason": "At 6 life facing a double-striking trampler, Freebooter is needed as a blocker"},
+{"case": "R016C177", "answer": {"blocks": [{"blocker": 131, "attacker": 10}, {"blocker": 106, "attacker": 10}, {"blocker": 79, "attacker": 10}, {"blocker": 76, "attacker": 10}]}, "reason": "Kili's 11 double-strike trample is lethal; absorbing as much as possible on Kili is the only hope"},
+{"case": "R016C178", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 85, "target": "opponent"}, {"id": 119, "target": "opponent"}, {"id": 77, "target": "opponent"}]}, "reason": "Smaug's 4 flying damage is exactly lethal with no flyer to block; the others add insurance"},
+{"case": "R016C179", "answer": {"land": "Starting Town", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Third Biotech, then Dirge with both modes for Sackville: sacrificing the Lander (7) and then the Treasure (7) is exactly 14, lethal"},
+{"case": "R016C180", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 85, "target": "opponent"}, {"id": 106, "target": "opponent"}, {"id": 104, "target": "opponent"}]}, "reason": "No blockers: 5 damage plus cracking the Clue for a Sackville drain and a Pursuit counter is lethal"},
+{"case": "R016C181", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug's 6 in the air plus 1 from the trigger plus Clue drains is lethal; keeping Sackville home denies Kili a lifelink block"},
+{"case": "R016C182", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug's attack trigger deals 2 with two Treasures, and the opponent is at 1"},
+{"case": "R016C183", "answer": {"attackers": [{"id": 11, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "Opponent has no creatures and no mana; take the free 6 damage at a safe 22 life"},
+{"case": "R016C184", "answer": {"attackers": [{"id": 106, "target": "opponent"}, {"id": 79, "target": "opponent"}]}, "reason": "No untapped blockers; cracking Clues gives Pursuit counters for lethal, and Pursuit kills me next upkeep anyway"}
+]

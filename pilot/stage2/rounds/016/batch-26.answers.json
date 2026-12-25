@@ -1,0 +1,12 @@
+[
+{"case": "R016C205", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 105, "target": "opponent"}]}, "reason": "Empty opposing board: Smaug hits for 5 with the Treasure trigger and Freebooter is happy to die; Pollinator stays home."},
+{"case": "R016C206", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 134, "target": "opponent"}, {"id": 86, "target": "opponent"}]}, "reason": "Smaug's trigger for 5 plus 9 combat damage is well over lethal against an empty board and empty hand."},
+{"case": "R016C207", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Dirge with both modes: tutor Smaug into the graveyard, return him with haste and attack Kaito for exactly 4 while the opponent is tapped out."},
+{"case": "R016C208", "answer": {"attackers": [{"id": 84, "target": "opponent"}]}, "reason": "The opponent has no creatures and cannot animate Reef with 3 mana; Sackville gets in 2 free damage and Pollinator stays for mana."},
+{"case": "R016C209", "answer": {"attackers": []}, "reason": "Pollinator would just die to the 5/5 or trade for nothing; keep it for mana and as fodder."},
+{"case": "R016C210", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Dirge (return mode) brings back Sackville and Freebooter; sacrifice Freebooter for a card and two Treasures, which cast Biotech and assemble both engines while they are tapped out."},
+{"case": "R016C211", "answer": {"blocks": []}, "reason": "At 14 life I can take 9 and keep Sackville as an engine piece or later chump, with the opponent at only 6."},
+{"case": "R016C212", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug's attack trigger deals 6 with six Treasures, exactly lethal."},
+{"case": "R016C213", "answer": {"attackers": [{"id": 41, "target": "opponent"}]}, "reason": "Sacrificing artifacts with Pursuit's trigger on the stack makes Biotech a large lifelinker; pings plus damage are lethal unless Cryomancer chumps, and their only card is Theorix."},
+{"case": "R016C214", "answer": {"cast": []}, "reason": "Torch deals at most 3 and cannot kill the 4/4 Reef; save it for a real target."}
+]

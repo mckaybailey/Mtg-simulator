@@ -1,0 +1,10 @@
+[
+{"case": "R016C336", "answer": {"land": null, "cast": [{"card": "Iridescent Vinelasher", "timing": "after", "target": null}]}, "reason": "Attack with everything: three Ingris pings plus three Master pumps are lethal through two blockers; keep mana for Ingris's Cadet, Vinelasher only afterwards."},
+{"case": "R016C337", "answer": {"blocks": []}, "reason": "At 20 life I take 7 and keep all three Vinelashers; my land next turn pings for exactly 3, lethal."},
+{"case": "R016C338", "answer": {"land": null, "cast": [{"card": "Master of Barbs", "timing": "before", "target": null}, {"card": "Hired Claw", "timing": "before", "target": null}]}, "reason": "No black mana; Master off Island and Mountain, Claw off Rockface, then attack with Master into no untapped blockers with Claw's ping pumping it twice."},
+{"case": "R016C339", "answer": {"land": null, "cast": [{"card": "Flamecache Gecko", "timing": "before", "target": null}]}, "reason": "Cavern's black works only for Lizards, so Gecko is the only castable card; keep it home as a blocker."},
+{"case": "R016C340", "answer": {"attackers": [{"id": 3, "target": "opponent"}, {"id": 52, "target": "opponent"}]}, "reason": "Two Ingris pings take them to 1 and Ingris's flying damage cannot be blocked: lethal."},
+{"case": "R016C341", "answer": {"land": null, "cast": [{"card": "Stinging Vitriol", "timing": "before", "target": "opponent"}]}, "reason": "Opponent is at 1 life; Vitriol's 2 damage wins now."},
+{"case": "R016C342", "answer": {"attackers": [{"id": 30, "target": "opponent"}, {"id": 55, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Smaug plus the sacrifice drain likely kills me next turn; with Flamecaller each attacker trades with any blocker and an unblocked Gev or Flamecaller is lethal."},
+{"case": "R016C343", "answer": {"attackers": [{"id": 82, "target": "opponent"}]}, "reason": "Attacking with one Lizard triggers Claw's ping, enabling post-combat Gecko mana into Warlock, while Claw stays safe at home."}
+]

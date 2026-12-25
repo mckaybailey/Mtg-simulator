@@ -1,0 +1,12 @@
+[
+{"case": "R016C285", "answer": {"blocks": [{"blocker": 9, "attacker": 164}]}, "reason": "Lethal is on board whatever I block; stop as much damage as possible."},
+{"case": "R016C286", "answer": {"cast": [{"card": "Torch the Tower", "target": "#130"}]}, "reason": "Kill Mossborn Hydra while it is still 1/1, with mana that would otherwise go unused."},
+{"case": "R016C287", "answer": {"blocks": [{"blocker": 5, "attacker": 88}]}, "reason": "Chump the 128/4 non-trampler with the shrunken Pollinator, take 6, keep Sackville for the Dragon turn."},
+{"case": "R016C288", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 59, "target": "opponent"}, {"id": 43, "target": "opponent"}, {"id": 3, "target": "opponent"}, {"id": 4, "target": "opponent"}, {"id": 2, "target": "opponent"}, {"id": 1, "target": "opponent"}]}, "reason": "Lethal: Smaug 4 in the air plus 2 from Treasures, and three blockers cannot stop six ground attackers; Zealot sacrifices with Biotech add more."},
+{"case": "R016C289", "answer": {"attackers": [{"id": 9, "target": "opponent"}]}, "reason": "No untapped blockers or mana, so 2 free damage; Pollinator stays back for Torch mana so the Treasure is saved for the Dragon."},
+{"case": "R016C290", "answer": {"blocks": [{"blocker": 30, "attacker": 113}, {"blocker": 44, "attacker": 114}, {"blocker": 12, "attacker": 114}]}, "reason": "Freebooter chumps Amalia for a Treasure, while Biotech and Sackville together kill Haliya with the opponent tapped out."},
+{"case": "R016C291", "answer": {"attackers": [{"id": 134, "target": "opponent"}]}, "reason": "Two Pursuit triggers with two sacrifices make Zealot 7/6 against a lone 1/2 blocker, and the crack-back is small."},
+{"case": "R016C292", "answer": {"blocks": [{"blocker": 76, "attacker": 38}]}, "reason": "Amalia is exactly lethal without trample; chump with Elves, the least valuable body, and keep Pollinator as an artifact."},
+{"case": "R016C293", "answer": {"blocks": [{"blocker": 44, "attacker": 111}]}, "reason": "Block the biggest attacker to minimise damage; the rest is still exactly lethal whatever I do."},
+{"case": "R016C294", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Untapped Crypt pays for both engines, and the Pollinators can still make mana to crack a Clue with Sackville out; no attack into their blockers."}
+]

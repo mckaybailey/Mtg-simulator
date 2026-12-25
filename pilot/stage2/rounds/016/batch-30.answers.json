@@ -1,0 +1,12 @@
+[
+{"case": "R016C245", "answer": {"attackers": []}, "reason": "At 2 life both Biotechs must stay as blockers; next turn Sackville plus Clues and Treasure is lethal without this chip damage."},
+{"case": "R016C246", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug hits freely for 4 with their creatures tapped; Biotech stays home as a blocker and engine piece."},
+{"case": "R016C247", "answer": {"blocks": [{"blocker": 29, "attacker": 91}]}, "reason": "Chump the Crab with Freebooter, which leaves a Treasure; 9 life is safe enough to keep the mana creatures."},
+{"case": "R016C248", "answer": {"blocks": [{"blocker": 87, "attacker": 31}]}, "reason": "The Slickshots fly, so block the largest ground attacker to prevent the most damage."},
+{"case": "R016C249", "answer": {"attackers": [{"id": 58, "target": "opponent"}, {"id": 49, "target": "opponent"}]}, "reason": "No untapped blockers and no open mana: 7 damage plus two Pursuit counters sets up lethal next turn."},
+{"case": "R016C250", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Dirge with both modes tutors Sackville and returns it with Biotech, sacrificing a Clue; the Treasure then drains 3 and pays for Freebooter as a blocker, with lethal next turn."},
+{"case": "R016C251", "answer": {"blocks": [{"blocker": 4, "attacker": 116}, {"blocker": 5, "attacker": 115}]}, "reason": "14 damage is lethal; chumping both Battlemages leaves 5 life and survives even a Burst Lightning."},
+{"case": "R016C252", "answer": {"attackers": [{"id": 3, "target": "opponent"}, {"id": 4, "target": "opponent"}, {"id": 5, "target": "opponent"}, {"id": 43, "target": "opponent"}]}, "reason": "Only one blocker, so at least 3 damage gets in, and sacrificing the Treasure or Pollinators to Zealot finishes them."},
+{"case": "R016C253", "answer": {"blocks": []}, "reason": "Both attackers fly, so Pollinator cannot block; taking 6 leaves 3 life."},
+{"case": "R016C254", "answer": {"blocks": []}, "reason": "The Slickshots fly and the 3-power Otter cannot be blocked by a 2-power creature, so no legal block exists."}
+]
