@@ -1,0 +1,12 @@
+[
+{"case": "R022C094", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 117, "target": "opponent"}, {"id": 134, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "Opponent is at 3 with three blockers; attack with everything, and sacrificing the Treasure drains 5 for lethal anyway."},
+{"case": "R022C095", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot sacrifices Treasure and Gene Pollinator with two Biotechs out: 4 + 4 = 8 damage, exactly lethal."},
+{"case": "R022C096", "answer": {"blocks": [{"blocker": 1, "attacker": 89}]}, "reason": "The attack is lethal through any single block; chump one of the biggest attackers."},
+{"case": "R022C097", "answer": {"attackers": [{"id": 49, "target": 85}]}, "reason": "Smaug flies over to kill Dellian Fel while his 5-damage trigger kills an Emeritus; the Dragon stays back to block and threatens lethal next turn."},
+{"case": "R022C098", "answer": {"attackers": []}, "reason": "Four untapped blockers stop both attackers; keep the engine safe, as next upkeep's Clue sacrificed to Zealot wins from 1 life."},
+{"case": "R022C099", "answer": {"land": "Blooming Marsh", "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Sackville eats Freebooter for a card and two Treasures, and a second Pursuit adds fodder while life is high."},
+{"case": "R022C100", "answer": {"blocks": [{"blocker": 86, "attacker": 17}]}, "reason": "Spider-Man copies Smaug and flies, so it cannot be blocked; block a 3-power ground attacker to reduce damage and trade."},
+{"case": "R022C101", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "Smaug's 4 flying damage is exactly lethal against an empty hand and no flying blocker."},
+{"case": "R022C102", "answer": {"land": null, "cast": [{"card": "Smaug the Magnificent", "timing": "before", "target": null}]}, "reason": "Smaug (4 mana) attacks for 4 in the air and cracking two Clues (4 mana) deals 8 with two Biotechs: lethal from 9; Pursuit would kill me at 1 life."},
+{"case": "R022C103", "answer": {"attackers": []}, "reason": "1/2 Pollinators achieve nothing attacking into 16 life and are needed as chump-blockers at 5 life."}
+]

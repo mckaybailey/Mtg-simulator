@@ -1,0 +1,12 @@
+[
+{"case": "R022C074", "answer": {"attackers": [{"id": 80, "target": "opponent"}, {"id": 79, "target": "opponent"}, {"id": 116, "target": "opponent"}]}, "reason": "Ground creatures cannot block their fliers, so they chip in; Smaug stays home because 8 flying damage back would be exactly lethal, and next turn's Treasures plus Lander drain for 12."},
+{"case": "R022C075", "answer": {"blocks": [{"blocker": 86, "attacker": 44}]}, "reason": "At 1 life against four attackers nothing survives; block Smaug as the best available trade."},
+{"case": "R022C076", "answer": {"blocks": []}, "reason": "Going to 4 is safe with the opponent tapped out, and keeping both Biotechs plus the third in hand makes Treasure and Lander sacrifices lethal next turn."},
+{"case": "R022C077", "answer": {"blocks": [{"blocker": 3, "attacker": 123}, {"blocker": 31, "attacker": 123}, {"blocker": 56, "attacker": 123}]}, "reason": "Trample and double strike at 2 life: only blocking with everything can absorb the first strike, with a chance that a blocker survives it."},
+{"case": "R022C078", "answer": {"blocks": [{"blocker": 107, "attacker": 45}, {"blocker": 85, "attacker": 173}]}, "reason": "Every attacker is lethal and there are only two blockers; chump the giant and trade with the token."},
+{"case": "R022C079", "answer": {"blocks": [{"blocker": 5, "attacker": 116}, {"blocker": 2, "attacker": 116}, {"blocker": 1, "attacker": 116}]}, "reason": "With deathtouch and trample each blocker absorbs only 1, so three blockers are the minimum to survive at 1; keep both engine creatures."},
+{"case": "R022C080", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Biotech off lands, then each of four Treasures and the Clue drains 3 for 15 against 14 life; also attack with the Dragon."},
+{"case": "R022C081", "answer": {"land": null, "cast": []}, "reason": "The opponent has no creatures and 5 life; attacking with everything is lethal even through one removal spell, so keep the Treasure for Smaug and save life."},
+{"case": "R022C082", "answer": {"blocks": [{"blocker": 202, "attacker": 109}]}, "reason": "Either unblocked attacker is lethal at 2 life; block and kill the larger one."},
+{"case": "R022C083", "answer": {"blocks": [{"blocker": 117, "attacker": 31}]}, "reason": "One blocker cannot stop lethal at 3 life; block a 3-power Sanctuary to prevent the most damage."}
+]

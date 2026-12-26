@@ -1,0 +1,8 @@
+[
+{"case": "R022C124", "answer": {"attackers": [{"id": 41, "target": "opponent"}]}, "reason": "Biotech grows to at least 7/9 with two Pursuit triggers and cannot be profitably blocked; Pollinators stay home for mana and defence."},
+{"case": "R022C125", "answer": {"blocks": [{"blocker": 118, "attacker": 170}]}, "reason": "Only the Pest lacks flying, so it is the only legal block; Biotech kills it and survives."},
+{"case": "R022C126", "answer": {"attackers": [{"id": 78, "target": "opponent"}]}, "reason": "The pumped Pollinator attacks safely while Biotech and Sackville stay home for the lethal token drain after combat with a second Biotech."},
+{"case": "R022C127", "answer": {"attackers": []}, "reason": "A 1/3 attack gains nothing and risks the engine; keep Biotech as a blocker and pinger."},
+{"case": "R022C128", "answer": {"attackers": []}, "reason": "Three blockers including Haliya stop the attack and it is not lethal; at 4 life Zealot must stay back to block."},
+{"case": "R022C129", "answer": {"attackers": [{"id": 107, "target": "opponent"}]}, "reason": "Freebooter either connects for 2 or dies into a Treasure; either way Treasure and Clue sacrifices with both engines safe at home finish the last 7 life."}
+]

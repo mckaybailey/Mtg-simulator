@@ -1,0 +1,12 @@
+[
+{"case": "R022C114", "answer": {"blocks": [{"blocker": 43, "attacker": 130}, {"blocker": 56, "attacker": 100}, {"blocker": 5, "attacker": 165}]}, "reason": "Any unblocked attacker is lethal; block as many as possible and leave only the menace Wolf"},
+{"case": "R022C115", "answer": {"attackers": []}, "reason": "At 2 life with no lethal, keep both blockers home; a Biotech or Dirge next turn threatens to win from 14"},
+{"case": "R022C116", "answer": {"blocks": [{"blocker": 2, "attacker": 127}]}, "reason": "The attack is exactly lethal; blocking the 4/4 saves the most life"},
+{"case": "R022C117", "answer": {"attackers": []}, "reason": "The swing back is 10 power against 5 life; both blockers are needed to survive, and Dirge plus two Treasures threatens lethal next turn"},
+{"case": "R022C118", "answer": {"cast": []}, "reason": "Keep the Treasures for the Saga's Dragon and hold Torch for combat or a better target"},
+{"case": "R022C119", "answer": {"attackers": [{"id": 134, "target": "opponent"}, {"id": 132, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "One blocker cannot stop lethal: Pursuit counters on Smaug make the unblocked damage at least 9"},
+{"case": "R022C120", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Use all six mana: two chump blockers for Amalia plus engine and cards; no attack"},
+{"case": "R022C121", "answer": {"blocks": [{"blocker": 3, "attacker": 115}, {"blocker": 4, "attacker": 84}]}, "reason": "The attack is exactly lethal; block the two biggest attackers, trading with Confidant and going to 5"},
+{"case": "R022C122", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Pursuit with three sacrifices gives Smaug +3 and lifelink, which I need at 1 life; Zealot stays home to block"},
+{"case": "R022C123", "answer": {"blocks": [{"blocker": 119, "attacker": 37}, {"blocker": 117, "attacker": 42}]}, "reason": "Chump Amalia and block Haliya, where Torch can finish her; only 1 damage from the Bat gets through"}
+]

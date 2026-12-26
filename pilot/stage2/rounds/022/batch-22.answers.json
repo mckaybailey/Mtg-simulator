@@ -1,0 +1,7 @@
+[
+{"case": "R022C130", "answer": {"attackers": [{"id": 46, "target": "opponent"}, {"id": 26, "target": "opponent"}]}, "reason": "Facing lethal from fliers and treasure drains that my ground creatures cannot stop, so push whatever damage I can"},
+{"case": "R022C131", "answer": {"attackers": [{"id": 93, "target": "opponent"}, {"id": 120, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "An unblocked Prowler pumped to 4 is lethal, so both blockers must block Prowlers and lose to the pump"},
+{"case": "R022C132", "answer": {"attackers": [{"id": 43, "target": "opponent"}, {"id": 44, "target": "opponent"}, {"id": 45, "target": "opponent"}]}, "reason": "Two blockers for three Prowlers: the unblocked one deals 4, plus Dissection Practice for 2 more, is exactly lethal"},
+{"case": "R022C133", "answer": {"attackers": [{"id": 118, "target": "opponent"}, {"id": 100, "target": "opponent"}]}, "reason": "Blocks trade well for Prowler and recursive Miner; Vinelashers stay home as blockers and land-drop reach"},
+{"case": "R022C134", "answer": {"land": null, "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}, {"card": "Corpses of the Lost", "timing": "before", "target": null}, {"card": "Nighthowl Pursuer", "timing": "after", "target": null}]}, "reason": "Two hasty 4/2 Skeletons plus the team attack for 13 into two blockers, leaving them at 2 or less; attack with everything"}
+]

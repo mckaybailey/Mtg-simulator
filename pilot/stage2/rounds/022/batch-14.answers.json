@@ -1,0 +1,5 @@
+[
+{"case": "R022C061", "answer": {"action": "pass"}, "reason": "They have 6 spare mana and simply pay 2; the Saga is slow at 1 life, so keep Pierce and Snare for something that matters."},
+{"case": "R022C062", "answer": {"land": "Multiversal Passage", "cast": [{"card": "Sunderflock", "timing": "before", "target": null}]}, "reason": "Passage as an untapped Island (pay 2) plus Steam Vents pays UU for Sunderflock with Crab out, bouncing the 7/6 Smaug; then attack with Crab into an empty board."},
+{"case": "R022C063", "answer": {"land": null, "cast": [{"card": "Sleight of Hand", "timing": "before", "target": null}, {"card": "Impractical Joke", "timing": "before", "target": "#12"}]}, "reason": "Sleight digs for lethal burn, Joke removes the only untapped blocker so Hearth attacks them to 2, and four lands stay up for both Get Outs."}
+]

@@ -1,0 +1,6 @@
+[
+{"case": "R022C137", "answer": {"attackers": [{"id": 113, "target": "opponent"}]}, "reason": "A 24/24 Amalia forces a chump each turn or wins; at 43 life the crack-back is harmless."},
+{"case": "R022C138", "answer": {"land": "Starting Town", "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Hinterland Sanctifier", "timing": "before", "target": null}]}, "reason": "Case then Sanctifier gains 2, so at end step Convocation drains 1 and Moseo returns Starscape Cleric, whose entry triggers three drains for lethal; keep Moseo safe at home."},
+{"case": "R022C139", "answer": {"blocks": [{"blocker": 42, "attacker": 124}, {"blocker": 33, "attacker": 87}]}, "reason": "Lethal cannot be prevented with two blockers, so block the largest attackers to minimise damage and trade with Smaug."},
+{"case": "R022C140", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 28, "target": "opponent"}, {"id": 170, "target": "opponent"}, {"id": 9, "target": "opponent"}]}, "reason": "Forces a chump on Amalia while fliers and extras connect; Moseo can return Confidant, and Liliana stays back to give Amalia hexproof."}
+]

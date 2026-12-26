@@ -1,0 +1,2 @@
+[{"case": "R022C141", "answer": {"land": null, "cast": [{"card": "Ingris Stingerquill", "timing": "before", "target": null}]}, "reason": "At 3 life the 8/7 Zealot kills me without a blocker; Ingris is the only blocker I have, while Vitriol leaves me dead to the attack."},
+{"case": "R022C142", "answer": {"blocks": []}, "reason": "The opponent is stuck on two lands; killing Freebooter hands them a Treasure, and 1 damage at 15 life is cheap while it stays tapped on my turn."}]
