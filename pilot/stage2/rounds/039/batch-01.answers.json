@@ -1,0 +1,6 @@
+[
+{"case": "R039C001", "answer": {"land": null, "cast": []}, "reason": "Hold both No More Lies and Three Steps Ahead with all 13 mana up; keep Hamlet as the discard for Three Steps Ahead."},
+{"case": "R039C002", "answer": {"blocks": [{"blocker": 287, "attacker": 84}]}, "reason": "The Robot trades with Sackville-Bagginses and protects The Theorist, without exposing the Illusion to a trick."},
+{"case": "R039C003", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 214, "target": "opponent"}]}, "reason": "Opponent is at 3 with no blockers; the 4-power flyer is lethal and the Illusion adds damage."},
+{"case": "R039C004", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Attack with everything for lethal into an empty board and empty hand; hold No More Lies and Captain Marvel mana for a topdeck."}
+]

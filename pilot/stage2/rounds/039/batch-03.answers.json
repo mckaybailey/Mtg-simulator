@@ -1,0 +1,6 @@
+[
+{"case": "R039C006", "answer": {"attackers": [{"id": 49, "target": 82}, {"id": 44, "target": 232}]}, "reason": "Opponent is tapped out with no flyers: Smaug surely kills The Theorist, while his trigger or Biotech can finish the Jace token; Sackville stays home to block."},
+{"case": "R039C007", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Pursuit is a resilient card-advantage threat and leaves mana to crack the Clue; Stir Up Trouble is wasted on an Illusion token, so hold it."},
+{"case": "R039C008", "answer": {"land": null, "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "The Saga builds to a Dragon through sweepers and Pollinator is a second blocker against the Monks; save Stir Up Trouble for North Wind Avatar; no attack."},
+{"case": "R039C009", "answer": {"attackers": [{"id": 78, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "The huge Pollinator demands a chump and Smaug attacks in the air with a 3-damage trigger, while the small engine creatures stay home as blockers at 8 life."}
+]

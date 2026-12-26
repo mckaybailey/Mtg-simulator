@@ -1,0 +1,193 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/039/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/039/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R039C001",
+    "game": "azorius-control|jund-sacrifice|12",
+    "key": "n89",
+    "hash": "b55c0d721d071aa7aabe3b4af9ed14a832cf9065b740867a355cefcae8acb2bc",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "No More Lies",
+     "No More Lies",
+     "Petrified Hamlet",
+     "Three Steps Ahead"
+    ]
+   },
+   {
+    "case": "R039C002",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n100",
+    "hash": "4947e145f585911b27ffc41545c707490932694bdc53ba58526c11bee32c2305",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "attackers": [
+      {
+       "id": 84,
+       "name": "The Sackville-Bagginses",
+       "attacking": "The Theorist, Jace Beleren"
+      }
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Day of Judgment",
+     "Island",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R039C003",
+    "game": "azorius-control|jund-sacrifice|19",
+    "key": "n72",
+    "hash": "658a08d15ab4b40f2be31f93de6bcada06435f1f6d41fef2d6ad3e82caf630d9",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      109,
+      214
+     ]
+    },
+    "hand": [
+     "Hallowed Fountain",
+     "No More Lies"
+    ]
+   },
+   {
+    "case": "R039C004",
+    "game": "azorius-control|jund-sacrifice|28",
+    "key": "n89",
+    "hash": "854545110b3e0097343459aa55a6dba1a8fc77cb06b526e24e1e0c7956020d77",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Deserted Beach",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Izzet Spellementals",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/039/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/039/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R039C005",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n82",
+    "hash": "c2948d646add706012aa198853f921d7fa3038f37c646657c5c2a4263f5046c8",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Izzet Spellementals",
+    "context": {
+     "canAttack": [
+      56,
+      13
+     ]
+    },
+    "hand": [
+     "Get Out"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/039/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/039/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R039C006",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n83",
+    "hash": "22fa735480e638f84aa64e987c538021158d5cab95a6c2480effab71398b721f",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      44,
+      49
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R039C007",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n69",
+    "hash": "3ffe18f4027663fad8e828e3fd49731ae888a0dd530e8e75cb57caa0ec053780",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Obsessive Pursuit",
+     "Stir Up Trouble"
+    ]
+   },
+   {
+    "case": "R039C008",
+    "game": "four-color-control|jund-sacrifice|2",
+    "key": "n68",
+    "hash": "c84e8957116eb5e19b6e14c52ed66ed123a4f1f9ed62b35f79e4114ce209ad76",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Gene Pollinator",
+     "Stir Up Trouble",
+     "The Misty Mountains Cold"
+    ]
+   },
+   {
+    "case": "R039C009",
+    "game": "jund-sacrifice|orzhov-lifegain|5",
+    "key": "n51",
+    "hash": "960351f8dd7a3aa2c757f08ca5c296cf116c609554b9da4e93536a13cf584d29",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      78,
+      116,
+      86,
+      117,
+      131,
+      124,
+      106
+     ]
+    },
+    "hand": [
+     "Gene Pollinator"
+    ]
+   }
+  ]
+ }
+]
