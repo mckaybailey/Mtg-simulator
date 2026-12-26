@@ -1,0 +1,62 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/052/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/052/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R052C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n109",
+    "hash": "9ac722869dfd56f3f8ed32d1064f0f19a6e9a01e0a6c303545a640f2f6e47afe",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      314,
+      349
+     ]
+    },
+    "hand": [
+     "Hallowed Fountain",
+     "Island",
+     "No More Lies",
+     "No More Lies",
+     "Plains"
+    ]
+   },
+   {
+    "case": "R052C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n96",
+    "hash": "819ee5c104b2140f25b3aef48efd70aef6222777713986186f8fb13cff1fc1dc",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 105,
+      "name": "Greedy Freebooter",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "Erode",
+     "Jace's Machinations",
+     "No More Lies",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ }
+]

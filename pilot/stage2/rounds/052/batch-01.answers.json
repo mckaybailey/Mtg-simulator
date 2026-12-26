@@ -1,0 +1,4 @@
+[
+{"case": "R052C001", "answer": {"attackers": [{"id": 314, "target": "opponent"}, {"id": 349, "target": "opponent"}]}, "reason": "Opponent has no creatures and no hand, so two free damage puts them to 2 and The Theorist can make a fresh blocker after combat."},
+{"case": "R052C002", "answer": {"action": "pass"}, "reason": "Freebooter cannot block the flying Captain Marvel that kills them next turn, and they can pay {3}; save No More Lies for Lively Dirge or a real threat."}
+]
