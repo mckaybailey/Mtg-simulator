@@ -61,6 +61,9 @@ class Job:
     decide: str = ""
     answers_path: str = ""
     dry: bool = False
+    # With ``decide``: "all" or a decision's key. Pays the life for a land that may enter untapped when the answered plan
+    # needs its mana (Forge decides it without looking at the plan). Empty: Forge decides, as in stages 1 and 2.
+    pay_land: str = ""
     meta: dict = field(default_factory=dict)
 
     def uses_fixed_search(self) -> bool:
@@ -99,8 +102,10 @@ class Job:
                 parts.append(f"answers={self.answers_path}")
             if self.dry:
                 parts.append("dry=1")
-        elif self.answers_path or self.dry:
-            raise ValueError("answers_path and dry need decide")
+            if self.pay_land:
+                parts.append(f"payland={self.pay_land}")
+        elif self.answers_path or self.dry or self.pay_land:
+            raise ValueError("answers_path, dry and pay_land need decide")
         for part in parts:
             if "\t" in part or "\n" in part:
                 raise ValueError(f"job field may not contain tabs or newlines: {part!r}")
@@ -225,13 +230,15 @@ def default_workers() -> int:
 def run_jobs(
     install: ForgeInstall,
     jobs: List[Job],
-    on_result: Callable[[Job, dict], None],
+    on_result: Callable[[Job, dict], Optional[Job]],
     workers: Optional[int] = None,
     heap: str = "2g",
     log_dir: Optional[Path] = None,
     profile_dir: Optional[Path] = None,
 ) -> dict:
     """Play every job, calling ``on_result(job, result)`` (serialised) as each game finishes.
+    When ``on_result`` returns a Job, the same worker plays it next (a game whose setup depends on
+    the last result needs no new JVM).
 
     ``profile_dir`` is the AI profile folder the JVMs load instead of Forge's own (every profile a
     job names must be in it). Returns information about the engine that played them (Forge and
@@ -258,12 +265,15 @@ def run_jobs(
     def loop(index: int) -> None:
         worker: Optional[_Worker] = None
         start_failures = 0
+        follow_up = None
         try:
             while not stop.is_set():
-                try:
-                    job = pending.get_nowait()
-                except queue.Empty:
-                    return
+                job, follow_up = follow_up, None
+                if job is None:
+                    try:
+                        job = pending.get_nowait()
+                    except queue.Empty:
+                        return
                 while worker is None and not stop.is_set():
                     candidate = _Worker(cmd, install.workdir, env, log_dir / f"worker-{index}.log",
                                         expect_profiles=profile_dir is not None)
@@ -300,7 +310,8 @@ def run_jobs(
                     continue
                 with lock:
                     if not stop.is_set():
-                        on_result(job, result)
+                        after = on_result(job, result)
+                        follow_up = after if isinstance(after, Job) else None
         except BaseException as exc:  # surfaced to the caller below
             with lock:
                 failures.append(exc)

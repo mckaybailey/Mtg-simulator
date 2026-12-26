@@ -197,6 +197,28 @@ class EnforcementCheckTest(unittest.TestCase):
         self.assertTrue(pilot.carried_out("mulligan", "keep|bottom=A;B", m)[0])
 
 
+class AttributionTest(unittest.TestCase):
+    def test_next_cut_skips_answers_equal_to_forges_choice(self):
+        from tools.llm_pilot.attribute import next_cut
+        a = [{"key": "n%d" % i, "hash": "h%d" % i} for i in range(5)]
+        same = {r["key"]: r["hash"] for r in a}
+        self.assertEqual(next_cut(a, 0, same), 5)  # every later decision looks the same: only the last answer is left
+        self.assertEqual(next_cut(a, 0, dict(same, n3="other")), 3)  # the third answer changed what the fourth saw
+        self.assertEqual(next_cut(a, 3, dict(same, n3="h3", n1="other")), 5)  # what came before the cut does not count
+        self.assertEqual(next_cut(a, 4, {}), 5)
+        self.assertIsNone(next_cut(a, 5, {}))
+
+    def test_write_cut_leaves_the_rest_to_forge(self):
+        from tools.llm_pilot.attribute import write_cut
+        a = [{"key": "n2", "hash": "h2", "payload": "pass"}, {"key": "n5", "hash": "h5", "payload": "pass"}]
+        with tempfile.TemporaryDirectory() as d:
+            write_cut(Path(d) / "a.tsv", a, 1)
+            rows = dict(l.split("\t", 1) for l in (Path(d) / "a.tsv").read_text().splitlines())
+        self.assertEqual(rows["n2"], "h2\tpass")
+        self.assertEqual(rows["n5"], "*\tforge")
+        self.assertEqual(rows["m1.0"], "*\tforge")
+
+
 class JobLineTest(unittest.TestCase):
     def test_pilot_fields(self):
         job = Job(id="x", seed=1, decks=["a.dck", "b.dck"])

@@ -267,6 +267,8 @@ public final class ForgeBridge {
         String decide = "";
         String answersPath = "";
         boolean dry = false;
+        /** With decide: pay life for a land to enter untapped when the seat's plan needs it: "all", or one decision's key. */
+        String payLand = "";
 
         static Job parse(final String line) {
             final Job job = new Job();
@@ -294,6 +296,7 @@ public final class ForgeBridge {
                     case "decide": job.decide = value; break;
                     case "answers": job.answersPath = value; break;
                     case "dry": job.dry = "1".equals(value); break;
+                    case "payland": job.payLand = value; break;
                     default: break;
                 }
             }
@@ -367,6 +370,9 @@ public final class ForgeBridge {
         }
 
         final Pilot pilot = job.decide.isEmpty() ? null : new Pilot(job.decide, job.answersPath, job.dry);
+        if (pilot != null) {
+            pilot.payLand = job.payLand;
+        }
         final List<RegisteredPlayer> seats = new ArrayList<>();
         for (int i = 0; i < decks.size(); i++) {
             final Deck deck = decks.get(i);
@@ -3124,6 +3130,7 @@ public final class ForgeBridge {
         final Set<String> kinds = new HashSet<>();
         final Map<String, String[]> answers = new HashMap<>();
         final boolean dry;
+        String payLand = "";
         Game game;
         Tracker tracker;
         List<String> deckNames = Collections.emptyList();
@@ -3943,6 +3950,44 @@ public final class ForgeBridge {
                 System.err.println("mtgsim: pilot ignored " + e + (e.getStackTrace().length > 0 ? " at " + e.getStackTrace()[0] : ""));
                 return chosen;
             }
+        }
+
+        /**
+         * "As this land enters, you may pay 2 life" (payland=). Forge pays only when a card in hand costs exactly the
+         * number of lands, whatever the plan says; a plan that needs the land's mana this turn then fails. With the
+         * option on, the life is paid when the plan's uncast spells cost more than the mana available without the land.
+         */
+        @Override
+        public boolean payCostToPreventEffect(final forge.game.cost.Cost cost, final SpellAbility sa, final boolean alreadyPaid,
+                                              final forge.util.collect.FCollectionView<Player> allPayers) {
+            if (!pilot.payLand.isEmpty() && sa.hasParam("ETB") && sa.getHostCard().isLand()
+                    && cost.hasSpecificCostType(forge.game.cost.CostPayLife.class) && planNeedsLand()
+                    && player.getLife() > 3 && forge.ai.ComputerUtilCost.canPayCost(cost, sa, player, true)) {
+                return new forge.game.cost.CostPayment(cost, sa).payComputerCosts(new forge.ai.AiCostDecision(player, sa, true));
+            }
+            return super.payCostToPreventEffect(cost, sa, alreadyPaid, allPayers);
+        }
+
+        private boolean planNeedsLand() {
+            final Pilot.Order o = pilot.window(seat);
+            if (o == null || !"main".equals(o.kind) || !("all".equals(pilot.payLand) || o.entry.key.equals(pilot.payLand))) {
+                return false;
+            }
+            int need = 0;
+            final List<Card> hand = new ArrayList<>(player.getCardsIn(ZoneType.Hand));
+            for (final Pilot.Item it : o.items) {
+                if (it.done) {
+                    continue;
+                }
+                for (final Card c : hand) {
+                    if (Tracker.nameOf(c).equals(it.name)) {
+                        need += c.getCMC();
+                        hand.remove(c);
+                        break;
+                    }
+                }
+            }
+            return need > forge.ai.ComputerUtilMana.getAvailableManaEstimate(player, true);
         }
 
         private static List<SpellAbility> one(final SpellAbility sa) {
