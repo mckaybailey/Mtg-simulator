@@ -1,0 +1,2 @@
+[{"case": "R045C001", "answer": {"action": "pass"}, "reason": "They have 7 mana open and an empty hand, so they simply pay {3}; Seam Rip in hand can exile the Dragon token, and No More Lies is kept."},
+ {"case": "R045C002", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "after", "target": null}]}, "reason": "Attack with everything: 5 power into an empty board is lethal at 4 life; if they survive with removal, land Theorist after combat with Machinations mana up."}]

@@ -1,0 +1,100 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/045/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/045/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R045C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n96",
+    "hash": "06c95e3096f7726686fa9721ed8263cb02d4fd1c0d3e912b77acfb8b0c975bf6",
+    "kind": "counter",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 19,
+      "name": "The Misty Mountains Cold",
+      "manaValue": 3,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "No More Lies",
+     "Seam Rip"
+    ]
+   },
+   {
+    "case": "R045C002",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n118",
+    "hash": "2a3d80d71f9c040211d7c7de799f5f09ebbd19922776c6b42d05bd210809bee3",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Jace's Machinations",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Izzet Spellementals",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/045/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/045/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R045C003",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n94",
+    "hash": "fd934f427ae0e0888d347126b5b94b63bdf3215d39931b1640386a93f8c26584",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Izzet Spellementals",
+    "context": {
+     "canAttack": [
+      56,
+      13
+     ]
+    },
+    "hand": [
+     "Winternight Stories"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/045/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/045/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R045C004",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n85",
+    "hash": "01643dddc655b353dda58dab22b2ba3c775051a8a2a381a118dbf93f155aebc8",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Obsessive Pursuit",
+     "Stir Up Trouble"
+    ]
+   }
+  ]
+ }
+]

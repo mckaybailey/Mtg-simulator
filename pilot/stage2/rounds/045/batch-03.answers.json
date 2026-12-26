@@ -1,0 +1,1 @@
+[{"case": "R045C004", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#248"}]}, "reason": "Pursuit gives cards to dig for an out; Marvel is indestructible, so Stir Up kills an Illusion so that Pursuit's life loss does not make next turn's attack plus upkeep lethal."}]
