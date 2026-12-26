@@ -1,0 +1,38 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/057/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/057/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R057C001",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n104",
+    "hash": "fd74854594f62e21f485ab40f04ea8e8b211dcd83c35d6116218cfae93e0b111",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 101,
+      "name": "Torch the Tower",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ }
+]
