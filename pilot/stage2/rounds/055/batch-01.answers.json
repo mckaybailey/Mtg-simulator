@@ -1,0 +1,2 @@
+[{"case": "R055C001", "answer": {"attackers": [{"id": 314, "target": "opponent"}, {"id": 349, "target": "opponent"}]}, "reason": "Opponent is at 2 life with no creatures; both Illusions are exactly lethal, with two No More Lies as backup."},
+{"case": "R055C002", "answer": {"land": "Petrified Hamlet", "cast": []}, "reason": "Attack with indestructible flying Captain Marvel and both Illusions for lethal on 1 life; hold all mana for No More Lies, and avoid Starcage or Day of Judgment, which would remove my own attackers."}]
