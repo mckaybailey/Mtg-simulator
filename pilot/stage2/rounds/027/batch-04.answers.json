@@ -1,0 +1,1 @@
+[{"case": "R027C012", "answer": {"attackers": [{"id": 7, "target": "opponent"}, {"id": 43, "target": "opponent"}, {"id": 20, "target": "opponent"}, {"id": 46, "target": "opponent"}]}, "reason": "Opponent is at 3 life with one blocker and no hand; attacking with everything is lethal."}]

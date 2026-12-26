@@ -1,0 +1,12 @@
+[
+{"case": "R027C021", "answer": {"attackers": []}, "reason": "Jace at 1 loyalty is nearly spent and the Robot would trade with an engine piece; keep Sackville for the Biotech combo."},
+{"case": "R027C022", "answer": {"attackers": [{"id": 105, "target": 8}]}, "reason": "Two Pursuit triggers plus cracked Clues make a huge lifelinking Freebooter; kill The Theorist's card engine or force a chump."},
+{"case": "R027C023", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#168"}]}, "reason": "At 3 life I need a blocker and one Illusion dead to survive Anchorage plus Illusions; sacrificing a Treasure with Biotech out also deals 2."},
+{"case": "R027C024", "answer": {"blocks": []}, "reason": "Captain Marvel flies, so nothing can block; I go to 1 life."},
+{"case": "R027C025", "answer": {"land": null, "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Elves are extra Zealot fodder: sacrifice Elves, Freebooter and Treasure, then attack with Zealot for a big Pursuit lifelink swing to survive Marvel; Torch cannot kill her."},
+{"case": "R027C026", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 79, "target": "opponent"}, {"id": 106, "target": "opponent"}]}, "reason": "No untapped blockers and I die to the fliers next turn; 4 damage now plus two post-combat Biotechs and sacrifices gets near lethal, with a Clue draw to finish."},
+{"case": "R027C027", "answer": {"cast": [{"card": "Torch the Tower", "target": "#132"}]}, "reason": "Curiosity already has 1 damage, so Torch kills it even unbargained and exiles it so it cannot return as an enchantment."},
+{"case": "R027C028", "answer": {"land": "Mountain", "cast": []}, "reason": "Attack with Elves and Pollinator into an empty board, sacrificing Treasures and the Clue for a lethal Pursuit trigger; hold Hex for a flash blocker."},
+{"case": "R027C029", "answer": {"blocks": []}, "reason": "All three attackers fly, so Biotech cannot block; 4 damage from 15 life is fine."},
+{"case": "R027C030", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 76, "target": "opponent"}, {"id": 86, "target": "opponent"}]}, "reason": "Opponent is tapped out with two blockers; cracking Clues and the Treasure gives two +4 lifelink Pursuit triggers plus Sackville drains."}
+]

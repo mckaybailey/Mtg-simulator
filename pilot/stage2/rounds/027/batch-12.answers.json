@@ -1,0 +1,1 @@
+[{"case": "R027C042", "answer": {"attackers": [{"id": 44, "target": "opponent"}, {"id": 45, "target": "opponent"}, {"id": 27, "target": "opponent"}]}, "reason": "Opponent is at 3 with one blocker and no mana: three 2-power attackers leave at least 4 damage unblocked, lethal."}]

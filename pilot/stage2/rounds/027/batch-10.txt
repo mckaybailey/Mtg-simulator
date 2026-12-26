@@ -1,0 +1,888 @@
+YOUR DECK'S GUIDE (Jund Sacrifice)
+
+# Jund Sacrifice: pilot guide
+
+## Sources
+
+Sources 1–8 were fetched and read as whole pages. Sources 9–11 refuse automated requests and were read only as search-result summaries. The two guides that cover play in depth, [4] and [5], play somewhat different lists (Callous Inspector, Rottenmouth Viper, Deadly Precision and others), so their advice on those cards is left out. Card text comes from Forge's card scripts. Claims marked [list] come from the decklist and card text alone.
+
+1. Frank Karsten, "Metagame Mentor: Hottest Standard Decks Winning September 2026 RCQs", magic.gg, 24 Sep 2026.
+2. Zachary Fink, "MTG Best Standard Decks – September 2026", mtgrocks.com, 22 Sep 2026.
+3. Peter Smith, "Underrated Bloomburrow Snake Revives Jund Sacrifice Strategy", draftsim.com, 23 Sep 2026.
+4. "Jund Sacrifice (Standard) Deck Guide: How to Play", moxgate.com (undated).
+5. "Jund: Sideboard Guide & Decklist (Standard)", postboard.gg, 4 Dec 2026 (a later metagame).
+6. Allie Atkin, "MTG Standard Spree Spell Spikes 355% Thanks to New Competitive Deck", mtgrocks.com, 22 Sep 2026.
+7. MTGGoldfish, Jund Sacrifice archetype page (average list, results to Dec 2026).
+8. Cardsrealm, Standard Jund Sacrifice meta-deck page (average list only; its strategy text describes an older deck).
+9. ChrisCee, "Jund Sacrifice Makes Old Hobbits Die Hard", aetherhub.com, 19 Sep 2026 (summary).
+10. "Jund Sacrifice Standard Play & Sideboard Guide", tcgcontender.com, updated 18 Nov 2026 (summary).
+11. mtgdecks.net Jund Sacrifice archetype pages (summary).
+
+## Game plan
+
+- **The combo:** With Biotech Specialist and The Sackville-Bagginses in play, each artifact token you sacrifice costs the opponent 3 life. A board of Clues can suddenly be lethal [1][2].
+- **The role:** Play as an aggro deck that burns out the last 8–10 points, not as a slow grind [4]. Obsessive Pursuit gives a grindy backup plan, which is strongest against slow decks [1].
+- **Against fast decks** you are the control deck: chump-block with fodder and trade until the drain takes over. Hyper-aggressive decks are the deck's weak spot [2].
+- **Key turns:** On turns 1–3, play fodder, a one-drop and the two-drop engines. On turns 4–6, play Sackville on spent fodder, sacrifice before combat and cast Dirge with both modes [4].
+
+## Key cards and interactions
+
+- **Fodder:** Nearly every card leaves an artifact behind; Freebooter, which dies into a Treasure, is the ideal sacrifice [4].
+- **Damage per sacrifice** [list]:
+  - A token artifact is worth 3 with both engines.
+  - Gene Pollinator is a non-token artifact, worth 2 with Biotech only.
+  - Freebooter is worth nothing itself but leaves a Treasure.
+- **Umbral Collar Zealot** is the free outlet. It turns Clues and Landers into damage when you lack mana to crack them [1].
+- **Gene Pollinator** fixes the three colours. A tapped Clue can still be cracked [4].
+- **Lively Dirge:**
+  - With both modes (5 mana), the tutor puts one piece into the graveyard and the return brings back up to two creatures with total mana value 4 or less. Biotech plus Sackville is exactly 4 [list].
+  - It works as a double tutor only when the other piece is already in the graveyard, from surveils or the opponent's removal [1].
+  - Do not cast the four-mana return on turn 4 into a thin graveyard; wait for both modes [4].
+- **Sackville's enter trigger:** feed it Freebooter, or a token once Biotech is out [list].
+- **Pursuit** counts only permanents already sacrificed this turn, so sacrifice in your first main phase. Three sacrifices give the attacker lifelink [4]. Treasures spent for mana count [list].
+- **Removal** [list]:
+  - Torch the Tower deals 3 when bargained with a token.
+  - Stir Up Trouble costs B plus a sacrifice.
+  - Requiting Hex can blight your own Freebooter.
+- **Life:** Shocks, Starting Town and Pursuit cost life [4].
+
+## Mulligan
+
+- **Keep:** two or three lands, a one-drop, and a two-drop that makes or uses artifacts. Starting Town or Pollinator can cover a missing colour [4].
+- **Mulligan:** payoffs without fodder, one-landers and hands with five or more lands [4].
+- **Against aggro** a hand also needs a cheap blocker or Torch/Hex. Against control, a slower Pursuit plus Dirge hand is fine [list].
+- **At six,** keep any two- to four-lander that has black and an engine piece [list].
+  - Bottom Smaug, extra Sagas or a second Dirge first.
+
+## Matchups
+
+- **Azorius Artifacts:** Pinnacle Starcage exiles your two-drops and tokens [1]; Torpor Orb stops Sackville's and Biotech's enter triggers. Keep threats in hand. Pursuit, the Saga and Smaug survive. After sideboarding, Gorilla, Reclamation or Pulse on Starcage returns your cards [list].
+- **Azorius Control:** You are the beatdown, and they are the hard matchup. Duress their sweepers and counters, and rebuild with four-mana Dirge after a wipe [4][5].
+- **Azorius Momo:** Kill Momo and Steamcore Scholar early and race [list].
+- **Boros Dragons:** Clarion Conqueror shuts off Zealot, Pollinator, Treasures, Clues and the Lander [1]; a bargained Torch kills it. Pressure early and save Stir Up for the first Hellkite [4].
+- **Boros Dwarves:** Hyper-aggressive decks are the deck's weak spot [2]. Kill Kíli and equipped creatures, block with Biotech and Zealot, and combo before the equipment adds up [list].
+- **Dimir Excruciator:** Once Excruciator resolves, each library has six cards, so drain fast. Strategic Betrayal strands Dirge [list].
+- **Dimir Midrange:** Death triggers and Dirge returns beat one-for-one answers; save Dirge until they have spent removal [4]. Tidebinder and The Wondrous Wasp blank an engine, so bait them first [list]. Duress after sideboarding [5].
+- **Dimir Uldaros:** Heavy interaction. Superior Spider-Man exiles a creature card from your graveyard. Keep pressure on and Dirge for later [4][list].
+- **Four-Color Control:** Unfavoured. Commit two or three threats at a time, keep Pursuit as a threat outside creatures, and sacrifice in response to sweepers [4]. Inevitable Defeat can't be countered [list].
+- **Golgari Midrange:** Witherbloom Charm and Hex kill two-drops, and Vraska and Dellian Fel grind. Win long with Clues and Dirge [list].
+- **Grixis Reanimator:** Spider-Man, Overlord and Rewrite Regrets recur threats. Race them; Strategic Betrayal after sideboarding exiles their graveyard [list].
+- **Izzet Prowess:** Even. Play shocks tapped when you can afford it, block with Biotech, and hold Hex for their cheap threats [4].
+- **Izzet Spellementals:** Spread threats so one answer doesn't stop artifact production, and burn them out with Biotech triggers [4]. Sunderflock bounces creatures, but your tokens stay [list].
+- **Mono-Black Aggro:** They are the beatdown. Hex their two-drops, and remember that Desolation Prowler can pump +2/+2 [list].
+- **Mono-Green Landfall:** They have little interaction, so the combo shines [1]. Kill Mossborn Hydra before it grows [list].
+- **Orzhov Lifegain:** Haliya gains life against your drain. Kill her first and count their life gains [list].
+- **Rakdos Lizards:** They are the beatdown. Gev's ward costs 2 life and Burst Lightning kills your pieces. Block with Biotech [list].
+
+## Play tips
+
+- **Check for lethal every turn,** counting Biotech pings, Sackville drains and combat [1][4].
+- **Hold Clues and the Lander until Biotech is out.** Meanwhile, tap them for Pollinator mana [4].
+- **Sacrifice before combat.** It powers Pursuit [4].
+- **Respond to removal** by sacrificing the target to Zealot. This also beats Floodpits Drowner's shuffle [list].
+- **Chump-block with Freebooter or Pollinator,** and keep a token for Torch's bargain [list].
+- **Respect sweepers:** don't overextend into Day of Judgment or Starcage [4][5].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Amalia Benavides Aguirre {W}{B} — Legendary Creature — Vampire Scout 2/2
+Ward—Pay 3 life.
+Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)
+
+Aunt May {W} — Legendary Creature — Human Citizen 0/2
+Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.
+
+Ba Sing Se — Land
+This land enters tapped unless you control a basic land.
+{T}: Add {G}.
+{2}{G}, {T}: Earthbend 2. Activate only as a sorcery. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Bitter Triumph {1}{B} — Instant
+As an additional cost to cast this spell, discard a card or pay 3 life.
+Destroy target creature or planeswalker.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Burst Lightning {R} — Instant
+Kicker {4} (You may pay an additional {4} as you cast this spell.)
+Burst Lightning deals 2 damage to any target. If this spell was kicked, it deals 4 damage instead.
+
+Carnivorous Cultivator {1}{G} — Creature — Elf Warlock 2/3
+Deathtouch
+This creature enters prepared.
+Whenever this creature deals combat damage to a player, return target land card from your graveyard to your hand.
+  (other face) Enroot {G} — Sorcery
+Search your library for a land card, put it into your graveyard, then shuffle.
+
+Case of the Uneaten Feast {W} — Enchantment — Case
+Whenever a creature you control enters, you gain 1 life.
+To solve — You've gained 5 or more life this turn. (If unsolved, solve at the beginning of your end step.)
+Solved — Sacrifice this Case: Creature cards in your graveyard gain "You may cast this card from your graveyard" until end of turn.
+
+Clue Token — token Artifact Clue
+{2}, Sacrifice this token: Draw a card.
+
+Concealed Courtyard — Land
+Concealed Courtyard enters tapped unless you control two or fewer other lands.
+{T}: Add {W} or {B}.
+
+Corpses of the Lost {2}{B} — Enchantment
+Skeletons you control get +1/+0 and have haste.
+When Corpses of the Lost enters, create a 2/2 black Skeleton Pirate creature token.
+At the beginning of your end step, if you descended this turn, you may pay 1 life. If you do, return Corpses of the Lost to its owner's hand. (You descended if a permanent card was put into your graveyard from anywhere.)
+
+Dalkovan Encampment — Land
+This land enters tapped unless you control a Swamp or a Mountain.
+{T}: Add {W}.
+{2}{W}, {T}: Whenever you attack this turn, create two 1/1 red Warrior creature tokens that are tapped and attacking. Sacrifice them at the beginning of the next end step.
+
+Deep-Cavern Bat {1}{B} — Creature — Bat 1/1
+Flying, lifelink
+When Deep-Cavern Bat enters, look at target opponent's hand. You may exile a nonland card from it until Deep-Cavern Bat leaves the battlefield.
+
+Demolition Field — Land
+{T}: Add {C}.
+{2}, {T}, Sacrifice Demolition Field: Destroy target nonbasic land an opponent controls. That land's controller may search their library for a basic land card, put it onto the battlefield, then shuffle. You may search your library for a basic land card, put it onto the battlefield, then shuffle.
+
+Desolation Prowler {1}{B} — Creature — Wolf 2/2
+Pay 2 life: This creature gets +2/+2 until end of turn. Activate only once each turn.
+
+Dissection Practice {B} — Instant
+Target opponent loses 1 life and you gain 1 life.
+Up to one target creature gets +1/+1 until end of turn.
+Up to one target creature gets -1/-1 until end of turn.
+
+Earthbender Ascension {2}{G} — Enchantment
+When this enchantment enters, earthbend 2. Then search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+Landfall — Whenever a land you control enters, put a quest counter on this enchantment. When you do, if it has four or more quest counters on it, put a +1/+1 counter on target creature you control. It gains trample until end of turn.
+
+Eddymurk Crab {5}{U}{U} — Creature — Elemental Crab 5/5
+Flash
+This spell costs {1} less to cast for each instant and sorcery card in your graveyard.
+Eddymurk Crab enters tapped if it's not your turn.
+When Eddymurk Crab enters, tap up to two target creatures.
+
+Elusive Otter {U} — Creature — Otter 1/1
+Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+Creatures with power less than Elusive Otter's power can't block it.
+  (adventure) Grove's Bounty {X}{G} — Sorcery — Adventure
+Distribute X +1/+1 counters among any number of target creatures you control. (Then exile this card. You may cast the creature later from exile.)
+
+Elven Passage — Land
+{T}, Pay 1 life, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. You may behold an Elf. If you do, untap that land. (To behold an Elf, choose an Elf you control or reveal an Elf card from your hand.)
+
+Enlightened Confidant {1}{W} — Creature — Kor Cleric 2/1
+Lifelink
+At the beginning of your end step, if you gained life this turn, surveil 1. If you put a card with mana value less than or equal to the amount of life you gained this turn into your graveyard this way, put that card into your hand.
+
+Erode {W} — Instant
+Destroy target creature or planeswalker. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Escape Tunnel — Land
+{T}, Sacrifice Escape Tunnel: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+{T}, Sacrifice Escape Tunnel: Target creature with power 2 or less can't be blocked this turn.
+
+Fabled Passage — Land
+{T}, Sacrifice Fabled Passage: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. Then if you control four or more lands, untap that land.
+
+Flow State {1}{U} — Sorcery
+Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. If there is an instant card and a sorcery card in your graveyard, instead put two of them into your hand and the rest on the bottom of your library in any order.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Forsaken Miner {B} — Creature — Skeleton Rogue 2/2
+Forsaken Miner can't block.
+Whenever you commit a crime, you may pay {B}. If you do, return Forsaken Miner from your graveyard to the battlefield. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Get Out {U}{U} — Instant
+Choose one —
+• Counter target creature or enchantment spell.
+• Return one or two target creatures and/or enchantments you own to your hand.
+
+Godless Shrine — Land — Plains Swamp
+({T}: Add {W} or {B}.)
+As Godless Shrine enters, you may pay 2 life. If you don't, it enters tapped.
+
+Gollum, Riddle Master {1}{B} — Legendary Creature — Halfling Horror 3/1
+As Gollum enters, choose odd or even. (Zero is even.)
+Whenever an opponent casts a spell with mana value of the chosen quality, choose one that hasn't been chosen —
+• Put a +1/+1 counter on Gollum.
+• Each opponent loses 2 life and you gain 2 life.
+• Draw a card.
+
+Great Arashin City — Land
+This land enters tapped unless you control a Forest or a Plains.
+{T}: Add {B}.
+{1}{B}, {T}, Exile a creature card from your graveyard: Create a 1/1 white Spirit creature token.
+
+Great Hall of the Biblioplex — Land
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell.
+{5}: If this land isn't a creature, it becomes a 2/4 Wizard creature with "Whenever you cast an instant or sorcery spell, this creature gets +1/+0 until end of turn." It's still a land.
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Haliya, Guided by Light {2}{W} — Legendary Creature — Human Soldier 3/3
+Whenever Haliya or another creature or artifact you control enters, you gain 1 life.
+At the beginning of your end step, draw a card if you've gained 3 or more life this turn.
+Warp {W} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+
+Hard-Hitting Question {G} — Sorcery
+Target creature you control deals damage equal to its power to target creature or planeswalker you don't control.
+
+Hearth Elemental {5}{R} — Creature — Elemental 4/5
+This spell costs {X} less to cast, where X is the number of cards in your graveyard that are instant cards, sorcery cards, and/or have an Adventure.
+  (adventure) Stoke Genius {1}{R} — Sorcery — Adventure
+Discard your hand, then draw two cards. (Then exile this card. You may cast the creature later from exile.)
+
+Hinterland Sanctifier {W} — Creature — Rabbit Cleric 1/2
+Whenever another creature you control enters, you gain 1 life.
+
+Icetill Explorer {2}{G}{G} — Creature — Insect Scout 2/4
+You may play an additional land on each of your turns.
+You may play lands from your graveyard.
+Landfall — Whenever a land you control enters, mill a card.
+
+Impractical Joke {R} — Sorcery
+Damage can't be prevented this turn. Impractical Joke deals 3 damage to up to one target creature or planeswalker.
+
+Iridescent Vinelasher {B} — Creature — Lizard Assassin 1/2
+Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)
+Landfall — Whenever a land you control enters, this creature deals 1 damage to target opponent.
+
+Island — Basic Land — Island
+({T}: Add {U}.)
+
+Keen-Eyed Curator {G}{G} — Creature — Raccoon Scout 3/3
+As long as there are four or more card types among cards exiled with Keen-Eyed Curator, it gets +4/+4 and has trample.
+{1}: Exile target card from a graveyard.
+
+Lich's Relic {B} — Artifact — Equipment
+When this Equipment enters, you may pay {2}. When you do, for each opponent, destroy up to one target creature or planeswalker that player controls.
+Equipped creature gets +2/+1.
+Equip {2}
+
+Liliana the Faultless {W} — Legendary Creature — Human Cleric 1/1
+Whenever another creature or planeswalker you control enters, you gain 1 life.
+{1}, {T}, Discard a card: Another target creature or planeswalker you control gains hexproof until end of turn.
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Lunar Convocation {W}{B} — Enchantment
+At the beginning of your end step, if you gained life this turn, each opponent loses 1 life.
+At the beginning of your end step, if you gained and lost life this turn, create a 1/1 black Bat creature token with flying.
+{1}{B}, Pay 2 life: Draw a card.
+
+Mightform Harmonizer {2}{G}{G} — Creature — Insect Druid 4/4
+Landfall — Whenever a land you control enters, double the power of target creature you control until end of turn.
+Warp {2}{G} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+
+Moseo, Vein's New Dean {2}{B} — Legendary Creature — Bird Skeleton Warlock 2/1
+Flying
+When Moseo enters, create a 1/1 black and green Pest creature token with "Whenever this token attacks, you gain 1 life."
+Infusion — At the beginning of your end step, if you gained life this turn, return up to one target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.
+
+Mossborn Hydra {2}{G} — Creature — Elemental Hydra 0/0
+Trample (This creature can deal excess combat damage to the player or planeswalker it's attacking.)
+This creature enters with a +1/+1 counter on it.
+Landfall — Whenever a land you control enters, double the number of +1/+1 counters on this creature.
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+Multiversal Passage — Land
+As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
+This land is the chosen type.
+
+Nighthowl Pursuer {B} — Creature — Wolf 1/1
+Menace (This creature can't be blocked except by two or more creatures.)
+Ferocious — Whenever this creature attacks while you control a creature with power 4 or greater, this creature gets +2/+2 until end of turn.
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Opt {U} — Instant
+Scry 1.
+Draw a card.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Pit of Offerings — Land — Cave
+Pit of Offerings enters tapped.
+When Pit of Offerings enters, exile up to three target cards from graveyards.
+{T}: Add {C}.
+{T}: Add one mana of any of the exiled cards' colors.
+
+Plains — Basic Land — Plains
+({T}: Add {W}.)
+
+Pompous Battlemage {R} — Creature — Goblin Sorcerer 1/1
+Prowess
+This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)
+  (other face) Improvised Act {R} — Sorcery
+You may discard a card. If you do, draw a card.
+
+Prismari Charm {U}{R} — Instant
+Choose one —
+• Surveil 2, then draw a card.
+• Prismari Charm deals 1 damage to each of one or two targets.
+• Return target nonland permanent to its owner's hand.
+
+Realm of Koh — Land
+This land enters tapped unless you control a basic land.
+{T}: Add {B}.
+{3}{B}, {T}: Create a 1/1 colorless Spirit creature token with "This token can't block or be blocked by non-Spirit creatures."
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Riverpyre Verge — Land
+{T}: Add {R}.
+{T}: Add {U}. Activate only if you control an Island or a Mountain.
+
+Sapling Nursery {6}{G}{G} — Enchantment
+Affinity for Forests (This spell costs {1} less to cast for each Forest you control.)
+Landfall — Whenever a land you control enters, create a 3/4 green Treefolk creature token with reach.
+{1}{G}, Exile this enchantment: Treefolk and Forests you control gain indestructible until end of turn.
+
+Sazh's Chocobo {G} — Creature — Bird 0/1
+Landfall — Whenever a land you control enters, put a +1/+1 counter on this creature.
+
+Secret Identity {U} — Instant
+Choose one —
+• Conceal — Until end of turn, target creature you control becomes a Citizen with base power and toughness 1/1 and gains hexproof.
+• Reveal — Until end of turn, target creature you control becomes a Hero with base power and toughness 3/4 and gains flying and vigilance.
+
+Shoot the Sheriff {1}{B} — Instant
+Destroy target non-outlaw creature. (Assassins, Mercenaries, Pirates, Rogues, and Warlocks are outlaws. Everyone else is fair game.)
+
+Sleight of Hand {U} — Sorcery
+Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.
+
+Slickshot Show-Off {1}{R} — Creature — Bird Wizard 1/2
+Flying, haste
+Whenever you cast a noncreature spell, Slickshot Show-Off gets +2/+0 until end of turn.
+Plot {1}{R} (You may pay {1}{R} and exile this card from your hand. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery.)
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Soulstone Sanctuary — Land
+{T}: Add {C}.
+{4}: This land becomes a 3/3 creature with vigilance and all creature types. It's still a land.
+
+Spell Pierce {U} — Instant
+Counter target noncreature spell unless its controller pays {2}.
+
+Spell Snare {U} — Instant
+Counter target spell with mana value 2.
+
+Spirebluff Canal — Land
+Spirebluff Canal enters tapped unless you control two or fewer other lands.
+{T}: Add {U} or {R}.
+
+Starscape Cleric {1}{B} — Creature — Bat Cleric 2/1
+Offspring {2}{B} (You may pay an additional {2}{B} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)
+Flying
+This creature can't block.
+Whenever you gain life, each opponent loses 1 life.
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Steam Vents — Land — Island Mountain
+({T}: Add {U} or {R}.)
+As Steam Vents enters, you may pay 2 life. If you don't, it enters tapped.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Stormcarved Coast — Land
+Stormcarved Coast enters tapped unless you control two or more other lands.
+{T}: Add {U} or {R}.
+
+Sunderflock {7}{U}{U} — Creature — Elemental 5/5
+This spell costs {X} less to cast, where X is the greatest mana value among Elementals you control.
+Flying
+When this creature enters, if you cast it, return all non-Elemental creatures to their owners' hands.
+
+Sunset Saboteur {1}{B} — Creature — Human Rogue 4/1
+Menace
+Ward—Discard a card.
+Whenever this creature attacks, put a +1/+1 counter on target creature an opponent controls.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Traumatic Critique {X}{U}{R} — Instant
+Traumatic Critique deals X damage to any target. Draw two cards, then discard a card.
+
+Treasure Token — token Artifact Treasure
+{T}, Sacrifice this token: Add one mana of any color.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Unsummon {U} — Instant
+Return target creature to its owner's hand.
+
+Vibrant Outburst {U}{R} — Instant
+Vibrant Outburst deals 3 damage to any target. Tap up to one target creature.
+
+Wild Ride {R} — Sorcery
+Target creature gets +3/+0 and gains haste until end of turn.
+Harmonize {4}{R} (You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. Then exile this spell.)
+
+Winternight Stories {2}{U} — Sorcery
+Draw three cards. Then discard two cards unless you discard a creature card.
+Harmonize {4}{U} (You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. Then exile this spell.)
+
+
+CASES
+
+=== CASE R027C031 ===
+You are playing Jund Sacrifice against Izzet Prowess (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Burst Lightning, 2 Eddymurk Crab, 4 Elusive Otter, 4 Flow State, 2 Great Hall of the Biblioplex, 2 Hearth Elemental, 1 Impractical Joke, 4 Island, 1 Mountain, 1 Multiversal Passage, 4 Opt, 4 Pompous Battlemage, 4 Riverpyre Verge, 2 Secret Identity, 4 Sleight of Hand, 4 Slickshot Show-Off, 4 Spirebluff Canal, 4 Steam Vents, 2 Unsummon, 1 Vibrant Outburst, 2 Wild Ride
+Turn 21 of the game (turns of both players counted together; your opponent went first), your opponent's declare blockers step.
+YOU: life 3, library 41 cards, hand (0): empty.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #96 Stomping Ground (tapped); #82 Swamp (tapped); #113 Blood Crypt (tapped); #122 Blooming Marsh (tapped); #99 Forest (tapped); #88 Starting Town (tapped); #103 Mountain (tapped)
+  Other permanents:
+    #92 The Misty Mountains Cold [Enchantment - Saga] — untapped; 3 lore counters
+    #76 Llanowar Elves 1/1 [Creature - Elf Druid] — tapped
+    #234 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #116 Biotech Specialist 1/3 [Creature - Insect Scientist] — tapped
+    #246 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #119 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped; summoning sick
+    #94 The Misty Mountains Cold [Enchantment - Saga] — untapped; 1 lore counter
+    #77 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped; summoning sick
+  Graveyard: Torch the Tower, Torch the Tower, Lively Dirge, Lively Dirge, The Sackville-Bagginses, Greedy Freebooter
+OPPONENT: life 2, library 38 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 6.
+  Lands: #13 Island (untapped); #43 Riverpyre Verge (untapped); #45 Riverpyre Verge (untapped); #14 Island (untapped); #28 Steam Vents (untapped); #12 Island (untapped)
+  Other permanents:
+    #40 Pompous Battlemage 1/1 [Creature - Goblin Sorcerer] — tapped
+    #41 Pompous Battlemage 1/1 [Creature - Goblin Sorcerer] — tapped
+    #32 Hearth Elemental 4/5 [Creature - Elemental] — tapped
+  Graveyard: Opt, Unsummon, Vibrant Outburst, Secret Identity, Burst Lightning, Sleight of Hand, Eddymurk Crab, Opt, Sleight of Hand, Pompous Battlemage
+  Exile (face up): Slickshot Show-Off, Wild Ride
+Spells cast last turn: you Biotech Specialist, The Misty Mountains Cold, Gene Pollinator; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art.; Biotech Specialist trigger: When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.; Lander Token ability: Lander Token (252) - you searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent). | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #32 Hearth Elemental 4/5 attacking you; #40 Pompous Battlemage 1/1 attacking you; #41 Pompous Battlemage 1/1 attacking you. Your untapped creatures: #119 Biotech Specialist 1/3; #77 Gene Pollinator 1/2. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R027C032 ===
+You are playing Jund Sacrifice against Izzet Spellementals (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 3 Burst Lightning, 4 Eddymurk Crab, 1 Flow State, 2 Get Out, 4 Hearth Elemental, 2 Impractical Joke, 6 Island, 1 Multiversal Passage, 4 Opt, 4 Prismari Charm, 4 Riverpyre Verge, 4 Sleight of Hand, 1 Spell Pierce, 2 Spell Snare, 4 Spirebluff Canal, 4 Steam Vents, 1 Stormcarved Coast, 4 Sunderflock, 3 Traumatic Critique, 2 Winternight Stories
+Turn 23 of the game (turns of both players counted together; your opponent went first), your opponent's end step.
+YOU: life 7, library 34 cards, hand (4): Blood Crypt, Requiting Hex, Torch the Tower, Umbral Collar Zealot.
+  Lands played this turn: 0. Untapped mana available: 12.
+  Lands: #123 Blooming Marsh (untapped); #135 Thornspire Verge (untapped); #82 Swamp (untapped); #96 Stomping Ground (untapped); #103 Mountain (untapped); #122 Blooming Marsh (untapped); #99 Forest (untapped); #126 Overgrown Tomb (untapped); #121 Blooming Marsh (untapped)
+  Other permanents:
+    #129 Obsessive Pursuit [Enchantment] — untapped
+    #197 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #210 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #212 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Gene Pollinator, The Misty Mountains Cold, Biotech Specialist, Greedy Freebooter, Greedy Freebooter, Torch the Tower, The Sackville-Bagginses, Smaug the Magnificent, The Misty Mountains Cold, Blood Crypt, The Sackville-Bagginses, Blooming Marsh
+OPPONENT: life 7, library 35 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #46 Riverpyre Verge (tapped); #26 Island (tapped); #43 Riverpyre Verge (untapped); #25 Island (tapped); #6 Steam Vents (untapped); #8 Steam Vents (untapped); #4 Spirebluff Canal (tapped)
+  Other permanents:
+    #14 Eddymurk Crab 5/5 [Creature - Elemental Crab] — untapped; summoning sick
+    #55 Sunderflock 5/5 [Creature - Elemental] — untapped; summoning sick
+  Graveyard: Impractical Joke, Steam Vents, Traumatic Critique, Opt, Opt, Prismari Charm, Get Out, Sunderflock, Traumatic Critique, Spell Snare, Burst Lightning, Opt, Opt, Impractical Joke
+  Exile (face up): Eddymurk Crab
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent Eddymurk Crab, Sunderflock.
+Abilities and triggers put on the stack last turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Umbral Collar Zealot ability: Umbral Collar Zealot (134) - you surveils (1).; Obsessive Pursuit trigger: Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until. | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Eddymurk Crab trigger: When Eddymurk Crab enters, tap up to two target creatures. (targeting Umbral Collar Zealot (134)).; Sunderflock trigger: When this creature enters, if you cast it, return all non-Elemental creatures to their owners' hands..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 1; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is the end step of your opponent's turn; your turn is next.
+OPTIONS: Castable now at instant speed (as far as mana and targets go; cost reductions and increases are counted, except convoke, delve, improvise and reductions whose size you choose): Torch the Tower. Cast one or more of them now (say what and on what target), or cast nothing now.
+ANSWER FORMAT: {"cast": [{"card": "<name>", "target": "#<id>" | "opponent" | "me" | null}, ...]} (empty: cast nothing)
+
+=== CASE R027C033 ===
+You are playing Jund Sacrifice against Izzet Spellementals (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 3 Burst Lightning, 4 Eddymurk Crab, 1 Flow State, 2 Get Out, 4 Hearth Elemental, 2 Impractical Joke, 6 Island, 1 Multiversal Passage, 4 Opt, 4 Prismari Charm, 4 Riverpyre Verge, 4 Sleight of Hand, 1 Spell Pierce, 2 Spell Snare, 4 Spirebluff Canal, 4 Steam Vents, 1 Stormcarved Coast, 4 Sunderflock, 3 Traumatic Critique, 2 Winternight Stories
+Turn 22 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 14, library 41 cards, hand (3): Blooming Marsh, Llanowar Elves, Torch the Tower.
+  Lands played this turn: 0. Untapped mana available: 8.
+  Lands: #122 Blooming Marsh (untapped); #115 Blood Crypt (untapped); #83 Blazemire Verge (untapped); #112 Blood Crypt (untapped); #96 Stomping Ground (untapped); #126 Overgrown Tomb (untapped); #121 Blooming Marsh (untapped)
+  Other permanents:
+    #167 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #78 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #80 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+  Graveyard: Obsessive Pursuit, Umbral Collar Zealot, Lively Dirge, Greedy Freebooter, The Misty Mountains Cold, Lively Dirge, Smaug the Magnificent
+OPPONENT: life 9, library 39 cards, 2 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 9.
+  Lands: #4 Spirebluff Canal (untapped); #45 Riverpyre Verge (untapped); #8 Steam Vents (untapped); #40 Multiversal Passage (untapped; chose type Island); #44 Riverpyre Verge (untapped); #24 Island (untapped); #10 Stormcarved Coast (untapped); #23 Island (untapped); #28 Island (untapped); #9 Steam Vents (tapped)
+  Other permanents:
+    #56 Sunderflock 5/5 [Creature - Elemental] — tapped
+  Graveyard: Sleight of Hand, Spell Snare, Eddymurk Crab, Traumatic Critique, Burst Lightning, Spell Snare, Impractical Joke, Flow State
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R027C034 ===
+You are playing Jund Sacrifice against Mono-Black Aggro (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Bitter Triumph, 4 Corpses of the Lost, 4 Desolation Prowler, 3 Dissection Practice, 4 Forsaken Miner, 2 Gollum, Riddle Master, 4 Iridescent Vinelasher, 2 Lich's Relic, 4 Nighthowl Pursuer, 2 Realm of Koh, 3 Requiting Hex, 2 Shoot the Sheriff, 3 Soulstone Sanctuary, 4 Sunset Saboteur, 18 Swamp
+Turn 15 of the game (turns of both players counted together; you went first), your declare attackers step.
+YOU: life 5, library 43 cards, hand (1): Gene Pollinator.
+  Lands played this turn: 0. Untapped mana available: 8.
+  Lands: #46 Blooming Marsh (untapped); #28 Mountain (untapped); #38 Blood Crypt (untapped); #24 Forest (untapped); #13 Starting Town (untapped); #7 Swamp (untapped)
+  Other permanents:
+    #44 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #49 Smaug the Magnificent 4/3 [Legendary Creature - Dragon] — untapped
+    #165 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #169 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Torch the Tower, Greedy Freebooter, Greedy Freebooter, Lively Dirge, The Misty Mountains Cold, Lively Dirge, Umbral Collar Zealot, Umbral Collar Zealot
+OPPONENT: life 3, library 47 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 5.
+  Lands: #80 Swamp (untapped); #87 Swamp (untapped); #95 Swamp (untapped); #94 Swamp (untapped); #82 Swamp (untapped)
+  Other permanents:
+    #91 Iridescent Vinelasher 1/2 [Creature - Lizard Assassin] — tapped
+    #100 Forsaken Miner 2/2 [Creature - Skeleton Rogue] — tapped
+  Graveyard: Requiting Hex, Nighthowl Pursuer, Soulstone Sanctuary, Desolation Prowler
+  Exile (face up): Iridescent Vinelasher
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: Smaug the Magnificent trigger: At the beginning of your upkeep, create a Treasure token. | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 1.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #44 Biotech Specialist 1/3; #49 Smaug the Magnificent 4/3. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R027C035 ===
+You are playing Jund Sacrifice against Mono-Green Landfall (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 3 Ba Sing Se, 4 Carnivorous Cultivator, 1 Demolition Field, 4 Earthbender Ascension, 4 Elven Passage, 1 Escape Tunnel, 4 Fabled Passage, 13 Forest, 1 Hard-Hitting Question, 4 Icetill Explorer, 2 Keen-Eyed Curator, 4 Llanowar Elves, 3 Mightform Harmonizer, 4 Mossborn Hydra, 1 Pit of Offerings, 3 Sapling Nursery, 4 Sazh's Chocobo
+Turn 13 of the game (turns of both players counted together; your opponent went first), your opponent's declare blockers step.
+YOU: life 12, library 47 cards, hand (0): empty.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #47 Blooming Marsh (tapped); #60 Thornspire Verge (tapped); #50 Overgrown Tomb (tapped); #7 Swamp (tapped); #8 Blazemire Verge (tapped); #28 Mountain (tapped)
+  Other permanents:
+    #9 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped
+    #5 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #19 The Misty Mountains Cold [Enchantment - Saga] — untapped; 3 lore counters
+    #161 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #164 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #167 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #44 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped; summoning sick
+  Graveyard: Greedy Freebooter, Torch the Tower, Torch the Tower
+OPPONENT: life 8, library 45 cards, 3 cards in hand.
+  Lands played this turn: 1. Untapped mana available: 0.
+  Lands: #102 Ba Sing Se (tapped); #122 Forest (tapped); #119 Forest (tapped)
+  Other permanents:
+    #117 Forest 2/2 [Basic Creature Land - Forest] — tapped; 2 p1p1 counters
+    #132 Carnivorous Cultivator 2/3 [Creature - Elf Warlock] — tapped
+    #86 Earthbender Ascension [Enchantment] — untapped; 3 quest counters
+    #118 Forest 2/2 [Basic Creature Land - Forest] — tapped; 2 p1p1 counters
+    #84 Earthbender Ascension [Enchantment] — untapped; 2 quest counters
+    #100 Keen-Eyed Curator 3/3 [Creature - Raccoon Scout] — tapped
+    #101 Keen-Eyed Curator 3/3 [Creature - Raccoon Scout] — tapped
+    #129 Mossborn Hydra 1/1 [Creature - Elemental Hydra] — untapped; summoning sick; 1 p1p1 counter
+  Graveyard: empty
+  Exile (face up): Carnivorous Cultivator, Llanowar Elves
+Spells cast last turn: you Biotech Specialist, Torch the Tower; opponent none.
+Spells cast so far this turn: you none; opponent Mossborn Hydra.
+Abilities and triggers put on the stack last turn — you: The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art.; Biotech Specialist trigger: When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.; Lander Token ability: Lander Token (170) - you searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent). | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Earthbender Ascension trigger: Landfall — Whenever a land you control enters, put a quest counter on this enchantment. When you do, if it has four or more quest counters on it, put a +1/+1 counter on target creature you control.; Earthbender Ascension trigger: Landfall — Whenever a land you control enters, put a quest counter on this enchantment. When you do, if it has four or more quest counters on it, put a +1/+1 counter on target creature you control..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #100 Keen-Eyed Curator 3/3 attacking you; #101 Keen-Eyed Curator 3/3 attacking you; #117 Forest 2/2 attacking you; #118 Forest 2/2 attacking you; #132 Carnivorous Cultivator 2/3 attacking you. Your untapped creatures: #9 The Sackville-Bagginses 2/2; #5 Gene Pollinator 1/2; #44 Biotech Specialist 1/3. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R027C036 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 16 of the game (turns of both players counted together; you went first), your opponent's declare blockers step.
+YOU: life 8, library 45 cards, hand (0): empty.
+  Lands played this turn: 0. Untapped mana available: 11.
+  Lands: #37 Blood Crypt (untapped); #48 Blooming Marsh (untapped); #7 Swamp (untapped); #60 Thornspire Verge (untapped); #20 Stomping Ground (untapped); #15 Starting Town (untapped); #38 Blood Crypt (untapped); #14 Starting Town (tapped)
+  Other permanents:
+    #178 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #183 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #186 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #189 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #191 Dragon Token (token: Flying) 6/6 [Creature - Dragon] — untapped
+  Graveyard: The Sackville-Bagginses, Greedy Freebooter, The Sackville-Bagginses, Gene Pollinator, Biotech Specialist, The Misty Mountains Cold, The Sackville-Bagginses
+OPPONENT: life 52, library 35 cards, 4 cards in hand.
+  Lands played this turn: 1. Untapped mana available: 0.
+  Lands: #78 Plains (tapped); #90 Concealed Courtyard (tapped); #88 Starting Town (tapped); #91 Concealed Courtyard (tapped); #79 Plains (tapped); #125 Godless Shrine (tapped); #124 Godless Shrine (tapped)
+  Other permanents:
+    #113 Amalia Benavides Aguirre 31/31 [Legendary Creature - Vampire Scout] — tapped; 29 p1p1 counters
+    #134 Case of the Uneaten Feast [Enchantment - Case] — untapped
+    #99 Hinterland Sanctifier 1/2 [Creature - Rabbit Cleric] — tapped
+    #115 Haliya, Guided by Light 3/3 [Legendary Creature - Human Soldier] — tapped
+    #85 Enlightened Confidant 2/1 [Creature - Kor Cleric] — untapped; summoning sick
+    #98 Hinterland Sanctifier 1/2 [Creature - Rabbit Cleric] — untapped; summoning sick
+    #80 Aunt May 0/2 [Legendary Creature - Human Citizen] — untapped; summoning sick
+    #129 Lunar Convocation [Enchantment] — untapped
+  Graveyard: Aunt May, Moseo, Vein's New Dean, Haliya, Guided by Light, Enlightened Confidant, Deep-Cavern Bat, Enlightened Confidant
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent Enlightened Confidant, Hinterland Sanctifier, Aunt May, Lunar Convocation.
+Abilities and triggers put on the stack last turn — you: none | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: Case of the Uneaten Feast trigger: Whenever a creature you control enters, you gain 1 life.; Hinterland Sanctifier trigger: Whenever another creature you control enters, you gain 1 life.; Haliya, Guided by Light trigger: Whenever Haliya or another creature or artifact you control enters, you gain 1 life.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Case of the Uneaten Feast trigger: Whenever a creature you control enters, you gain 1 life.; Hinterland Sanctifier trigger: Whenever another creature you control enters, you gain 1 life.; Haliya, Guided by Light trigger: Whenever Haliya or another creature or artifact you control enters, you gain 1 life.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Case of the Uneaten Feast trigger: Whenever a creature you control enters, you gain 1 life.; Hinterland Sanctifier trigger: Whenever another creature you control enters, you gain 1 life.; Haliya, Guided by Light trigger: Whenever Haliya or another creature or artifact you control enters, you gain 1 life.; Hinterland Sanctifier trigger: Whenever another creature you control enters, you gain 1 life.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha..
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 10; life lost 1; cards drawn 1; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #99 Hinterland Sanctifier 1/2 attacking you; #113 Amalia Benavides Aguirre 31/31 attacking you; #115 Haliya, Guided by Light 3/3 attacking you. Your untapped creatures: #191 Dragon Token 6/6. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R027C037 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 15 of the game (turns of both players counted together; your opponent went first), your opponent's declare blockers step.
+YOU: life 3, library 41 cards, hand (2): Lively Dirge, Overgrown Tomb.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #46 Blooming Marsh (tapped); #28 Mountain (tapped); #20 Stomping Ground (tapped); #16 Starting Town (untapped); #40 Blood Crypt (tapped); #51 Overgrown Tomb (tapped); #60 Thornspire Verge (tapped); #7 Swamp (tapped)
+  Other permanents:
+    #53 Obsessive Pursuit [Enchantment] — untapped
+    #11 The Sackville-Bagginses 8/8 [Legendary Creature - Halfling Citizen] — tapped; 6 p1p1 counters
+    #19 The Misty Mountains Cold [Enchantment - Saga] — untapped; 3 lore counters
+    #54 Obsessive Pursuit [Enchantment] — untapped
+    #180 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #42 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped; summoning sick
+    #59 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped; summoning sick
+  Graveyard: Lively Dirge, Gene Pollinator, Gene Pollinator
+OPPONENT: life 13, library 44 cards, 2 cards in hand.
+  Lands played this turn: 1. Untapped mana available: 7.
+  Lands: #125 Godless Shrine (untapped); #87 Starting Town (untapped); #122 Godless Shrine (untapped); #88 Starting Town (untapped); #93 Concealed Courtyard (untapped); #118 Multiversal Passage (untapped; chose type Island); #97 Dalkovan Encampment (untapped)
+  Other permanents:
+    #132 Case of the Uneaten Feast [Enchantment - Case] — untapped
+    #108 Liliana the Faultless 1/1 [Legendary Creature - Human Cleric] — tapped
+    #99 Hinterland Sanctifier 1/2 [Creature - Rabbit Cleric] — tapped
+    #115 Haliya, Guided by Light 3/3 [Legendary Creature - Human Soldier] — tapped
+    #83 Enlightened Confidant 2/1 [Creature - Kor Cleric] — tapped
+  Graveyard: Enlightened Confidant, Aunt May
+Spells cast last turn: you Biotech Specialist, Umbral Collar Zealot; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art.; Biotech Specialist trigger: When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.; Lander Token ability: Lander Token (183) - you searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Obsessive Pursuit trigger: Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until.; Obsessive Pursuit trigger: Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until. | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: Umbral Collar Zealot ability: Umbral Collar Zealot (59) - you surveils (1).; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Umbral Collar Zealot ability: Umbral Collar Zealot (59) - you surveils (1).; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent). | opponent: none.
+This turn so far, you: crimes committed 4; life gained 0; life lost 0; cards drawn 0; tokens created 0; sacrificed: Clue Token, Clue Token.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 6; cards drawn 1; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your opponent has declared attackers; it is your declare blockers step.
+OPTIONS: Attacking: #83 Enlightened Confidant 2/1 attacking you; #99 Hinterland Sanctifier 1/2 attacking you; #108 Liliana the Faultless 1/1 attacking you; #115 Haliya, Guided by Light 3/3 attacking you. Your untapped creatures: #42 Biotech Specialist 1/3; #59 Umbral Collar Zealot 3/2. Choose blocks (each blocker blocks one attacker; several may block the same attacker), or no blocks.
+ANSWER FORMAT: {"blocks": [{"blocker": <your id>, "attacker": <attacker id>}, ...]} (empty: no blocks)
+
+=== CASE R027C038 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 14 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 2, library 44 cards, hand (2): Stomping Ground, Torch the Tower.
+  Lands played this turn: 0. Untapped mana available: 8.
+  Lands: #13 Starting Town (untapped); #60 Thornspire Verge (untapped); #38 Blood Crypt (untapped); #51 Overgrown Tomb (untapped); #8 Blazemire Verge (untapped)
+  Other permanents:
+    #56 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped
+    #49 Smaug the Magnificent 7/6 [Legendary Creature - Dragon] — untapped; 3 p1p1 counters
+    #2 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #54 Obsessive Pursuit [Enchantment] — untapped
+    #193 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #202 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #207 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Lively Dirge, The Misty Mountains Cold, Lively Dirge, Greedy Freebooter, The Misty Mountains Cold
+OPPONENT: life 20, library 46 cards, 0 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #123 Godless Shrine (tapped); #77 Plains (tapped); #122 Godless Shrine (tapped); #118 Multiversal Passage (untapped; chose type Island); #119 Multiversal Passage (untapped; chose type Island); #124 Godless Shrine (tapped); #88 Starting Town (tapped)
+  Other permanents:
+    #105 Moseo, Vein's New Dean 2/1 [Legendary Creature - Bird Skeleton Warlock] — tapped
+    #81 Aunt May 0/2 [Legendary Creature - Human Citizen] — untapped
+    #129 Lunar Convocation [Enchantment] — untapped
+    #179 Bat Token (token: Flying) 1/1 [Creature - Bat] — tapped
+    #110 Amalia Benavides Aguirre 5/5 [Legendary Creature - Vampire Scout] — untapped; summoning sick; 3 p1p1 counters
+    #131 Lunar Convocation [Enchantment] — untapped
+    #83 Enlightened Confidant 2/1 [Creature - Kor Cleric] — untapped; summoning sick
+  Graveyard: Starscape Cleric
+Spells cast last turn: you none; opponent Amalia Benavides Aguirre, Lunar Convocation.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: Umbral Collar Zealot ability: Umbral Collar Zealot (56) - you surveils (1).; Greedy Freebooter trigger: When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sa. | opponent: Aunt May trigger: Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Moseo, Vein's New Dean trigger: Infusion — At the beginning of your end step, if you gained life this turn, return up to one target creature card with mana value X or less from your graveyard to the battlefield, where X is the am.; Lunar Convocation trigger: At the beginning of your end step, if you gained life this turn, each opponent loses 1 life.; Lunar Convocation trigger: At the beginning of your end step, if you gained life this turn, each opponent loses 1 life.; Aunt May trigger: Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha..
+Abilities and triggers put on the stack so far this turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Smaug the Magnificent trigger: At the beginning of your upkeep, create a Treasure token.; Umbral Collar Zealot ability: Umbral Collar Zealot (56) - you surveils (1).; The Misty Mountains Cold trigger: I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an art. | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 1; cards drawn 1; tokens created 3; sacrificed: Clue Token, The Misty Mountains Cold.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #56 Umbral Collar Zealot 3/2; #49 Smaug the Magnificent 7/6; #2 Gene Pollinator 1/2. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R027C039 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 15 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 10, library 40 cards, hand (4): Biotech Specialist, Blooming Marsh, Llanowar Elves, Umbral Collar Zealot.
+  Lands played this turn: 0. Untapped mana available: 4.
+  Lands: #20 Stomping Ground (untapped); #14 Starting Town (untapped); #7 Swamp (untapped); #16 Starting Town (untapped); #28 Mountain (tapped)
+  Other permanents:
+    #41 Biotech Specialist 7/9 [Creature - Insect Scientist] — untapped; 6 p1p1 counters
+    #4 Gene Pollinator 0/1 [Artifact Creature - Robot Insect] — untapped; 1 m1m1 counter
+    #52 Obsessive Pursuit [Enchantment] — untapped
+    #18 The Misty Mountains Cold [Enchantment - Saga] — untapped; 2 lore counters
+    #55 Obsessive Pursuit [Enchantment] — untapped
+    #5 Gene Pollinator 1/2 [Artifact Creature - Robot Insect] — untapped
+    #244 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+  Graveyard: Lively Dirge, The Misty Mountains Cold, Lively Dirge, Requiting Hex, Torch the Tower
+OPPONENT: life 15, library 42 cards, 3 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #88 Starting Town (tapped); #120 Multiversal Passage (tapped; chose type Island); #78 Plains (tapped); #118 Multiversal Passage (tapped; chose type Island); #97 Dalkovan Encampment (untapped); #79 Plains (tapped)
+  Other permanents:
+    #108 Liliana the Faultless 1/1 [Legendary Creature - Human Cleric] — tapped
+    #80 Aunt May 0/2 [Legendary Creature - Human Citizen] — untapped
+    #132 Case of the Uneaten Feast [Enchantment - Case] — untapped
+    #105 Moseo, Vein's New Dean 2/1 [Legendary Creature - Bird Skeleton Warlock] — tapped
+    #113 Amalia Benavides Aguirre 10/10 [Legendary Creature - Vampire Scout] — untapped; summoning sick; 8 p1p1 counters
+    #82 Enlightened Confidant 2/1 [Creature - Kor Cleric] — untapped; summoning sick
+    #84 Enlightened Confidant 2/1 [Creature - Kor Cleric] — untapped; summoning sick
+  Graveyard: Enlightened Confidant, Godless Shrine
+Spells cast last turn: you Requiting Hex; opponent Amalia Benavides Aguirre, Enlightened Confidant.
+Spells cast so far this turn: you Torch the Tower; opponent none.
+Abilities and triggers put on the stack last turn — you: Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Clue Token ability: Clue Token (200) - you draws a card.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Clue Token ability: Clue Token (205) - you draws a card.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Clue Token ability: Clue Token (207) - you draws a card.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent). | opponent: Liliana the Faultless trigger: Whenever another creature or planeswalker you control enters, you gain 1 life.; Aunt May trigger: Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.; Case of the Uneaten Feast trigger: Whenever a creature you control enters, you gain 1 life.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Liliana the Faultless trigger: Whenever another creature or planeswalker you control enters, you gain 1 life.; Aunt May trigger: Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.; Case of the Uneaten Feast trigger: Whenever a creature you control enters, you gain 1 life.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Pest Token trigger: Whenever this token attacks, you gain 1 life.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Moseo, Vein's New Dean trigger: Infusion — At the beginning of your end step, if you gained life this turn, return up to one target creature card with mana value X or less from your graveyard to the battlefield, where X is the am.; Enlightened Confidant trigger: At the beginning of your end step, if you gained life this turn, surveil 1. If you put a card with mana value less than or equal to the amount of life you gained this turn into your graveyard this.; Liliana the Faultless trigger: Whenever another creature or planeswalker you control enters, you gain 1 life.; Aunt May trigger: Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.; Case of the Uneaten Feast trigger: Whenever a creature you control enters, you gain 1 life.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha.; Amalia Benavides Aguirre trigger: Whenever you gain life, Amalia Benavides Aguirre explores. Then, destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put tha..
+Abilities and triggers put on the stack so far this turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent). | opponent: Liliana the Faultless ability: Liliana the Faultless (108) - Moseo, Vein's New Dean (105) gains hexproof until end of turn..
+This turn so far, you: crimes committed 2; life gained 0; life lost 2; cards drawn 1; tokens created 2; sacrificed: Clue Token.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 2; cards drawn 0; tokens created 0; discarded: Godless Shrine.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R027C040 ===
+You are playing Jund Sacrifice against Orzhov Lifegain (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 4 Amalia Benavides Aguirre, 2 Aunt May, 4 Case of the Uneaten Feast, 4 Concealed Courtyard, 1 Dalkovan Encampment, 2 Deep-Cavern Bat, 4 Enlightened Confidant, 2 Erode, 4 Godless Shrine, 1 Great Arashin City, 4 Haliya, Guided by Light, 4 Hinterland Sanctifier, 2 Liliana the Faultless, 3 Lunar Convocation, 4 Moseo, Vein's New Dean, 4 Multiversal Passage, 4 Plains, 3 Starscape Cleric, 4 Starting Town
+Turn 16 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 2, library 40 cards, hand (3): Biotech Specialist, Blooming Marsh, Umbral Collar Zealot.
+  Lands played this turn: 0. Untapped mana available: 11.
+  Lands: #88 Starting Town (untapped); #125 Overgrown Tomb (untapped); #113 Blood Crypt (untapped); #96 Stomping Ground (untapped); #114 Blood Crypt (untapped); #99 Forest (untapped); #103 Mountain (untapped)
+  Other permanents:
+    #167 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #172 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #129 Obsessive Pursuit [Enchantment] — untapped
+    #78 Gene Pollinator 7/8 [Artifact Creature - Robot Insect] — untapped; 6 p1p1 counters
+    #116 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #194 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #127 Obsessive Pursuit [Enchantment] — untapped
+    #86 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped
+    #214 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #243 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+    #245 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+  Graveyard: Torch the Tower, Lively Dirge, The Misty Mountains Cold, The Sackville-Bagginses, Llanowar Elves
+OPPONENT: life 40, library 42 cards, 4 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #13 Starting Town (tapped); #11 Starting Town (tapped); #43 Multiversal Passage (tapped; chose type Island); #22 Dalkovan Encampment (tapped)
+  Other permanents:
+    #5 Aunt May 0/2 [Legendary Creature - Human Citizen] — untapped
+    #58 Case of the Uneaten Feast [Enchantment - Case] — untapped
+    #24 Hinterland Sanctifier 1/2 [Creature - Rabbit Cleric] — untapped
+    #28 Moseo, Vein's New Dean 2/1 [Legendary Creature - Bird Skeleton Warlock] — tapped
+    #33 Liliana the Faultless 1/1 [Legendary Creature - Human Cleric] — untapped
+    #39 Haliya, Guided by Light 3/3 [Legendary Creature - Human Soldier] — tapped
+    #9 Enlightened Confidant 2/1 [Creature - Kor Cleric] — untapped; summoning sick
+    #55 Lunar Convocation [Enchantment] — untapped
+    #228 Bat Token (token: Flying) 1/1 [Creature - Bat] — untapped; summoning sick
+    #10 Enlightened Confidant 2/1 [Creature - Kor Cleric] — untapped; summoning sick
+  Graveyard: empty
+  Exile (face up): Amalia Benavides Aguirre
+Spells cast last turn: you none; opponent Enlightened Confidant, Lunar Convocation.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: Clue Token ability: Clue Token (212) - you draws a card.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting opponent). | opponent: Aunt May trigger: Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.; Case of the Uneaten Feast trigger: Whenever a creature you control enters, you gain 1 life.; Hinterland Sanctifier trigger: Whenever another creature you control enters, you gain 1 life.; Liliana the Faultless trigger: Whenever another creature or planeswalker you control enters, you gain 1 life.; Haliya, Guided by Light trigger: Whenever Haliya or another creature or artifact you control enters, you gain 1 life.; Moseo, Vein's New Dean trigger: Infusion — At the beginning of your end step, if you gained life this turn, return up to one target creature card with mana value X or less from your graveyard to the battlefield, where X is the am.; Enlightened Confidant trigger: At the beginning of your end step, if you gained life this turn, surveil 1. If you put a card with mana value less than or equal to the amount of life you gained this turn into your graveyard this.; Haliya, Guided by Light trigger: At the beginning of your end step, draw a card if you've gained 3 or more life this turn.; Lunar Convocation trigger: At the beginning of your end step, if you gained and lost life this turn, create a 1/1 black Bat creature token with flying.; Lunar Convocation trigger: At the beginning of your end step, if you gained life this turn, each opponent loses 1 life.; Aunt May trigger: Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.; Case of the Uneaten Feast trigger: Whenever a creature you control enters, you gain 1 life.; Hinterland Sanctifier trigger: Whenever another creature you control enters, you gain 1 life.; Liliana the Faultless trigger: Whenever another creature or planeswalker you control enters, you gain 1 life.; Haliya, Guided by Light trigger: Whenever Haliya or another creature or artifact you control enters, you gain 1 life.; Aunt May trigger: Whenever another creature you control enters, you gain 1 life. If it's a Spider, put a +1/+1 counter on it.; Case of the Uneaten Feast trigger: Whenever a creature you control enters, you gain 1 life.; Hinterland Sanctifier trigger: Whenever another creature you control enters, you gain 1 life.; Liliana the Faultless trigger: Whenever another creature or planeswalker you control enters, you gain 1 life.; Haliya, Guided by Light trigger: Whenever Haliya or another creature or artifact you control enters, you gain 1 life..
+Abilities and triggers put on the stack so far this turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card."). | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 2; cards drawn 1; tokens created 2.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): Liliana the Faultless.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)

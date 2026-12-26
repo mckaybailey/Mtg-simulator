@@ -1,0 +1,12 @@
+[
+{"case": "R027C031", "answer": {"blocks": [{"blocker": 77, "attacker": 32}, {"blocker": 119, "attacker": 40}]}, "reason": "At 3 life, chump the Elemental with Pollinator and hold a Battlemage with Biotech; only 1 damage gets in and both Biotechs live to win with Treasures."},
+{"case": "R027C032", "answer": {"cast": []}, "reason": "Even bargained Torch cannot kill a 5/5, so keep it and the Treasures."},
+{"case": "R027C033", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Develop a body that can chump; hold Torch because it cannot kill Sunderflock."},
+{"case": "R027C034", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "Opponent is at 3 with no untapped blockers; Smaug's trigger, combat and Treasure pings are lethal."},
+{"case": "R027C035", "answer": {"blocks": [{"blocker": 5, "attacker": 100}, {"blocker": 44, "attacker": 117}]}, "reason": "Opponent has no mana for tricks; go to 5 life while keeping Biotech and Sackville alive, since three Treasures then drain 9 for lethal."},
+{"case": "R027C036", "answer": {"blocks": [{"blocker": 191, "attacker": 113}]}, "reason": "Amalia's 31 damage must be blocked; the other two attackers leave us at 4."},
+{"case": "R027C037", "answer": {"blocks": [{"blocker": 59, "attacker": 115}, {"blocker": 42, "attacker": 83}]}, "reason": "Blocking the two biggest attackers is the only way to survive combat; Zealot trades with Haliya and Biotech kills Confidant."},
+{"case": "R027C038", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "No untapped flyer can block Smaug; a further sacrifice makes Pursuit give lifelink, while Zealot and Pollinator stay home to block."},
+{"case": "R027C039", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "With two Biotechs, Zealot sacrifices Clue, Lander and both Pollinators for 4 each: 16 damage against 15 life."},
+{"case": "R027C040", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Two Biotechs plus Sackville make each token worth 5; seven tokens and Pollinator deal 39, and cracking Clues for cards or a Pursuit lifelink attack covers the rest."}
+]

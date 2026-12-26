@@ -1,0 +1,11 @@
+[
+{"case": "R027C002", "answer": {"land": "Island", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Sweep the 5/4 Zealot, then +1 Theorist for a new Illusion; Machinations is held for the opponent's turn to speed up the ultimate"},
+{"case": "R027C003", "answer": {"land": null, "cast": []}, "reason": "Opponent's board is empty; hold up No More Lies and Get Lost and save the sweepers"},
+{"case": "R027C004", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Opponent is out of cards; a two-mana counter stops the Specialist's drain with three Treasures, protects Theorist and leaves a Jace token"},
+{"case": "R027C005", "answer": {"action": "pass"}, "reason": "A 1/1 is easily handled by Starcage in hand; save the counter for a real threat"},
+{"case": "R027C006", "answer": {"land": "Island", "cast": []}, "reason": "Hold Countersculpt mana and cast Machinations on the opponent's turn, drawing then and again on my turn without exposing the token"},
+{"case": "R027C007", "answer": {"attackers": [{"id": 204, "target": "opponent"}, {"id": 225, "target": "opponent"}]}, "reason": "Only one 1/2 blocker; chip damage puts them in range of Captain Marvel, and I have flash and counters as backup"},
+{"case": "R027C008", "answer": {"land": null, "cast": [{"card": "Pinnacle Starcage", "timing": "after", "target": null}]}, "reason": "Attack with the Illusions first, then Starcage takes both Pollinators and the Treasure, leaving three mana for Countersculpt or Consult"},
+{"case": "R027C009", "answer": {"cast": [{"card": "Captain Marvel, Earth's Protector", "target": null}]}, "reason": "Opponent has no hand; flash in the 5/4 flying lifelinker at end step, then untap and attack"},
+{"case": "R027C010", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Board is clear; attack with Illusions, +1 Theorist, and keep eight mana for Countersculpt plus an end-step Captain Marvel"}
+]

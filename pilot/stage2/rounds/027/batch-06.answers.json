@@ -1,0 +1,2 @@
+[{"case": "R027C014", "answer": {"cast": [{"card": "Jeskai Revelation", "target": "#131"}]}, "reason": "All seven mana is free at their end step and I untap next: remove the Zealot, bounce another creature, draw two, gain 4 and make two Monks."},
+{"case": "R027C015", "answer": {"action": "pass"}, "reason": "Opponent is at 2 life with no permanents to target; let Freebooter resolve, then Inevitable Defeat on it makes them lose 3 and wins the game."}]

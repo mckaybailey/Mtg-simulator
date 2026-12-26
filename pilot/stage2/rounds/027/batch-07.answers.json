@@ -1,0 +1,6 @@
+[
+{"case": "R027C016", "answer": {"land": "Restless Cottage", "cast": [{"card": "Maelstrom Pulse", "timing": "before", "target": "#84"}]}, "reason": "Pulse the Sackville-Bagginses (drain engine and blocker), then attack with Vraska and Emeritus for 7 so Freebooter must chump; Cottage sets up Doom next turn."},
+{"case": "R027C017", "answer": {"attackers": [{"id": 90, "target": "opponent"}, {"id": 132, "target": "opponent"}, {"id": 103, "target": "opponent"}]}, "reason": "Two Specialists plus any artifact kill me from 4 life, so attack with everything: they must block Vraska and another attacker, while Scientist and an earthbent land can defend afterwards."},
+{"case": "R027C018", "answer": {"blocks": []}, "reason": "Smaug flies and none of my creatures can block it; 4 damage leaves me at 9."},
+{"case": "R027C019", "answer": {"attackers": [{"id": 133, "target": "opponent"}, {"id": 134, "target": "opponent"}, {"id": 76, "target": "opponent"}, {"id": 90, "target": "opponent"}, {"id": 116, "target": "opponent"}, {"id": 114, "target": "opponent"}]}, "reason": "Opponent is at 1 life with one blocker and no hand; six attackers are lethal."}
+]
