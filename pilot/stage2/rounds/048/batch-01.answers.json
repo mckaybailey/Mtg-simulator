@@ -1,0 +1,4 @@
+[
+{"case": "R048C001", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Attack with the Illusions into an empty board and hold No More Lies plus Jace's Machinations for their turn; Theorist can bounce the Dragon token or a Treasure."},
+{"case": "R048C002", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Mana is otherwise unused and I untap next: kicked Consult sees eight cards and takes the best two, such as Countersculpt, to protect a winning board."}
+]
