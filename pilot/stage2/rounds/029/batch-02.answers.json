@@ -1,0 +1,12 @@
+[
+{"case": "R029C002", "answer": {"land": "Meticulous Archive", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}, {"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Starcage clears both creatures, then +1 the old Theorist, replace him with a fresh one and +1 again; hold Machinations with 4 mana for their turn."},
+{"case": "R029C003", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Mana is free at their end step: kicked Consult digs 11 deep for two cards, looking for an answer to the 7/7 Freebooter."},
+{"case": "R029C004", "answer": {"action": "pass"}, "reason": "They have 8 mana and easily pay {3}; Starcage and Get Lost handle a 2/2, so keep No More Lies."},
+{"case": "R029C005", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 215, "target": "opponent"}, {"id": 244, "target": "opponent"}]}, "reason": "Opponent has no creatures and no hand: 6 free damage puts them to 4 and sets up lethal next turn."},
+{"case": "R029C006", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Kicked Consult uses all 4 mana to find lands and action; Starcage sweeps their small board and Treasure on my turn."},
+{"case": "R029C007", "answer": {"attackers": [{"id": 34, "target": "opponent"}, {"id": 176, "target": "opponent"}]}, "reason": "Anchorage's 3 flying damage is exactly lethal and they have no flying blocker and no hand."},
+{"case": "R029C008", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Counters the reanimation or taxes 3 mana from the Clue and removal, leaving me Get Lost plus a second No More Lies while Captain Marvel has lethal next turn."},
+{"case": "R029C009", "answer": {"blocks": [{"blocker": 185, "attacker": 11}, {"blocker": 190, "attacker": 32}]}, "reason": "Block both attackers to keep The Theorist; Illusions are expendable and the opponent is at 1 life."},
+{"case": "R029C010", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Uses all 3 mana: Jace token goes to 11 and can draw a card now and again on my turns; Consult can be kicked later."},
+{"case": "R029C011", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 218, "target": "opponent"}, {"id": 249, "target": "opponent"}]}, "reason": "Their board is empty: 7 damage with 5 lifelink, and two Day of Judgment in hand cover any comeback."}
+]

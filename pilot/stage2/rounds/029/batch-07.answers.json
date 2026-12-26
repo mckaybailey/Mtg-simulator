@@ -1,0 +1,5 @@
+[
+{"case": "R029C026", "answer": {"blocks": [{"blocker": 1, "attacker": 111}]}, "reason": "One blocker cannot stop four attackers at 1 life; chump the biggest attacker since no block survives"},
+{"case": "R029C027", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 57, "target": "opponent"}]}, "reason": "Pursuit's counter from the sacrificed Clue makes Smaug a 5-power flyer, exactly lethal at 5 life with no flying blocker; Zealot adds pressure if Smaug is answered"},
+{"case": "R029C028", "answer": {"attackers": [{"id": 78, "target": "opponent"}, {"id": 80, "target": "opponent"}]}, "reason": "Their only creature is tapped and a flashed Crab enters tapped, so this is 2 free damage; Pollinators cannot block the flying Sunderflock anyway"}
+]

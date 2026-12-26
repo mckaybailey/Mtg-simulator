@@ -1,0 +1,1 @@
+[{"case": "R029C001", "answer": {"attackers": [{"id": 85, "target": "opponent"}, {"id": 204, "target": "opponent"}, {"id": 211, "target": "opponent"}]}, "reason": "Opponent at 8 has one 1/1 blocker and no hand; at least 20 damage gets through, and two untapped Constructs stay home as blockers."}]

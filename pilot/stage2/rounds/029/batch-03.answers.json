@@ -1,0 +1,4 @@
+[
+{"case": "R029C012", "answer": {"blocks": [{"blocker": 135, "attacker": 5}]}, "reason": "Curiosity eats Gene Pollinator (mana and artifact sacrifice fodder) for free, I drop only to 3, and Curiosity returns as an enchantment if they kill it."},
+{"case": "R029C013", "answer": {"land": null, "cast": [{"card": "Enduring Curiosity", "timing": "before", "target": null}]}, "reason": "Opponent has no hand and no untapped blockers: Curiosity first, then attack with all three flyers for 4 damage and three cards, keeping Curiosity home as a blocker."}
+]

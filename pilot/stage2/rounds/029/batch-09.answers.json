@@ -1,0 +1,6 @@
+[
+{"case": "R029C030", "answer": {"attackers": [{"id": 113, "target": "opponent"}, {"id": 99, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 85, "target": "opponent"}, {"id": 98, "target": "opponent"}, {"id": 231, "target": "opponent"}]}, "reason": "Opponent is at 3 with one blocker and no hand; whichever attacker is blocked, the rest are lethal."},
+{"case": "R029C031", "answer": {"attackers": [{"id": 179, "target": "opponent"}, {"id": 110, "target": "opponent"}, {"id": 83, "target": "opponent"}]}, "reason": "Two blockers cannot stop everything: the Bat deals 1, Confidant's lifelink works even if blocked, and two Convocations drain 2 at end step; Aunt May stays home for Moseo triggers."},
+{"case": "R029C032", "answer": {"blocks": [{"blocker": 82, "attacker": 41}, {"blocker": 84, "attacker": 41}]}, "reason": "Must chump 13 damage; both Confidants gain 4 life to survive sacrifice burn and grow Amalia twice toward 20, and Moseo can return one."},
+{"case": "R029C033", "answer": {"blocks": [{"blocker": 9, "attacker": 78}, {"blocker": 10, "attacker": 78}]}, "reason": "Must block or sacrifice burn finishes me; two lifelink chumps put me at 24, above the 19 burn on board, and Moseo can return one."}
+]

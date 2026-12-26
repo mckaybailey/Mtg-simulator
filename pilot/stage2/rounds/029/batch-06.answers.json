@@ -1,0 +1,12 @@
+[
+{"case": "R029C016", "answer": {"attackers": []}, "reason": "Two untapped 2/2 Robots block well; a 1-loyalty Jace token is not worth losing an engine piece."},
+{"case": "R029C017", "answer": {"blocks": [{"blocker": 59, "attacker": 176}]}, "reason": "Trade Zealot for a Robot to slow the clock; Dirge can return Zealot later, and the Anchorage flies."},
+{"case": "R029C018", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Opponent is down to two mana: Dirge with both modes, tutoring Biotech and returning it with Zealot; two mana is left for the Lander."},
+{"case": "R029C019", "answer": {"attackers": [{"id": 134, "target": "opponent"}, {"id": 107, "target": "opponent"}]}, "reason": "No untapped blockers; Pursuit grows Zealot, and further sacrifices give the lifelink needed to survive Captain Marvel."},
+{"case": "R029C020", "answer": {"blocks": []}, "reason": "All attackers fly and neither Biotech Specialist can block fliers."},
+{"case": "R029C021", "answer": {"attackers": []}, "reason": "At 4 life the Pollinator is needed as a blocker, and it would attack into an untapped Drowner for 1 damage."},
+{"case": "R029C022", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 118, "target": "opponent"}, {"id": 79, "target": "opponent"}]}, "reason": "Three attackers against two blockers force at least 1 damage, then cracking the Lander drains up to 7 for lethal."},
+{"case": "R029C023", "answer": {"attackers": [{"id": 106, "target": "opponent"}, {"id": 80, "target": "opponent"}]}, "reason": "The opponent has no creatures, so take the free 2 damage as the beatdown."},
+{"case": "R029C024", "answer": {"blocks": [{"blocker": 107, "attacker": 16}]}, "reason": "Unblocked damage is exactly lethal; chump Vraska with Freebooter for a Treasure, go to 4 and keep Sackville."},
+{"case": "R029C025", "answer": {"attackers": [{"id": 58, "target": "opponent"}]}, "reason": "If unblocked, 3 damage plus Biotech and a sacrificed Lander is lethal; staying home loses to their wide board anyway."}
+]

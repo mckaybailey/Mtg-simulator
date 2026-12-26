@@ -1,0 +1,1 @@
+[{"case": "R029C015", "answer": {"attackers": [{"id": 14, "target": "opponent"}, {"id": 55, "target": "opponent"}]}, "reason": "Opponent has no creatures and is at 6 life; both attackers deal 10 for lethal, with Spell Pierce as backup."}]
