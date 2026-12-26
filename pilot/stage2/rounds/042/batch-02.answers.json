@@ -1,0 +1,5 @@
+[
+{"case": "R042C004", "answer": {"attackers": [{"id": 124, "target": 6}]}, "reason": "Smaug flies over the Illusion and kills The Theorist, stopping its extra cards and its -2 bounce on Smaug."},
+{"case": "R042C005", "answer": {"blocks": [{"blocker": 106, "attacker": 174}]}, "reason": "The attack is lethal through one blocker either way; chump with Freebooter for minimum damage and a Treasure."},
+{"case": "R042C006", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Sunderflock kills me next turn, so dig for a win now: sacrifice Pollinator to Sackville, keep 3 Treasures and 5 lands for a drawn Biotech, Dirge, Smaug or Pursuit, and attack with Elves; hold Torch."}
+]

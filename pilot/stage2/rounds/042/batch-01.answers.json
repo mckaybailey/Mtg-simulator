@@ -1,0 +1,5 @@
+[
+{"case": "R042C001", "answer": {"action": "pass"}, "reason": "They have 7 mana open and simply pay {3}; keep No More Lies for a turn when they are stretched on mana."},
+{"case": "R042C002", "answer": {"action": "pass"}, "reason": "They die to their own Obsessive Pursuit triggers next upkeep; killing their own Freebooter is harmless, so save counters for Lively Dirge on Smaug, their lifelink out."},
+{"case": "R042C003", "answer": {"cast": [{"card": "Captain Marvel, Earth's Protector", "target": null}, {"card": "Consult the Star Charts", "target": null}]}, "reason": "Seven mana pays for both at their end step: a lifelinking flyer onto an empty board plus the best of eight cards, then I untap with counter mana."}
+]

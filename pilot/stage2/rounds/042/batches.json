@@ -1,0 +1,192 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/042/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/042/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R042C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n88",
+    "hash": "52889e7eac95c4e727834590b347fd874ab3a4e76a553d3ba4f203f3a52e3124",
+    "kind": "counter",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 10,
+      "name": "The Sackville-Bagginses",
+      "manaValue": 2,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "No More Lies"
+    ]
+   },
+   {
+    "case": "R042C002",
+    "game": "azorius-control|jund-sacrifice|12",
+    "key": "n93",
+    "hash": "77dd6f11c6e2539d3094e9e4b6750ef49df2298ae664a20a26e4970e2d3ae902",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 81,
+      "name": "Stir Up Trouble",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "Countersculpt",
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Countersculpt",
+     "No More Lies",
+     "No More Lies",
+     "Seam Rip"
+    ]
+   },
+   {
+    "case": "R042C003",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n79",
+    "hash": "d9f5196b7849104d0597708886fbf0a4673c1df374af5076b5f9811fb350961e",
+    "kind": "endstep",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "castable": [
+      "Captain Marvel, Earth's Protector",
+      "Consult the Star Charts"
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Erode",
+     "No More Lies",
+     "Pinnacle Starcage"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/042/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/042/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R042C004",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n108",
+    "hash": "d736cff21105d93c746ee476e4e13e29b3c7243406e697ea6871a7f5cd321876",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      124
+     ]
+    },
+    "hand": [
+     "Blood Crypt"
+    ]
+   },
+   {
+    "case": "R042C005",
+    "game": "four-color-control|jund-sacrifice|2",
+    "key": "n75",
+    "hash": "ef771cb2b92643699fee4f6d13f09424c753e08bdd40a41b7cf6d104107bc16a",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 174,
+       "name": "Monk Token",
+       "attacking": "you"
+      },
+      {
+       "id": 175,
+       "name": "Monk Token",
+       "attacking": "you"
+      },
+      {
+       "id": 183,
+       "name": "Monk Token",
+       "attacking": "you"
+      },
+      {
+       "id": 184,
+       "name": "Monk Token",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Stir Up Trouble",
+     "The Misty Mountains Cold"
+    ]
+   },
+   {
+    "case": "R042C006",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n88",
+    "hash": "acc95568bd9a83599581568fa599aad64de8c35b1281a7a49c10bdc039391bc1",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Gene Pollinator",
+     "The Sackville-Bagginses",
+     "Torch the Tower"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/042/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/042/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R042C007",
+    "game": "jund-sacrifice|orzhov-lifegain|5",
+    "key": "n55",
+    "hash": "77797b2ae9213d3a65ccac934151fa40b1e5a5fcc785330f1571df7db9c9f6a0",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "canAttack": [
+      24,
+      228,
+      7,
+      274,
+      285,
+      306,
+      34,
+      327,
+      28,
+      338
+     ]
+    },
+    "hand": []
+   }
+  ]
+ }
+]
