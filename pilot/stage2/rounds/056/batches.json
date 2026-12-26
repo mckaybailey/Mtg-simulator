@@ -1,0 +1,34 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/056/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/056/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R056C001",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n103",
+    "hash": "a98402996700e6d7cfa4e4bf327972f399c7d3bab492fdde3398b0618f75fe80",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      230,
+      35,
+      260
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ }
+]

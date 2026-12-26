@@ -1,0 +1,1 @@
+[{"case": "R056C001", "answer": {"attackers": [{"id": 230, "target": "opponent"}, {"id": 35, "target": "opponent"}, {"id": 260, "target": "opponent"}]}, "reason": "Opponent is at 1 life with no blockers; attacking with everything is lethal even through a removal spell."}]
