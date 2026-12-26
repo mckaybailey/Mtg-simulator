@@ -1,0 +1,12 @@
+[
+{"case": "R028C001", "answer": {"attackers": []}, "reason": "Three untapped blockers would trade with or wall a lone 2/2; keep the Robot home to protect Jace."},
+{"case": "R028C002", "answer": {"blocks": [{"blocker": 240, "attacker": 105}]}, "reason": "Chump with one Illusion so The Theorist survives and can -2 to bounce the 7/7 next turn, removing its counters."},
+{"case": "R028C003", "answer": {"land": "Island", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "after", "target": null}]}, "reason": "Use the old Theorist, attack into the empty board with Illusions and Anchorage, then replace him with a fresh one while keeping Get Lost mana up."},
+{"case": "R028C004", "answer": {"action": "pass"}, "reason": "Starcage next turn sweeps the Specialist, Freebooter, Lander and Treasure; save Countersculpt for Smaug or Lively Dirge and use the mana on Consult."},
+{"case": "R028C005", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 176, "target": "opponent"}, {"id": 177, "target": "opponent"}]}, "reason": "Opponent is mana-light with one blocker; a Robot trading for Zealot is fine, and the flyer makes a Map while Countersculpt stays up."},
+{"case": "R028C006", "answer": {"land": null, "cast": [{"card": "Pinnacle Starcage", "timing": "after", "target": null}]}, "reason": "Animate Anchorage and attack with it and the Illusion (lethal if the Illusion is unblocked), then Starcage away Specialist and Treasures with Countersculpt mana up."},
+{"case": "R028C007", "answer": {"attackers": []}, "reason": "Two untapped 1/2 Pollinators would eat the Illusions for no damage; keep them as Jace's blockers."},
+{"case": "R028C008", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#29"}]}, "reason": "Exile the only blocker without giving a Treasure, attack with Captain Marvel and both Illusions, keep 7 mana for her power-up and hold the sweepers."},
+{"case": "R028C009", "answer": {"attackers": [{"id": 177, "target": "opponent"}, {"id": 198, "target": "opponent"}]}, "reason": "Opponent has no creatures, so it is free damage, and Captain Marvel or Countersculpt covers the crack-back."},
+{"case": "R028C010", "answer": {"action": "pass"}, "reason": "Elves cannot stop a flying lethal Captain Marvel at 3 life; save the only counter for removal or a Dragon."}
+]

@@ -1,0 +1,2 @@
+[{"case": "R028C014", "answer": {"land": null, "cast": []}, "reason": "No land in hand; hold No More Lies on the opponent's turn and cast kicked Consult at their end step, with Revelation next turn."},
+{"case": "R028C015", "answer": {"cast": [{"card": "Inevitable Defeat", "target": "#207"}]}, "reason": "Exiling the Treasure makes its controller lose 3 life at 2 life: uncounterable win now."}]

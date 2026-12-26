@@ -1,0 +1,11 @@
+[
+{"case": "R028C030", "answer": {"blocks": [{"blocker": 4, "attacker": 90}]}, "reason": "Lethal through any single block at 1 life; block the biggest attacker."},
+{"case": "R028C031", "answer": {"blocks": [{"blocker": 3, "attacker": 119}, {"blocker": 59, "attacker": 107}, {"blocker": 57, "attacker": 78}]}, "reason": "Chump both 5/5s, kill Ashling with a Zealot, keep Sackville safe and take 1; Smaug plus a Clue drain is lethal next turn."},
+{"case": "R028C032", "answer": {"attackers": [{"id": 76, "target": "opponent"}, {"id": 116, "target": "opponent"}, {"id": 119, "target": "opponent"}]}, "reason": "Opponent is at 2 with no untapped creature and no hand; 3 damage is lethal, with Treasure pings as backup."},
+{"case": "R028C033", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot digs for Dirge (Biotech and Sackville are in the graveyard) and can block; a second Pursuit costs life I need against Sunderflock, and Torch is held for combat."},
+{"case": "R028C034", "answer": {"blocks": [{"blocker": 124, "attacker": 44}]}, "reason": "Two unblocked attackers are lethal anyway; block a Prowler, the attacker that can pump."},
+{"case": "R028C035", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 44, "target": "opponent"}]}, "reason": "Only a 1/1 Hydra can block and neither attacker dies to it; the damage adds to a lethal Treasure drain of 3 each."},
+{"case": "R028C036", "answer": {"blocks": [{"blocker": 56, "attacker": 113}]}, "reason": "Only blocking the 30/30 Amalia survives this combat, taking 6 and staying at 1."},
+{"case": "R028C037", "answer": {"attackers": [{"id": 41, "target": "opponent"}]}, "reason": "Two Pursuit triggers make Biotech a 13/15 lifelinker that survives any block; keep Pollinators as Zealot fodder for the lethal pings."},
+{"case": "R028C038", "answer": {"attackers": [{"id": 78, "target": "opponent"}]}, "reason": "Pursuit triggers make Pollinator a 15/16 lifelinker; keep the Biotechs and Sackville home to finish with token sacrifices."}
+]

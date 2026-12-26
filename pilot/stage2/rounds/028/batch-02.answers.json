@@ -1,0 +1,2 @@
+[{"case": "R028C011", "answer": {"attackers": [{"id": 168, "target": "opponent"}, {"id": 33, "target": "opponent"}, {"id": 189, "target": "opponent"}, {"id": 3, "target": "opponent"}]}, "reason": "14 flying damage against 5 life, no flying blockers and no untapped mana: lethal."},
+{"case": "R028C012", "answer": {"attackers": [{"id": 47, "target": "opponent"}, {"id": 2, "target": "opponent"}, {"id": 25, "target": "opponent"}]}, "reason": "Opponent is at 2 life with no untapped blockers; attacking with everything is lethal even through one removal spell."}]

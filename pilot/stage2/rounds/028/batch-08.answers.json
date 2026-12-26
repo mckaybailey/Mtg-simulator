@@ -1,0 +1,12 @@
+[
+{"case": "R028C020", "answer": {"cast": []}, "reason": "Torch on a Gnome changes nothing; hold it as a one-mana artifact-sacrifice outlet for a topdecked Dirge combo kill (Biotech plus Sackville) next turn."},
+{"case": "R028C021", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Both Day of Judgments are spent and they have two open mana; bait with Freebooter, then land Zealot to pressure Jace at 1 loyalty."},
+{"case": "R028C022", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Empty board and I am the beatdown; deploy the only threat with mana to pay for No More Lies, hold Stir Up Trouble."},
+{"case": "R028C023", "answer": {"blocks": [{"blocker": 5, "attacker": 204}]}, "reason": "The 1/2 Pollinator blocks a 1/1 Illusion, kills it and survives, and saves a life point."},
+{"case": "R028C024", "answer": {"attackers": [{"id": 32, "target": 83}, {"id": 11, "target": 83}]}, "reason": "Staying home does not stop the flying Captain Marvel; attack Jace while it is tapped to force chump blocks or kill the card engine."},
+{"case": "R028C025", "answer": {"blocks": [{"blocker": 133, "attacker": 46}]}, "reason": "One blocker cannot prevent lethal from four attackers; block a 4-power attacker to minimise damage."},
+{"case": "R028C026", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "Third Biotech brings a Lander; cracking it with the remaining mana deals 2+2+2 plus 1 from Sackville, exactly lethal for 7."},
+{"case": "R028C027", "answer": {"attackers": [{"id": 1, "target": "opponent"}, {"id": 5, "target": "opponent"}]}, "reason": "Opponent has no creatures and 4 life; sacrificing two Treasures and the Clue gives Pursuit +3 counters and lifelink, which is lethal if unblocked."},
+{"case": "R028C028", "answer": {"attackers": [{"id": 41, "target": "opponent"}, {"id": 30, "target": "opponent"}]}, "reason": "All their creatures are tapped and Reef cannot animate on one mana, so it is free damage; my creatures cannot block their fliers anyway."},
+{"case": "R028C029", "answer": {"blocks": [{"blocker": 42, "attacker": 90}, {"blocker": 43, "attacker": 132}]}, "reason": "Chump Vraska with the 0/2, hold Shaper with the 1/3, take 2 from the Swamp and keep both Zealots for a lethal swing back into a tapped board."}
+]

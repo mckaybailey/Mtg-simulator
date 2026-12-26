@@ -1,0 +1,2 @@
+[{"case": "R028C016", "answer": {"attackers": [{"id": 39, "target": "opponent"}, {"id": 16, "target": "opponent"}]}, "reason": "Seven power is exactly lethal, so they must chump or trade badly; Emeritus has vigilance and stays back as a blocker."},
+{"case": "R028C017", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 116, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "Opponent is at 1 life with one untapped blocker and no hand; attacking with all four is lethal."}]
