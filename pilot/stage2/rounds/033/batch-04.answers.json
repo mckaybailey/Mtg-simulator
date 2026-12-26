@@ -1,0 +1,1 @@
+[{"case": "R033C011", "answer": {"attackers": [{"id": 39, "target": "opponent"}, {"id": 16, "target": "opponent"}]}, "reason": "Opponent is at 3 life with no creatures and no hand; either attacker is lethal, so attack with both."}]

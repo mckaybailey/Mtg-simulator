@@ -1,0 +1,1 @@
+[{"case": "R033C009", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 130, "target": "opponent"}, {"id": 101, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "Opponent is at 6 with no untapped creatures and no hand; attacking with everything deals 8, which is lethal."}]

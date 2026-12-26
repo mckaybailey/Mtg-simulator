@@ -1,0 +1,7 @@
+[
+{"case": "R033C012", "answer": {"land": null, "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "Need a body to pressure Jace and to use the Maps on; it also baits an answer. Stir Up Trouble has no target."},
+{"case": "R033C013", "answer": {"blocks": []}, "reason": "Both attackers fly, so Biotech cannot legally block; the out is cracking the Lander now for up to 5 drain (two Biotechs plus Sackville), which is lethal."},
+{"case": "R033C014", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 4, "target": "opponent"}]}, "reason": "Opponent is at 3 with no blockers: Smaug's trigger deals 2 and either attacker finishes, even through one removal spell."},
+{"case": "R033C015", "answer": {"cast": []}, "reason": "Torch deals at most 3 and cannot kill either 5/5; keep it and the Treasure for a better target."},
+{"case": "R033C016", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Dirge with both modes: tutor the fourth Biotech and return two Biotechs, then sacrifice Landers, Treasures, Freebooter and Pollinator to Zealot at about 9 per token, lethal from 38; opponent is tapped out."}
+]

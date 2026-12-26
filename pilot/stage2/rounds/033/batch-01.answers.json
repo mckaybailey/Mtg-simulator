@@ -1,0 +1,10 @@
+[
+{"case": "R033C001", "answer": {"attackers": []}, "reason": "The Robot would run into untapped 1/3 and 2/2 blockers; keep it home to protect Jace."},
+{"case": "R033C002", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Five-mana Dirge rebuilds their board; they can pay for No More Lies, while Countersculpt costs two and leaves mana for the second one."},
+{"case": "R033C003", "answer": {"action": "pass"}, "reason": "A 1/1 token is not worth a counter; save both for their topdecked threats."},
+{"case": "R033C004", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 177, "target": "opponent"}]}, "reason": "Opponent has no creatures and no untapped mana, so five free damage plus a Map."},
+{"case": "R033C005", "answer": {"attackers": [{"id": 225, "target": "opponent"}, {"id": 110, "target": "opponent"}]}, "reason": "Lethal: opponent is at 4 with no blockers and no untapped mana."},
+{"case": "R033C006", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 199, "target": "opponent"}]}, "reason": "Opponent is at 1 life with no untapped blocker; attack with both for lethal through one removal spell."},
+{"case": "R033C007", "answer": {"land": "Restless Anchorage", "cast": []}, "reason": "Opponent has an empty board and hand; play the tapped land, hold seven mana for three counters and Get Lost, and attack with the Illusion."},
+{"case": "R033C008", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Keeps their board empty so six Illusions attack freely next turn, costs only two, and grows the Jace token."}
+]
