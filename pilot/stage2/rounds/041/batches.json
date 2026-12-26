@@ -1,0 +1,179 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/041/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/041/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R041C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n85",
+    "hash": "83cb31f5ed0b559ba1743903a1821497c09c9321f29d6689f187245050a09e4e",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Day of Judgment",
+     "Hallowed Fountain",
+     "No More Lies"
+    ]
+   },
+   {
+    "case": "R041C002",
+    "game": "azorius-control|jund-sacrifice|12",
+    "key": "n92",
+    "hash": "46b3f7f0ebbed012554705fd38b38ad6f1acdbd6b908128ea5b98d93d0355d0b",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 105,
+      "name": "Greedy Freebooter",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "Countersculpt",
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Countersculpt",
+     "No More Lies",
+     "No More Lies",
+     "Seam Rip"
+    ]
+   },
+   {
+    "case": "R041C003",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n74",
+    "hash": "c9276e02ca6481b0d49b03c9a508fdd05c5fc53d6e329daa993ade857d65edbd",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "Seam Rip"
+    ]
+   },
+   {
+    "case": "R041C004",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n107",
+    "hash": "63839a4852efb1dd79c2667f2f1a369ab395e50da278230bf130c7fd5a9602dd",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 110,
+      "name": "Lively Dirge",
+      "manaValue": 2,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Island",
+     "Jace's Machinations",
+     "No More Lies",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Four-Color Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/041/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/041/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R041C005",
+    "game": "four-color-control|jund-sacrifice|2",
+    "key": "n74",
+    "hash": "821b43ec3c11e400a158f77e87bf5425f680a50f752a5450b09eb5470059b8c5",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Four-Color Control",
+    "context": {
+     "canAttack": [
+      174,
+      175,
+      183,
+      184
+     ]
+    },
+    "hand": [
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "North Wind Avatar"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/041/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/041/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R041C006",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n85",
+    "hash": "691dde994d718686ffb361aabbdd82a7b08b69ec925a670ed84af37a18d170d4",
+    "kind": "endstep",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "castable": [
+      "Torch the Tower"
+     ]
+    },
+    "hand": [
+     "Gene Pollinator",
+     "Torch the Tower"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/041/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/041/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R041C007",
+    "game": "jund-sacrifice|orzhov-lifegain|5",
+    "key": "n54",
+    "hash": "2116196114e751d2fbcfc165c2dab15dbff8979a507f258ea178bbf163002774",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {},
+    "hand": [
+     "Deep-Cavern Bat",
+     "Godless Shrine",
+     "Haliya, Guided by Light"
+    ]
+   }
+  ]
+ }
+]

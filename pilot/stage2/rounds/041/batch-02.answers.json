@@ -1,0 +1,1 @@
+[{"case": "R041C005", "answer": {"attackers": [{"id": 174, "target": "opponent"}, {"id": 175, "target": "opponent"}, {"id": 183, "target": "opponent"}, {"id": 184, "target": "opponent"}]}, "reason": "Opponent is at 2 life with one blocker; four 4/4 attackers are lethal even through a block and removal, and the two new Monks stay home at 24 life."}]

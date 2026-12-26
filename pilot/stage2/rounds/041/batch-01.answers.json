@@ -1,0 +1,6 @@
+[
+{"case": "R041C001", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Day of Judgment", "timing": "after", "target": null}]}, "reason": "Attack with both Robots into the lone untapped blocker, then sweep Smaug, Biotech Specialist and Sackville-Bagginses with No More Lies mana still up."},
+{"case": "R041C002", "answer": {"action": "pass"}, "reason": "Opponent is at 1 life and dies to their own Obsessive Pursuit next upkeep; save counters for Lively Dirge on Smaug or another real way out."},
+{"case": "R041C003", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#127"}]}, "reason": "Exile Obsessive Pursuit, their only engine, and keep exactly seven mana for No More Lies plus a flashed-in Captain Marvel on their turn; tick Theorist up."},
+{"case": "R041C004", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Dirge is their only action with an empty hand and can bring back hasty Smaug; at worst it taxes three mana and leaves me Machinations mana for a Jace bounce."}
+]
