@@ -1,0 +1,69 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/053/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/053/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R053C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n112",
+    "hash": "c76d23d0fcd86bae1dadf583b5be161a0ceea2b45b5510b116094b6a3378c4f0",
+    "kind": "counter",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 1,
+      "name": "Llanowar Elves",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Hallowed Fountain",
+     "Island",
+     "No More Lies",
+     "No More Lies",
+     "Petrified Hamlet",
+     "Plains",
+     "Restless Anchorage"
+    ]
+   },
+   {
+    "case": "R053C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n97",
+    "hash": "e2b6314a9debe3693cea684a70be0932fa8a17707f9f2ad7c1045eccd9e1c25c",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 87,
+      "name": "The Sackville-Bagginses",
+      "manaValue": 2,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "Erode",
+     "Jace's Machinations",
+     "No More Lies",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ }
+]

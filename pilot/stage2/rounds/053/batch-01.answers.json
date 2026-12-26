@@ -1,0 +1,2 @@
+[{"case": "R053C001", "answer": {"action": "pass"}, "reason": "They can pay {3} easily, and three Illusions are still lethal through one Elf blocker (or The Theorist bounces it); keep No More Lies for a real threat."},
+{"case": "R053C002", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They are at 1 life facing lethal from Captain Marvel; counter or tax their only dig (draw plus Treasure), with a second No More Lies for whatever comes next."}]
