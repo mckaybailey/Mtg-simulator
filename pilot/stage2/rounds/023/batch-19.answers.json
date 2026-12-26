@@ -1,0 +1,12 @@
+[
+{"case": "R023C091", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Zealot gives a free outlet for drains and Pursuit counters before Sackville attacks an empty board; removal has no target, so hold it."},
+{"case": "R023C092", "answer": {"land": null, "cast": [{"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Smaug's 7 in the air plus 1 from the kept Treasure is lethal; a second Pursuit paid with lands baits a counter and adds Clues to crack for extra counters."},
+{"case": "R023C093", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Zealot baits a counter, then Pursuit's Clue is sacrificed to Zealot or cracked for 2 mana, and Biotech deals the last 2."},
+{"case": "R023C094", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "The opponent is tapped out: Smaug either deals 5 or trades with Sunderflock (4 combat damage plus 1 from the trigger)."},
+{"case": "R023C095", "answer": {"cast": []}, "reason": "With no artifact to bargain, Torch cannot kill the Elemental; keep it for when a sacrifice triggers Biotech for the win."},
+{"case": "R023C096", "answer": {"blocks": [{"blocker": 201, "attacker": 46}, {"blocker": 105, "attacker": 26}]}, "reason": "Block everything: the Dragon beats even a pumped Prowler and Freebooter leaves a Treasure; we win next turn."},
+{"case": "R023C097", "answer": {"blocks": [{"blocker": 56, "attacker": 118}, {"blocker": 12, "attacker": 120}]}, "reason": "At 4 life an unblocked Prowler can pump for lethal, so block both and take 1 from Vinelasher."},
+{"case": "R023C098", "answer": {"blocks": [{"blocker": 84, "attacker": 43}, {"blocker": 79, "attacker": 44}]}, "reason": "Two unblocked Prowlers could pump for 8; blocking two caps the damage at 4 and keeps us alive."},
+{"case": "R023C099", "answer": {"attackers": []}, "reason": "At 2 life with no lethal, all three creatures are needed to block the menace Saboteur and the Miner."},
+{"case": "R023C100", "answer": {"blocks": [{"blocker": 44, "attacker": 100}, {"blocker": 58, "attacker": 118}]}, "reason": "Biotech walls the Miner safely; Zealot trades with Prowler or makes them pay 2 life, which puts them in Smaug plus Treasure lethal range."}
+]

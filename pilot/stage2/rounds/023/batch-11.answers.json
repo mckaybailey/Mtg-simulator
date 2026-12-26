@@ -1,0 +1,7 @@
+[
+{"case": "R023C040", "answer": {"attackers": [{"id": 1, "target": "opponent"}, {"id": 14, "target": "opponent"}]}, "reason": "Opponent has no creatures, no hand and 2 life: attacking with both is lethal."},
+{"case": "R023C041", "answer": {"attackers": [{"id": 39, "target": "opponent"}]}, "reason": "Vigilance keeps Emeritus home as a blocker, and a 2/2 cannot block a 3/4 profitably without spending Torch."},
+{"case": "R023C042", "answer": {"blocks": []}, "reason": "Smaug flies so the Emeriti cannot block him, and he is attacking a planeswalker that is already gone, so no damage is dealt."},
+{"case": "R023C043", "answer": {"attackers": [{"id": 32, "target": "opponent"}, {"id": 41, "target": "opponent"}, {"id": 17, "target": "opponent"}, {"id": 42, "target": "opponent"}]}, "reason": "Four attackers against two blockers and an empty hand: any unblocked one deals the last 2 damage."},
+{"case": "R023C044", "answer": {"attackers": [{"id": 133, "target": "opponent"}, {"id": 134, "target": "opponent"}, {"id": 76, "target": "opponent"}, {"id": 90, "target": "opponent"}, {"id": 116, "target": "opponent"}]}, "reason": "14 power into two small blockers and no hand leaves them dead or nearly dead, and both Emeriti still defend against a weak counterattack."}
+]

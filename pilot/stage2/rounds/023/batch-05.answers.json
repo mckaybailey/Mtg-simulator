@@ -1,0 +1,1 @@
+[{"case": "R023C019", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 109, "target": "opponent"}, {"id": 103, "target": "opponent"}]}, "reason": "2+3+4 = 9 flying damage is lethal against 8 life; the opponent has no hand and no untapped or flying blockers."}]

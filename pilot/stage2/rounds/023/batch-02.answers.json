@@ -1,0 +1,12 @@
+[
+{"case": "R023C003", "answer": {"attackers": [{"id": 109, "target": "opponent"}]}, "reason": "No flying blockers and an empty opposing hand: two damage and a Map, with four lands left for The Theorist."},
+{"case": "R023C004", "answer": {"attackers": [{"id": 110, "target": "opponent"}]}, "reason": "Opponent is tapped out with no flyers; a 5-point lifelink swing is free and the backswing is tiny."},
+{"case": "R023C005", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Spare mana at the end step: grows the token to 11 and lets both Jaces activate now and again on my turn."},
+{"case": "R023C006", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Nothing needed countering, so use the two open mana to dig seven cards deep for The Theorist or a land."},
+{"case": "R023C007", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Opponent has no board and no hand, the ideal moment to land the draw engine; Countersculpts back it up later."},
+{"case": "R023C008", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "They cannot pay 3 now, I have no removal in hand, and No More Lies gets worse later; keep Countersculpt."},
+{"case": "R023C009", "answer": {"land": "Restless Anchorage", "cast": [{"card": "Seam Rip", "timing": "before", "target": "#192"}]}, "reason": "Exiling a Treasure stops the Dragon at chapter III while my Illusions keep attacking; hold Starcage for next turn and Day of Judgment as backup."},
+{"case": "R023C010", "answer": {"blocks": [{"blocker": 34, "attacker": 124}]}, "reason": "Blocking Smaug, the largest attacker, prevents the most damage, though the rest is still lethal."},
+{"case": "R023C011", "answer": {"land": null, "cast": []}, "reason": "At 1 life, Sackville-Bagginses or a Lively Dirge for Smaug kills me, so keep two-mana Countersculpt up instead of tapping out."},
+{"case": "R023C012", "answer": {"blocks": []}, "reason": "Smaug has flying and the Robots have neither flying nor reach, so no legal block exists."}
+]

@@ -1,0 +1,5 @@
+[
+{"case": "R023C109", "answer": {"attackers": [{"id": 133, "target": "opponent"}, {"id": 125, "target": "opponent"}, {"id": 78, "target": "opponent"}, {"id": 127, "target": "opponent"}, {"id": 134, "target": "opponent"}]}, "reason": "Opponent has no creatures and 4 life; attacking with everything is lethal through a single removal spell."},
+{"case": "R023C110", "answer": {"land": "Elven Passage", "cast": [{"card": "Icetill Explorer", "timing": "after", "target": null}]}, "reason": "Attack with everything, using the open mana to exile Gene Pollinator, Torch and Lively Dirge with one Curator (7/7 trample, lethal through two blockers); if the game goes on, cast Explorer after combat and replay the Passage."},
+{"case": "R023C111", "answer": {"attackers": [{"id": 55, "target": "opponent"}, {"id": 14, "target": "opponent"}, {"id": 166, "target": "opponent"}]}, "reason": "The 192/64 trampling Hydra is lethal against 6 life and a tapped-out, empty-handed opponent; Harmonizer and a Treefolk add backup while fresh Treefolk stay home."}
+]

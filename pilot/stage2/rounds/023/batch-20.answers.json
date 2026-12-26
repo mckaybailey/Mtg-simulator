@@ -1,0 +1,8 @@
+[
+{"case": "R023C101", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Torch the Tower", "timing": "before", "target": "#100"}]}, "reason": "Lethal: pay for Biotech with lands, then with Sackville each token is 3 damage; bargain the Lander to Torch and crack the Treasures (4 x 3 = 12 against 11 life)."},
+{"case": "R023C102", "answer": {"blocks": [{"blocker": 11, "attacker": 113}]}, "reason": "Amalia has no trample and is lethal unblocked; chump with Sackville and keep the 6/6 flying Dragon."},
+{"case": "R023C103", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Biotech plus Zealot turns Clues, Lander and Treasure into about 12 damage before combat, then attack with a huge lifelinking Sackville via Pursuit; the untapped land costs no life."},
+{"case": "R023C104", "answer": {"cast": [{"card": "Torch the Tower", "target": "#42"}]}, "reason": "Haliya already has 1 damage, so an unbargained Torch exiles it now with spare mana, keeping the Treasure and Lander."},
+{"case": "R023C105", "answer": {"blocks": [{"blocker": 133, "attacker": 36}, {"blocker": 116, "attacker": 9}]}, "reason": "Zealot chumps the lethal Amalia (sacrificing Treasures first for pings), Biotech kills Confidant and survives; only 3 damage taken."},
+{"case": "R023C106", "answer": {"cast": []}, "reason": "Torch cannot kill Ingris or go face; next upkeep a Clue sacrificed to Zealot pings for the last 2 life."}
+]

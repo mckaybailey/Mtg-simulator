@@ -1,0 +1,10 @@
+[
+{"case": "R023C112", "answer": {"blocks": [{"blocker": 26, "attacker": 134}]}, "reason": "Chump the 15/14 or die; taking 4+3 leaves me at 2 with the opponent at 1."},
+{"case": "R023C113", "answer": {"attackers": [{"id": 98, "target": "opponent"}, {"id": 208, "target": "opponent"}, {"id": 229, "target": "opponent"}, {"id": 84, "target": "opponent"}, {"id": 258, "target": "opponent"}, {"id": 102, "target": "opponent"}, {"id": 269, "target": "opponent"}]}, "reason": "Nine power against three blockers leaves at least 4 damage unblocked, lethal against 3 life."},
+{"case": "R023C114", "answer": {"land": null, "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Moseo, Vein's New Dean", "timing": "before", "target": null}]}, "reason": "Case first, then Moseo and Pest give four life triggers; Amalia is past 20 so no wipe, and Moseo returns Haliya at end step. Attack with Amalia."},
+{"case": "R023C115", "answer": {"blocks": []}, "reason": "Smaug's lifelink works whether or not it is blocked, and at 23 life I can take 7 and keep the evasive Bat."},
+{"case": "R023C116", "answer": {"blocks": [{"blocker": 83, "attacker": 41}]}, "reason": "Taking 7 risks dying to Biotech artifact sacrifices; Confidant's lifelink gains 2 and Moseo can return it next end step."},
+{"case": "R023C117", "answer": {"blocks": [{"blocker": 10, "attacker": 78}]}, "reason": "Chump with Confidant: saves 7, gains 2 against the artifact-sacrifice burn, and Moseo brings it back next turn."},
+{"case": "R023C118", "answer": {"land": null, "cast": [{"card": "Case of the Uneaten Feast", "timing": "before", "target": null}, {"card": "Moseo, Vein's New Dean", "timing": "before", "target": null}]}, "reason": "Case then Moseo plus Pest makes six life triggers: six Cleric drains and six explores (Amalia at most 14); then attack with Amalia and the fliers."},
+{"case": "R023C119", "answer": {"land": "Plains", "cast": [{"card": "Enlightened Confidant", "timing": "before", "target": null}]}, "reason": "Confidant gains 3 life and grows Amalia safely below 20; then attack with Amalia, Haliya and Sanctifier, lethal through the single blocker."}
+]

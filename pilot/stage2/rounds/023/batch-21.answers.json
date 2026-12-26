@@ -1,0 +1,4 @@
+[
+{"case": "R023C107", "answer": {"attackers": [{"id": 47, "target": "opponent"}, {"id": 165, "target": "opponent"}]}, "reason": "Opponent at 2 with two blockers: the menace Pursuer needs both, so one attacker always connects for lethal."},
+{"case": "R023C108", "answer": {"attackers": [{"id": 16, "target": "opponent"}, {"id": 270, "target": "opponent"}, {"id": 353, "target": "opponent"}, {"id": 359, "target": "opponent"}, {"id": 364, "target": "opponent"}]}, "reason": "13 power into two blockers at 7 life forces them to block the big attackers and still drop to about 2, with Vinelasher pings to finish; at 14 life the swing back is safe."}
+]

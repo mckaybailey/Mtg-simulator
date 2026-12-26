@@ -1,0 +1,5 @@
+[
+{"case": "R023C046", "answer": {"blocks": [{"blocker": 39, "attacker": 134}]}, "reason": "Smaug flies and cannot be blocked; block the Zealot to take the least damage possible."},
+{"case": "R023C047", "answer": {"land": null, "cast": [{"card": "Flow State", "timing": "before", "target": null}, {"card": "Hearth Elemental", "timing": "after", "target": null}]}, "reason": "Flow State makes Slickshot a 3-power flier and Otter 2 power, which the 1-power Pollinators cannot block: exactly 5 lethal when everything attacks."},
+{"case": "R023C048", "answer": {"attackers": [{"id": 38, "target": "opponent"}, {"id": 40, "target": "opponent"}, {"id": 41, "target": "opponent"}]}, "reason": "At 3 life they must block at least two of three pumped 2/2s, forcing trades with better creatures, and at 15 life the counterattack is not dangerous."}
+]

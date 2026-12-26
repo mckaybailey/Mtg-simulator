@@ -1,0 +1,7 @@
+[
+{"case": "R023C013", "answer": {"land": null, "cast": [{"card": "Day of Judgment", "timing": "after", "target": null}]}, "reason": "Attack with Captain Marvel, then sweep Smaug and Freebooter while she survives as indestructible; lethal next turn."},
+{"case": "R023C014", "answer": {"action": "pass"}, "reason": "They can pay {3}; save both No More Lies to protect Captain Marvel, and a fresh Theorist can bounce the lone blocker for lethal next turn."},
+{"case": "R023C015", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Kicked Consult finds a land and Theorist while two mana stays up for Countersculpt; attack with the Illusions into the tapped board."},
+{"case": "R023C016", "answer": {"attackers": [{"id": 202, "target": "opponent"}, {"id": 218, "target": "opponent"}]}, "reason": "No untapped blockers, and the Illusions cannot block flying Smaug anyway, so take the free 2 damage."},
+{"case": "R023C017", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Protect Captain Marvel, my winning clock, with a two-mana hard counter that also grows the Jace token."}
+]

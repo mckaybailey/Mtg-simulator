@@ -1,0 +1,8 @@
+[
+{"case": "R023C034", "answer": {"attackers": [{"id": 132, "target": "opponent"}, {"id": 164, "target": "opponent"}]}, "reason": "No blockers; 3 damage plus Jeskai Revelation (4 burn, +1 Hall, +1 Monk) is 9, lethal against 8 life."},
+{"case": "R023C035", "answer": {"land": "Sundown Pass", "cast": [{"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}]}, "reason": "Exile a creature and the Dirge targets with two mana, keeping seven for Jeskai Revelation on the opponent's turn."},
+{"case": "R023C036", "answer": {"blocks": [{"blocker": 57, "attacker": 132}]}, "reason": "Must block at 2 life; a double block deals only 4 to a 5-toughness Zealot, so risk just one Hall."},
+{"case": "R023C037", "answer": {"land": "Shattered Sanctum", "cast": []}, "reason": "Attack with Great Hall and the three ready Monks for exactly 9 into an empty board; keep the sweeper, both opposing cards are known non-instants."},
+{"case": "R023C038", "answer": {"blocks": [{"blocker": 54, "attacker": 134}, {"blocker": 180, "attacker": 85}, {"blocker": 181, "attacker": 116}]}, "reason": "Take only 1 damage, and Hall kills Zealot and survives; preserving life at 3 matters most."},
+{"case": "R023C039", "answer": {"cast": [{"card": "Inevitable Defeat", "target": "#5"}]}, "reason": "Mana is free at end step: drain to 2 and gain 3, so the second Defeat on their next permanent is lethal."}
+]

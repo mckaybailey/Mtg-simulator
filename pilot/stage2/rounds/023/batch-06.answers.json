@@ -1,0 +1,1 @@
+[{"case": "R023C020", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 134, "target": "opponent"}, {"id": 176, "target": "opponent"}, {"id": 122, "target": "opponent"}]}, "reason": "Opponent at 6 has no untapped blockers; Kíli alone is lethal, and the other three still deal exactly 6 if Kíli is removed."}]

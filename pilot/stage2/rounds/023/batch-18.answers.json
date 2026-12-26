@@ -1,0 +1,12 @@
+[
+{"case": "R023C081", "answer": {"attackers": [{"id": 79, "target": "opponent"}, {"id": 105, "target": "opponent"}]}, "reason": "Both Monks are tapped so 2 damage is free, and two Zealots stay back as blockers."},
+{"case": "R023C082", "answer": {"blocks": [{"blocker": 4, "attacker": 90}, {"blocker": 59, "attacker": 189}]}, "reason": "Blocking Vraska and a Doombot leaves me at 2, and Smaug plus three Treasures is exactly 7 next turn."},
+{"case": "R023C083", "answer": {"blocks": [{"blocker": 3, "attacker": 88}, {"blocker": 10, "attacker": 173}]}, "reason": "Prevents the most damage possible (7 of 17) by blocking Vraska and a 3-power attacker."},
+{"case": "R023C084", "answer": {"attackers": []}, "reason": "Sacrificing Gene Pollinator to Zealot deals 4 with two Biotechs, which is lethal; no need to risk a Biotech in combat."},
+{"case": "R023C085", "answer": {"blocks": []}, "reason": "I can take 5 (to 7) and keep every creature as fodder for a lethal Pursuit plus Zealot plus flying Smaug turn."},
+{"case": "R023C086", "answer": {"attackers": [{"id": 104, "target": "opponent"}, {"id": 76, "target": "opponent"}]}, "reason": "The only untapped blocker has 0 power, and two Pursuits add counters after this turn's sacrifice."},
+{"case": "R023C087", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "Smaug's 4 in the air plus two Clues cracked with two Biotechs (8) is lethal from 9; the rest stay home as blockers."},
+{"case": "R023C088", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}, {"card": "Llanowar Elves", "timing": "before", "target": null}]}, "reason": "Sacrificing the Clue to Zealot deals 4, then both Biotechs attack into a tapped board with a Pursuit counter for lethal."},
+{"case": "R023C089", "answer": {"blocks": [{"blocker": 43, "attacker": 82}]}, "reason": "One blocker cannot stop lethal from four attackers; block the largest one and kill it if possible."},
+{"case": "R023C090", "answer": {"attackers": [{"id": 105, "target": "opponent"}, {"id": 118, "target": "opponent"}, {"id": 87, "target": "opponent"}]}, "reason": "Only one untapped blocker and we are racing flyers; a dead Freebooter's Treasure is worth 5, and damage now sets up lethal next turn."}
+]

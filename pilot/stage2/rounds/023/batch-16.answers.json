@@ -1,0 +1,12 @@
+[
+{"case": "R023C061", "answer": {"attackers": [{"id": 105, "target": "opponent"}]}, "reason": "Opponent is tapped out; Freebooter dies into a Treasure, and sacrificing Clue and Treasures with the Pursuit trigger can make it a 4/4 lifelinker."},
+{"case": "R023C062", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}]}, "reason": "With three Biotechs each artifact sacrifice deals 6: Lander plus Treasure is 12, or Lander plus Smaug's attack is 11, lethal against 10 life."},
+{"case": "R023C063", "answer": {"blocks": [{"blocker": 57, "attacker": 84}]}, "reason": "Kíli's 12 damage is lethal, so chump it; the other two only take me to 4."},
+{"case": "R023C064", "answer": {"attackers": []}, "reason": "Attacking for 3 into 40 life does nothing; keep both creatures back as blockers."},
+{"case": "R023C065", "answer": {"attackers": [{"id": 189, "target": "opponent"}]}, "reason": "Opponent is at 2 with no flying blockers, so the 6/6 flying Dragon is lethal; Treasures back it up."},
+{"case": "R023C066", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 104, "target": "opponent"}, {"id": 105, "target": "opponent"}, {"id": 80, "target": "opponent"}]}, "reason": "Opponent is at 5 with no creatures and cannot animate a Reef; attacking with everything is lethal."},
+{"case": "R023C067", "answer": {"blocks": [{"blocker": 29, "attacker": 113}]}, "reason": "At 6 life I must block the 6-power Excruciator; Spider-Man then leaves me at 2 and Freebooter leaves a Treasure."},
+{"case": "R023C068", "answer": {"blocks": [{"blocker": 104, "attacker": 35}]}, "reason": "Opponent decks on their next draw; chump with Freebooter to preserve life and gain a Treasure worth 2 damage with Biotech."},
+{"case": "R023C069", "answer": {"attackers": [{"id": 124, "target": "opponent"}]}, "reason": "No flying blockers: Smaug deals 4 plus 1 from the Treasure, taking them to 3, while I am safe at 15."},
+{"case": "R023C070", "answer": {"blocks": [{"blocker": 105, "attacker": 4}]}, "reason": "Chump the Reef with Freebooter: saves 4 life, denies a Curiosity card and leaves a Treasure to drain with."}
+]

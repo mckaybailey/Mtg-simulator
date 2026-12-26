@@ -1,0 +1,7 @@
+[
+{"case": "R023C023", "answer": {"land": "Swamp", "cast": []}, "reason": "Attack with the three flyers (4 evasive damage) for lethal against 2 life with no flying blocker; hold Tidebinder mana for a disruptive ability."},
+{"case": "R023C024", "answer": {"attackers": [{"id": 50, "target": "opponent"}, {"id": 33, "target": "opponent"}]}, "reason": "Opponent has no untapped blockers and 5 life; Kaito plus Tidebinder is 6 damage, lethal."},
+{"case": "R023C025", "answer": {"land": null, "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "during", "target": null}, {"card": "Dream Beavers", "timing": "after", "target": null}]}, "reason": "Attack with Beavers, ninjutsu Kaito returning it, then recast Beavers with the last mana for a drain, a life and a blocker, and use Kaito for cards."},
+{"case": "R023C026", "answer": {"attackers": [{"id": 130, "target": "opponent"}, {"id": 77, "target": "opponent"}, {"id": 101, "target": "opponent"}, {"id": 135, "target": "opponent"}]}, "reason": "Opponent has no creatures, no hand and 7 life; all four attackers deal 8, lethal."},
+{"case": "R023C027", "answer": {"cast": [{"card": "Bitter Triumph", "target": "#49"}]}, "reason": "Smaug kills me next turn, so destroy him now with otherwise unused mana (discarding the spare Curiosity), leaving my own turn's mana free."}
+]

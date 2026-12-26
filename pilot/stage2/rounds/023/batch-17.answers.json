@@ -1,0 +1,12 @@
+[
+{"case":"R023C071","answer":{"attackers":[{"id":5,"target":"opponent"},{"id":44,"target":"opponent"},{"id":42,"target":"opponent"},{"id":32,"target":"opponent"},{"id":10,"target":"opponent"}]},"reason":"No untapped blockers and an empty hand: 6 combat damage plus 5 from sacrificing the Treasure beats 8 life."},
+{"case":"R023C072","answer":{"attackers":[{"id":59,"target":"opponent"}]},"reason":"Opponent is tapped out; Zealot hits for 3 or trades with a 2/1, while Freebooter and Pollinator stay home to block and Torch is ready for Curiosity."},
+{"case":"R023C073","answer":{"land":null,"cast":[{"card":"Gene Pollinator","timing":"before","target":null}]},"reason":"Opponent is tapped out; Pollinator is 4 damage at any time through Zealot and two Biotechs, and attacking puts them near dead."},
+{"case":"R023C074","answer":{"land":null,"cast":[{"card":"Biotech Specialist","timing":"before","target":null},{"card":"Stir Up Trouble","timing":"before","target":"#102"}]},"reason":"With two Biotechs each Treasure sacrificed deals 4; Stir Up sacrificing a Treasure kills the only flying blocker, then the Dragon attacks for lethal."},
+{"case":"R023C075","answer":{"blocks":[]},"reason":"Spyglass Siren has flying and neither untapped creature can block it; 1 damage at 16 life is fine."},
+{"case":"R023C076","answer":{"land":"Blooming Marsh","cast":[{"card":"The Misty Mountains Cold","timing":"before","target":null},{"card":"Torch the Tower","timing":"during","target":"#49"}]},"reason":"Misty gives more fodder so Zealot attacks as about a 7/6 lifelinker with Pursuit: lethal unblocked, and with bargained Torch as backup it kills a blocking Emeritus."},
+{"case":"R023C077","answer":{"blocks":[{"blocker":49,"attacker":132}]},"reason":"Either unblocked attacker is lethal at 3 life; block the largest one, as nothing better is available."},
+{"case":"R023C078","answer":{"land":null,"cast":[{"card":"Greedy Freebooter","timing":"before","target":null}]},"reason":"Add a body that leaves a Treasure, use the remaining mana and Treasure to crack the Clue for Biotech damage, and attack with Pursuit counters; hold Stir Up as they have no creature."},
+{"case":"R023C079","answer":{"blocks":[{"blocker":86,"attacker":158}]},"reason":"Nine damage is exactly lethal at 9 life, so Sackville must block one Monk."},
+{"case":"R023C080","answer":{"attackers":[{"id":31,"target":"opponent"},{"id":49,"target":"opponent"}]},"reason":"The opponent has no creatures, so both attack freely; at 4 life against control we need to close fast."}
+]

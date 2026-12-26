@@ -1,0 +1,2 @@
+[{"case": "R023C120", "answer": {"blocks": [{"blocker": 5, "attacker": 107}]}, "reason": "At 7 life facing Specialist plus Sackville drains (3 per artifact), 2 more damage puts me in range of Treasure plus Clue; trade Gecko and keep Mentor."},
+{"case": "R023C121", "answer": {"attackers": [{"id": 77, "target": "opponent"}, {"id": 86, "target": "opponent"}, {"id": 176, "target": "opponent"}, {"id": 133, "target": "opponent"}]}, "reason": "Opponent has no untapped creatures or mana, so everything attacks for 8 free damage, and the crack-back is tiny."}]

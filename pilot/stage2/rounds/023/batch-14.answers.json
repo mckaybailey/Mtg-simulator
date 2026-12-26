@@ -1,0 +1,2 @@
+[{"case": "R023C049", "answer": {"land": "Riverpyre Verge", "cast": []}, "reason": "Opponent is at 1 life with no creatures: attack with Crab for lethal and hold Spell Pierce and Spell Snare for any answer."},
+ {"case": "R023C050", "answer": {"action": "counter", "with": "Get Out"}, "reason": "Opponent is at 4 with an empty board; countering denies a blocker plus Lander sacrifice fodder, so Hearth and Crab should be lethal next turn."}]
