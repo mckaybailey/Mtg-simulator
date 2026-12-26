@@ -1,0 +1,6 @@
+[
+{"case": "R038C007", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: Dirge (return mode, 4 mana) brings back Biotech Specialist + Umbral Collar Zealot, then Sackville sacrifices a Lander and Zealot the other Lander and both Treasures: 4 tokens x 5 = 20, exactly lethal."},
+{"case": "R038C008", "answer": {"attackers": [{"id": 84, "target": 6}]}, "reason": "Opponent is tapped out; kill The Theorist (2 loyalty), cracking the Clue and Treasure with Pursuit's trigger on the stack to make Sackville 4/4 so it survives blocks."},
+{"case": "R038C009", "answer": {"land": "Blood Crypt", "cast": [{"card": "The Misty Mountains Cold", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#177"}]}, "reason": "Opponent is tapped out, so use all six mana: Saga Treasure feeds Sackville (draw, new Treasure), which feeds Stir Up on the Robot; Crypt enters tapped at 3 life, no attack, Sackville stays back to block."},
+{"case": "R038C010", "answer": {"blocks": []}, "reason": "Both attackers are flying Bats and none of my untapped creatures can block flyers; 2 damage at 13 life is fine."}
+]
