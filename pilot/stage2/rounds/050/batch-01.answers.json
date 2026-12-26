@@ -1,0 +1,2 @@
+[{"case": "R050C001", "answer": {"action": "pass"}, "reason": "Opponent has 12 mana and an empty hand, so they simply pay {3}; a 1/1 Illusion is not worth the card."},
+{"case": "R050C002", "answer": {"attackers": [{"id": 230, "target": "opponent"}, {"id": 35, "target": "opponent"}]}, "reason": "Opponent has no creatures; 7 damage puts them to 2 with lifelink, and I keep nine mana and Theorist's +1 for a fresh blocker."}]

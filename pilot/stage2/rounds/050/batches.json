@@ -1,0 +1,62 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/050/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/050/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R050C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n105",
+    "hash": "b477559be518496de6dfa3e1dc784f9630aeec1470cd0687eef2f3788c0328b3",
+    "kind": "counter",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 23,
+      "name": "Requiting Hex",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Island",
+     "Jace's Machinations",
+     "No More Lies",
+     "Petrified Hamlet"
+    ]
+   },
+   {
+    "case": "R050C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n93",
+    "hash": "956581fcb3f75f372e064cb16ee461a3314ca44abb6c147bdcfbfd12aaa04aaf",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      230,
+      35
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "Erode",
+     "Hallowed Fountain",
+     "Jace's Machinations",
+     "No More Lies",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "Plains",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ }
+]
