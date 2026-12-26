@@ -1,0 +1,8 @@
+[
+{"case": "R037C001", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Opponent is empty-handed; land the draw engine and still hold No More Lies with six mana left."},
+{"case": "R037C002", "answer": {"action": "pass"}, "reason": "They have nine mana to pay the {3}, and Starcage, Seam Rip or Day of Judgment all clean up a 2/2."},
+{"case": "R037C003", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}, {"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Starcage exiles Sackville-Bagginses and the Treasure, then after using the old Theorist a fresh one lands on a clear board; No More Lies is easily paid for by 12 lands anyway."},
+{"case": "R037C004", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 177, "target": "opponent"}]}, "reason": "Opponent has no creatures and no untapped mana, so six free damage takes them to 3."},
+{"case": "R037C005", "answer": {"attackers": [{"id": 233, "target": "opponent"}, {"id": 34, "target": "opponent"}, {"id": 249, "target": "opponent"}, {"id": 259, "target": "opponent"}, {"id": 260, "target": "opponent"}, {"id": 269, "target": "opponent"}]}, "reason": "No blockers and no hand: nine damage takes them to 3, with counters and Captain Marvel mana still up."},
+{"case": "R037C006", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Attack with everything for 12 into an empty board at 5 life; no spell is needed, and sweepers would only hurt my own team."}
+]

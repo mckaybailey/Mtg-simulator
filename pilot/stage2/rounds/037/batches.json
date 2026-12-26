@@ -1,0 +1,249 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R037C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n80",
+    "hash": "de81de3c464f7bce1ca1ebb20bcb5b7dec6d5eee3c0c501e17a76399342ece02",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "No More Lies",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R037C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n67",
+    "hash": "8e95475219be7f88ac159091703ba06c81aaa447285f794cef1d2612df613c48",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 85,
+      "name": "The Sackville-Bagginses",
+      "manaValue": 2,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "Pinnacle Starcage",
+     "Seam Rip"
+    ]
+   },
+   {
+    "case": "R037C003",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n97",
+    "hash": "e12986cef5fa8b02badc54822dcde90b6bac091f78f3a4e8abbc9fb388928473",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Day of Judgment",
+     "Floodfarm Verge",
+     "Island",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R037C004",
+    "game": "azorius-control|jund-sacrifice|19",
+    "key": "n68",
+    "hash": "6d8ad34e4aad18d04126b78e3bfa1ddd7d4263a46cfe757932f9f4e5aaeb2ee7",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      109,
+      177
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R037C005",
+    "game": "azorius-control|jund-sacrifice|28",
+    "key": "n82",
+    "hash": "7b845816f19d214764283626be4b08043485d8b6e302ad1d63fd348fd3942226",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      233,
+      34,
+      249,
+      259,
+      260,
+      269
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Countersculpt",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage"
+    ]
+   },
+   {
+    "case": "R037C006",
+    "game": "azorius-control|jund-sacrifice|5",
+    "key": "n79",
+    "hash": "74fcead201a6a07aec4e271bc938d8b3d53b43c48dd20f7cae03e16a22607591",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Day of Judgment",
+     "Deserted Beach",
+     "Hallowed Fountain",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Four-Color Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R037C007",
+    "game": "four-color-control|jund-sacrifice|2",
+    "key": "n66",
+    "hash": "e905acaa5732d20496b158b47f9097a5d7b7a30ab4aa7e556b905ac17da3bd71",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Four-Color Control",
+    "context": {},
+    "hand": [
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Hallowed Fountain",
+     "Inevitable Defeat",
+     "North Wind Avatar",
+     "Tablet of Discovery"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Izzet Spellementals",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R037C008",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n76",
+    "hash": "85ea3b8b954772c04ccf154a158e273caf04ce5fe4ac29b94e3bcaed3da47a18",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Izzet Spellementals",
+    "context": {
+     "attackers": [
+      {
+       "id": 76,
+       "name": "Llanowar Elves",
+       "attacking": "you"
+      },
+      {
+       "id": 78,
+       "name": "Gene Pollinator",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Get Out",
+     "Get Out"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R037C009",
+    "game": "azorius-control|jund-sacrifice|12",
+    "key": "n85",
+    "hash": "87ea23ffd38ebece73752f1746473cb1ce1084b3cef091e94199a04f562ede66",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      105
+     ]
+    },
+    "hand": [
+     "Blood Crypt",
+     "Blooming Marsh",
+     "The Misty Mountains Cold"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-05",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-05.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/037/batch-05.answers.json",
+  "cases": [
+   {
+    "case": "R037C010",
+    "game": "jund-sacrifice|orzhov-lifegain|5",
+    "key": "n48",
+    "hash": "bcad8e20c0ef4fbefff217bbbcd48582d3311c2bd7913a43dcb286d73c2af074",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "canAttack": [
+      5,
+      24,
+      39,
+      228,
+      7,
+      274,
+      285
+     ]
+    },
+    "hand": [
+     "Haliya, Guided by Light"
+    ]
+   }
+  ]
+ }
+]
