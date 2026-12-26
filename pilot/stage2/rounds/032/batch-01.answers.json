@@ -1,0 +1,9 @@
+[
+{"case": "R032C001", "answer": {"blocks": [{"blocker": 209, "attacker": 12}, {"blocker": 217, "attacker": 12}]}, "reason": "Double-block kills The Sackville-Bagginses, their drain engine; a 1-loyalty Jace token is replaceable with Theorist's Sanctum."},
+{"case": "R032C002", "answer": {"land": null, "cast": []}, "reason": "Their board is only two Maps; hold sweepers, Get Lost and the counter for real threats and use spare mana on Theorist's Sanctum at their end step."},
+{"case": "R032C003", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out with no board: kicked Consult digs ten deep for two cards with six mana left; hold Machinations for their turn and attack with the Robot."},
+{"case": "R032C004", "answer": {"land": "Deserted Beach", "cast": []}, "reason": "Captain Marvel attacks in the air for lethal against 4 life with no blockers and no untapped mana; hold the rest."},
+{"case": "R032C005", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Captain Marvel attacks in the air for lethal against 1 life; no need to sweep, keep No More Lies up."},
+{"case": "R032C006", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Opponent has no hand and it is the end step, so use the two spare mana to dig seven deep for a land or threat."},
+{"case": "R032C007", "answer": {"attackers": [{"id": 35, "target": "opponent"}]}, "reason": "Five flying damage is lethal against 3 life and they have no flying blocker."}
+]

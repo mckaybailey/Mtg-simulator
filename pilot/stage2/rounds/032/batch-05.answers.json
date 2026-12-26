@@ -1,0 +1,8 @@
+[
+{"case": "R032C013", "answer": {"land": "Thornspire Verge", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Dirge (return mode only, keeping 3 mana for No More Lies) brings back Smaug with haste; crack both Clues first so the Pursuits grow him, then attack in the air."},
+{"case": "R032C014", "answer": {"cast": [{"card": "Requiting Hex", "target": "#251"}]}, "reason": "The mana is otherwise wasted; Hex has few better targets here, removes the only attacker/blocker and may draw out a counterspell before my turn."},
+{"case": "R032C015", "answer": {"land": null, "cast": [{"card": "Biotech Specialist", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#216"}]}, "reason": "Biotech blocks and makes a Lander; sacrificing the Lander to Stir Up deals 2 and kills an untapped Illusion, slowing the swarm."},
+{"case": "R032C016", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "after", "target": null}]}, "reason": "Attack with both into an empty board (7 to 5), then Dirge with both modes: tutor Biotech, return Biotech plus Zealot, and sacrifice Lander, Pollinator, Freebooter and its Treasure for 6, which is lethal."},
+{"case": "R032C017", "answer": {"blocks": [{"blocker": 176, "attacker": 100}]}, "reason": "No block survives 13 damage, but sacrificing the Treasures for mana now deals 3 each with Biotech and Sackville, lethal from 7; the Dragon safely eats a Curator and avoids the deathtouch Cultivator."},
+{"case": "R032C018", "answer": {"blocks": []}, "reason": "The Bat flies and I have no flyer or reach creature, so no block is legal; 1 damage at 17 life is harmless."}
+]

@@ -1,0 +1,381 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R032C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n70",
+    "hash": "abd6b5f12d891fe51d9b282559b343ca3a18b29ec0f29f5e8bfe35bd8f2a4a09",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "attackers": [
+      {
+       "id": 12,
+       "name": "The Sackville-Bagginses",
+       "attacking": "you"
+      },
+      {
+       "id": 32,
+       "name": "Greedy Freebooter",
+       "attacking": "Jace Token"
+      }
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R032C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n60",
+    "hash": "8cbc54dde438544f7552528cc9772b13eb2c82ddd31179db8cb8540eb344f4f4",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Day of Judgment",
+     "Get Lost",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "Pinnacle Starcage"
+    ]
+   },
+   {
+    "case": "R032C003",
+    "game": "azorius-control|jund-sacrifice|19",
+    "key": "n62",
+    "hash": "5c0e87466d97e1b7f96f929c9a18ca6d9936649e7fea4b9acb45c3c9fa85859a",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Consult the Star Charts",
+     "Jace's Machinations"
+    ]
+   },
+   {
+    "case": "R032C004",
+    "game": "azorius-control|jund-sacrifice|21",
+    "key": "n64",
+    "hash": "bde17bfd89ac219df963bc231150b60c9cef655e8e388052db5c0a6523e95a17",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Deserted Beach",
+     "No More Lies",
+     "Pinnacle Starcage"
+    ]
+   },
+   {
+    "case": "R032C005",
+    "game": "azorius-control|jund-sacrifice|27",
+    "key": "n57",
+    "hash": "93f1d10e24277f152911178e6e066e32530b72b0c6b3aee59297c701d6fd47da",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Day of Judgment",
+     "Day of Judgment",
+     "Floodfarm Verge",
+     "No More Lies",
+     "Petrified Hamlet",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R032C006",
+    "game": "azorius-control|jund-sacrifice|28",
+    "key": "n67",
+    "hash": "c6b865d9518a7191e5ce508ffcb4152b86b3785311c5f12a60986fdbacf823ef",
+    "kind": "endstep",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "castable": [
+      "Consult the Star Charts"
+     ]
+    },
+    "hand": [
+     "Consult the Star Charts",
+     "Countersculpt",
+     "Countersculpt",
+     "Get Lost",
+     "Pinnacle Starcage"
+    ]
+   },
+   {
+    "case": "R032C007",
+    "game": "azorius-control|jund-sacrifice|8",
+    "key": "n64",
+    "hash": "62db730a50fe339d0f66e2da408e154552e1a6f9fab998fdb0d0b059556f23f5",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      35
+     ]
+    },
+    "hand": [
+     "Countersculpt",
+     "Day of Judgment",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Dimir Midrange",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R032C008",
+    "game": "dimir-midrange|jund-sacrifice|28",
+    "key": "n61",
+    "hash": "8aed816883ac80283a339490406cb6e9f7f8821b4941cad28ab96457441ccff8",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Dimir Midrange",
+    "context": {
+     "canAttack": [
+      55,
+      29
+     ]
+    },
+    "hand": [
+     "Enduring Curiosity",
+     "Gloomlake Verge",
+     "Gloomlake Verge",
+     "Tishana's Tidebinder"
+    ]
+   },
+   {
+    "case": "R032C009",
+    "game": "dimir-midrange|jund-sacrifice|5",
+    "key": "n66",
+    "hash": "f50c5b17b78c1c887d9bfe896656965bf4719609aca81e9836e18077e6425913",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Dimir Midrange",
+    "context": {},
+    "hand": [
+     "Enduring Curiosity",
+     "Gloomlake Verge",
+     "Kaito, Bane of Nightmares"
+    ]
+   },
+   {
+    "case": "R032C010",
+    "game": "dimir-midrange|jund-sacrifice|9",
+    "key": "n66",
+    "hash": "bec6d4cb1d397c651205077cbd544a865ac287a71a411127546e89217b3ae191",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Dimir Midrange",
+    "context": {},
+    "hand": [
+     "Floodpits Drowner",
+     "The Wondrous Wasp",
+     "Tishana's Tidebinder",
+     "Watery Grave",
+     "We Say Thee Nay!"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Golgari Midrange",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R032C011",
+    "game": "golgari-midrange|jund-sacrifice|2",
+    "key": "n57",
+    "hash": "b80c78061108ccd759d1aa1c628d8f7961bcd63e4ed215fbea24dee11ee8ba97",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Golgari Midrange",
+    "context": {},
+    "hand": [
+     "Deadly Cover-Up",
+     "Doctor Doom",
+     "Maelstrom Pulse",
+     "Swamp"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Izzet Spellementals",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R032C012",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n67",
+    "hash": "aad438c64851eba3f79c1f5eb8e7aad01aa74631381186ff809c7648d0ff1863",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Izzet Spellementals",
+    "context": {
+     "canAttack": [
+      56
+     ]
+    },
+    "hand": [
+     "Eddymurk Crab",
+     "Get Out",
+     "Get Out"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-05",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-05.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/032/batch-05.answers.json",
+  "cases": [
+   {
+    "case": "R032C013",
+    "game": "azorius-control|jund-sacrifice|12",
+    "key": "n78",
+    "hash": "4aefcff09cc37451aa9457fe622cf58223d908ffa7a71adef98062a8b01e37ae",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Blood Crypt",
+     "Blooming Marsh",
+     "Greedy Freebooter",
+     "Lively Dirge",
+     "Thornspire Verge"
+    ]
+   },
+   {
+    "case": "R032C014",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n88",
+    "hash": "2f0495af558d81a98eaa58fef0e55ce095ecff65c763598fca840848e0b0b419",
+    "kind": "endstep",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "castable": [
+      "Requiting Hex"
+     ]
+    },
+    "hand": [
+     "Requiting Hex"
+    ]
+   },
+   {
+    "case": "R032C015",
+    "game": "azorius-control|jund-sacrifice|5",
+    "key": "n69",
+    "hash": "577672a6a5b6fe1df6ed5fd130a45819044c832ac460c565e6212db7a2f95c75",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Biotech Specialist",
+     "Stir Up Trouble"
+    ]
+   },
+   {
+    "case": "R032C016",
+    "game": "four-color-control|jund-sacrifice|2",
+    "key": "n54",
+    "hash": "59d0dd7981a8b0f24f117f2e8f3e1c66a01539231e92660cb814c15ab94b5a8a",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Lively Dirge",
+     "Stir Up Trouble"
+    ]
+   },
+   {
+    "case": "R032C017",
+    "game": "jund-sacrifice|mono-green-landfall|6",
+    "key": "n51",
+    "hash": "242bba84178bf4dab1640910e866bb82e629246cae93ba42e695ce611863a432",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 132,
+       "name": "Carnivorous Cultivator",
+       "attacking": "you"
+      },
+      {
+       "id": 100,
+       "name": "Keen-Eyed Curator",
+       "attacking": "you"
+      },
+      {
+       "id": 101,
+       "name": "Keen-Eyed Curator",
+       "attacking": "you"
+      },
+      {
+       "id": 117,
+       "name": "Forest",
+       "attacking": "you"
+      },
+      {
+       "id": 118,
+       "name": "Forest",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   },
+   {
+    "case": "R032C018",
+    "game": "jund-sacrifice|orzhov-lifegain|5",
+    "key": "n43",
+    "hash": "d1603205815009aa43e8b09a32531c2b6b0d91f35613d8a75e25bf50775de9bf",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 228,
+       "name": "Bat Token",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Greedy Freebooter"
+    ]
+   }
+  ]
+ }
+]

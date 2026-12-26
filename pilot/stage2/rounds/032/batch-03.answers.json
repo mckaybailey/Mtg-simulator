@@ -1,0 +1,1 @@
+[{"case": "R032C011", "answer": {"land": "Swamp", "cast": [{"card": "Maelstrom Pulse", "timing": "before", "target": "#106"}]}, "reason": "Pulse the only blocker (Greedy Freebooter), then attack with Vraska and Emeritus: either one alone is lethal against 3 life."}]

@@ -1,0 +1,5 @@
+[
+{"case": "R032C008", "answer": {"attackers": [{"id": 55, "target": "opponent"}, {"id": 29, "target": "opponent"}]}, "reason": "Two flyers deal exactly 4 to an opponent at 4 life with no flying blockers: lethal."},
+{"case": "R032C009", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "before", "target": null}]}, "reason": "Kaito -2 on Gene Pollinator (#4) stops a lethal Obsessive Pursuit attack and sets up Kaito plus Soulstone Sanctuary for lethal next turn; no attack this turn."},
+{"case": "R032C010", "answer": {"land": null, "cast": [{"card": "Floodpits Drowner", "timing": "before", "target": "#41"}]}, "reason": "Drowner taps the only blocker, then attacking with everything deals 8 to an opponent at 6; hold Watery Grave so no life is paid into Biotech Specialist's Treasure damage."}
+]
