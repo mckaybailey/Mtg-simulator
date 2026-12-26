@@ -1,0 +1,7 @@
+[
+{"case": "R034C001", "answer": {"action": "pass"}, "reason": "Only two mana for one counter; a 1/1 Freebooter is not worth it with two more cards in their hand."},
+{"case": "R034C002", "answer": {"action": "pass"}, "reason": "They can pay {3} and two Starcages plus Day of Judgment handle a 1/2 mana creature easily."},
+{"case": "R034C003", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Full hand and seven spare mana; stopping their only threat protects the Theorist and grows the Jace token, with No More Lies still up."},
+{"case": "R034C004", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "They are topdecking with an empty board; two mana answers their only threat, grows Jace and leaves five for Captain Marvel or more counters."},
+{"case": "R034C005", "answer": {"land": "Deserted Beach", "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Attack with all Illusions for 5, threatening lethal next turn; kicked Consult finds counters while six mana stays up for them or a flashed Captain Marvel; Starcage would exile my own Illusions."}
+]

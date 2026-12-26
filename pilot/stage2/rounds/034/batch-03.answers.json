@@ -1,0 +1,6 @@
+[
+{"case": "R034C007", "answer": {"attackers": [{"id": 44, "target": 224}, {"id": 32, "target": 224}]}, "reason": "One Robot cannot block both, so Jace dies; Biotech survives a Robot block, Freebooter leaves a Treasure, and Sackville stays home safe."},
+{"case": "R034C008", "answer": {"land": "Starting Town", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Four-mana Dirge returns Biotech plus Sackville, rebuilding the combo with a drain, a card and a Treasure while the opponent is mostly tapped out."},
+{"case": "R034C009", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Freebooter is a chump blocker that leaves a Treasure; Torch cannot kill a 5/5, so hold it, and do not attack into the Crab."},
+{"case": "R034C010", "answer": {"attackers": [{"id": 78, "target": "opponent"}, {"id": 124, "target": "opponent"}]}, "reason": "The huge Pollinator grows with Pursuit and can gain lifelink, Smaug flies and adds Treasure damage, while the drain engine and Zealot stay home safe as blockers."}
+]
