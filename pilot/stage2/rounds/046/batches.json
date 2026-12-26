@@ -1,0 +1,113 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/046/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/046/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R046C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n97",
+    "hash": "97d7c19721ca587b5566cb7521799f2c53a37659c5e2008f74babf4513ac7803",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Consult the Star Charts",
+     "No More Lies",
+     "Seam Rip"
+    ]
+   },
+   {
+    "case": "R046C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n86",
+    "hash": "935cf7824b1e8af204bcff24d9f0e3e05650aade034978b21d4f620e8446b57f",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 130,
+      "name": "Obsessive Pursuit",
+      "manaValue": 2,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Erode",
+     "Floodfarm Verge",
+     "Hallowed Fountain",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R046C003",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n119",
+    "hash": "711b203f906a1591993e6c6271ac93681e09cbdcbed5f44cb257e008ab6171d2",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      317,
+      337,
+      338
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Jace's Machinations",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/046/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/046/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R046C004",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n95",
+    "hash": "eb967112e19c7d42594fe54d925f0332f2983f38925c5b87c6053a2eb559a3b0",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 56,
+       "name": "Sunderflock",
+       "attacking": "you"
+      },
+      {
+       "id": 13,
+       "name": "Eddymurk Crab",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Torch the Tower"
+    ]
+   }
+  ]
+ }
+]

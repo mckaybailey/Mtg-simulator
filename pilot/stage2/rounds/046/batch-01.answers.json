@@ -1,0 +1,5 @@
+[
+{"case": "R046C001", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}, {"card": "Seam Rip", "timing": "before", "target": "#276"}]}, "reason": "Kicked Consult digs 11 deep for two cards, Seam Rip on a Treasure slows the Saga's Dragon, and six mana stays up for No More Lies plus another counter."},
+{"case": "R046C002", "answer": {"action": "pass"}, "reason": "They have 10 untapped mana and simply pay {3}; Obsessive Pursuit is slow on an empty board, so keep No More Lies for a turn they are tight on mana."},
+{"case": "R046C003", "answer": {"attackers": [{"id": 317, "target": "opponent"}, {"id": 337, "target": "opponent"}, {"id": 338, "target": "opponent"}]}, "reason": "Opponent is at 4 life with no blockers and the three attackers deal 5, which is lethal."}
+]
