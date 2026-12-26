@@ -61,6 +61,16 @@ say happened. `crosscheck.py RUN_DIR... --out DIR` replays snapshot runs in dry 
 records, snapshot files and the driver's close filter against `close_spot`. `payload.py` is the
 answer grammar shared by all of them (unit tests in `tests/test_llm_pilot.py`).
 
+For a finished stage (engine time only, no subagents): `ab.py forge RUN` plays the same games with
+Forge alone into `RUN/forge.jsonl` and checks them against `sim-matchups.json`, and `ab.py report RUN
+DECK` prints both arms and the paired difference. `attribute.py` replays each game with its first k
+answers and Forge for the rest, for every k that changes something, so the difference splits into
+decisions, seats and kinds (about 80 minutes for 510 games). `land_cost.py` measures the shock lands Forge
+left tapped under the pilot's plans. During a stage, `step.sh` waits for a round's answers, collects,
+commits, pushes and writes the next round; `drop_answer.py` and `merge_answers.py` re-ask single
+cases. Two traps in replays: the game id is part of every decision hash, and decision keys count
+snapshots, so keep the original job id and a `snap_path`.
+
 ## `log_analysis/`
 
 Exploratory scripts that parse the per-game text logs of a run made with `--save-logs`; they

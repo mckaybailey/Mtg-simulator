@@ -5,7 +5,24 @@ goal of the project: make mtgsim's Forge AI play more like real players, so simu
 rates track real ones. Numbers and methods are in `VALIDATION.md`; this note says what is done,
 what was learned and what to do next.
 
-## CHECKPOINT 7 Dec 2026, latest: stage 1 done; ask the user before stage 2. START HERE
+## CHECKPOINT 26 Dec 2026, latest: stage 2 done, Jund lost ground; stage 3 not started. START HERE
+
+**State.** Stage 2 (`pilot/stage2`, 510 games, 0 diverged) is finished and analysed; everything is
+committed on `claude/relaxed-franklin-4vtvog`. `docs/llm-pilot-plan.md`, "Stage 2 results", has it all.
+
+**Result.** Jund Sacrifice wins 38.4% (34.3–42.7) with Forge on both seats and 29.8% (26.0–33.9) with
+Claude making both seats' close decisions: −8.6 points (−13.1 to −4.1), away from its real 57.6%.
+
+**Why.** Claude's answers for the opponents cost Jund 72 wins (40 to 104), mostly for the non-creature
+decks; its answers for Jund gained 28 (−6 to +63). Against the six creature decks neither side
+clearly gained. Forge leaving shock lands tapped under a plan that needed them is a real fault (86% of such
+Jund plans failed) but cost nothing measurable (−5 wins if fixed, −24 to +14).
+
+**Next: ask the user.** Stage 3 (Dimir Uldaros) was conditional on a reliable gain, which did not come. Do
+not start it without them. Any later stage should set `Job.pay_land = "all"` in `pilot.job_for`
+(a new run only: it changes games).
+
+## CHECKPOINT 7 Dec 2026: stage 1 done; ask the user before stage 2
 
 **State.** Everything is committed and pushed on `claude/relaxed-franklin-4vtvog`. The user approved
 stage 1 and it ran the same day: `pilot/stage1` (committed after each of its 26 rounds), Jund

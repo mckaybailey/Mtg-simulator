@@ -218,6 +218,13 @@ Without it nothing below runs and the job line, the controllers and every record
   change and at game end): an attack or block that Forge never asked for (for example only an
   unblockable attacker), a main or endstep item still uncast when its window ended, a counter whose
   spell left the stack first. So every answer is either carried out or has a logged fallback.
+- **Lands that ask for life** (`payland=all` or `payland=KEY`, off by default). Forge itself decides
+  whether to pay 2 life for a shock land (`TapAi.willPayUnlessCost`): only when a card in hand costs
+  exactly the number of lands, and never with a look at the plan. So a plan that needed the new shock
+  land's mana failed 86% of the time for Jund in stage 2. With the option the life is paid when the
+  plan's uncast spells cost more than the mana available without the land (and life is above 3).
+  Stages 1 and 2 ran without it; use `payland=all` (`Job.pay_land`) in any new stage. It changes the
+  games, so never switch it on inside a run.
 - **Result.** The result line adds `pilot`: `pending` (`key`, `hash`, `decision` = the case line, or
   null), `diverged` (a key or null), `game` (the snapshot head: `first`, both seats' decks and main
   lists, for rendering the case) and `decisions` (per decision reached: `key`, `kind`, `seat`,

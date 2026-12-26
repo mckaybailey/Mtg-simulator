@@ -1010,6 +1010,18 @@ corrected text; the table includes the regrade.
 better play from shared reasoning. It is an upper bound. That Forge wins 9 planning cases, several
 of them clear answerer errors, shows the judges do not side with the answerer reflexively.
 
+## Claude making both seats' close decisions (26 December 2026)
+
+Jund Sacrifice against the 17 other meta decks, 510 games on the calibration seeds (`pilot/stage2`,
+details in `docs/llm-pilot-plan.md`, "Stage 2 results"). Forge on both seats: 38.4% (34.3–42.7), equal
+to the stored calibration in every pairing. Claude's close decisions on both seats: 29.8% (26.0–33.9).
+Paired difference −8.6 points (−13.1 to −4.1); Jund's real rate is about 57.6%, so it moved away from it.
+
+Replaying each game answer by answer splits the −44 wins into the opponents' answers, −72 (−104 to −40),
+and Jund's own, +28 (−6 to +63). Against the six creature decks neither side's answers had a clear
+effect. Reproduce with `tools/llm_pilot/ab.py report`, `attribute.py report` and `land_cost.py report`
+on the committed files.
+
 ## The goldfish model
 
 Unit tests check the opening-hand land counts against the exact hypergeometric distribution

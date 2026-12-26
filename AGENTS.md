@@ -17,8 +17,8 @@ measured and how far results can be trusted. Each folder with code or data has i
 `docs/ai-pilot-status.md` is the handoff note for the unfinished work on the AI pilot: what is done, what was
 learned and what to do next. Read it before working on the AI, patches or calibration.
 `docs/llm-pilot-plan.md` (26 Nov) is the plan for the in-game step: Claude subagents make the planning decks'
-close decisions in real games, by replaying each game to its next unanswered decision. Stage 0
-(the driver hook and `tools/llm_pilot/`) is built; stage 1 has a runbook in `docs/ai-pilot-status.md`.
+close decisions in real games, by replaying each game to its next unanswered decision. Stages
+0 to 2 are done (results in the same file); the runbook is in `docs/ai-pilot-status.md`.
 `tools/` holds the analysis scripts behind the numbers in `VALIDATION.md` (see its README):
 calibration and arm comparisons, `mc_cost.py` for Monte Carlo runs, and `log_analysis/`, which
 parses the game logs of a `--save-logs` run. `mtgsim/forge_patches/README.md` lists every Forge
@@ -71,7 +71,11 @@ driver's `decide=` hook and the orchestrator `tools/llm_pilot/` (results in `doc
 "Stage 0 results": the replay test gives 60 of 60 Jund games identical, every enforced answer is
 carried out or logged, 20.9 close decisions per game). Stage 1 ran on 7 Dec (`pilot/stage1`, 30 games,
 0 diverged, 18.4 close decisions per game, 160 batches, 1 parse failure, 9.8% fallbacks, 52 minutes;
-"Stage 1 results" in `docs/llm-pilot-plan.md`). Stage 2 (510 games) waits for the user's approval. Start
+"Stage 1 results" in `docs/llm-pilot-plan.md`). Stage 2 finished on 26 Dec
+(`pilot/stage2`, 510 games, 0 diverged): Jund wins 38.4% with Forge on both seats and 29.8% with
+Claude's close decisions on both, −8.6 points (−13.1 to −4.1), because Claude helped the opponents
+(−72 Jund wins, −104 to −40) more than Jund (+28, −6 to +63); "Stage 2 results" there. Stage 3
+(Dimir Uldaros) was conditional on a gain and is not started; ask the user first. Start
 from the latest checkpoint ("START HERE") in `docs/ai-pilot-status.md`.
 
 ## LLM pilot runs: usage limits and resuming (rule for every session)
@@ -207,7 +211,7 @@ Always pass on the limits with the numbers:
 ## Working on the code
 
 - Python 3.9+, standard library only; no third-party imports, no pytest.
-- Tests: `python3 -m unittest discover -s tests` (318 tests, ~5 minutes because the integration
+- Tests: `python3 -m unittest discover -s tests` (334 tests, ~5 minutes because the integration
   test plays real games; the unit tests alone take ~3 seconds).
 - Forge is pinned by `FORGE_PINNED_REF` in `mtgsim/forge.py`. The Java driver uses Forge
   internals, so bump the pin deliberately and re-run the integration test plus a mirror match

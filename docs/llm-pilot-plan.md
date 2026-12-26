@@ -5,7 +5,7 @@ in about half of 198 logged decisions. Same-model judges preferred the subagents
 (78–93%) of the planning decks' decided cases. That figure is an upper bound, because the judges
 share the answerer's model. The in-game step answers the question without a judge. The planning
 decks play real games in which Claude makes the close decisions, and the result is a win rate.
-This note is the plan for it. Stage G (the guides) is done and frozen; stage 0 is built and tested ("Stage 0 results"); stage 1 ran on 7 Dec ("Stage 1 results"); stage 2 waits for the user.
+This note is the plan for it. Stage G (the guides) is done and frozen; stage 0 is built and tested ("Stage 0 results"); stage 1 ran on 7 Dec ("Stage 1 results"); stage 2 finished on 26 Dec ("Stage 2 results"): Jund won 8.6 points less than with Forge on both seats. Stage 3 is not started.
 
 **Decided by the user (26 Nov).** The decks are Jund Sacrifice, then Dimir Uldaros. Stage 2 uses
 about 500 games a deck: 30 per pairing against the 17 others, 510 games. The user will not grade
@@ -161,7 +161,7 @@ Jund has no counterspells, but several opponents in the full field do.
   share seeds but diverge after the first changed decision.
 - **What it shows:** a gain of 6 or more counts as a reliable gain, and 15 or more is clear.
 
-**Stage 3: only if stage 2 shows a reliable gain.**
+**Stage 3: only if stage 2 shows a reliable gain.** (It did not: see "Stage 2 results". Not started.)
 - Dimir Uldaros (−17.7, holds counterspells), the same way. Its guide and its opponents' guides
   already exist from stage G.
 - Put the two decks' new pairing results into the Swiss calibration (`calibrate`, as a new pairing
@@ -358,6 +358,83 @@ hours of subagent time, which is 2–3 hours of wall time at 10 batches at once.
 stage 2 is likely to hit the plan's usage limit more than once; the resume rule in `AGENTS.md`
 covers that. The main session also starts each subagent itself, about 1,000 launches, so expect
 several context compactions; the run folder carries the state through them.
+
+## Stage 2 results (finished 26 Dec 2026)
+
+`pilot/stage2`: Jund Sacrifice against all 17 other meta decks, 30 games each, seed 1, Claude with a
+guide on both seats. All 510 games finished and none diverged. The Forge-only arm (`forge.jsonl`,
+same games and seeds) equals the stored calibration run in 17 of 17 pairings.
+
+**Jund got worse, not better.** Its real win rate is about 57.6%.
+
+| Both seats piloted by | Jund's wins | Win rate (95%) |
+|---|---|---|
+| Forge | 196 of 510 | 38.4% (34.3–42.7) |
+| Claude (close decisions) | 152 of 510 | 29.8% (26.0–33.9) |
+| Paired difference | 56 won only with Claude, 100 only with Forge | **−8.6 points (−13.1 to −4.1)** |
+
+| Opponent | Forge wins | Claude wins | | Opponent | Forge wins | Claude wins |
+|---|---|---|---|---|---|---|
+| Azorius Artifacts | 15 | 9 | | Golgari Midrange | 10 | 6 |
+| Azorius Control | 17 | 11 | | Grixis Reanimator | 16 | 19 |
+| Azorius Momo | 14 | 6 | | Izzet Prowess | 17 | 13 |
+| Boros Dragons | 8 | 2 | | Izzet Spellementals | 9 | 10 |
+| Boros Dwarves | 7 | 6 | | Mono-Black Aggro | 8 | 6 |
+| Dimir Excruciator | 17 | 15 | | Mono-Green Landfall | 3 | 3 |
+| Dimir Midrange | 13 | 11 | | Orzhov Lifegain | 9 | 2 |
+| Dimir Uldaros | 17 | 16 | | Rakdos Lizards | 5 | 8 |
+| Four-Color Control | 11 | 9 | | | | |
+
+Wins are out of 30, so a single pairing's difference is mostly noise.
+
+- **Volume:** 57 rounds, 1,273 batches, 9,532 decisions (28.7 per game, 18.7 of them close). About 11%
+  of the answers had a part that could not be carried out and fell back to Forge.
+- **Two things changed during the run.** Two successive model versions answered (rounds 1–4 and most
+  of round 5 the older one, everything after it the newer; the `model` field of `decisions.jsonl`
+  says which). From round 7 the collector reads a target given by name, where the case shows the card
+  without an id, as "Forge chooses" instead of rejecting the batch.
+
+### Why Jund lost ground
+
+**Claude helped Jund's opponents more than it helped Jund.** `attribute.py` replayed every game with
+only its first k answers and Forge for the rest, for every k that changed something (5,580 answers,
+5,894 replays, 0 mismatches; `attribution.jsonl`). The changes of winner add up to the −44 wins:
+
+| Whose answers | Changed the game | Jund's wins gained | lost | Net (95%) |
+|---|---|---|---|---|
+| Jund's | 3,007 | 238 | 210 | +28 (−6 to +63) |
+| The opponent's | 2,573 | 175 | 247 | **−72 (−104 to −40)** |
+| of which its main-phase plans | 1,767 | 129 | 176 | −47 (−77 to −15) |
+
+- **The opponents' gain is in the non-creature decks.** Against the eleven of them, Jund's answers
+  net +36 wins (+5 to +67) and the opponents' −67 (−96 to −39), over 330 games. The largest opponent
+  gains are Azorius Artifacts and Azorius Control (−14 each), Izzet Spellementals and Dimir Uldaros
+  (−10 each).
+- **Against the six overrated creature decks nobody's answers clearly helped:** Jund's −8 (−22 to +7),
+  the opponents' −5 (−20 to +10), over 180 games. This is where Jund most needed a gain to approach
+  its real rate, and better close decisions did not supply one.
+- **No single habit explains it.** Split by kind and by type of difference (more or fewer attackers,
+  more or fewer spells, other land, keep or mulligan), no part of Jund's play is a clear loss.
+  Its weakest part is mulligans, −6 (−17 to +4).
+
+**A pilot fault was found, but it is not the cause.** Forge decides on its own whether to pay 2 life
+for a shock land, without looking at the plan. When Jund's plan needed that land's mana, the plan
+failed 249 of 291 times (86%), against 4% with other lands. The opponents' failed 66 of 98 times.
+`land_cost.py` replayed all 467 affected plans with and without the life paid, Forge playing on from
+there: 310 then went through, and Jund's wins changed by +3 (−13 to +20) for its own plans and −8
+(−16 to 0) for the opponents', −5 together (−24 to +14). The driver now has the fix as an option
+(`payland=`), off by default so stage 2 still replays; use it in any later stage.
+
+**How far to trust this.** The −8.6 points and the opponents' share are beyond noise. The splits by
+deck group were chosen after seeing the data. Each answer's effect is one continuation played by
+Forge, so only sums mean something, and they depend on the order (each answer is judged on top of the
+earlier ones). The 86% counts plans that needed the new land by mana value, not by colour.
+
+**What it means for the plan.** Stage 3's condition, a reliable gain, was not met. A deck's win rate
+with Claude on both seats measures whether that deck gains *more* than its opponents. Raising one
+underrated deck this way is therefore not a route to the real ranking by itself. Because the
+opponents also changed, a Dimir Uldaros stage would answer a different question than "does Claude pilot
+it better". Letting Claude play only the tested deck's seat would answer that one, but not calibration.
 
 ## Cost, time and limits
 
