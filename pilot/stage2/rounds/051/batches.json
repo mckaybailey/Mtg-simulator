@@ -1,0 +1,53 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/051/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/051/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R051C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n107",
+    "hash": "0119e6e6df55a62a8a154c2eaf15857f7fd429e94e5fc8d764ac10afa7f50df1",
+    "kind": "endstep",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "castable": [
+      "Jace's Machinations"
+     ]
+    },
+    "hand": [
+     "Island",
+     "Jace's Machinations",
+     "No More Lies",
+     "No More Lies",
+     "Petrified Hamlet"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/051/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/051/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R051C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n95",
+    "hash": "6ff50ee7a506bd54bb7c87a9dcd8629f08c80998086668102423a850813a8861",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Greedy Freebooter",
+     "The Sackville-Bagginses"
+    ]
+   }
+  ]
+ }
+]
