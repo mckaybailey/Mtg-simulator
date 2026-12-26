@@ -1,0 +1,2 @@
+[{"case": "R036C008", "answer": {"land": null, "cast": [{"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Turn a Map into a card, a Treasure and a drain, and add a threat; Stir Up Trouble has no target, so hold it."},
+{"case": "R036C009", "answer": {"attackers": [{"id": 76, "target": "opponent"}, {"id": 78, "target": "opponent"}]}, "reason": "Crab can block only one, so at least 1 damage puts them at 6, in range of Biotech plus Treasure, Lander and bargained Torch, while Pollinator and Freebooter stay home to chump Crab."}]

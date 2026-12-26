@@ -1,0 +1,233 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/036/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/036/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R036C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n79",
+    "hash": "a4e63468b2c12e26712c9c8610a13a144d89c94aadfd2717be9402fbb1729060",
+    "kind": "counter",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 41,
+      "name": "Biotech Specialist",
+      "manaValue": 2,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "Countersculpt"
+     ]
+    },
+    "hand": [
+     "Consult the Star Charts",
+     "Countersculpt"
+    ]
+   },
+   {
+    "case": "R036C002",
+    "game": "azorius-control|jund-sacrifice|12",
+    "key": "n83",
+    "hash": "1556137d0df8bd75d1772287b299ea95aae4654c60769aba56da492d27f795e0",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 100,
+      "name": "Torch the Tower",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "Countersculpt",
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Countersculpt",
+     "No More Lies",
+     "Petrified Hamlet"
+    ]
+   },
+   {
+    "case": "R036C003",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n94",
+    "hash": "a4f1d839384cad403db1e526d5a6cd134158d454a347dac6b066f7498ed97a5f",
+    "kind": "endstep",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "castable": [
+      "Jace's Machinations"
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "Floodfarm Verge",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R036C004",
+    "game": "azorius-control|jund-sacrifice|19",
+    "key": "n67",
+    "hash": "9ea40cb1520d6e6510cf17e405f1efe36accc4b9feeca2d753928dfc1679b45f",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Seam Rip",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R036C005",
+    "game": "azorius-control|jund-sacrifice|28",
+    "key": "n81",
+    "hash": "1ca9c76ada59b092e125b540128b9fc354f11e6c4828fdcabd3403349237faee",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Countersculpt",
+     "Jace's Machinations",
+     "No More Lies",
+     "Petrified Hamlet",
+     "Pinnacle Starcage"
+    ]
+   },
+   {
+    "case": "R036C006",
+    "game": "azorius-control|jund-sacrifice|5",
+    "key": "n78",
+    "hash": "519b286f846ada47d3cb0c5726725d03208b80c0875d8edf21c0f9b6ce0b10d8",
+    "kind": "endstep",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "castable": [
+      "Captain Marvel, Earth's Protector"
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Day of Judgment",
+     "Hallowed Fountain",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Four-Color Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/036/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/036/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R036C007",
+    "game": "four-color-control|jund-sacrifice|2",
+    "key": "n62",
+    "hash": "ae8fdf5347775bbc83bf61d363669e5f177102b8a80a063222831d8776f956cd",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Four-Color Control",
+    "context": {
+     "attackers": [
+      {
+       "id": 106,
+       "name": "Greedy Freebooter",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "Hallowed Fountain",
+     "Inevitable Defeat",
+     "Jeskai Revelation"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/036/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/036/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R036C008",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n66",
+    "hash": "82d209007ceacdb21882af21eba6d3b9c54c9c1ad82d94be6927b0415386fa4d",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Stir Up Trouble",
+     "The Sackville-Bagginses"
+    ]
+   },
+   {
+    "case": "R036C009",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n75",
+    "hash": "68d1f73064226a9baaac53fbbb927f0af1ac3ecf8b749ff87da5c58b319e813c",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      78,
+      80,
+      76
+     ]
+    },
+    "hand": [
+     "Torch the Tower"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/036/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/036/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R036C010",
+    "game": "jund-sacrifice|orzhov-lifegain|5",
+    "key": "n47",
+    "hash": "4fb082958ff632f5143ef627094e712ef1ffb9c13fa0fe4e86c38539f1ee6a26",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {},
+    "hand": [
+     "Haliya, Guided by Light",
+     "Liliana the Faultless",
+     "Moseo, Vein's New Dean",
+     "Starting Town"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+[
+{"case": "R036C001", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Opponent is hellbent; a one-for-one that denies their engine, leaves a Jace token and still leaves mana for Consult"},
+{"case": "R036C002", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Two-mana hard counter keeps Theorist alive to draw this turn; they can easily pay for No More Lies"},
+{"case": "R036C003", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Mana is otherwise unused; extra Theorist +1 and a Jace token draw now, with a huge token left over"},
+{"case": "R036C004", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#57"}, {"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Opponent is tapped out: clear the Zealot, land Theorist safely, and attack with the Robot and Restless Anchorage using the last three mana"},
+{"case": "R036C005", "answer": {"land": "Petrified Hamlet", "cast": []}, "reason": "Attack an empty board with everything including Restless Anchorage, holding both counters (or flash Captain Marvel) against a topdeck; Starcage would exile my own team"},
+{"case": "R036C006", "answer": {"cast": [{"card": "Captain Marvel, Earth's Protector", "target": null}]}, "reason": "Opponent has no hand or creatures at 5 life; Captain Marvel adds 5 flying lifelink damage to a lethal attack next turn"}
+]
