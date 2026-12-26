@@ -1,0 +1,260 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/035/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/035/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R035C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n77",
+    "hash": "e56277a6ca6b3e01cede4078eb5a6cc1b38d7bcdca7cbc0e754adfa89fcd893c",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "attackers": [
+      {
+       "id": 32,
+       "name": "Greedy Freebooter",
+       "attacking": "Jace Token"
+      },
+      {
+       "id": 44,
+       "name": "Biotech Specialist",
+       "attacking": "Jace Token"
+      }
+     ]
+    },
+    "hand": [
+     "Consult the Star Charts",
+     "Countersculpt"
+    ]
+   },
+   {
+    "case": "R035C002",
+    "game": "azorius-control|jund-sacrifice|12",
+    "key": "n81",
+    "hash": "fcac5a7775534e328d018d7c559eb606f21d1a95090307bcab208c29fd6d5ead",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Countersculpt",
+     "Meticulous Archive",
+     "No More Lies",
+     "Petrified Hamlet",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R035C003",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n64",
+    "hash": "ae864b9fe7a16680df7719f03d357fe7a63f6776fdf98ac1938fd0b19c98c19e",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Day of Judgment",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "Pinnacle Starcage",
+     "Seam Rip"
+    ]
+   },
+   {
+    "case": "R035C004",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n93",
+    "hash": "c063449c123f9c49c1498f0ab3d152478b7cebb2afc7a859879be0c62d26c950",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 84,
+      "name": "The Sackville-Bagginses",
+      "manaValue": 2,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "Floodfarm Verge",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R035C005",
+    "game": "azorius-control|jund-sacrifice|19",
+    "key": "n66",
+    "hash": "ce0180c82501d07ab8c8f38d97df6c63c1da1bf0c1b8fcd3d9aee64e8b5cb771",
+    "kind": "endstep",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "castable": [
+      "Jace's Machinations"
+     ]
+    },
+    "hand": [
+     "Jace's Machinations",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R035C006",
+    "game": "azorius-control|jund-sacrifice|28",
+    "key": "n76",
+    "hash": "f4724ffc1a5511e75660aac2caf417487fd26751e8a51defcd8470ea0f7d61f4",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      233,
+      249
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Countersculpt",
+     "Get Lost",
+     "No More Lies",
+     "Pinnacle Starcage"
+    ]
+   },
+   {
+    "case": "R035C007",
+    "game": "azorius-control|jund-sacrifice|5",
+    "key": "n74",
+    "hash": "b95586896625cca015596577858bf020560aa52d26d82514555debfee7cf8607",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      177,
+      198,
+      207,
+      210,
+      223
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Day of Judgment",
+     "Hallowed Fountain",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Izzet Spellementals",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/035/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/035/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R035C008",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n74",
+    "hash": "51d5d7773a3ba057cc09fcb8bc76d9348364d0440c4a2a9a6ae6a45057c7e48e",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Izzet Spellementals",
+    "context": {
+     "spell": {
+      "id": 105,
+      "name": "Greedy Freebooter",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "Get Out"
+     ]
+    },
+    "hand": [
+     "Get Out",
+     "Get Out"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/035/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/035/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R035C009",
+    "game": "four-color-control|jund-sacrifice|2",
+    "key": "n61",
+    "hash": "c080d73d0c7f3e3cc14fdfa0e05b1a5fc825c6cb2e634e912ad99086be81574c",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      106,
+      80
+     ]
+    },
+    "hand": [
+     "Starting Town",
+     "Stir Up Trouble"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-04",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/035/batch-04.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/035/batch-04.answers.json",
+  "cases": [
+   {
+    "case": "R035C010",
+    "game": "jund-sacrifice|orzhov-lifegain|5",
+    "key": "n46",
+    "hash": "a80ad7bfb53b37cbb1993dbd10e20d72d74a07f63bdfec4e26331d18314fa9ab",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "attackers": [
+      {
+       "id": 78,
+       "name": "Gene Pollinator",
+       "attacking": "you"
+      },
+      {
+       "id": 124,
+       "name": "Smaug the Magnificent",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Haliya, Guided by Light",
+     "Liliana the Faultless",
+     "Moseo, Vein's New Dean"
+    ]
+   }
+  ]
+ }
+]

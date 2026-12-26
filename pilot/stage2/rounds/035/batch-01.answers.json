@@ -1,0 +1,9 @@
+[
+{"case": "R035C001", "answer": {"blocks": [{"blocker": 217, "attacker": 32}]}, "reason": "The Jace token dies to either attacker, so block the one the Robot kills without risk."},
+{"case": "R035C002", "answer": {"land": "Meticulous Archive", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Use the old Theorist, replace him with a fresh one at 4 loyalty, and keep 8 mana for Countersculpt and No More Lies."},
+{"case": "R035C003", "answer": {"land": null, "cast": []}, "reason": "Their board is only Maps; hold sweepers and Seam Rip for real threats, draw with the Jace token and keep No More Lies and Sanctum mana up."},
+{"case": "R035C004", "answer": {"action": "pass"}, "reason": "They have 7 mana available and an empty hand, so they simply pay 3; Starcage in hand cleans up the Sackville-Bagginses."},
+{"case": "R035C005", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Free use of mana before untapping: the Jace token goes to 9 and can draw a card now and again on my turn, leaving full mana for Theorist."},
+{"case": "R035C006", "answer": {"attackers": [{"id": 233, "target": "opponent"}, {"id": 249, "target": "opponent"}]}, "reason": "The opponent has no creatures and no hand; two untapped Robots stay back to guard the planeswalkers."},
+{"case": "R035C007", "answer": {"attackers": [{"id": 177, "target": "opponent"}, {"id": 198, "target": "opponent"}, {"id": 207, "target": "opponent"}, {"id": 210, "target": "opponent"}, {"id": 223, "target": "opponent"}]}, "reason": "Empty board and empty hand opposite: five free damage takes them to 5, with Captain Marvel mana up as a flash blocker."}
+]
