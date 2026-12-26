@@ -1,0 +1,12 @@
+[
+{"case": "R030C001", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Kicked Consult digs 12 deep for a land and a counter while leaving mana to animate Anchorage; attack with everything into the empty board."},
+{"case": "R030C002", "answer": {"attackers": []}, "reason": "Three untapped blockers face two 2/2s; keep the Robots home to protect Jace and trade on defence."},
+{"case": "R030C003", "answer": {"land": "Island", "cast": [{"card": "Day of Judgment", "timing": "after", "target": null}, {"card": "The Theorist, Jace Beleren", "timing": "after", "target": null}]}, "reason": "Attack for 3 while their only creature is tapped, sweep the 7/7, refresh Theorist on a clear board and keep four mana for both counters."},
+{"case": "R030C004", "answer": {"cast": []}, "reason": "Starcage answers Sackville-Bagginses next turn without giving Maps; save Get Lost for Smaug, a Dragon or Obsessive Pursuit."},
+{"case": "R030C005", "answer": {"land": "Petrified Hamlet", "cast": []}, "reason": "Opponent is at 4 with no blockers: animate Restless Anchorage and attack with it and three Illusions for 5; hold Get Lost and Machinations."},
+{"case": "R030C006", "answer": {"land": null, "cast": [{"card": "Pinnacle Starcage", "timing": "before", "target": null}]}, "reason": "Starcage removes Freebooter and the Treasure, stalling the Saga's Dragon, and leaves two mana for Countersculpt or No More Lies."},
+{"case": "R030C007", "answer": {"action": "pass"}, "reason": "They can easily pay 3, and Pollinator cannot block a flying Captain Marvel when they are at 1 life."},
+{"case": "R030C008", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "The board is clear, so land Theorist and still hold UU for Countersculpt with a Jace to behold."},
+{"case": "R030C009", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#29"}]}, "reason": "Captain Marvel attacks in the air for 6 against 5 life; Seam Rip clears the only blocker cleanly, and no sweeper is needed."},
+{"case": "R030C010", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "A five-mana Lively Dirge tutors and reanimates up to four mana of creatures such as Smaug; counter it for UU by beholding Jace."}
+]

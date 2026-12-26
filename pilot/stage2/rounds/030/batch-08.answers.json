@@ -1,0 +1,9 @@
+[
+{"case": "R030C021", "answer": {"blocks": [{"blocker": 29, "attacker": 204}]}, "reason": "Any two unblocked attackers are lethal at 8 life; chump a 14/14 to absorb the most damage."},
+{"case": "R030C022", "answer": {"land": null, "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}]}, "reason": "Four-mana return of Biotech Specialist plus The Sackville-Bagginses rebuilds the board, drains 3 off the Lander and draws; a second Dirge backs it up if countered."},
+{"case": "R030C023", "answer": {"blocks": [{"blocker": 118, "attacker": 176}]}, "reason": "Biotech cannot block the flying Anchorage, so block the Illusion, the only legal way to reduce damage."},
+{"case": "R030C024", "answer": {"attackers": [{"id": 5, "target": 196}]}, "reason": "Marvel kills me next turn anyway; Pursuit makes Pollinator 2/3, so if Marvel blocks, a bargained Torch finishes it, and otherwise Jace shrinks."},
+{"case": "R030C025", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "No lethal on board; add a chump blocker that leaves a Treasure and hold Requiting Hex for an animated Restless Cottage, blighting Freebooter for 2 life. No attack with Sackville."},
+{"case": "R030C026", "answer": {"blocks": [{"blocker": 4, "attacker": 113}]}, "reason": "Lethal through any single block; chump Amalia, the biggest attacker."},
+{"case": "R030C027", "answer": {"blocks": [{"blocker": 2, "attacker": 83}, {"blocker": 56, "attacker": 110}]}, "reason": "Block both ground attackers, Torch the Bat, and sacrifice the blocking Pollinator to Zealot so Confidant's lifelink never triggers the two Lunar Convocations; Smaug is lethal next turn."}
+]

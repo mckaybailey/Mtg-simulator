@@ -1,0 +1,6 @@
+[
+{"case": "R030C012", "answer": {"land": null, "cast": [{"card": "Kaito, Bane of Nightmares", "timing": "before", "target": "#5"}]}, "reason": "Hard-cast Kaito, -2 to tap the only untapped blocker (#5), then attack with Wasp and Drowner for exactly 4, which is lethal."},
+{"case": "R030C013", "answer": {"blocks": [{"blocker": 22, "attacker": 118}, {"blocker": 29, "attacker": 118}]}, "reason": "With three Specialists a Lander sacrifice deals 6, so killing one by double-blocking leaves me at 5 facing 4 and able to swing for lethal next turn."},
+{"case": "R030C014", "answer": {"land": "Gloomlake Verge", "cast": []}, "reason": "Opponent has no untapped blockers: keep mana to animate Restless Reef (4/4) and attack with it and Enduring Curiosity for 8, lethal against 6 life."},
+{"case": "R030C015", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 130, "target": "opponent"}, {"id": 101, "target": "opponent"}]}, "reason": "Both opposing creatures are tapped, so all three flyers connect for 4 and draw three cards while Curiosity stays home as a blocker."}
+]

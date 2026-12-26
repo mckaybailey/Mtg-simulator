@@ -1,0 +1,1 @@
+[{"case": "R030C017", "answer": {"attackers": [{"id": 132, "target": "opponent"}, {"id": 103, "target": "opponent"}, {"id": 90, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "Opponent is at 2 life with one blocker and no hand; four attackers with 2+ power each is lethal, and one Lander sacrifice only takes me to 2."}]

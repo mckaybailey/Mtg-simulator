@@ -1,0 +1,4 @@
+[
+  {"case": "R030C018", "answer": {"blocks": [{"blocker": 109, "attacker": 57}]}, "reason": "Deceit cannot block the flying Smaug, so the only legal useful block is to stop and kill the Zealot."},
+  {"case": "R030C019", "answer": {"attackers": [{"id": 3, "target": "opponent"}, {"id": 44, "target": "opponent"}, {"id": 32, "target": "opponent"}, {"id": 177, "target": "opponent"}]}, "reason": "16 power against 8 life with one untapped blocker and no opposing mana or hand: at least 10 gets through, which is lethal."}
+]
