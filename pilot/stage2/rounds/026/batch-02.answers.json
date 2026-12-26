@@ -1,0 +1,12 @@
+[
+{"case": "R026C002", "answer": {"attackers": [{"id": 222, "target": "opponent"}]}, "reason": "Robot attacks safely into a lone 1/1 Freebooter; the Illusion stays home to protect the two Jaces."},
+{"case": "R026C003", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Fully paid Lively Dirge is a key spell; they can pay 3 for No More Lies, and Countersculpt costs only UU with the Jace token."},
+{"case": "R026C004", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 215, "target": "opponent"}, {"id": 244, "target": "opponent"}]}, "reason": "Opponent has no creatures and only Biotech Specialist (no haste) in hand, so 5 free damage plus a Map."},
+{"case": "R026C005", "answer": {"land": "Plains", "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Kicked Consult for two cards while keeping UU for Countersculpt against an empty-handed opponent; Illusion may attack the empty board."},
+{"case": "R026C006", "answer": {"attackers": [{"id": 168, "target": "opponent"}, {"id": 176, "target": "opponent"}, {"id": 34, "target": "opponent"}]}, "reason": "No blockers: 4 damage takes them from 7 to 3 and sets up lethal next turn."},
+{"case": "R026C007", "answer": {"land": "Island", "cast": [{"card": "Captain Marvel, Earth's Protector", "timing": "after", "target": null}]}, "reason": "Captain Marvel plus a {2} power-up gives a 6/5 indestructible lifelinker and still leaves mana for both No More Lies; attack with the Illusions first."},
+{"case": "R026C008", "answer": {"attackers": [{"id": 110, "target": "opponent"}]}, "reason": "Marvel hits in the air for 5 and gains 5; the Illusion would just be blocked, so it stays to guard Theorist."},
+{"case": "R026C009", "answer": {"action": "pass"}, "reason": "Two Starcages in hand clean up Pollinator and the tokens; save Countersculpt for real threats."},
+{"case": "R026C010", "answer": {"land": "Island", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "after", "target": null}]}, "reason": "Use the old Theorist's +1 first, then replace it with a fresh one for another Illusion and 5 loyalty on a clear board against an empty hand; hold Seam Rip and sweepers."},
+{"case": "R026C011", "answer": {"land": "Theorist's Sanctum", "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Sanctum enters untapped with Jace; kicked Consult for two of seven cards still leaves UU for Countersculpt. Attack with the Illusion into the empty board."}
+]

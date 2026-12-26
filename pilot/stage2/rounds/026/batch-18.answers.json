@@ -1,0 +1,5 @@
+[
+{"case": "R026C061", "answer": {"attackers": [{"id": 113, "target": "opponent"}, {"id": 99, "target": "opponent"}, {"id": 115, "target": "opponent"}]}, "reason": "Their only blocker must block Amalia or they die; the others add 4 damage, and at 52 life with untapped blockers the swing back is harmless."},
+{"case": "R026C062", "answer": {"attackers": [{"id": 108, "target": "opponent"}, {"id": 99, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 83, "target": "opponent"}]}, "reason": "Two blockers cannot stop four attackers; at least 2 damage leaves them at 1, and their own Obsessive Pursuit triggers kill them at upkeep."},
+{"case": "R026C063", "answer": {"attackers": [{"id": 36, "target": "opponent"}, {"id": 33, "target": "opponent"}, {"id": 170, "target": "opponent"}, {"id": 9, "target": "opponent"}]}, "reason": "One blocker: Amalia unblocked is lethal, and if she is blocked 4 damage plus Convocation and their Obsessive Pursuit upkeep loss finishes them."}
+]

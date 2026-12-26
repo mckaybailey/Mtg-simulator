@@ -1,0 +1,1 @@
+[{"case": "R026C001", "answer": {"land": null, "cast": [{"card": "United Battlefront", "timing": "before", "target": null}, {"card": "Braided Net", "timing": "before", "target": null}]}, "reason": "Uses all 7 mana: Battlefront first may find a second Synthesizer or other 3-drops for Constructs, then Net triggers every Synthesizer; attack with the Gnome into the empty board."}]

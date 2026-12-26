@@ -1,0 +1,2 @@
+[{"case": "R026C025", "answer": {"land": null, "cast": [{"card": "Deceit", "timing": "before", "target": "#49"}]}, "reason": "Hard-cast Deceit with UUBB: bounce Smaug, whose attack threatens lethal at 5 life, then strip it from the empty hand; keep enough blockers home."},
+{"case": "R026C026", "answer": {"attackers": [{"id": 44, "target": "opponent"}]}, "reason": "Overlord's attack mills four and returns a card, only a 2/2 can block, and Deceit stays home to defend at a healthy 15 life."}]

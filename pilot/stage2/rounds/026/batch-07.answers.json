@@ -1,0 +1,4 @@
+[
+{"case": "R026C020", "answer": {"attackers": [{"id": 49, "target": "opponent"}, {"id": 46, "target": "opponent"}]}, "reason": "Opponent has no creatures and no hand; 5 + 4 = 9 damage is lethal against 8 life."},
+{"case": "R026C021", "answer": {"attackers": [{"id": 5, "target": "opponent"}, {"id": 20, "target": "opponent"}, {"id": 45, "target": "opponent"}, {"id": 12, "target": "opponent"}]}, "reason": "Opponent has an empty board and hand at 8 life; 18 damage is lethal with nothing to fear."}
+]

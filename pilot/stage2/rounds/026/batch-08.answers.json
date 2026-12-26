@@ -1,0 +1,4 @@
+[
+{"case": "R026C022", "answer": {"attackers": [{"id": 132, "target": "opponent"}, {"id": 164, "target": "opponent"}]}, "reason": "Opponent is at 1 life with no blockers; attacking with both is lethal even through one removal spell."},
+{"case": "R026C023", "answer": {"action": "pass"}, "reason": "Opponent has 3 untapped mana and can pay for No More Lies; a Pollinator is not worth it, and I keep all 7 mana for Jeskai Revelation at end step."}
+]

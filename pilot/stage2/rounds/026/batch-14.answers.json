@@ -1,0 +1,12 @@
+[
+{"case": "R026C039", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 85, "target": "opponent"}]}, "reason": "Opponent is at 4 with no untapped blockers; Smaug trigger for 2 plus either combat or two Treasure drains is lethal."},
+{"case": "R026C040", "answer": {"blocks": [{"blocker": 32, "attacker": 132}]}, "reason": "Six damage is lethal unblocked; Freebooter chumps Curiosity and leaves a Treasure, and Wasp flies over anyway."},
+{"case": "R026C041", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 117, "target": "opponent"}]}, "reason": "Smaug trigger for 2 plus 4 in the air is exactly lethal, with no untapped blockers and Biotech pings as backup."},
+{"case": "R026C042", "answer": {"land": null, "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}]}, "reason": "Deploy Freebooter off Blooming Marsh as a body and future fodder; Stir Up Trouble has no target, so hold it."},
+{"case": "R026C043", "answer": {"attackers": []}, "reason": "Sackville would run into Vraska or Emeritus; at 7 life keep the engine and blocker home."},
+{"case": "R026C044", "answer": {"attackers": [{"id": 3, "target": "opponent"}]}, "reason": "Sacrificing Pollinator to Zealot deals 4 with two Biotechs, which is lethal; attack with it since it is fodder anyway and keep the rest home."},
+{"case": "R026C045", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug deals 6 from Treasures plus 4 in the air with no flying blockers; staying home does not hold off four attackers at 1 life."},
+{"case": "R026C046", "answer": {"blocks": [{"blocker": 119, "attacker": 19}, {"blocker": 117, "attacker": 20}, {"blocker": 78, "attacker": 39}]}, "reason": "Block as many as possible, then crack both Clues before damage: two Biotechs deal 4 per Clue, lethal against 5 life."},
+{"case": "R026C047", "answer": {"blocks": []}, "reason": "Both Slickshot Show-Offs fly, so Biotech cannot block them."},
+{"case": "R026C048", "answer": {"cast": []}, "reason": "Torch deals at most 3 and cannot kill the 5/5 Sunderflock; keep it and the Treasure."}
+]

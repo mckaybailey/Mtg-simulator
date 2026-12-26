@@ -1,0 +1,10 @@
+[
+{"case": "R026C049", "answer": {"blocks": [{"blocker": 44, "attacker": 91}, {"blocker": 58, "attacker": 129}, {"blocker": 57, "attacker": 118}]}, "reason": "Take only 2 from the Miner and keep Biotech safe against the Vinelasher; Treasures or Smaug finish the opponent next turn."},
+{"case": "R026C050", "answer": {"attackers": []}, "reason": "Attacking a 62-life opponent achieves nothing; the Zealot must stay back to chump the 26/26 Amalia."},
+{"case": "R026C051", "answer": {"blocks": [{"blocker": 31, "attacker": 83}]}, "reason": "Freebooter trades with the lifelinking Confidant and leaves a Treasure; the other attackers fly."},
+{"case": "R026C052", "answer": {"blocks": [{"blocker": 80, "attacker": 37}]}, "reason": "Block the largest attacker; no single block prevents lethal, so this minimises the damage."},
+{"case": "R026C053", "answer": {"blocks": [{"blocker": 5, "attacker": 203}]}, "reason": "The healthy 1/2 Pollinator kills the Pest and survives; Moseo flies."},
+{"case": "R026C054", "answer": {"blocks": [{"blocker": 76, "attacker": 39}]}, "reason": "Chump Haliya with the Elves to survive the life loss and keep Biotech and Sackville for a huge token drain next turn."},
+{"case": "R026C055", "answer": {"attackers": []}, "reason": "Two 1/3s cannot attack profitably into four blockers at 4 life; both are needed as blockers."},
+{"case": "R026C056", "answer": {"attackers": [{"id": 119, "target": "opponent"}, {"id": 84, "target": "opponent"}, {"id": 80, "target": "opponent"}, {"id": 131, "target": "opponent"}]}, "reason": "Opponent is at 1 life with two blockers, so four attackers are lethal, with Treasure sacrifices as backup."}
+]

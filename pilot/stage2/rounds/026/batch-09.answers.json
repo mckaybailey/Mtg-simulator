@@ -1,0 +1,1 @@
+[{"case": "R026C024", "answer": {"blocks": [{"blocker": 116, "attacker": 1}, {"blocker": 114, "attacker": 1}]}, "reason": "Double-block kills the 2/2 Elves even through a removal spell on one blocker, at almost no risk, and leaves the opponent at 1 life without a blocker for our lethal attack."}]

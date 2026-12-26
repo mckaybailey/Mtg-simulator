@@ -1,0 +1,12 @@
+[
+{"case": "R026C029", "answer": {"blocks": [{"blocker": 124, "attacker": 159}]}, "reason": "Two unblocked 14/14s are lethal either way; block one attacker as the best remaining chance."},
+{"case": "R026C030", "answer": {"land": null, "cast": [{"card": "Umbral Collar Zealot", "timing": "before", "target": null}]}, "reason": "Rebuild with Zealot, a body for the Maps and an outlet; hold Stir Up Trouble for Captain Marvel rather than an Illusion."},
+{"case": "R026C031", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Gene Pollinator", "timing": "before", "target": null}, {"card": "The Sackville-Bagginses", "timing": "before", "target": null}]}, "reason": "Opponent has no hand, so deploy both; Pollinator is fodder for Sackville's card and Treasure."},
+{"case": "R026C032", "answer": {"attackers": []}, "reason": "Two untapped 2/2 Robots can double-block and kill Zealot; keep it as the sacrifice outlet and a blocker."},
+{"case": "R026C033", "answer": {"blocks": [{"blocker": 42, "attacker": 223}]}, "reason": "Biotech cannot block the flyers; blocking the Robot is the only legal block and costs nothing."},
+{"case": "R026C034", "answer": {"blocks": []}, "reason": "Captain Marvel flies and neither of my creatures has flying or reach, so no legal block exists."},
+{"case": "R026C035", "answer": {"blocks": []}, "reason": "Captain Marvel flies, so I cannot block; I go to 1 life and keep the engine for my turn."},
+{"case": "R026C036", "answer": {"attackers": [{"id": 30, "target": "opponent"}, {"id": 1, "target": "opponent"}]}, "reason": "Opponent is at 3 with no blockers; attacking with both is lethal and Pursuit adds counters."},
+{"case": "R026C037", "answer": {"blocks": []}, "reason": "All attackers fly and I have no flyers or reach; at 20 life I can take 10."},
+{"case": "R026C038", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 85, "target": "opponent"}, {"id": 116, "target": "opponent"}, {"id": 80, "target": "opponent"}]}, "reason": "Lethal: Smaug trigger 3, three Treasures and the Lander drain 12, and only one blocker faces the attack."}
+]
