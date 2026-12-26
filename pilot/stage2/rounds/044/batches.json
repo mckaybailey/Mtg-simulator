@@ -1,0 +1,99 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/044/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/044/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R044C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n93",
+    "hash": "c2b1877f0f44b18eaa106e2fa6e65e26fc39edc35154005a767adacabd271b5a",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "No More Lies",
+     "Seam Rip",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R044C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n83",
+    "hash": "4a8765fdf84c7b00413a3c4d2a21b7a97935038a532d9a016fec1e1241403fc7",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      230,
+      35
+     ]
+    },
+    "hand": [
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Erode",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R044C003",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n112",
+    "hash": "e90874cad8334a7538ca07fabdc9af0f413778de9445493ccec6842e13db3cfc",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Get Lost",
+     "Island",
+     "Jace's Machinations",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Izzet Spellementals",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/044/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/044/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R044C004",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n90",
+    "hash": "74b204c6ffb4d045cfccf687dcf132ba92c10866e12182ed49fd501814e68644",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Izzet Spellementals",
+    "context": {
+     "spell": {
+      "id": 84,
+      "name": "The Sackville-Bagginses",
+      "manaValue": 2,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "Get Out"
+     ]
+    },
+    "hand": [
+     "Get Out"
+    ]
+   }
+  ]
+ }
+]

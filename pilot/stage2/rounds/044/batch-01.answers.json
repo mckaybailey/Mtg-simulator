@@ -1,0 +1,5 @@
+[
+{"case": "R044C001", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#10"}, {"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Exile their only creature, land Theorist on a clear board, and keep No More Lies plus Sanctum mana up."},
+{"case": "R044C002", "answer": {"attackers": [{"id": 35, "target": "opponent"}, {"id": 230, "target": "opponent"}]}, "reason": "The opponent has no creatures, so both attack freely for 7 with lifelink; Theorist can make a new blocker after combat."},
+{"case": "R044C003", "answer": {"land": "Island", "cast": [{"card": "Get Lost", "timing": "before", "target": "#124"}]}, "reason": "Island gives exactly two mana to kill Smaug, their only threat, with their hand empty; attack with the Illusion while they have no blockers."}
+]
