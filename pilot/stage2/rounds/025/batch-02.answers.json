@@ -1,0 +1,12 @@
+[
+{"case": "R025C004", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 244, "target": "opponent"}]}, "reason": "Opponent has no creatures, so both hit freely; Theorist can +1 after combat for a fresh blocker."},
+{"case": "R025C005", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Opponent is tapped out and my mana is unused: make an 8-loyalty Jace, draw with -3 now and again on my turn."},
+{"case": "R025C006", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "At 4 life, Biotech plus sacrificing the Lander and the Treasure is 4 damage this turn, so it must be countered."},
+{"case": "R025C007", "answer": {"land": "Meticulous Archive", "cast": []}, "reason": "Surveil land, +1 Theorist, then hold Countersculpt plus Machinations for the opponent's turn; keep the second Theorist as backup."},
+{"case": "R025C008", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Opponent is topdecking and I hold two; it stops a body for Obsessive Pursuit and adds loyalty to the Jace token."},
+{"case": "R025C009", "answer": {"land": null, "cast": [{"card": "Seam Rip", "timing": "before", "target": "#189"}]}, "reason": "Exiling one Treasure leaves only three after chapter IV, so no Dragon; keep the Illusions and attack with them and Anchorage to set up lethal next turn."},
+{"case": "R025C010", "answer": {"action": "pass"}, "reason": "Opponent has 7 untapped mana and simply pays {3}; save No More Lies for when it works."},
+{"case": "R025C011", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 109, "target": "opponent"}, {"id": 223, "target": "opponent"}]}, "reason": "Opponent is at 3 with no flying blocker and no hand; either flyer mostly does it and Captain Marvel alone is lethal."},
+{"case": "R025C012", "answer": {"attackers": [{"id": 35, "target": "opponent"}]}, "reason": "Six flying damage is exactly lethal against a tapped-out opponent with no flyers."},
+{"case": "R025C013", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Fountain untapped gives 7 mana for Captain Marvel's power-up: attack with a 6/5 flyer for exactly lethal, so spend no mana on spells."}
+]

@@ -1,0 +1,5 @@
+[
+{"case": "R025C001", "answer": {"attackers": [{"id": 235, "target": "opponent"}, {"id": 246, "target": "opponent"}, {"id": 249, "target": "opponent"}]}, "reason": "Opponent has no creatures and 9 life; any one 20/20 connecting wins, so attack with all three."},
+{"case": "R025C002", "answer": {"attackers": [{"id": 159, "target": "opponent"}, {"id": 162, "target": "opponent"}, {"id": 173, "target": "opponent"}]}, "reason": "Opponent at 7 has only Smaug to block, so at least two 14/14s are unblocked for lethal, and two Constructs stay home."},
+{"case": "R025C003", "answer": {"blocks": [{"blocker": 85, "attacker": 58}, {"blocker": 195, "attacker": 56}, {"blocker": 196, "attacker": 56}]}, "reason": "The 6/6 Chariot kills the 4/3 for free and two Gnomes kill the 3/2 losing at most one to combat damage, with insurance against a removal spell; no damage at 6 life."}
+]

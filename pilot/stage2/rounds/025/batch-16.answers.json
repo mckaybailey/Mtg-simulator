@@ -1,0 +1,10 @@
+[
+{"case": "R025C059", "answer": {"land": null, "cast": []}, "reason": "No targets for Torch or Hex and mana is plentiful, so hold everything; attack the empty board with Zealot and Pursuit counters."},
+{"case": "R025C060", "answer": {"blocks": []}, "reason": "Sunderflock flies, so the Pollinators cannot block it, and 19 life absorbs 5."},
+{"case": "R025C061", "answer": {"attackers": []}, "reason": "Four damage leaves them at 1 and me open to a lethal swing; holding Smaug as a blocker still threatens exactly 5 next turn with the upkeep Treasure."},
+{"case": "R025C062", "answer": {"blocks": []}, "reason": "The Spirit tokens cannot be blocked by non-Spirit creatures, so no legal block exists."},
+{"case": "R025C063", "answer": {"blocks": [{"blocker": 49, "attacker": 100}, {"blocker": 44, "attacker": 101}]}, "reason": "At 5 life only blocking both 3-power Curators survives (take 4), and Smaug can kill one."},
+{"case": "R025C064", "answer": {"blocks": [{"blocker": 44, "attacker": 113}]}, "reason": "Must chump the 22/22 without trample; Biotech can be sacrificed to Zealot after blocking for a surveil, keeping the outlet."},
+{"case": "R025C065", "answer": {"blocks": [{"blocker": 4, "attacker": 113}]}, "reason": "Chump Amalia with the least valuable body, keep both Biotechs; the other attackers fly."},
+{"case": "R025C066", "answer": {"blocks": [{"blocker": 57, "attacker": 111}]}, "reason": "Blocking Amalia stops the most damage; no single block prevents lethal, so this is the best available."}
+]

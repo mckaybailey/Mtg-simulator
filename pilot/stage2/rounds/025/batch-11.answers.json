@@ -1,0 +1,2 @@
+[{"case": "R025C034", "answer": {"blocks": []}, "reason": "Smaug flies and none of my untapped creatures has flying or reach, so no block is legal; 11 life absorbs 4."},
+{"case": "R025C035", "answer": {"land": null, "cast": [{"card": "Deceit", "timing": "before", "target": "#76"}]}, "reason": "Rimebound's two mana plus five lands hard-casts Deceit with UUBB: bounce the 3/3 Elves, strip a card and add a 5/5; keep Regrets for later."}]

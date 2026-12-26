@@ -1,0 +1,4 @@
+[
+{"case": "R025C027", "answer": {"land": null, "cast": [{"card": "Duress", "timing": "before", "target": "opponent"}, {"card": "Superior Spider-Man", "timing": "before", "target": null}]}, "reason": "Duress strips their last card, then Spider-Man copies Smaug the Magnificent (flying, haste) and attacks with Emeritus for 9 against 8 life and no blockers; keep U up for Spell Snare."},
+{"case": "R025C028", "answer": {"land": "Swamp", "cast": [{"card": "Seasoned Cryomancer", "timing": "after", "target": null}, {"card": "Winternight Stories", "timing": "after", "target": null}]}, "reason": "Attack with everything first: 14 power into an empty board and empty hand at 8 life is lethal; the spells only refill after combat if it somehow fails."}
+]

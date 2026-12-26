@@ -1,0 +1,5 @@
+[
+{"case": "R025C067", "answer": {"land": null, "cast": [{"card": "Dissection Practice", "timing": "during", "target": "opponent"}]}, "reason": "Attack with all three Prowlers into an empty board for lethal; Practice drains 1 and beats a removal spell or surprise."},
+{"case": "R025C068", "answer": {"attackers": [{"id": 129, "target": "opponent"}, {"id": 91, "target": "opponent"}, {"id": 118, "target": "opponent"}, {"id": 100, "target": "opponent"}]}, "reason": "Smaug kills me next turn and Triumph is uncastable (no discard, 3 life), so attack with everything and hope for missed blocks."},
+{"case": "R025C069", "answer": {"land": null, "cast": [{"card": "Corpses of the Lost", "timing": "before", "target": null}, {"card": "Dissection Practice", "timing": "during", "target": "opponent"}]}, "reason": "Opponent is at 2 with no creatures or hand: add a hasty Skeleton, attack with everything, and drain 1 with Practice."}
+]

@@ -1,0 +1,4 @@
+[
+{"case": "R025C036", "answer": {"attackers": [{"id": 39, "target": "opponent"}, {"id": 19, "target": "opponent"}, {"id": 38, "target": "opponent"}, {"id": 20, "target": "opponent"}]}, "reason": "Opponent is at 1 life with only three untapped blockers, so four attackers leave one unblocked for lethal."},
+{"case": "R025C037", "answer": {"attackers": [{"id": 9, "target": "opponent"}, {"id": 10, "target": "opponent"}]}, "reason": "Both fliers are unblockable for this board; 3 damage puts the opponent at 4, in range of next turn's spells, and holding them back does not stop the Specialist drain."}
+]

@@ -1,0 +1,6 @@
+[
+{"case": "R025C029", "answer": {"land": "Sundown Pass", "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "opponent"}, {"card": "Stock Up", "timing": "after", "target": null}]}, "reason": "Revelation to the face takes them from 5 to 1, then attacking with Great Hall and the Monk into an empty board is lethal."},
+{"case": "R025C030", "answer": {"action": "pass"}, "reason": "They can pay {3} with 4 open mana; keep all 7 mana for Jeskai Revelation at end step to bounce Zealot and kill Freebooter."},
+{"case": "R025C031", "answer": {"land": null, "cast": [{"card": "Jeskai Revelation", "timing": "before", "target": "opponent"}]}, "reason": "Opponent is at 1 life; Revelation's 4 damage to the face wins now."},
+{"case": "R025C032", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Kicked Consult digs 9 cards for Revelation, Helix or Flashback to win this turn with the 9 mana left, while still able to hold Inevitable Defeat (lethal on any nonland permanent) and No More Lies."}
+]

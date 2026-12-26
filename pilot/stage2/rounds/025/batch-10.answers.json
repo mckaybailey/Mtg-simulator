@@ -1,0 +1,1 @@
+[{"case": "R025C033", "answer": {"attackers": [{"id": 133, "target": "opponent"}, {"id": 90, "target": "opponent"}, {"id": 120, "target": "opponent"}, {"id": 190, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Opponent is at 2 life with no creatures and no hand, so attacking with everything is lethal."}]

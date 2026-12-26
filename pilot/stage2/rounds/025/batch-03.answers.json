@@ -1,0 +1,8 @@
+[
+{"case": "R025C014", "answer": {"action": "pass"}, "reason": "Two Starcages in hand clean up a mana value 1 creature; save Countersculpt for a real threat."},
+{"case": "R025C015", "answer": {"attackers": [{"id": 110, "target": "opponent"}]}, "reason": "No flying blockers and the opponent is tapped out; 5 lifelink puts them to 1 and us to 26, safe against the crackback."},
+{"case": "R025C016", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Mana is otherwise wasted; a kicked Consult looks at ten cards and takes two before we untap."},
+{"case": "R025C017", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "The opponent is tapped out and hellbent, so No More Lies is a hard counter on their only real threat; keep Countersculpt for later."},
+{"case": "R025C018", "answer": {"blocks": [{"blocker": 193, "attacker": 12}]}, "reason": "At 6 life, 5 damage plus a Clue sacrifice drain is lethal; blocking the 3/3 prevents the most damage."},
+{"case": "R025C019", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Use the two spare mana now to find the best of seven cards and keep all eight mana for our own turn."}
+]

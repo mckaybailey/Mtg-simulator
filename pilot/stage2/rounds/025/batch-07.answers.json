@@ -1,0 +1,4 @@
+[{"case": "R025C023", "answer": {"blocks": [{"blocker": 27, "attacker": 133}]}, "reason": "Chump the lethal Zealot, go to 3, and keep Beavers + Siren + Restless Reef for exactly 6 lethal damage next turn."},
+{"case": "R025C024", "answer": {"attackers": [{"id": 132, "target": "opponent"}, {"id": 130, "target": "opponent"}]}, "reason": "Six damage is lethal if unblocked; only Freebooter can chump, Wasp still connects for a card, and the backswing is negligible."},
+{"case": "R025C025", "answer": {"blocks": [{"blocker": 59, "attacker": 133}]}, "reason": "Blocking Zealot prevents the most damage, survives a Pollinator sacrifice with two Biotech triggers, and kills the sac outlet while Curiosity returns as an enchantment."},
+{"case": "R025C026", "answer": {"blocks": []}, "reason": "Every blocker has 1 toughness and would trade with a Freebooter that wants to die for a Treasure; taking 1 at 12 life is fine."}]
