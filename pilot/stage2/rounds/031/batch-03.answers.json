@@ -1,0 +1,4 @@
+[
+{"case": "R031C013", "answer": {"attackers": [{"id": 130, "target": "opponent"}, {"id": 97, "target": "opponent"}]}, "reason": "Opponent is at 4 with no untapped creatures and no hand: 2+2 damage is exactly lethal."},
+{"case": "R031C014", "answer": {"land": "Gloomlake Verge", "cast": [{"card": "Spyglass Siren", "timing": "before", "target": null}]}, "reason": "Siren's Map can explore Wasp before combat: a nonland makes the Wasp plus Beavers air attack exactly lethal (4); otherwise draw two off Curiosity and hold Tidebinder mana for Biotech Specialist triggers."}
+]

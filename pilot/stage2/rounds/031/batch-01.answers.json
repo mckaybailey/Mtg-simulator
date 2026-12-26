@@ -1,0 +1,12 @@
+[
+{"case": "R031C001", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 307, "target": "opponent"}, {"id": 314, "target": "opponent"}]}, "reason": "No blockers and no hand; 8 damage is lethal against 6 life."},
+{"case": "R031C002", "answer": {"attackers": [{"id": 219, "target": "opponent"}, {"id": 222, "target": "opponent"}]}, "reason": "Their only creature is tapped, so 3 free damage; Day of Judgment can follow after combat with counter mana left."},
+{"case": "R031C003", "answer": {"land": "Petrified Hamlet", "cast": []}, "reason": "Their board is only Maps; keep the sweepers, hold No More Lies and Get Lost, and use spare mana on Theorist's Sanctum."},
+{"case": "R031C004", "answer": {"attackers": [{"id": 109, "target": "opponent"}, {"id": 215, "target": "opponent"}, {"id": 244, "target": "opponent"}, {"id": 286, "target": "opponent"}]}, "reason": "No blockers and no hand; 8 damage is lethal against 4 life."},
+{"case": "R031C005", "answer": {"land": "Theorist's Sanctum", "cast": []}, "reason": "Already ahead with Theorist active; untapped Sanctum gives 7 mana for both counters plus Machinations on their turn. Attack with the Illusion."},
+{"case": "R031C006", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "Four-mana Dirge likely returns two creatures and uses their whole turn; a clean counter that also leaves a Jace token."},
+{"case": "R031C007", "answer": {"action": "pass"}, "reason": "They are at 4 with no creatures, hand or mana, so Captain Marvel wins next turn; keep No More Lies for anything that matters."},
+{"case": "R031C008", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Mana is otherwise wasted: gains an 8-loyalty Jace and an extra Theorist activation, with No More Lies mana still up."},
+{"case": "R031C009", "answer": {"action": "pass"}, "reason": "Torch cannot be bargained and leaves Theorist at 2; save the only counter available this turn for their last card or a real threat."},
+{"case": "R031C010", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 249, "target": "opponent"}]}, "reason": "Empty board and no hand; 7 damage is lethal against 5 life."}
+]

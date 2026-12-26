@@ -1,0 +1,9 @@
+[
+{"case": "R031C017", "answer": {"attackers": [{"id": 12, "target": "opponent"}, {"id": 32, "target": 201}]}, "reason": "A spare Sackville is in hand and Freebooter dies into a Treasure worth 3 damage, so pressure life and Jace while Biotech stays home."},
+{"case": "R031C018", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Stir Up Trouble", "timing": "before", "target": "#135"}, {"card": "Umbral Collar Zealot", "timing": "before", "target": null}, {"card": "Gene Pollinator", "timing": "before", "target": null}]}, "reason": "At 3 life, remove the only attacker and add two blockers plus a sacrifice outlet; no attack is possible this turn."},
+{"case": "R031C019", "answer": {"attackers": [{"id": 30, "target": "opponent"}]}, "reason": "If Freebooter is blocked it leaves a Treasure, and two Treasures plus a Pursuit Clue deal exactly 6; unblocked they fall to 1 and Biotech stays safe."},
+{"case": "R031C020", "answer": {"attackers": [{"id": 84, "target": "opponent"}]}, "reason": "Sacrificing two Treasures and the Clue with Pursuit's trigger on the stack drains 3 and makes Sackville a 5/5 lifelinker: lethal unblocked, and it beats Emeritus if blocked."},
+{"case": "R031C021", "answer": {"blocks": [{"blocker": 44, "attacker": 90}]}, "reason": "No single block prevents lethal, so block the largest attacker."},
+{"case": "R031C022", "answer": {"blocks": [{"blocker": 106, "attacker": 44}]}, "reason": "Chump one of the largest attackers; no block prevents lethal, but this stops the most damage."},
+{"case": "R031C023", "answer": {"cast": [{"card": "Torch the Tower", "target": "#103"}]}, "reason": "Bargain away Obsessive Pursuit so its upkeep trigger does not kill me at 1 life, and kill Moseo, the only untapped flyer that could block Smaug."}
+]
