@@ -1,0 +1,4 @@
+[
+{"case": "R049C001", "answer": {"attackers": [{"id": 295, "target": "opponent"}, {"id": 314, "target": "opponent"}]}, "reason": "Opponent has no creatures and no hand; two free damage takes them to 4 while all mana stays up for No More Lies and Machinations."},
+{"case": "R049C002", "answer": {"land": "Floodfarm Verge", "cast": []}, "reason": "Board is empty and Captain Marvel plus the Illusion attack for 7 (9 to 2); untapped land leaves nine mana for both No More Lies, Erode and Machinations on their turn."}
+]
