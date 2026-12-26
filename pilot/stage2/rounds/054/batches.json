@@ -1,0 +1,52 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/054/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/054/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R054C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n113",
+    "hash": "1e654884c5997ac69ea89d5bfed364f2842acb0d4398f8044d0d4b80ddeb40c8",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Erode",
+     "Hallowed Fountain",
+     "Island",
+     "No More Lies",
+     "No More Lies",
+     "Petrified Hamlet",
+     "Plains",
+     "Restless Anchorage"
+    ]
+   },
+   {
+    "case": "R054C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n99",
+    "hash": "1afb6f8cf474fc06b15ea250c7bb2826ea854a36c8ae9879b1e91111c69b6bd8",
+    "kind": "endstep",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "castable": [
+      "Jace's Machinations"
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ }
+]

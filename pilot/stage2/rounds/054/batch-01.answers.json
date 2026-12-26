@@ -1,0 +1,4 @@
+[
+{"case": "R054C001", "answer": {"land": "Plains", "cast": [{"card": "Erode", "timing": "before", "target": "#1"}]}, "reason": "Erode removes the only blocker, then three Illusions attack for lethal against 2 life, with both No More Lies held up."},
+{"case": "R054C002", "answer": {"cast": [{"card": "Jace's Machinations", "target": null}]}, "reason": "Mana untaps next turn anyway: grow the Jace token and use The Theorist now (extra Illusion or bounce the blocker), still leaving No More Lies mana before lethal next turn."}
+]
