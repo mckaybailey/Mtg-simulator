@@ -1,0 +1,56 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/047/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/047/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R047C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n99",
+    "hash": "180d20bc44c67f7f6429ec98a116046187cb23321ca460e89e646f20cea1f2f9",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "No More Lies",
+     "Petrified Hamlet",
+     "Plains",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R047C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n87",
+    "hash": "554b8ddfa926e993cff1c224b4fc9a00600c9710ae81904bafaa170971001eaa",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 81,
+      "name": "Stir Up Trouble",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies"
+     ]
+    },
+    "hand": [
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Erode",
+     "Floodfarm Verge",
+     "Hallowed Fountain",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ }
+]
