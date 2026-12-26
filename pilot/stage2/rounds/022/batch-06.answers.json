@@ -1,0 +1,4 @@
+[
+{"case": "R022C023", "answer": {"land": "Inspiring Vantage", "cast": [{"card": "Dwalin, Weaponmaster", "timing": "before", "target": null}]}, "reason": "Opponent has no untapped blockers at 6 life; Dwalin through Cavern hones three Equipment and draws off Kíli, then attack with everything for lethal even if Kíli is removed."},
+{"case": "R022C024", "answer": {"attackers": [{"id": 84, "target": "opponent"}, {"id": 135, "target": "opponent"}, {"id": 107, "target": "opponent"}]}, "reason": "One untapped blocker and an empty hand: they must chump Kíli or die, and the others still take them to 4, while Company stays back to block the lone big Zealot."}
+]

@@ -1,0 +1,8 @@
+[
+{"case": "R022C045", "answer": {"land": null, "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}]}, "reason": "Avatar is uncastable with one real blue source; kicked Consult (Coast, Great Hall, Tablet) digs for a land and removal with three lands left to use it."},
+{"case": "R022C046", "answer": {"attackers": [{"id": 158, "target": "opponent"}, {"id": 170, "target": "opponent"}, {"id": 171, "target": "opponent"}]}, "reason": "Smaug is tapped, they have no mana and one 2/2 blocker, so at least 6 damage goes through while I am safe at 19 life."},
+{"case": "R022C047", "answer": {"land": "Steam Vents", "cast": [{"card": "Jeskai Revelation", "timing": "during", "target": "opponent"}]}, "reason": "Attack with Monk and Great Hall into an empty board, then Revelation to the face: 4 + 2 + 3 = 9, lethal against 8 life; cast it without mana from Great Hall."},
+{"case": "R022C048", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "The opponent is tapped out and the mana is otherwise wasted; kicked Consult finds two cards and land drops before my turn."},
+{"case": "R022C049", "answer": {"cast": [{"card": "Jeskai Revelation", "target": "opponent"}]}, "reason": "Use the idle mana at end step: 4 to the face (9 to 5), bounce Gene Pollinator to remove a blocker, two Monks ready to attack and two cards."},
+{"case": "R022C050", "answer": {"action": "pass"}, "reason": "They have 7 mana to pay for No More Lies, and a 1/2 is not worth a counter with a hand full of removal."}
+]

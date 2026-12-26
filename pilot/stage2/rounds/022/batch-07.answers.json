@@ -1,0 +1,7 @@
+[
+{"case": "R022C025", "answer": {"attackers": [{"id": 113, "target": "opponent"}, {"id": 118, "target": "opponent"}]}, "reason": "Excruciator's 6 flying damage is exactly lethal at 6 life with no flying blocker; Spider-Man adds more."},
+{"case": "R022C026", "answer": {"attackers": [{"id": 35, "target": "opponent"}]}, "reason": "My library is empty so I lose at my next draw; there is nothing to defend for, so take the damage."},
+{"case": "R022C027", "answer": {"land": null, "cast": [{"card": "Superior Spider-Man", "timing": "before", "target": null}, {"card": "Winternight Stories", "timing": "before", "target": null}, {"card": "Strategic Betrayal", "timing": "before", "target": "opponent"}]}, "reason": "Spider-Man copies the graveyard Seasoned Cryomancer, discarding two nonlands to stun both Dragons; harmonize Winternight by tapping the new Spider-Man, Betrayal with the rest, then attack with Uldaros and Spider-Man."},
+{"case": "R022C028", "answer": {"land": null, "cast": [{"card": "Seasoned Cryomancer", "timing": "before", "target": "#49"}, {"card": "Winternight Stories", "timing": "after", "target": null}]}, "reason": "Cryomancer discards nonlands to tap Smaug, the only blocker, then Emeritus and Spider-Man attack for lethal; Winternight only if the game goes on."},
+{"case": "R022C029", "answer": {"land": "Watery Grave", "cast": [{"card": "Deceit", "timing": "before", "target": "#124"}]}, "reason": "Deceit with UU and BB bounces Smaug and then discards it, leaving a 5/5; Watery Grave enters tapped to save life and the sweepers stay in hand."}
+]

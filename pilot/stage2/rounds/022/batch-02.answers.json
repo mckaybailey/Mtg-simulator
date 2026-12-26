@@ -1,0 +1,12 @@
+[
+{"case": "R022C004", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "The Saga makes a stream of Treasures and a 6/6 flyer; a hard counter is a clean trade, leaves a Jace token, and Starcage handles the small stuff."},
+{"case": "R022C005", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Consult the Star Charts", "timing": "before", "target": null}, {"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Eight lands pay for a kicked Consult plus Theorist against a nearly empty board, using all mana to pull ahead on cards."},
+{"case": "R022C006", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "Dirge likely brings back Smaug or two creatures; No More Lies only gets worse, and at least taxes three of their last four mana."},
+{"case": "R022C007", "answer": {"land": "Hallowed Fountain", "cast": [{"card": "Day of Judgment", "timing": "before", "target": null}]}, "reason": "Sweep Smaug at once with a second Judgment in reserve, and keep three mana for No More Lies or an end-step Consult."},
+{"case": "R022C008", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "At 1 life a resolved Biotech Specialist plus any Treasure sacrifice kills me, so it must be countered."},
+{"case": "R022C009", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "It is their last card and would fetch Smaug or two creatures against my Theorist; a two-mana hard counter keeps me firmly ahead."},
+{"case": "R022C010", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "The two mana is otherwise wasted, and I have only four lands and none in hand, so dig for a land or Theorist."},
+{"case": "R022C011", "answer": {"attackers": [{"id": 168, "target": "opponent"}, {"id": 176, "target": "opponent"}]}, "reason": "The opponent has no creatures, so both Illusions deal free damage, before a possible postcombat Starcage."},
+{"case": "R022C012", "answer": {"action": "pass"}, "reason": "They can pay {3}, and a 1/1 token is not worth a counter; save both No More Lies and the mana for real threats on their turn."},
+{"case": "R022C013", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 223, "target": "opponent"}]}, "reason": "Their only creature is a 1/2 and their hand is empty; attacking with both puts them to 1-3 life while lifelink keeps me safe."}
+]

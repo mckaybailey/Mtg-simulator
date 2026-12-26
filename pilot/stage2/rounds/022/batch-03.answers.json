@@ -1,0 +1,8 @@
+[
+{"case": "R022C014", "answer": {"action": "counter", "with": "Countersculpt"}, "reason": "At 1 life, Sackville-Bagginses plus the Treasure sacrifice drains me for lethal, so it must be countered."},
+{"case": "R022C015", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Opponent is tapped out; a kicked Consult uses all four mana to find two of the top six cards, including a land or Theorist."},
+{"case": "R022C016", "answer": {"attackers": [{"id": 110, "target": "opponent"}]}, "reason": "Captain Marvel hits in the air for 5 lifelink with the opponent tapped out; the Illusion stays home to protect Jace."},
+{"case": "R022C017", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Mana is otherwise wasted; a kicked Consult digs eight cards deep for an answer to Smaug."},
+{"case": "R022C018", "answer": {"attackers": [{"id": 161, "target": "opponent"}, {"id": 162, "target": "opponent"}, {"id": 35, "target": "opponent"}]}, "reason": "Opponent has no blockers and 6 life; 9 damage is lethal."},
+{"case": "R022C019", "answer": {"land": "Meticulous Archive", "cast": []}, "reason": "Ahead on board with two Jaces; play the tapped land and hold Countersculpt plus Erode for the opponent's topdeck."}
+]

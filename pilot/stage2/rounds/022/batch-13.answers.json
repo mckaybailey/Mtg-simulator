@@ -1,0 +1,1 @@
+[{"case": "R022C060", "answer": {"attackers": [{"id": 114, "target": "opponent"}, {"id": 107, "target": "opponent"}, {"id": 106, "target": "opponent"}, {"id": 82, "target": "opponent"}]}, "reason": "Opponent is at 2 life with one blocker and no hand; attacking with everything is lethal through any single block, and at 17 life there is no crackback risk."}]

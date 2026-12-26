@@ -1,0 +1,11 @@
+[
+{"case": "R022C030", "answer": {"blocks": [{"blocker": 132, "attacker": 43}]}, "reason": "Curiosity kills a Specialist and survives; Kaito dies to the other attacker either way."},
+{"case": "R022C031", "answer": {"land": null, "cast": [{"card": "Dream Beavers", "timing": "before", "target": null}, {"card": "Enduring Curiosity", "timing": "during", "target": null}]}, "reason": "No untapped blockers: Beavers drain to 5, then attack with Kaito and Tidebinder for lethal; Curiosity draws if one is removed."},
+{"case": "R022C032", "answer": {"attackers": [{"id": 4, "target": "opponent"}, {"id": 37, "target": "opponent"}]}, "reason": "A full attack is one short of lethal and leaves no blockers at 6 life; Reef and Siren press and draw while both Beavers stay home to block."},
+{"case": "R022C033", "answer": {"blocks": [{"blocker": 33, "attacker": 85}, {"blocker": 29, "attacker": 116}]}, "reason": "At 4 life take no combat damage: Tidebinder kills the Bagginses and one Beavers chumps the Specialist."},
+{"case": "R022C034", "answer": {"attackers": [{"id": 130, "target": "opponent"}, {"id": 77, "target": "opponent"}, {"id": 101, "target": "opponent"}]}, "reason": "The opponent has no untapped creatures and no hand; attack with everything and Curiosity mana is up."},
+{"case": "R022C035", "answer": {"land": null, "cast": [{"card": "Floodpits Drowner", "timing": "before", "target": "#2"}, {"card": "The Wondrous Wasp", "timing": "before", "target": "#5"}]}, "reason": "Tap both possible blockers so Curiosity connects for 4 and a card, setting up lethal next turn; attack with Curiosity."},
+{"case": "R022C036", "answer": {"attackers": [{"id": 55, "target": "opponent"}]}, "reason": "The opponent has no flyers and no mana; Wasp deals 2 and draws a card off Curiosity."},
+{"case": "R022C037", "answer": {"attackers": []}, "reason": "The untapped 6/6 Dragon would block and kill Kaito; keep him to stun the Dragon with -2 after combat."},
+{"case": "R022C038", "answer": {"attackers": [{"id": 111, "target": "opponent"}]}, "reason": "Smaug is tapped and nothing else can block a flyer; free damage with Wasp and Beavers staying back."}
+]

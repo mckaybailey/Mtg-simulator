@@ -1,0 +1,2 @@
+[{"case": "R022C058", "answer": {"attackers": [{"id": 107, "target": "opponent"}]}, "reason": "Deceit forces a chump, a costly gang block or 5 damage, while Overlord, the Illusion and a post-combat Ashling hold the ground at 11 life."},
+{"case": "R022C059", "answer": {"attackers": [{"id": 44, "target": "opponent"}, {"id": 34, "target": "opponent"}, {"id": 1, "target": "opponent"}]}, "reason": "Opponent has no creatures and is at 10 life; 5+5+1 = 11 is lethal."}]
