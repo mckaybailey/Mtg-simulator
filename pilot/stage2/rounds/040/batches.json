@@ -1,0 +1,216 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/040/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/040/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R040C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n84",
+    "hash": "b7642014db0b904f21de75557e466fe5d08296999192eeabb335fb670aa25819",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {
+     "attackers": [
+      {
+       "id": 44,
+       "name": "Biotech Specialist",
+       "attacking": "Jace Token"
+      },
+      {
+       "id": 49,
+       "name": "Smaug the Magnificent",
+       "attacking": "<Nothing>"
+      }
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "No More Lies"
+    ]
+   },
+   {
+    "case": "R040C002",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n70",
+    "hash": "8240d529d5abe7f981ece76ea368c1be608a5113445c3cad5a80bca37a9b64d9",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "spell": {
+      "id": 127,
+      "name": "Obsessive Pursuit",
+      "manaValue": 2,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "No More Lies",
+      "Three Steps Ahead"
+     ]
+    },
+    "hand": [
+     "Day of Judgment",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "Pinnacle Starcage",
+     "Three Steps Ahead"
+    ]
+   },
+   {
+    "case": "R040C003",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n104",
+    "hash": "67203d88a9a3391c986c3632baa715b9ea6683e9cb3e1ef923a85788d15b2362",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Day of Judgment",
+     "Floodfarm Verge",
+     "Island",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R040C004",
+    "game": "azorius-control|jund-sacrifice|28",
+    "key": "n90",
+    "hash": "d24c04c14f7de7e712143de2e7c19c84dffb181811f073553911d125aac74b96",
+    "kind": "attack",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "canAttack": [
+      233,
+      34,
+      249,
+      259,
+      260,
+      269
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Jace's Machinations",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/040/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/040/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R040C005",
+    "game": "azorius-control|jund-sacrifice|12",
+    "key": "n91",
+    "hash": "4b23d37fe8b4ec95878917cd11c8c20aebd400f9612313e400f2228b7c152c92",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {},
+    "hand": [
+     "Blood Crypt",
+     "Blooming Marsh",
+     "Greedy Freebooter",
+     "Stir Up Trouble",
+     "Stomping Ground"
+    ]
+   },
+   {
+    "case": "R040C006",
+    "game": "four-color-control|jund-sacrifice|2",
+    "key": "n69",
+    "hash": "f24cc071c5eb67f918f355cae63c8b1c146dc2b60e6cb0cca0129cba44375f29",
+    "kind": "attack",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "canAttack": [
+      106
+     ]
+    },
+    "hand": [
+     "Stir Up Trouble"
+    ]
+   },
+   {
+    "case": "R040C007",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n83",
+    "hash": "733726b61dd69b5ac068c3b06a5f64f1bb7986315f2a71e0a4bddb846c33c418",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 56,
+       "name": "Sunderflock",
+       "attacking": "you"
+      },
+      {
+       "id": 13,
+       "name": "Eddymurk Crab",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Gene Pollinator",
+     "Torch the Tower"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Orzhov Lifegain",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/040/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/040/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R040C008",
+    "game": "jund-sacrifice|orzhov-lifegain|5",
+    "key": "n52",
+    "hash": "80f0c0c9c32ceaab87a00a13172bad7abe0bd052cbc13f570bce68ab4c8673cf",
+    "kind": "block",
+    "seat": 0,
+    "deck": "Orzhov Lifegain",
+    "context": {
+     "attackers": [
+      {
+       "id": 78,
+       "name": "Gene Pollinator",
+       "attacking": "you"
+      },
+      {
+       "id": 124,
+       "name": "Smaug the Magnificent",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": [
+     "Godless Shrine",
+     "Haliya, Guided by Light"
+    ]
+   }
+  ]
+ }
+]

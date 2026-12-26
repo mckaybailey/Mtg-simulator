@@ -1,0 +1,5 @@
+[
+{"case": "R040C005", "answer": {"land": "Blooming Marsh", "cast": [{"card": "Greedy Freebooter", "timing": "before", "target": null}, {"card": "Stir Up Trouble", "timing": "before", "target": "#105"}]}, "reason": "Two Pursuit triggers kill me next upkeep, so dig now: kill my own Freebooter for scry, Treasure and sacrifices, then crack Clues for the last Lively Dirge to return hasty Smaug and attack with lifelink."},
+{"case": "R040C006", "answer": {"attackers": []}, "reason": "One damage is not worth tapping a blocker against four prowess Monks; Freebooter stays home to trade while the Saga builds to a Dragon."},
+{"case": "R040C007", "answer": {"blocks": [{"blocker": 105, "attacker": 13}]}, "reason": "Ten damage is lethal at 9 life and Sunderflock flies, so chump the Crab with Freebooter, get a Treasure and go to 4."}
+]
