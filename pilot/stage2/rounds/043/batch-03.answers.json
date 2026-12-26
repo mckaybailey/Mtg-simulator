@@ -1,0 +1,1 @@
+[{"case": "R043C006", "answer": {"blocks": [{"blocker": 116, "attacker": 285}, {"blocker": 117, "attacker": 306}, {"blocker": 86, "attacker": 338}]}, "reason": "Unblocked damage is exactly lethal and the fliers cannot be blocked, so block all three Pests with creatures that kill them and survive."}]

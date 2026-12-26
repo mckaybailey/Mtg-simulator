@@ -1,0 +1,171 @@
+[
+ {
+  "batch": "batch-01",
+  "deck": "Azorius Control",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/043/batch-01.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/043/batch-01.answers.json",
+  "cases": [
+   {
+    "case": "R043C001",
+    "game": "azorius-control|jund-sacrifice|11",
+    "key": "n89",
+    "hash": "ce197a0b819588a8e4441984697589a5ebc21c5b8d227f4cc8f4d50a7daa1b7a",
+    "kind": "main",
+    "seat": 1,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "No More Lies",
+     "Three Steps Ahead"
+    ]
+   },
+   {
+    "case": "R043C002",
+    "game": "azorius-control|jund-sacrifice|12",
+    "key": "n94",
+    "hash": "507730320cbaaa58cae09f957a6681aec3c53007a9bac16de8f459ac5aeb3727",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Countersculpt",
+     "Erode",
+     "No More Lies",
+     "No More Lies",
+     "Seam Rip"
+    ]
+   },
+   {
+    "case": "R043C003",
+    "game": "azorius-control|jund-sacrifice|14",
+    "key": "n82",
+    "hash": "f7a2a25832ebee66a89691c0d2da330efee5b9b20b90a6acf6e1b7e0de9938f1",
+    "kind": "main",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {},
+    "hand": [
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Erode",
+     "No More Lies",
+     "Pinnacle Starcage",
+     "The Theorist, Jace Beleren"
+    ]
+   },
+   {
+    "case": "R043C004",
+    "game": "azorius-control|jund-sacrifice|18",
+    "key": "n110",
+    "hash": "838e2fe5d04a5759ece2c3b195b31022773abd4c6fd3e22ddee1cbd3647e0802",
+    "kind": "endstep",
+    "seat": 0,
+    "deck": "Azorius Control",
+    "context": {
+     "castable": [
+      "Consult the Star Charts",
+      "Jace's Machinations"
+     ]
+    },
+    "hand": [
+     "Captain Marvel, Earth's Protector",
+     "Consult the Star Charts",
+     "Day of Judgment",
+     "Island",
+     "Jace's Machinations",
+     "The Theorist, Jace Beleren",
+     "The Theorist, Jace Beleren"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-02",
+  "deck": "Izzet Spellementals",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/043/batch-02.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/043/batch-02.answers.json",
+  "cases": [
+   {
+    "case": "R043C005",
+    "game": "izzet-spellementals|jund-sacrifice|24",
+    "key": "n89",
+    "hash": "716d50ae5de4bcc6938877a564106c24535cacfdf35b1112b3361fae837a6e25",
+    "kind": "counter",
+    "seat": 0,
+    "deck": "Izzet Spellementals",
+    "context": {
+     "spell": {
+      "id": 80,
+      "name": "Gene Pollinator",
+      "manaValue": 1,
+      "caster": "opponent"
+     },
+     "castableCounters": [
+      "Get Out"
+     ]
+    },
+    "hand": [
+     "Get Out"
+    ]
+   }
+  ]
+ },
+ {
+  "batch": "batch-03",
+  "deck": "Jund Sacrifice",
+  "file": "/home/user/Mtg-simulator/pilot/stage2/rounds/043/batch-03.txt",
+  "answers": "/home/user/Mtg-simulator/pilot/stage2/rounds/043/batch-03.answers.json",
+  "cases": [
+   {
+    "case": "R043C006",
+    "game": "jund-sacrifice|orzhov-lifegain|5",
+    "key": "n56",
+    "hash": "6306b4a2cbad39674dabc4d852063361d6806a730330b42629095c11f15e2261",
+    "kind": "block",
+    "seat": 1,
+    "deck": "Jund Sacrifice",
+    "context": {
+     "attackers": [
+      {
+       "id": 28,
+       "name": "Moseo, Vein's New Dean",
+       "attacking": "you"
+      },
+      {
+       "id": 228,
+       "name": "Bat Token",
+       "attacking": "you"
+      },
+      {
+       "id": 274,
+       "name": "Bat Token",
+       "attacking": "you"
+      },
+      {
+       "id": 285,
+       "name": "Pest Token",
+       "attacking": "you"
+      },
+      {
+       "id": 306,
+       "name": "Pest Token",
+       "attacking": "you"
+      },
+      {
+       "id": 327,
+       "name": "Bat Token",
+       "attacking": "you"
+      },
+      {
+       "id": 338,
+       "name": "Pest Token",
+       "attacking": "you"
+      }
+     ]
+    },
+    "hand": []
+   }
+  ]
+ }
+]

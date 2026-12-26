@@ -1,0 +1,6 @@
+[
+{"case": "R043C001", "answer": {"land": null, "cast": []}, "reason": "Opponent is in topdeck mode; hold No More Lies and Three Steps Ahead (counter plus draw) for their turn with all mana up."},
+{"case": "R043C002", "answer": {"land": null, "cast": []}, "reason": "Opponent is at 1 life and dies to their own Obsessive Pursuit upkeep triggers; leave the Pursuits alone and hold all counters and Erode."},
+{"case": "R043C003", "answer": {"land": null, "cast": []}, "reason": "Board is winning: attack with Captain Marvel and the Illusion, keep No More Lies, Erode and kicked Consult mana up for their turn."},
+{"case": "R043C004", "answer": {"cast": [{"card": "Consult the Star Charts", "target": null}]}, "reason": "Use the four spare mana on a kicked Consult to take the best two of nine cards before untapping; keep Machinations for a Theorist turn."}
+]
