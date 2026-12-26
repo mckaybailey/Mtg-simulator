@@ -1,0 +1,2 @@
+[{"case": "R024C017", "answer": {"blocks": []}, "reason": "Freebooter wants to die: a third Treasure feeds the Dragon saga and Pursuit; 1 damage at 13 life is negligible while my fliers race."},
+ {"case": "R024C018", "answer": {"attackers": [{"id": 5, "target": "opponent"}, {"id": 47, "target": "opponent"}, {"id": 2, "target": "opponent"}, {"id": 29, "target": "opponent"}]}, "reason": "Exactly 8 flying damage is lethal; only Smaug can block, and lifelink still gains 5 while leaving them at 3 or less before their Treasure burn turn."}]

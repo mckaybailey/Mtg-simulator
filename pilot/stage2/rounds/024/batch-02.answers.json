@@ -1,0 +1,12 @@
+[
+{"case": "R024C004", "answer": {"attackers": [{"id": 109, "target": "opponent"}]}, "reason": "Flying 2/3 cannot be blocked by their only creature, they have no hand, and the attack makes a Map."},
+{"case": "R024C005", "answer": {"land": "Hallowed Fountain", "cast": []}, "reason": "Untapped Fountain keeps Get Lost up on their turn for a real threat while both Jaces generate value."},
+{"case": "R024C006", "answer": {"land": null, "cast": [{"card": "Jace's Machinations", "timing": "before", "target": null}]}, "reason": "Empty board: grow the token to 9 and draw towards a land, still leaving four mana for both counterspells."},
+{"case": "R024C007", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "At 1 life any token sacrifice with Sackville-Bagginses in play kills me, so force them to pay and keep Get Lost as backup."},
+{"case": "R024C008", "answer": {"blocks": []}, "reason": "A double block does not kill the 1/3, and an Illusion is worth more than a one-loyalty token that Machinations can remake."},
+{"case": "R024C009", "answer": {"land": "Island", "cast": [{"card": "Jace's Machinations", "timing": "before", "target": null}]}, "reason": "Opponent is empty-handed: a 9-loyalty token gives several draws and two lands stay up for Countersculpt."},
+{"case": "R024C010", "answer": {"attackers": [{"id": 168, "target": "opponent"}, {"id": 176, "target": "opponent"}]}, "reason": "They have no creatures, so take two free damage; my sweepers would remove the Illusions anyway."},
+{"case": "R024C011", "answer": {"action": "pass"}, "reason": "They can easily pay {3}, and Starcage cleans up Pollinator; save the counters for a real threat."},
+{"case": "R024C012", "answer": {"land": null, "cast": [{"card": "The Theorist, Jace Beleren", "timing": "after", "target": null}]}, "reason": "Attack with Captain Marvel: five flying damage is lethal at 3 life; hold Countersculpt mana in combat, with Theorist only as a follow-up."},
+{"case": "R024C013", "answer": {"action": "counter", "with": "No More Lies"}, "reason": "It is their last card, I hold two copies, and taxing or stopping the draw, Treasure and blocker protects my lethal attack next turn."}
+]

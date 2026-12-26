@@ -1,0 +1,5 @@
+[
+{"case": "R024C034", "answer": {"land": "Forest", "cast": [{"card": "Garruk, Veiled Butcher", "timing": "after", "target": null}]}, "reason": "Opponent is at 2 life with no creatures and no hand: attack with everything for lethal; Garruk only follows if the game somehow continues."},
+{"case": "R024C035", "answer": {"attackers": [{"id": 90, "target": "opponent"}]}, "reason": "I cannot outlast the Biotech drain at 4 life, so race with deathtouch Vraska, keeping Shaper home to block Zealot so the crack-back is not lethal."},
+{"case": "R024C036", "answer": {"attackers": [{"id": 91, "target": "opponent"}, {"id": 115, "target": "opponent"}, {"id": 116, "target": "opponent"}]}, "reason": "Smaug is tapped and Pollinator is the only blocker: lethal unless it chumps Vraska, which still leaves them at 1, and the vigilant Emeriti stay up as blockers."}
+]

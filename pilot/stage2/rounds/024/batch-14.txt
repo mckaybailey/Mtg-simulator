@@ -1,0 +1,771 @@
+YOUR DECK'S GUIDE (Jund Sacrifice)
+
+# Jund Sacrifice: pilot guide
+
+## Sources
+
+Sources 1–8 were fetched and read as whole pages. Sources 9–11 refuse automated requests and were read only as search-result summaries. The two guides that cover play in depth, [4] and [5], play somewhat different lists (Callous Inspector, Rottenmouth Viper, Deadly Precision and others), so their advice on those cards is left out. Card text comes from Forge's card scripts. Claims marked [list] come from the decklist and card text alone.
+
+1. Frank Karsten, "Metagame Mentor: Hottest Standard Decks Winning September 2026 RCQs", magic.gg, 24 Sep 2026.
+2. Zachary Fink, "MTG Best Standard Decks – September 2026", mtgrocks.com, 22 Sep 2026.
+3. Peter Smith, "Underrated Bloomburrow Snake Revives Jund Sacrifice Strategy", draftsim.com, 23 Sep 2026.
+4. "Jund Sacrifice (Standard) Deck Guide: How to Play", moxgate.com (undated).
+5. "Jund: Sideboard Guide & Decklist (Standard)", postboard.gg, 4 Dec 2026 (a later metagame).
+6. Allie Atkin, "MTG Standard Spree Spell Spikes 355% Thanks to New Competitive Deck", mtgrocks.com, 22 Sep 2026.
+7. MTGGoldfish, Jund Sacrifice archetype page (average list, results to Dec 2026).
+8. Cardsrealm, Standard Jund Sacrifice meta-deck page (average list only; its strategy text describes an older deck).
+9. ChrisCee, "Jund Sacrifice Makes Old Hobbits Die Hard", aetherhub.com, 19 Sep 2026 (summary).
+10. "Jund Sacrifice Standard Play & Sideboard Guide", tcgcontender.com, updated 18 Nov 2026 (summary).
+11. mtgdecks.net Jund Sacrifice archetype pages (summary).
+
+## Game plan
+
+- **The combo:** With Biotech Specialist and The Sackville-Bagginses in play, each artifact token you sacrifice costs the opponent 3 life. A board of Clues can suddenly be lethal [1][2].
+- **The role:** Play as an aggro deck that burns out the last 8–10 points, not as a slow grind [4]. Obsessive Pursuit gives a grindy backup plan, which is strongest against slow decks [1].
+- **Against fast decks** you are the control deck: chump-block with fodder and trade until the drain takes over. Hyper-aggressive decks are the deck's weak spot [2].
+- **Key turns:** On turns 1–3, play fodder, a one-drop and the two-drop engines. On turns 4–6, play Sackville on spent fodder, sacrifice before combat and cast Dirge with both modes [4].
+
+## Key cards and interactions
+
+- **Fodder:** Nearly every card leaves an artifact behind; Freebooter, which dies into a Treasure, is the ideal sacrifice [4].
+- **Damage per sacrifice** [list]:
+  - A token artifact is worth 3 with both engines.
+  - Gene Pollinator is a non-token artifact, worth 2 with Biotech only.
+  - Freebooter is worth nothing itself but leaves a Treasure.
+- **Umbral Collar Zealot** is the free outlet. It turns Clues and Landers into damage when you lack mana to crack them [1].
+- **Gene Pollinator** fixes the three colours. A tapped Clue can still be cracked [4].
+- **Lively Dirge:**
+  - With both modes (5 mana), the tutor puts one piece into the graveyard and the return brings back up to two creatures with total mana value 4 or less. Biotech plus Sackville is exactly 4 [list].
+  - It works as a double tutor only when the other piece is already in the graveyard, from surveils or the opponent's removal [1].
+  - Do not cast the four-mana return on turn 4 into a thin graveyard; wait for both modes [4].
+- **Sackville's enter trigger:** feed it Freebooter, or a token once Biotech is out [list].
+- **Pursuit** counts only permanents already sacrificed this turn, so sacrifice in your first main phase. Three sacrifices give the attacker lifelink [4]. Treasures spent for mana count [list].
+- **Removal** [list]:
+  - Torch the Tower deals 3 when bargained with a token.
+  - Stir Up Trouble costs B plus a sacrifice.
+  - Requiting Hex can blight your own Freebooter.
+- **Life:** Shocks, Starting Town and Pursuit cost life [4].
+
+## Mulligan
+
+- **Keep:** two or three lands, a one-drop, and a two-drop that makes or uses artifacts. Starting Town or Pollinator can cover a missing colour [4].
+- **Mulligan:** payoffs without fodder, one-landers and hands with five or more lands [4].
+- **Against aggro** a hand also needs a cheap blocker or Torch/Hex. Against control, a slower Pursuit plus Dirge hand is fine [list].
+- **At six,** keep any two- to four-lander that has black and an engine piece [list].
+  - Bottom Smaug, extra Sagas or a second Dirge first.
+
+## Matchups
+
+- **Azorius Artifacts:** Pinnacle Starcage exiles your two-drops and tokens [1]; Torpor Orb stops Sackville's and Biotech's enter triggers. Keep threats in hand. Pursuit, the Saga and Smaug survive. After sideboarding, Gorilla, Reclamation or Pulse on Starcage returns your cards [list].
+- **Azorius Control:** You are the beatdown, and they are the hard matchup. Duress their sweepers and counters, and rebuild with four-mana Dirge after a wipe [4][5].
+- **Azorius Momo:** Kill Momo and Steamcore Scholar early and race [list].
+- **Boros Dragons:** Clarion Conqueror shuts off Zealot, Pollinator, Treasures, Clues and the Lander [1]; a bargained Torch kills it. Pressure early and save Stir Up for the first Hellkite [4].
+- **Boros Dwarves:** Hyper-aggressive decks are the deck's weak spot [2]. Kill Kíli and equipped creatures, block with Biotech and Zealot, and combo before the equipment adds up [list].
+- **Dimir Excruciator:** Once Excruciator resolves, each library has six cards, so drain fast. Strategic Betrayal strands Dirge [list].
+- **Dimir Midrange:** Death triggers and Dirge returns beat one-for-one answers; save Dirge until they have spent removal [4]. Tidebinder and The Wondrous Wasp blank an engine, so bait them first [list]. Duress after sideboarding [5].
+- **Dimir Uldaros:** Heavy interaction. Superior Spider-Man exiles a creature card from your graveyard. Keep pressure on and Dirge for later [4][list].
+- **Four-Color Control:** Unfavoured. Commit two or three threats at a time, keep Pursuit as a threat outside creatures, and sacrifice in response to sweepers [4]. Inevitable Defeat can't be countered [list].
+- **Golgari Midrange:** Witherbloom Charm and Hex kill two-drops, and Vraska and Dellian Fel grind. Win long with Clues and Dirge [list].
+- **Grixis Reanimator:** Spider-Man, Overlord and Rewrite Regrets recur threats. Race them; Strategic Betrayal after sideboarding exiles their graveyard [list].
+- **Izzet Prowess:** Even. Play shocks tapped when you can afford it, block with Biotech, and hold Hex for their cheap threats [4].
+- **Izzet Spellementals:** Spread threats so one answer doesn't stop artifact production, and burn them out with Biotech triggers [4]. Sunderflock bounces creatures, but your tokens stay [list].
+- **Mono-Black Aggro:** They are the beatdown. Hex their two-drops, and remember that Desolation Prowler can pump +2/+2 [list].
+- **Mono-Green Landfall:** They have little interaction, so the combo shines [1]. Kill Mossborn Hydra before it grows [list].
+- **Orzhov Lifegain:** Haliya gains life against your drain. Kill her first and count their life gains [list].
+- **Rakdos Lizards:** They are the beatdown. Gev's ward costs 2 life and Burst Lightning kills your pieces. Block with Biotech [list].
+
+## Play tips
+
+- **Check for lethal every turn,** counting Biotech pings, Sackville drains and combat [1][4].
+- **Hold Clues and the Lander until Biotech is out.** Meanwhile, tap them for Pollinator mana [4].
+- **Sacrifice before combat.** It powers Pursuit [4].
+- **Respond to removal** by sacrificing the target to Zealot. This also beats Floodpits Drowner's shuffle [list].
+- **Chump-block with Freebooter or Pollinator,** and keep a token for Torch's bargain [list].
+- **Respect sweepers:** don't overextend into Day of Judgment or Starcage [4][5].
+
+
+CARD REFERENCE (Oracle text of every card named in this file)
+
+Basilisk Collar {1} — Artifact — Equipment
+Equipped creature has deathtouch and lifelink.
+Equip {2}
+
+Biotech Specialist {R}{G} — Creature — Insect Scientist 1/3
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+
+Blazemire Verge — Land
+{T}: Add {B}.
+{T}: Add {R}. Activate only if you control a Swamp or a Mountain.
+
+Blood Crypt — Land — Swamp Mountain
+({T}: Add {B} or {R}.)
+As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.
+
+Blooming Marsh — Land
+Blooming Marsh enters tapped unless you control two or fewer other lands.
+{T}: Add {B} or {G}.
+
+Braided Net {2}{U} — Artifact
+Braided Net enters with three net counters on it.
+{T}, Remove a net counter from Braided Net: Tap another target nonland permanent. Its activated abilities can't be activated for as long as it remains tapped.
+Craft with artifact {1}{U}
+  (back face) Braided Quipu — Artifact
+{3}{U}, {T}: Draw a card for each artifact you control, then put Braided Quipu into its owner's library third from the top.
+
+Candy Trail {1} — Artifact — Food Clue
+When Candy Trail enters, scry 2.
+{2}, {T}, Sacrifice Candy Trail: You gain 3 life and draw a card.
+
+Captain Marvel, Earth's Protector {3}{W}{W} — Legendary Creature — Human Kree Hero 5/4
+Flash
+Flying, lifelink
+Power-up — {5}{W}{W}: Put a +1/+1 counter and an indestructible counter on Captain Marvel. (Activate each power-up ability only once. Reduce the cost by her mana cost if she entered this turn.)
+
+Castle Doom — Land
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast an artifact spell.
+{3}, {T}, Sacrifice an artifact: Create a 3/3 colorless Robot Villain artifact creature token named Doombot. Activate only as a sorcery.
+
+Cavern of Souls — Land
+As Cavern of Souls enters, choose a creature type.
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.
+
+Chainsaw {1}{R} — Artifact — Equipment
+When Chainsaw enters, it deals 3 damage to up to one target creature.
+Whenever one or more creatures die, put a rev counter on Chainsaw.
+Equipped creature gets +X/+0, where X is the number of rev counters on Chainsaw.
+Equip {3}
+
+Clay-Fired Bricks {1}{W} — Artifact
+When Clay-Fired Bricks enters, search your library for a basic Plains card, reveal it, put it into your hand, then shuffle. You gain 2 life.
+Craft with artifact {5}{W}{W} ({5}{W}{W}, Exile this artifact, Exile another artifact you control or an artifact card from your graveyard: Return this card transformed under its owner's control. Craft only as a sorcery.)
+  (back face) Cosmium Kiln — Artifact
+When Cosmium Kiln enters, create two 1/1 colorless Gnome artifact creature tokens.
+Creatures you control get +1/+1.
+
+Clue Token — token Artifact Clue
+{2}, Sacrifice this token: Draw a card.
+
+Consult the Star Charts {1}{U} — Instant
+Kicker {1}{U} (You may pay an additional {1}{U} as you cast this spell.)
+Look at the top X cards of your library, where X is the number of lands you control. Put one of those cards into your hand. If this spell was kicked, put two of those cards into your hand instead. Put the rest on the bottom of your library in a random order.
+
+Countersculpt {U}{U} — Instant
+As an additional cost to cast this spell, behold a Jace or pay {1}. (To behold a Jace, choose a Jace you control or reveal a Jace card from your hand.)
+Counter target spell. Empower Jace 1. (Put a loyalty counter on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[-1]: Surveil 1" and "[-3]: Draw a card.")
+
+Cryogen Relic {1}{U} — Artifact
+When this artifact enters or leaves the battlefield, draw a card.
+{1}{U}, Sacrifice this artifact: Put a stun counter on up to one target tapped creature. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+
+Day of Judgment {2}{W}{W} — Sorcery
+Destroy all creatures.
+
+Deserted Beach — Land
+Deserted Beach enters tapped unless you control two or more other lands.
+{T}: Add {W} or {U}.
+
+Dragonfire Blade {1} — Artifact — Equipment
+Equipped creature gets +2/+2 and has hexproof from monocolored.
+Equip {4}. This ability costs {1} less to activate for each color of the creature it targets.
+
+Dwalin, Weaponmaster {1}{RW} — Legendary Creature — Dwarf Warrior 2/1
+First strike
+Whenever Dwalin enters or attacks, put a hone counter on each Equipment you control. (Each hone counter on an Equipment grants +1/+0 to equipped creature.)
+
+Dwarven Mauler {R} — Creature — Dwarf Warrior 2/1
+Equip abilities you activate that target this creature cost {2} less to activate.
+
+Dáin's Company {R}{W} — Creature — Dwarf Warrior 2/2
+This creature has lifelink as long as you control another Dwarf.
+When this creature enters, look at the top four cards of your library. You may reveal a Dwarf or Equipment card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+
+Erode {W} — Instant
+Destroy target creature or planeswalker. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Floodfarm Verge — Land
+{T}: Add {W}.
+{T}: Add {U}. Activate only if you control a Plains or an Island.
+
+Fomori Vault — Land
+{T}: Add {C}.
+{3}, {T}, Discard a card: Look at the top X cards of your library, where X is the number of artifacts you control. Put one of those cards into your hand and the rest on the bottom of your library in a random order.
+
+Forest — Basic Land — Forest
+({T}: Add {G}.)
+
+Gene Pollinator {G} — Artifact Creature — Robot Insect 1/2
+{T}, Tap an untapped permanent you control: Add one mana of any color.
+
+Get Lost {1}{W} — Instant
+Destroy target creature, enchantment, or planeswalker. Its controller creates two Map tokens. (They're artifacts with "{1}, {T}, Sacrifice this token: Target creature you control explores. Activate only as a sorcery.")
+
+Greedy Freebooter {B} — Creature — Human Pirate 1/1
+When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+
+Hallowed Fountain — Land — Plains Island
+({T}: Add {W} or {U}.)
+As Hallowed Fountain enters, you may pay 2 life. If you don't, it enters tapped.
+
+Inspiring Vantage — Land
+Inspiring Vantage enters tapped unless you control two or fewer other lands.
+{T}: Add {R} or {W}.
+
+Island — Basic Land — Island
+({T}: Add {U}.)
+
+Jace Token — token Planeswalker Jace
+[-1]: Surveil 1.
+[-3]: Draw a card.
+
+Jace's Machinations {2}{U} — Instant
+Until end of turn, you may activate loyalty abilities of Jace planeswalkers you control on any player's turn any time you could cast an instant.
+Empower Jace 8. (Put eight loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[-1]: Surveil 1" and "[-3]: Draw a card.")
+
+Kíli the Resourceful {1}{W} — Legendary Creature — Dwarf Scout 1/2
+Storied (If you control three or more artifacts, legendaries, and/or Sagas, you have an enduring story for the rest of the game.)
+As long as you have an enduring story, you may pay {0} rather than pay the equip cost of the first equip ability you activate each turn.
+Whenever another Dwarf or Equipment you control enters, draw a card. This ability triggers only once each turn.
+
+Lavaspur Boots {1} — Artifact — Equipment
+Equipped creature gets +1/+0 and has haste and ward {1}.
+Equip {1}
+
+Leyline Axe {4} — Artifact — Equipment
+If this card is in your opening hand, you may begin the game with it on the battlefield.
+Equipped creature gets +1/+1 and has double strike and trample.
+Equip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)
+
+Lively Dirge {1}{B} — Sorcery
+Spree (Choose one or more additional costs.)
++ {1} — Search your library for a card, put it into your graveyard, then shuffle.
++ {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
+
+Llanowar Elves {G} — Creature — Elf Druid 1/1
+{T}: Add {G}.
+
+Map Token — token Artifact Map
+{1}, {T}, Sacrifice this token: Target creature you control explores. Activate only as a sorcery. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)
+
+Meticulous Archive — Land — Plains Island
+({T}: Add {W} or {U}.)
+Meticulous Archive enters tapped.
+When Meticulous Archive enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+Mountain — Basic Land — Mountain
+({T}: Add {R}.)
+
+No More Lies {W}{U} — Instant
+Counter target spell unless its controller pays {3}. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.
+
+Obsessive Pursuit {1}{B} — Enchantment
+When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.")
+Whenever you attack, put X +1/+1 counters on target attacking creature, where X is the number of permanents you've sacrificed this turn. If X is three or greater, that creature gains lifelink until end of turn.
+
+Overgrown Tomb — Land — Swamp Forest
+({T}: Add {B} or {G}.)
+As Overgrown Tomb enters, you may pay 2 life. If you don't, it enters tapped.
+
+Perilous Snare {2}{W} — Artifact
+Start your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)
+When this artifact enters, exile target nonland permanent an opponent controls until this artifact leaves the battlefield.
+Max speed — {T}: Put a +1/+1 counter on target creature or Vehicle you control. Activate only as a sorcery.
+
+Petrified Hamlet — Land
+When this land enters, choose a land card name.
+Activated abilities of sources with the chosen name can't be activated unless they're mana abilities.
+Lands with the chosen name have "{T}: Add {C}."
+{T}: Add {C}.
+
+Pinnacle Starcage {1}{W}{W} — Artifact
+When this artifact enters, exile all artifacts and creatures with mana value 2 or less until this artifact leaves the battlefield.
+{6}{W}{W}: Put each card exiled with this artifact into its owner's graveyard, then create a 2/2 colorless Robot artifact creature token for each card put into a graveyard this way. Sacrifice this artifact.
+
+Plains — Basic Land — Plains
+({T}: Add {W}.)
+
+Repurposing Bay {2}{U} — Artifact
+{2}, {T}, Sacrifice another artifact: Search your library for an artifact card with mana value equal to 1 plus the sacrificed artifact's mana value, put that card onto the battlefield, then shuffle. Activate only as a sorcery.
+
+Requiting Hex {B} — Instant
+As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
+Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.
+
+Restless Anchorage — Land
+Restless Anchorage enters tapped.
+{T}: Add {W} or {U}.
+{1}{W}{U}: Until end of turn, Restless Anchorage becomes a 2/3 white and blue Bird creature with flying. It's still a land.
+Whenever Restless Anchorage attacks, create a Map token.
+
+Sacred Foundry — Land — Mountain Plains
+({T}: Add {R} or {W}.)
+As Sacred Foundry enters, you may pay 2 life. If you don't, it enters tapped.
+
+Seam Rip {W} — Enchantment
+When this enchantment enters, exile target nonland permanent an opponent controls with mana value 2 or less until this enchantment leaves the battlefield.
+
+Simulacrum Synthesizer {2}{U} — Artifact
+When Simulacrum Synthesizer enters, scry 2.
+Whenever another artifact you control with mana value 3 or greater enters, create a 0/0 colorless Construct artifact creature token with "This token gets +1/+1 for each artifact you control."
+
+Skateboard {1} — Artifact — Equipment
+When this Equipment enters, tap target permanent.
+Equipped creature gets +1/+0 and has haste.
+Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)
+
+Smaug the Magnificent {2}{R}{R} — Legendary Creature — Dragon 4/3
+Flying, haste
+Whenever Smaug attacks, he deals damage equal to the number of Treasures you control to any target.
+At the beginning of your upkeep, create a Treasure token.
+
+Spring-Loaded Sawblades {1}{W} — Artifact
+Flash
+When Spring-Loaded Sawblades enters, it deals 5 damage to target tapped creature an opponent controls.
+Craft with artifact {3}{W} ({3}{W}, Exile this artifact, Exile another artifact you control or an artifact card from your graveyard: Return this card transformed under its owner's control. Craft only as a sorcery.)
+  (back face) Bladewheel Chariot — Artifact — Vehicle 5/5
+Tap two other untapped artifacts you control: Bladewheel Chariot becomes an artifact creature until end of turn.
+Crew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)
+
+Starting Town — Land — Town
+This land enters tapped unless it's your first, second, or third turn of the game.
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color.
+
+Stir Up Trouble {B} — Sorcery
+As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+Destroy target creature.
+
+Stomping Ground — Land — Mountain Forest
+({T}: Add {R} or {G}.)
+As Stomping Ground enters, you may pay 2 life. If you don't, it enters tapped.
+
+Sunbillow Verge — Land
+{T}: Add {W}.
+{T}: Add {R}. Activate only if you control a Mountain or a Plains.
+
+Swamp — Basic Land — Swamp
+({T}: Add {B}.)
+
+The Fire Crystal {2}{R}{R} — Legendary Artifact
+Red spells you cast cost {1} less to cast.
+Creatures you control have haste.
+{4}{R}{R}, {T}: Create a token that's a copy of target creature you control. Sacrifice it at the beginning of the next end step.
+
+The Irencrag {2} — Legendary Artifact
+{T}: Add {C}.
+Whenever a legendary creature you control enters, you may have The Irencrag become a legendary Equipment artifact named Everflame, Heroes' Legacy. If you do, it gains equip {3} and "Equipped creature gets +3/+3" and loses all other abilities.
+
+The Lonely Mountain — Land — Mountain
+({T}: Add {R}.)
+This land enters tapped unless you control an Equipment.
+{4}{R}, {T}: Create a 2/2 red Dwarf creature token. This ability costs {1} less to activate for each Equipment you control. Activate only as a sorcery.
+
+The Mind Stone {1}{W} — Legendary Artifact — Infinity Stone
+Indestructible
+{T}: Add {W}.
+{5}{W}, {T}: Harness The Mind Stone. (Once harnessed, its ∞ ability is active.)
+∞ — At the beginning of your end step, exile up to one other target nonland permanent you control, then return that card to the battlefield under its owner's control.
+
+The Misty Mountains Cold {2}{R} — Enchantment — Saga
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I, II, III, IV — Create a Treasure token. Then if you control four or more Treasures, sacrifice this Saga. If you do, create a 6/6 red Dragon creature token with flying. (A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.)
+
+The Sackville-Bagginses {1}{B} — Legendary Creature — Halfling Citizen 2/2
+When The Sackville-Bagginses enter, you may sacrifice another creature or artifact. If you do, draw a card and create a Treasure token.
+Whenever you sacrifice a token, target opponent loses 1 life.
+
+The Theorist, Jace Beleren {2}{U}{U} — Legendary Planeswalker — Jace
+At the beginning of each opponent's draw step, you draw a card.
+[+1]: Create a 1/1 blue Illusion creature token.
+[-2]: For each opponent, return up to one target artifact or creature that player controls to its owner's hand.
+[-6]: Draw three cards. Then put X +1/+1 counters on each creature you control, where X is the number of cards in your hand.
+
+Theorist's Sanctum — Land — Island
+({T}: Add {U}.)
+As this land enters, you may behold a Jace. If you don't, this land enters tapped. (To behold a Jace, choose a Jace you control or reveal a Jace card from your hand.)
+{2}{U}, {T}: Empower Jace 2.
+
+Thorin, Mountain-king {3}{R} — Legendary Creature — Dwarf Noble 3/4
+Trample
+When Thorin enters, attach any number of target Equipment you control to target creature you control. When one or more Equipment become attached to that creature this way, that creature deals damage equal to its power to up to one target creature.
+
+Thornspire Verge — Land
+{T}: Add {R}.
+{T}: Add {G}. Activate only if you control a Mountain or a Forest.
+
+Three Steps Ahead {U} — Instant
+Spree (Choose one or more additional costs.)
++ {1}{U} — Counter target spell.
++ {3} — Create a token that's a copy of target artifact or creature you control.
++ {2} — Draw two cards, then discard a card.
+
+Torch the Tower {R} — Instant
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+
+Torpor Orb {2} — Artifact
+Creatures entering don't cause abilities to trigger.
+
+Treasure Token — token Artifact Treasure
+{T}, Sacrifice this token: Add one mana of any color.
+
+Umbral Collar Zealot {1}{B} — Creature — Human Cleric 3/2
+Sacrifice another creature or artifact: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+United Battlefront {3}{W} — Sorcery
+Look at the top seven cards of your library. Put up to two noncreature, nonland permanent cards with mana value 3 or less from among them onto the battlefield. Put the rest on the bottom of your library in a random order.
+
+White Auracite {2}{W}{W} — Artifact
+When this artifact enters, exile target nonland permanent an opponent controls until this artifact leaves the battlefield.
+{T}: Add {W}.
+
+
+CASES
+
+=== CASE R024C046 ===
+You are playing Jund Sacrifice against Azorius Artifacts (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 2 Braided Net, 2 Candy Trail, 4 Castle Doom, 1 Clay-Fired Bricks, 4 Cryogen Relic, 1 Erode, 4 Floodfarm Verge, 1 Fomori Vault, 4 Hallowed Fountain, 2 Island, 2 Meticulous Archive, 4 Perilous Snare, 2 Petrified Hamlet, 3 Pinnacle Starcage, 4 Plains, 3 Repurposing Bay, 4 Simulacrum Synthesizer, 2 Spring-Loaded Sawblades, 1 The Fire Crystal, 1 The Irencrag, 3 The Mind Stone, 1 Torpor Orb, 4 United Battlefront, 1 White Auracite
+Turn 18 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 17, library 42 cards, hand (2): Blooming Marsh, Torch the Tower.
+  Lands played this turn: 0. Untapped mana available: 6.
+  Lands: #21 Stomping Ground (untapped); #51 Overgrown Tomb (untapped); #24 Forest (untapped); #50 Overgrown Tomb (untapped); #28 Mountain (untapped); #38 Blood Crypt (untapped)
+  Other permanents:
+    #55 Obsessive Pursuit [Enchantment] — untapped
+    #58 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped
+    #56 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped
+  Graveyard: Lively Dirge, Biotech Specialist, The Misty Mountains Cold, Lively Dirge, Umbral Collar Zealot, Stir Up Trouble
+  Exile (face up): Smaug the Magnificent
+OPPONENT: life 6, library 44 cards, 2 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #134 Meticulous Archive (tapped); #96 Floodfarm Verge (tapped); #76 Hallowed Fountain (tapped); #79 Hallowed Fountain (tapped); #92 Plains (tapped); #131 Plains (tapped)
+  Other permanents:
+    #127 Cryogen Relic [Artifact] — untapped
+    #82 Simulacrum Synthesizer [Artifact] — untapped
+    #118 The Irencrag [Legendary Artifact] — tapped
+    #85 Spring-Loaded Sawblades [Artifact - Vehicle] — untapped
+    #110 Perilous Snare [Artifact] — untapped
+    #119 Clay-Fired Bricks [Artifact] — untapped
+    #195 Gnome Token (token: no abilities) 2/2 [Artifact Creature - Gnome] — untapped; summoning sick
+    #196 Gnome Token (token: no abilities) 2/2 [Artifact Creature - Gnome] — untapped; summoning sick
+  Graveyard: empty
+  Exile (face up): Candy Trail, Torpor Orb
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Clay-Fired Bricks ability: Clay-Fired Bricks (119) - Return this card transformed under its owner's control. (Craft).; Cosmium Kiln trigger: When Cosmium Kiln enters, create two 1/1 colorless Gnome artifact creature tokens..
+Abilities and triggers put on the stack so far this turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Umbral Collar Zealot ability: Umbral Collar Zealot (58) - you surveils (1). | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 1; cards drawn 1; tokens created 1; sacrificed: Clue Token.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #58 Umbral Collar Zealot 3/2; #56 Umbral Collar Zealot 3/2. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R024C047 ===
+You are playing Jund Sacrifice against Azorius Control (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Captain Marvel, Earth's Protector, 4 Consult the Star Charts, 4 Countersculpt, 2 Day of Judgment, 4 Deserted Beach, 2 Erode, 4 Floodfarm Verge, 4 Get Lost, 4 Hallowed Fountain, 3 Island, 3 Jace's Machinations, 2 Meticulous Archive, 3 No More Lies, 3 Petrified Hamlet, 2 Pinnacle Starcage, 3 Plains, 1 Restless Anchorage, 3 Seam Rip, 4 The Theorist, Jace Beleren, 2 Theorist's Sanctum, 2 Three Steps Ahead
+Turn 20 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 9, library 41 cards, hand (2): Stir Up Trouble, The Sackville-Bagginses.
+  Lands played this turn: 0. Untapped mana available: 5.
+  Lands: #50 Overgrown Tomb (untapped); #15 Starting Town (untapped); #28 Mountain (untapped); #40 Blood Crypt (untapped); #24 Forest (untapped)
+  Other permanents:
+    #30 Greedy Freebooter 1/1 [Creature - Human Pirate] — untapped
+    #196 Map Token (token: {1}, {T}, Sacrifice this token: Target creature you control explores. Activate only as a sorcery. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)) [Artifact - Map] — untapped
+    #3 Gene Pollinator 2/3 [Artifact Creature - Robot Insect] — untapped; 1 p1p1 counter
+  Graveyard: Biotech Specialist, Obsessive Pursuit, Torch the Tower, Umbral Collar Zealot, Biotech Specialist, The Misty Mountains Cold, Lively Dirge, Smaug the Magnificent
+  Exile (face up): Greedy Freebooter, Obsessive Pursuit
+OPPONENT: life 26, library 41 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 7.
+  Lands: #123 Floodfarm Verge (untapped); #86 Island (untapped); #78 Plains (untapped); #87 Island (untapped); #131 Meticulous Archive (untapped); #122 Floodfarm Verge (untapped); #124 Floodfarm Verge (untapped)
+  Other permanents:
+    #92 Pinnacle Starcage [Artifact] — untapped
+    #110 Captain Marvel, Earth's Protector 5/4 [Legendary Creature - Human Kree Hero] — tapped
+  Graveyard: Get Lost, Countersculpt, Jace's Machinations, Countersculpt, Day of Judgment, No More Lies, Get Lost, The Theorist, Jace Beleren, Floodfarm Verge
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Jace Token ability: Jace Token (175) - opponent surveils (1)..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R024C048 ===
+You are playing Jund Sacrifice against Azorius Control (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Captain Marvel, Earth's Protector, 4 Consult the Star Charts, 4 Countersculpt, 2 Day of Judgment, 4 Deserted Beach, 2 Erode, 4 Floodfarm Verge, 4 Get Lost, 4 Hallowed Fountain, 3 Island, 3 Jace's Machinations, 2 Meticulous Archive, 3 No More Lies, 3 Petrified Hamlet, 2 Pinnacle Starcage, 3 Plains, 1 Restless Anchorage, 3 Seam Rip, 4 The Theorist, Jace Beleren, 2 Theorist's Sanctum, 2 Three Steps Ahead
+Turn 22 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 19, library 40 cards, hand (1): Biotech Specialist.
+  Lands played this turn: 0. Untapped mana available: 10.
+  Lands: #40 Blood Crypt (untapped); #16 Starting Town (untapped); #28 Mountain (untapped); #50 Overgrown Tomb (untapped); #13 Starting Town (untapped); #51 Overgrown Tomb (untapped); #7 Swamp (untapped); #47 Blooming Marsh (untapped); #46 Blooming Marsh (untapped)
+  Other permanents:
+    #30 Greedy Freebooter 4/4 [Creature - Human Pirate] — untapped; 3 p1p1 counters
+    #49 Smaug the Magnificent 4/3 [Legendary Creature - Dragon] — untapped
+    #223 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Umbral Collar Zealot, The Misty Mountains Cold, The Misty Mountains Cold, Torch the Tower, The Misty Mountains Cold, Biotech Specialist, Lively Dirge, Torch the Tower
+OPPONENT: life 12, library 42 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #118 Deserted Beach (tapped); #122 Floodfarm Verge (tapped); #77 Theorist's Sanctum (untapped); #87 Island (tapped); #76 Theorist's Sanctum (untapped); #80 Plains (tapped); #89 Petrified Hamlet (untapped; chose card name Umbral Collar Zealot)
+  Other permanents:
+    #92 Pinnacle Starcage [Artifact] — untapped
+    #211 Jace Token (token: [-1]: Surveil 1. [-3]: Draw a card.) [Planeswalker - Jace] — untapped; 1 loyalty counter
+  Graveyard: Erode, Consult the Star Charts, Get Lost, Get Lost, Get Lost, Countersculpt, No More Lies, Consult the Star Charts
+  Exile (face up): The Theorist, Jace Beleren
+Spells cast last turn: you none; opponent Consult the Star Charts.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Jace Token ability: Jace Token (211) - opponent surveils (1).; Petrified Hamlet trigger: When this land enters, choose a land card name..
+Abilities and triggers put on the stack so far this turn — you: Smaug the Magnificent trigger: At the beginning of your upkeep, create a Treasure token. | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 1.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #30 Greedy Freebooter 4/4; #49 Smaug the Magnificent 4/3. Choose which of them attack (any subset, or none), and whether each attacks the opponent or one of their planeswalkers (#211 Jace Token).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R024C049 ===
+You are playing Jund Sacrifice against Azorius Control (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Captain Marvel, Earth's Protector, 4 Consult the Star Charts, 4 Countersculpt, 2 Day of Judgment, 4 Deserted Beach, 2 Erode, 4 Floodfarm Verge, 4 Get Lost, 4 Hallowed Fountain, 3 Island, 3 Jace's Machinations, 2 Meticulous Archive, 3 No More Lies, 3 Petrified Hamlet, 2 Pinnacle Starcage, 3 Plains, 1 Restless Anchorage, 3 Seam Rip, 4 The Theorist, Jace Beleren, 2 Theorist's Sanctum, 2 Three Steps Ahead
+Turn 20 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 18, library 43 cards, hand (6): Lively Dirge, Lively Dirge, Lively Dirge, Stir Up Trouble, The Sackville-Bagginses, Umbral Collar Zealot.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #47 Blooming Marsh (untapped); #40 Blood Crypt (untapped); #48 Blooming Marsh (untapped)
+  Other permanents: none
+  Graveyard: Obsessive Pursuit, Gene Pollinator, The Sackville-Bagginses, Torch the Tower
+  Exile (face up): Biotech Specialist, Umbral Collar Zealot, Biotech Specialist, Umbral Collar Zealot
+OPPONENT: life 15, library 41 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 1.
+  Lands: #122 Floodfarm Verge (tapped); #78 Plains (tapped); #134 Hallowed Fountain (tapped); #133 Hallowed Fountain (tapped); #80 Plains (tapped); #131 Meticulous Archive (tapped); #89 Petrified Hamlet (tapped; chose card name Obsessive Pursuit); #109 Restless Anchorage (tapped); #125 Floodfarm Verge (untapped)
+  Other permanents:
+    #92 Pinnacle Starcage [Artifact] — untapped
+  Graveyard: Consult the Star Charts, No More Lies, Countersculpt, Get Lost, Three Steps Ahead, The Theorist, Jace Beleren, No More Lies, Pinnacle Starcage
+Spells cast last turn: you Torch the Tower; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Pinnacle Starcage ability: Pinnacle Starcage (91) -  Put each card exiled with this artifact into its owner's graveyard, then create a 2/2 colorless Robot artifact creature token for each card put into a graveyard this way...
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R024C050 ===
+You are playing Jund Sacrifice against Azorius Control (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Captain Marvel, Earth's Protector, 4 Consult the Star Charts, 4 Countersculpt, 2 Day of Judgment, 4 Deserted Beach, 2 Erode, 4 Floodfarm Verge, 4 Get Lost, 4 Hallowed Fountain, 3 Island, 3 Jace's Machinations, 2 Meticulous Archive, 3 No More Lies, 3 Petrified Hamlet, 2 Pinnacle Starcage, 3 Plains, 1 Restless Anchorage, 3 Seam Rip, 4 The Theorist, Jace Beleren, 2 Theorist's Sanctum, 2 Three Steps Ahead
+Turn 22 of the game (turns of both players counted together; your opponent went first), your first main phase.
+YOU: life 20, library 41 cards, hand (2): Biotech Specialist, Stir Up Trouble.
+  Lands played this turn: 0. Untapped mana available: 6.
+  Lands: #122 Blooming Marsh (untapped); #125 Overgrown Tomb (untapped); #88 Starting Town (untapped); #103 Mountain (untapped); #82 Swamp (untapped)
+  Other permanents:
+    #188 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Greedy Freebooter, The Misty Mountains Cold, Greedy Freebooter, Lively Dirge, Torch the Tower, Torch the Tower, Smaug the Magnificent, Gene Pollinator, The Sackville-Bagginses, Requiting Hex
+  Exile (face up): The Misty Mountains Cold, Greedy Freebooter
+OPPONENT: life 1, library 43 cards, 5 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #56 Meticulous Archive (tapped); #50 Floodfarm Verge (tapped); #2 Theorist's Sanctum (tapped)
+  Other permanents:
+    #196 Jace Token (token: [-1]: Surveil 1. [-3]: Draw a card.) [Planeswalker - Jace] — untapped; 1 loyalty counter
+    #18 Seam Rip [Enchantment] — untapped
+  Graveyard: Get Lost, No More Lies, Get Lost, Erode, Jace's Machinations, Day of Judgment, Countersculpt, Restless Anchorage
+Spells cast last turn: you Requiting Hex; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Jace Token ability: Jace Token (196) - opponent surveils (1).; Restless Anchorage ability: Restless Anchorage (34) - Restless Anchorage (34) has base power and toughness 2/3  and becomes white and blue a creature Bird and  gains flying until end of turn..
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R024C051 ===
+You are playing Jund Sacrifice against Azorius Control (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Captain Marvel, Earth's Protector, 4 Consult the Star Charts, 4 Countersculpt, 2 Day of Judgment, 4 Deserted Beach, 2 Erode, 4 Floodfarm Verge, 4 Get Lost, 4 Hallowed Fountain, 3 Island, 3 Jace's Machinations, 2 Meticulous Archive, 3 No More Lies, 3 Petrified Hamlet, 2 Pinnacle Starcage, 3 Plains, 1 Restless Anchorage, 3 Seam Rip, 4 The Theorist, Jace Beleren, 2 Theorist's Sanctum, 2 Three Steps Ahead
+Turn 21 of the game (turns of both players counted together; you went first), your first main phase.
+YOU: life 6, library 37 cards, hand (4): Biotech Specialist, Overgrown Tomb, Stir Up Trouble, Umbral Collar Zealot.
+  Lands played this turn: 0. Untapped mana available: 5.
+  Lands: #115 Blood Crypt (untapped); #103 Mountain (untapped); #95 Stomping Ground (untapped); #82 Swamp (untapped)
+  Other permanents:
+    #93 The Misty Mountains Cold [Enchantment - Saga] — untapped; 2 lore counters
+    #185 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+  Graveyard: Obsessive Pursuit, Torch the Tower, The Sackville-Bagginses, Greedy Freebooter, Obsessive Pursuit, Umbral Collar Zealot, Gene Pollinator, Torch the Tower, Greedy Freebooter, The Misty Mountains Cold, Lively Dirge, Smaug the Magnificent, Greedy Freebooter
+  Exile (face up): The Sackville-Bagginses
+OPPONENT: life 19, library 38 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #11 Island (tapped); #4 Plains (tapped); #12 Island (tapped); #57 Hallowed Fountain (untapped); #3 Plains (tapped); #45 Deserted Beach (untapped); #10 Island (untapped)
+  Other permanents:
+    #17 Pinnacle Starcage [Artifact] — untapped
+    #35 Captain Marvel, Earth's Protector 6/5 [Legendary Creature - Human Kree Hero] — tapped; 1 indestructible counter, 1 p1p1 counter
+    #19 Seam Rip [Enchantment] — untapped
+  Graveyard: Get Lost, Get Lost, Hallowed Fountain, Three Steps Ahead, Countersculpt, Countersculpt, Jace's Machinations, Erode, Countersculpt, Consult the Star Charts, Day of Judgment
+Spells cast last turn: you none; opponent Day of Judgment.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: Greedy Freebooter trigger: When Greedy Freebooter dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sa. | opponent: none.
+Abilities and triggers put on the stack so far this turn — you: none | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 0; cards drawn 1; tokens created 0.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: Your first main phase is beginning (you have drawn for the turn). Plan the rest of your turn: which land you play (if any) and which spells you cast this turn, each marked before combat, during combat or after combat. Cards you do not name are held. (Attacks are decided separately; you may say in a few words whether you intend to attack.)
+OPTIONS: Any land you may play (one per turn unless an effect allows more) and any spells you can pay for, or casting nothing.
+ANSWER FORMAT: {"land": "<land name>" or null for no land, "cast": [{"card": "<name>", "timing": "before" | "during" | "after" (combat), "target": "#<id>" | "opponent" | "me" | null}, ...]} (an empty "cast" list holds everything)
+
+=== CASE R024C052 ===
+You are playing Jund Sacrifice against Azorius Control (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Captain Marvel, Earth's Protector, 4 Consult the Star Charts, 4 Countersculpt, 2 Day of Judgment, 4 Deserted Beach, 2 Erode, 4 Floodfarm Verge, 4 Get Lost, 4 Hallowed Fountain, 3 Island, 3 Jace's Machinations, 2 Meticulous Archive, 3 No More Lies, 3 Petrified Hamlet, 2 Pinnacle Starcage, 3 Plains, 1 Restless Anchorage, 3 Seam Rip, 4 The Theorist, Jace Beleren, 2 Theorist's Sanctum, 2 Three Steps Ahead
+Turn 16 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 6, library 42 cards, hand (6): Gene Pollinator, Greedy Freebooter, Greedy Freebooter, Thornspire Verge, Umbral Collar Zealot, Umbral Collar Zealot.
+  Lands played this turn: 1. Untapped mana available: 0.
+  Lands: #39 Blood Crypt (tapped); #14 Starting Town (tapped); #45 Blooming Marsh (tapped); #24 Forest (tapped); #15 Starting Town (tapped)
+  Other permanents:
+    #32 Greedy Freebooter 1/1 [Creature - Human Pirate] — untapped
+    #11 The Sackville-Bagginses 2/2 [Legendary Creature - Halfling Citizen] — untapped
+    #44 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #181 Map Token (token: {1}, {T}, Sacrifice this token: Target creature you control explores. Activate only as a sorcery. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)) [Artifact - Map] — untapped
+  Graveyard: Obsessive Pursuit, Gene Pollinator
+  Exile (face up): Greedy Freebooter, Biotech Specialist
+OPPONENT: life 21, library 43 cards, 1 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 4.
+  Lands: #134 Hallowed Fountain (tapped); #124 Floodfarm Verge (untapped); #118 Deserted Beach (tapped); #125 Floodfarm Verge (untapped); #76 Theorist's Sanctum (untapped); #123 Floodfarm Verge (untapped); #133 Hallowed Fountain (tapped)
+  Other permanents:
+    #94 Seam Rip [Enchantment] — untapped
+    #170 Illusion Token (token: no abilities) 1/1 [Creature - Illusion] — untapped
+    #95 Seam Rip [Enchantment] — untapped
+    #110 Captain Marvel, Earth's Protector 5/4 [Legendary Creature - Human Kree Hero] — tapped
+    #178 Jace Token (token: [-1]: Surveil 1. [-3]: Draw a card.) [Planeswalker - Jace] — untapped; 2 loyalty counters
+  Graveyard: Get Lost, Jace's Machinations, No More Lies, The Theorist, Jace Beleren, Jace's Machinations, Get Lost
+Spells cast last turn: you none; opponent Get Lost.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Jace Token ability: Jace Token (178) - opponent draws a card..
+Abilities and triggers put on the stack so far this turn — you: Lander Token ability: Lander Token (175) - you searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Map Token ability: Map Token (180) - The Sackville-Bagginses (11) explores.; The Sackville-Bagginses trigger: Whenever you sacrifice a token, target opponent loses 1 life. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent). | opponent: none.
+This turn so far, you: crimes committed 4; life gained 0; life lost 0; cards drawn 1; tokens created 0; sacrificed: Lander Token, Map Token.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 6; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #32 Greedy Freebooter 1/1; #11 The Sackville-Bagginses 2/2; #44 Biotech Specialist 1/3. Choose which of them attack (any subset, or none), and whether each attacks the opponent or one of their planeswalkers (#178 Jace Token).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R024C053 ===
+You are playing Jund Sacrifice against Azorius Control (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Captain Marvel, Earth's Protector, 4 Consult the Star Charts, 4 Countersculpt, 2 Day of Judgment, 4 Deserted Beach, 2 Erode, 4 Floodfarm Verge, 4 Get Lost, 4 Hallowed Fountain, 3 Island, 3 Jace's Machinations, 2 Meticulous Archive, 3 No More Lies, 3 Petrified Hamlet, 2 Pinnacle Starcage, 3 Plains, 1 Restless Anchorage, 3 Seam Rip, 4 The Theorist, Jace Beleren, 2 Theorist's Sanctum, 2 Three Steps Ahead
+Turn 25 of the game (turns of both players counted together; you went first), your declare attackers step.
+YOU: life 17, library 35 cards, hand (1): The Misty Mountains Cold.
+  Lands played this turn: 1. Untapped mana available: 11.
+  Lands: #46 Blooming Marsh (untapped); #60 Thornspire Verge (untapped); #45 Blooming Marsh (untapped); #22 Stomping Ground (untapped); #7 Swamp (untapped); #28 Mountain (untapped); #16 Starting Town (untapped); #15 Starting Town (untapped); #40 Blood Crypt (untapped); #51 Overgrown Tomb (untapped); #37 Blood Crypt (tapped)
+  Other permanents:
+    #54 Obsessive Pursuit [Enchantment] — untapped
+    #12 The Sackville-Bagginses 3/3 [Legendary Creature - Halfling Citizen] — untapped; 1 p1p1 counter
+    #30 Greedy Freebooter 1/1 [Creature - Human Pirate] — untapped
+    #1 Llanowar Elves 1/1 [Creature - Elf Druid] — untapped
+    #195 Clue Token (token: {2}, Sacrifice this token: Draw a card.) [Artifact - Clue] — untapped
+  Graveyard: Lively Dirge, Umbral Collar Zealot, Gene Pollinator, Torch the Tower, Greedy Freebooter, Requiting Hex, Gene Pollinator, Gene Pollinator
+  Exile (face up): The Sackville-Bagginses
+OPPONENT: life 6, library 39 cards, 2 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #121 Deserted Beach (tapped); #79 Plains (tapped); #87 Island (tapped); #77 Theorist's Sanctum (tapped); #134 Hallowed Fountain (tapped); #120 Deserted Beach (tapped); #135 Hallowed Fountain (tapped); #88 Petrified Hamlet (tapped; chose card name Lively Dirge)
+  Other permanents:
+    #95 Seam Rip [Enchantment] — untapped
+    #193 Robot Token (token: no abilities) 2/2 [Artifact Creature - Robot] — untapped; summoning sick
+  Graveyard: Get Lost, Get Lost, Consult the Star Charts, Three Steps Ahead, Erode, Deserted Beach, No More Lies, Pinnacle Starcage, Pinnacle Starcage
+  Exile (face up): The Theorist, Jace Beleren
+Spells cast last turn: you none; opponent none.
+Spells cast so far this turn: you none; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Pinnacle Starcage ability: Pinnacle Starcage (91) -  Put each card exiled with this artifact into its owner's graveyard, then create a 2/2 colorless Robot artifact creature token for each card put into a graveyard this way...
+Abilities and triggers put on the stack so far this turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card."). | opponent: none.
+This turn so far, you: crimes committed 0; life gained 0; life lost 1; cards drawn 1; tokens created 1.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #12 The Sackville-Bagginses 3/3; #30 Greedy Freebooter 1/1; #1 Llanowar Elves 1/1. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R024C054 ===
+You are playing Jund Sacrifice against Azorius Control (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 1 Captain Marvel, Earth's Protector, 4 Consult the Star Charts, 4 Countersculpt, 2 Day of Judgment, 4 Deserted Beach, 2 Erode, 4 Floodfarm Verge, 4 Get Lost, 4 Hallowed Fountain, 3 Island, 3 Jace's Machinations, 2 Meticulous Archive, 3 No More Lies, 3 Petrified Hamlet, 2 Pinnacle Starcage, 3 Plains, 1 Restless Anchorage, 3 Seam Rip, 4 The Theorist, Jace Beleren, 2 Theorist's Sanctum, 2 Three Steps Ahead
+Turn 17 of the game (turns of both players counted together; you went first), your declare attackers step.
+YOU: life 9, library 40 cards, hand (1): Torch the Tower.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #122 Blooming Marsh (tapped); #91 Starting Town (tapped); #135 Thornspire Verge (tapped); #97 Stomping Ground (tapped); #103 Mountain (tapped); #112 Blood Crypt (tapped); #82 Swamp (tapped); #114 Blood Crypt (tapped); #95 Stomping Ground (tapped)
+  Other permanents:
+    #134 Umbral Collar Zealot 3/2 [Creature - Human Cleric] — untapped
+    #107 Greedy Freebooter 1/1 [Creature - Human Pirate] — untapped
+    #127 Obsessive Pursuit [Enchantment] — untapped
+  Graveyard: Greedy Freebooter, Greedy Freebooter, Biotech Specialist, Stir Up Trouble
+  Exile (face up): The Misty Mountains Cold, Umbral Collar Zealot, Obsessive Pursuit
+OPPONENT: life 16, library 40 cards, 3 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 2.
+  Lands: #47 Floodfarm Verge (tapped); #4 Plains (tapped); #46 Deserted Beach (tapped); #49 Floodfarm Verge (tapped); #59 Hallowed Fountain (untapped); #50 Floodfarm Verge (untapped); #3 Plains (tapped)
+  Other permanents:
+    #18 Seam Rip [Enchantment] — untapped
+    #35 Captain Marvel, Earth's Protector 5/4 [Legendary Creature - Human Kree Hero] — tapped
+    #207 Jace Token (token: [-1]: Surveil 1. [-3]: Draw a card.) [Planeswalker - Jace] — untapped; 6 loyalty counters
+  Graveyard: No More Lies, No More Lies, Island, Three Steps Ahead, Jace's Machinations, Day of Judgment, Jace's Machinations, Countersculpt
+Spells cast last turn: you none; opponent Jace's Machinations.
+Spells cast so far this turn: you Stir Up Trouble, Obsessive Pursuit; opponent Countersculpt.
+Abilities and triggers put on the stack last turn — you: none | opponent: Jace Token ability: Jace Token (207) - opponent draws a card..
+Abilities and triggers put on the stack so far this turn — you: Obsessive Pursuit trigger: When this enchantment enters and at the beginning of your upkeep, you lose 1 life and create a Clue token. (It's an artifact with "{2}, Sacrifice this token: Draw a card.").; Clue Token ability: Clue Token (213) - you draws a card. | opponent: none.
+This turn so far, you: crimes committed 1; life gained 0; life lost 1; cards drawn 2; tokens created 1; sacrificed: Clue Token.
+This turn so far, opponent: crimes committed 1; life gained 0; life lost 0; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #134 Umbral Collar Zealot 3/2; #107 Greedy Freebooter 1/1. Choose which of them attack (any subset, or none), and whether each attacks the opponent or one of their planeswalkers (#207 Jace Token).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)
+
+=== CASE R024C055 ===
+You are playing Jund Sacrifice against Boros Dwarves (Standard, best-of-one, both decklists are open).
+Your decklist (60): 4 Biotech Specialist, 1 Blazemire Verge, 4 Blood Crypt, 4 Blooming Marsh, 1 Forest, 4 Gene Pollinator, 4 Greedy Freebooter, 4 Lively Dirge, 1 Llanowar Elves, 1 Mountain, 4 Obsessive Pursuit, 2 Overgrown Tomb, 1 Requiting Hex, 1 Smaug the Magnificent, 4 Starting Town, 1 Stir Up Trouble, 3 Stomping Ground, 1 Swamp, 3 The Misty Mountains Cold, 4 The Sackville-Bagginses, 1 Thornspire Verge, 3 Torch the Tower, 4 Umbral Collar Zealot
+Opponent's decklist (60): 2 Basilisk Collar, 4 Cavern of Souls, 2 Chainsaw, 4 Dragonfire Blade, 3 Dwalin, Weaponmaster, 4 Dwarven Mauler, 4 Dáin's Company, 4 Inspiring Vantage, 4 Kíli the Resourceful, 4 Lavaspur Boots, 4 Leyline Axe, 1 Mountain, 2 Plains, 4 Sacred Foundry, 2 Skateboard, 4 Sunbillow Verge, 4 The Lonely Mountain, 4 Thorin, Mountain-king
+Turn 14 of the game (turns of both players counted together; your opponent went first), your declare attackers step.
+YOU: life 4, library 42 cards, hand (2): Lively Dirge, Stomping Ground.
+  Lands played this turn: 0. Untapped mana available: 3.
+  Lands: #123 Blooming Marsh (tapped); #90 Starting Town (untapped); #82 Swamp (tapped); #103 Mountain (tapped); #122 Blooming Marsh (tapped); #99 Forest (tapped)
+  Other permanents:
+    #76 Llanowar Elves 1/1 [Creature - Elf Druid] — untapped
+    #119 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #118 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped
+    #124 Smaug the Magnificent 4/3 [Legendary Creature - Dragon] — untapped
+    #174 Treasure Token (token: {T}, Sacrifice this token: Add one mana of any color.) [Artifact - Treasure] — untapped
+    #116 Biotech Specialist 1/3 [Creature - Insect Scientist] — untapped; summoning sick
+  Graveyard: Greedy Freebooter, Umbral Collar Zealot, Torch the Tower, The Sackville-Bagginses, Lively Dirge
+OPPONENT: life 4, library 45 cards, 3 cards in hand.
+  Lands played this turn: 0. Untapped mana available: 0.
+  Lands: #18 Sacred Foundry (tapped); #16 Sacred Foundry (tapped); #20 Sunbillow Verge (tapped); #50 The Lonely Mountain (tapped); #29 Inspiring Vantage (tapped)
+  Other permanents:
+    #53 Lavaspur Boots [Artifact - Equipment] — untapped; 1 hone counter; attached to #43
+    #43 Thorin, Mountain-king 6/4 [Legendary Creature - Dwarf Noble] — tapped
+    #9 Kíli the Resourceful 1/2 [Legendary Creature - Dwarf Scout] — untapped
+    #6 Chainsaw [Artifact - Equipment] — untapped; 1 rev counter; attached to #43
+    #13 Leyline Axe [Artifact - Equipment] — untapped
+  Graveyard: Dáin's Company
+  Exile (face up): Dwalin, Weaponmaster
+Spells cast last turn: you none; opponent Leyline Axe.
+Spells cast so far this turn: you Biotech Specialist; opponent none.
+Abilities and triggers put on the stack last turn — you: none | opponent: Lavaspur Boots ability: Lavaspur Boots (53) -  Attach to Thorin, Mountain-king (43).; Kíli the Resourceful trigger: Whenever another Dwarf or Equipment you control enters, draw a card. This ability triggers only once each turn..
+Abilities and triggers put on the stack so far this turn — you: Smaug the Magnificent trigger: At the beginning of your upkeep, create a Treasure token.; Biotech Specialist trigger: When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.; Lander Token ability: Lander Token (177) - you searches their library for a basic land card, puts it onto the battlefield tapped, then shuffles.; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent).; Biotech Specialist trigger: Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent. (targeting opponent). | opponent: none.
+This turn so far, you: crimes committed 3; life gained 0; life lost 0; cards drawn 1; tokens created 2; sacrificed: Lander Token.
+This turn so far, opponent: crimes committed 0; life gained 0; life lost 6; cards drawn 0; tokens created 0.
+Cards you know are in your opponent's hand (revealed to you, or returned there from a public zone): none.
+(Not shown: cards revealed from a library, and anything before last turn other than what is on the battlefield, in graveyards and in exile.)
+DECISION: It is your declare attackers step.
+OPTIONS: Creatures that can attack: #76 Llanowar Elves 1/1; #119 Biotech Specialist 1/3; #118 Biotech Specialist 1/3; #124 Smaug the Magnificent 4/3. Choose which of them attack (any subset, or none).
+ANSWER FORMAT: {"attackers": [{"id": <id>, "target": "opponent" or the planeswalker's id}, ...]} (empty: no attack)

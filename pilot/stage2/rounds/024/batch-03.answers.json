@@ -1,0 +1,5 @@
+[
+{"case": "R024C014", "answer": {"attackers": [{"id": 176, "target": "opponent"}, {"id": 191, "target": "opponent"}]}, "reason": "Their only creature is tapped and they have no untapped mana, so both Illusions deal free damage; counters and Get Lost cover the crack-back."},
+{"case": "R024C015", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "The Theorist, Jace Beleren", "timing": "before", "target": null}]}, "reason": "Empty opposing board and hand: land Theorist and +1 for an Illusion, keep the second as backup and Seam Rip for a real threat; attack with the Illusion."},
+{"case": "R024C016", "answer": {"action": "pass"}, "reason": "Gene Pollinator is a minor threat that Erode can handle; save Countersculpt for their last card, such as Lively Dirge or Smaug."}
+]

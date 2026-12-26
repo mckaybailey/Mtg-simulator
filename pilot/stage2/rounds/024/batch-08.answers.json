@@ -1,0 +1,1 @@
+[{"case": "R024C027", "answer": {"attackers": [{"id": 82, "target": "opponent"}, {"id": 95, "target": "opponent"}]}, "reason": "Opponent has no blockers and is at 5 life; attacking with both is 9 damage, lethal, and the Overlord alone suffices if the Reef is removed."}]

@@ -1,0 +1,2 @@
+[{"case": "R024C019", "answer": {"attackers": [{"id": 116, "target": "opponent"}, {"id": 191, "target": "opponent"}]}, "reason": "Opponent is at 1; Thorin's 10 trample with deathtouch and lifelink is lethal through any blocks, and the token adds a second attacker at no real risk."},
+{"case": "R024C020", "answer": {"blocks": []}, "reason": "The Dragon has flying and none of my creatures has flying or reach, so no legal block exists."}]

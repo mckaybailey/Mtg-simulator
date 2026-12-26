@@ -1,0 +1,2 @@
+[{"case": "R024C087", "answer": {"cast": []}, "reason": "Next turn's attack into one blocker is already lethal; holding Practice for my turn gives drain plus pump (2 damage) as backup against removal, and mana is not tight."},
+ {"case": "R024C088", "answer": {"attackers": [{"id": 226, "target": "opponent"}, {"id": 254, "target": "opponent"}]}, "reason": "Two unblockable Spirits deal exactly lethal 2 against a tapped-out opponent, with Dissection Practice as backup; no need to expose the others."}]

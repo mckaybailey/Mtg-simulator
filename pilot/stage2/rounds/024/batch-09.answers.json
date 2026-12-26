@@ -1,0 +1,8 @@
+[
+{"case": "R024C028", "answer": {"attackers": []}, "reason": "At 7 life the Hall is my only blocker against a Pursuit-boosted Biotech; 2 damage into a Freebooter chump is not worth tapping it."},
+{"case": "R024C029", "answer": {"cast": [{"card": "Jeskai Revelation", "target": "opponent"}]}, "reason": "4 to face leaves them at 1 (bounce one of their lands) and the Hall and three Monks attack an empty board for lethal next turn."},
+{"case": "R024C030", "answer": {"cast": [{"card": "Inevitable Defeat", "target": "#49"}]}, "reason": "Uses mana that untaps anyway: exiles Smaug and drops them to 1, with Revelation lethal on my turn and their own Pursuits lethal at upkeep."},
+{"case": "R024C031", "answer": {"attackers": [{"id": 55, "target": "opponent"}, {"id": 171, "target": "opponent"}, {"id": 188, "target": "opponent"}, {"id": 189, "target": "opponent"}]}, "reason": "3+2+2+2 is exactly 9 damage against an empty board: lethal."},
+{"case": "R024C032", "answer": {"land": "Sacred Foundry", "cast": []}, "reason": "Play Foundry tapped: paying 2 life to cast Tablet or Stock Up would put me at 4 or less, in range of two Treasure sacrifices with Biotech; keep the Hall back as a blocker."},
+{"case": "R024C033", "answer": {"land": "Plains", "cast": []}, "reason": "They are at 2 with no board or hand: hold Inevitable Defeat to win off any nonland permanent they play, with No More Lies and Lessons as backup."}
+]

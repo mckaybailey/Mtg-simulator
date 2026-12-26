@@ -1,0 +1,6 @@
+[
+{"case": "R024C042", "answer": {"land": null, "cast": [{"card": "Impractical Joke", "timing": "before", "target": "#84"}]}, "reason": "Sunderflock is uncastable at 9 mana; kill Sackville-Bagginses, whose token drain plus Pursuit is the biggest threat to my life, and hold Spell Pierce."},
+{"case": "R024C043", "answer": {"attackers": [{"id": 56, "target": "opponent"}]}, "reason": "No flying blockers, the crack-back is tiny, and two Get Outs with 9 mana protect Sunderflock and me."},
+{"case": "R024C044", "answer": {"cast": []}, "reason": "Next turn Sunderflock for UU bounces the only blocker and Hearth Elemental swings for lethal; keep both Get Outs to protect that."},
+{"case": "R024C045", "answer": {"attackers": [{"id": 106, "target": "opponent"}, {"id": 90, "target": "opponent"}]}, "reason": "Opponent is at 4 with no blockers; either attacker is lethal, so attacking with both beats a single removal spell."}
+]

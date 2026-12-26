@@ -1,0 +1,7 @@
+[
+{"case": "R024C022", "answer": {"attackers": [{"id": 111, "target": "opponent"}, {"id": 102, "target": "opponent"}, {"id": 112, "target": "opponent"}, {"id": 132, "target": "opponent"}]}, "reason": "Opponent is at 2 with no flying blockers; attacking with everything is lethal even through a removal spell or two."},
+{"case": "R024C023", "answer": {"attackers": [{"id": 110, "target": "opponent"}, {"id": 102, "target": "opponent"}]}, "reason": "All their creatures are tapped and holding back cannot stop Specialists or five attackers at 2 life, so take them to 1."},
+{"case": "R024C024", "answer": {"attackers": [{"id": 28, "target": "opponent"}]}, "reason": "No flying blocker: connect and ninjutsu Kaito, then recast Beavers with the fourth mana for another drain."},
+{"case": "R024C025", "answer": {"blocks": [{"blocker": 100, "attacker": 59}]}, "reason": "Trade the already-used Drowner for Zealot, their sacrifice outlet, and keep the evasive Wasp out of combat."},
+{"case": "R024C026", "answer": {"land": "Watery Grave", "cast": [{"card": "Bitter Triumph", "timing": "before", "target": "#49"}]}, "reason": "Smaug kills me next turn; Grave (tapped) turns on Gloomlake's black, and Triumph discards a spare Curiosity to save life."}
+]

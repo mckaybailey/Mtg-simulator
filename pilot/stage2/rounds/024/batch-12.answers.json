@@ -1,0 +1,5 @@
+[
+{"case": "R024C039", "answer": {"blocks": [{"blocker": 39, "attacker": 124}, {"blocker": 38, "attacker": 124}, {"blocker": 20, "attacker": 124}]}, "reason": "Unblocked Smaug plus two Clue sacrifices (8 from the Biotechs) is lethal; a triple block kills Smaug, keeps one Otter that wins with any spell, and Obsessive Pursuit kills them at their upkeep."},
+{"case": "R024C040", "answer": {"attackers": [{"id": 18, "target": "opponent"}, {"id": 55, "target": "opponent"}, {"id": 7, "target": "opponent"}, {"id": 16, "target": "opponent"}, {"id": 38, "target": "opponent"}]}, "reason": "Opponent is at 5 with two small ground blockers and no hand; attacking with everything is lethal, with Burst Lightning and Secret Identity as backup."},
+{"case": "R024C041", "answer": {"blocks": [{"blocker": 18, "attacker": 87}]}, "reason": "Trade the Otter for Sackville-Bagginses, which prevents the most damage and cuts the sacrifice drain; blocking Freebooter would give them a Treasure to burn me with."}
+]

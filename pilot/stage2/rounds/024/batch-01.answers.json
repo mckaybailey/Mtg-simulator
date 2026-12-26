@@ -1,0 +1,5 @@
+[
+{"case": "R024C001", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Clay-Fired Bricks", "timing": "before", "target": null}]}, "reason": "Opponent has no creatures or hand at 9 life: attack with all three 16/16 Constructs for lethal; Bricks adds an artifact and 2 life, and Fire Crystal is uncastable with one red source."},
+{"case": "R024C002", "answer": {"attackers": [{"id": 251, "target": "opponent"}, {"id": 269, "target": "opponent"}, {"id": 273, "target": "opponent"}, {"id": 281, "target": "opponent"}, {"id": 285, "target": "opponent"}]}, "reason": "Both opposing creatures are tapped, so there are no blockers and five hasty 17/17s are far more than lethal against 19 life."},
+{"case": "R024C003", "answer": {"land": "Floodfarm Verge", "cast": [{"card": "Simulacrum Synthesizer", "timing": "before", "target": null}, {"card": "Torpor Orb", "timing": "after", "target": null}, {"card": "Clay-Fired Bricks", "timing": "after", "target": null}]}, "reason": "Synthesizer makes two more Constructs first, leaving mana for Bay; then attack with all three Constructs, since Smaug can block only one (Net can tap him) and the opponent is at 7."}
+]

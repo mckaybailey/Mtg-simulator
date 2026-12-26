@@ -1,0 +1,12 @@
+[
+{"case": "R024C076", "answer": {"attackers": [{"id": 124, "target": "opponent"}, {"id": 201, "target": "opponent"}]}, "reason": "Two fliers against no flying blockers, plus Smaug's Treasure trigger, is lethal on 3 life; Sackville stays home safely."},
+{"case": "R024C077", "answer": {"land": "Stomping Ground", "cast": [{"card": "Lively Dirge", "timing": "before", "target": null}, {"card": "Obsessive Pursuit", "timing": "before", "target": null}]}, "reason": "Dirge with both modes (tutor Biotech, return Biotech plus Sackville): sacrificing the Lander and then the new Treasure deals 6, lethal on 5; Pursuit gives the Treasures something to pay for."},
+{"case": "R024C078", "answer": {"blocks": [{"blocker": 86, "attacker": 47}, {"blocker": 124, "attacker": 47}]}, "reason": "Menace needs both blockers and either unblocked attacker is lethal at 2 life, so no block saves me; stop the larger attacker."},
+{"case": "R024C079", "answer": {"attackers": [{"id": 49, "target": "opponent"}]}, "reason": "Smaug deals 4 in the air plus 1 from his trigger, then sacrificing the Treasure to Zealot pings 2 with Biotech: exactly 7."},
+{"case": "R024C080", "answer": {"blocks": [{"blocker": 118, "attacker": 359}, {"blocker": 131, "attacker": 364}]}, "reason": "Blocking and killing both 4-power Skeletons takes the least damage (5) and leaves me at 2."},
+{"case": "R024C081", "answer": {"blocks": [{"blocker": 118, "attacker": 55}, {"blocker": 87, "attacker": 14}, {"blocker": 107, "attacker": 166}]}, "reason": "The trampling 192-power Hydra is lethal through any block; block everything anyway."},
+{"case": "R024C082", "answer": {"attackers": []}, "reason": "Three Treasures with Biotech and Sackville are worth 9 damage against 8 life; attacking into two untapped 3/3s only risks the engine."},
+{"case": "R024C083", "answer": {"attackers": []}, "reason": "The Dragon is my only blocker for the 24/24 Amalia; 6 damage against 43 life does not matter."},
+{"case": "R024C084", "answer": {"blocks": [{"blocker": 193, "attacker": 102}, {"blocker": 2, "attacker": 84}, {"blocker": 32, "attacker": 208}]}, "reason": "Block the two 2-power attackers and one Pest to stop as much damage as possible."},
+{"case": "R024C085", "answer": {"attackers": [{"id": 11, "target": "opponent"}]}, "reason": "Sacrificing tokens to Zealot with both Pursuit triggers on the stack drains 3 each and makes Sackville a huge lifelinker, the life I need at 3 with two Pursuits."}
+]
